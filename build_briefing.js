@@ -73,11 +73,11 @@ function buildHtml(items, pageUrl) {
   .share-menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; background: #fff; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); padding: 6px; min-width: 160px; }
   .share-menu button { display: flex; align-items: center; gap: 10px; width: 100%; border: none; background: none; padding: 9px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; color: #1a1a1a; text-align: left; }
   .share-menu button:hover { background: #f4f6fb; }
-  .share-menu .dot { width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 700; color: #fff; }
+  .share-menu .dot { width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: #fff; }
   .share-menu .dot.telegram { background: #29a9eb; }
   .share-menu .dot.zalo { background: #0068ff; }
   .share-menu .dot.copy { background: #6b7280; }
-  .share-menu .dot.native { background: #3182f6; }
+  .share-menu .dot.native { background: #1d4ed8; }
   @media (min-width: 641px) {
     .topbar-left h1 { font-size: 25.3px; }
     .share-btn { width: 60px; height: 60px; }
@@ -94,7 +94,7 @@ function buildHtml(items, pageUrl) {
     font-size: 13.5px; margin: 0; line-height: 1.3;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
-  .tag { display: block; font-size: 11px; font-weight: 700; color: #3182f6; margin-bottom: 4px; }
+  .tag { display: block; font-size: 11px; font-weight: 700; color: #1d4ed8; margin-bottom: 4px; }
   .summary {
     flex: 1 1 auto; font-family: 'Ebrima', 'Nanum Gothic', -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     font-size: 14px; color: #333; line-height: 1.5; margin: 0 0 10px;
@@ -106,7 +106,7 @@ function buildHtml(items, pageUrl) {
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
   .thumb { width: 66px; height: 66px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
-  .link { font-size: 13px; color: #3182f6; text-decoration: none; font-weight: 500; }
+  .link { font-size: 13px; color: #1d4ed8; text-decoration: none; font-weight: 500; }
   @media (min-width: 641px) {
     .summary { font-size: 13px; }
   }
@@ -133,7 +133,7 @@ function buildHtml(items, pageUrl) {
     .card-row .title-card { height: 56px; margin-bottom: 16px; }
     .card-row .source-card { height: 60px; padding: 6px; gap: 6px; }
     .card-row .thumb { width: 44px; height: 44px; }
-    .card-row .en-title { font-size: 10.5px; -webkit-line-clamp: 2; }
+    .card-row .en-title { font-size: 11px; -webkit-line-clamp: 2; }
     .card-row .link { font-size: 11px; }
   }
 </style>
@@ -271,7 +271,7 @@ function buildArchiveIndexHtml(isoDates) {
   ul { list-style: none; padding: 0; }
   li { background: #fff; border-radius: 10px; margin-bottom: 8px; }
   li a { display: block; padding: 14px 16px; color: #1a1a1a; text-decoration: none; }
-  a.back { color: #3182f6; font-size: 14px; }
+  a.back { color: #1d4ed8; font-size: 14px; }
 </style>
 </head>
 <body>
