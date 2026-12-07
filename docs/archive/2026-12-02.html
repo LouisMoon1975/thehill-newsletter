@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12월 2일 The Hill Briefing</title>
+<meta property="og:type" content="article">
+<meta property="og:title" content="12월 2일 The Hill Briefing">
+<meta property="og:description" content="러트닉, AI칩 청문회 불출석 · 루비오, 엔비디아 칩 中유출 조사 · 트럼프, 이란 위협 공조 시사">
+<meta property="og:url" content="https://louismoon1975.github.io/thehill-newsletter/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="12월 2일 The Hill Briefing">
+<meta name="twitter:description" content="러트닉, AI칩 청문회 불출석 · 루비오, 엔비디아 칩 中유출 조사 · 트럼프, 이란 위협 공조 시사">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@900&family=Nanum+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; margin: 0; background: linear-gradient(180deg, #f5f8fc 0%, #eef2f9 40%, #e3e9f5 100%); color: #1a1a1a; }
+
+  .topbar { position: relative; background: #0e2148; padding: 14px 16px; }
+  .topbar-bg-clip { position: absolute; inset: 0; overflow: hidden; z-index: 0; }
+  .topbar-bgimg { position: absolute; top: 0; height: 100%; object-fit: cover; opacity: 0.18; filter: grayscale(10%); transform: scale(1.7); }
+  .topbar-bgimg:nth-child(1) { left: 2%; width: 18%; transform-origin: 30% center; }
+  .topbar-bgimg:nth-child(2) { left: 41%; width: 18%; transform-origin: 50% 30%; }
+  .topbar-bgimg:nth-child(3) { left: 80%; width: 18%; transform-origin: 50% center; }
+  .topbar-inner { position: relative; z-index: 1; max-width: 1600px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .topbar-left h1 { font-size: 22px; margin: 0 0 4px; color: #fff; }
+  .topbar-left .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; letter-spacing: -0.01em; }
+  .topbar-left .briefing { font-family: 'Ebrima', -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-size: 0.85em; }
+  .topbar-left p { margin: 0; font-size: 14px; color: rgba(255,255,255,0.85); }
+  .topbar-right { text-align: right; font-size: 13px; color: rgba(255,255,255,0.9); line-height: 1.6; }
+  .topbar-right a { color: #fff; text-decoration: underline; }
+  .topbar-right-group { display: flex; align-items: center; gap: 12px; }
+  .share-wrap { position: relative; flex-shrink: 0; }
+  .share-btn { flex-shrink: 0; width: 52px; height: 52px; padding: 4px; box-sizing: border-box; border: none; border-radius: 8px; overflow: hidden; cursor: pointer; background: #9ca3af; }
+  .share-btn img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; display: block; }
+  .share-menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; background: #fff; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); padding: 6px; min-width: 160px; }
+  .share-menu button { display: flex; align-items: center; gap: 10px; width: 100%; border: none; background: none; padding: 9px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; color: #1a1a1a; text-align: left; }
+  .share-menu button:hover { background: #f4f6fb; }
+  .share-menu .dot { width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 700; color: #fff; }
+  .share-menu .dot.telegram { background: #29a9eb; }
+  .share-menu .dot.zalo { background: #0068ff; }
+  .share-menu .dot.copy { background: #6b7280; }
+  .share-menu .dot.native { background: #3182f6; }
+  @media (min-width: 641px) {
+    .topbar-left h1 { font-size: 25.3px; }
+    .share-btn { width: 60px; height: 60px; }
+  }
+
+  .content { max-width: 1600px; margin: 0 auto; padding: 24px 16px 60px; }
+  @media (min-width: 900px) {
+    .content { max-width: 100%; padding: 16px 12px 24px; }
+  }
+
+  .item { position: relative; display: flex; flex-direction: column; height: 100%; background: #fff; border-radius: 6px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .title-card { flex-shrink: 0; width: 100%; height: 64px; box-sizing: border-box; background: #f4f6fb; border-radius: 6px; padding: 10px 12px; margin-bottom: 22px; display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
+  .item h2 {
+    font-size: 13.5px; margin: 0; line-height: 1.3;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .tag { display: block; font-size: 11px; font-weight: 700; color: #3182f6; margin-bottom: 4px; }
+  .summary {
+    flex: 1 1 auto; font-family: 'Ebrima', 'Nanum Gothic', -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-size: 14px; color: #333; line-height: 1.5; margin: 0 0 10px;
+  }
+  .source-card { flex-shrink: 0; display: flex; align-items: center; gap: 10px; background: #f4f6fb; border-radius: 6px; padding: 8px; width: 100%; height: 84px; box-sizing: border-box; overflow: hidden; text-decoration: none; color: inherit; cursor: pointer; }
+  .source-text { flex: 1; min-width: 0; }
+  .en-title {
+    font-size: 12px; color: #555; font-weight: 700; margin: 0 0 4px;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .thumb { width: 66px; height: 66px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+  .link { font-size: 13px; color: #3182f6; text-decoration: none; font-weight: 500; }
+  @media (min-width: 641px) {
+    .summary { font-size: 13px; }
+  }
+  @media (min-width: 900px) {
+    .card-row {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      grid-template-rows: repeat(2, auto);
+      gap: 10px;
+    }
+    .card-row .item {
+      height: 367px; margin-bottom: 0; padding: 10px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card-row .item:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 10px 21px rgba(0,0,0,0.16);
+      z-index: 2;
+    }
+    .card-row .summary {
+      font-size: 12.5px; line-height: 1.4; margin-bottom: 6px;
+      display: -webkit-box; -webkit-line-clamp: 11; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .card-row .title-card { height: 56px; margin-bottom: 16px; }
+    .card-row .source-card { height: 60px; padding: 6px; gap: 6px; }
+    .card-row .thumb { width: 44px; height: 44px; }
+    .card-row .en-title { font-size: 10.5px; -webkit-line-clamp: 2; }
+    .card-row .link { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-bg-clip">
+      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/White_House.jpg" alt="">
+      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/United_States_Capitol_west_front_edit2.jpg" alt="">
+      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Wall_Street_sign.jpg" alt="">
+    </div>
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <h1><span class="brand">The Hill.com</span> <span class="briefing">Briefing</span></h1>
+        <p>2026년 12월 2일 · thehill.com 요약</p>
+      </div>
+      <div class="topbar-right-group">
+        <div class="topbar-right">
+          <p>매일 아침 자동 업데이트 됩니다</p>
+          <a href="archive/">지난 브리핑 보기</a>
+        </div>
+        <div class="share-wrap">
+          <button id="share-btn" class="share-btn" type="button" aria-label="이 페이지 공유하기" title="공유하기">
+            <img id="share-btn-img" src="https://louismoon1975.github.io/thehill-newsletter/assets/share.gif" alt="공유">
+          </button>
+          <div id="share-menu" class="share-menu" hidden>
+            <button type="button" data-action="telegram"><span class="dot telegram">T</span>Telegram</button>
+            <button type="button" data-action="zalo"><span class="dot zalo">Z</span>Zalo</button>
+            <button type="button" data-action="copy"><span class="dot copy">🔗</span>링크 복사</button>
+            <button type="button" data-action="native"><span class="dot native">…</span>다른 방법으로 공유</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var btn = document.getElementById('share-btn');
+      var img = document.getElementById('share-btn-img');
+      var gifSrc = 'https://louismoon1975.github.io/thehill-newsletter/assets/share.gif';
+      var staticSrc = null;
+
+      var loader = new Image();
+      loader.crossOrigin = 'anonymous';
+      loader.onload = function () {
+        try {
+          var canvas = document.createElement('canvas');
+          canvas.width = loader.naturalWidth;
+          canvas.height = loader.naturalHeight;
+          canvas.getContext('2d').drawImage(loader, 0, 0);
+          staticSrc = canvas.toDataURL();
+          img.src = staticSrc;
+        } catch (e) {}
+      };
+      loader.src = gifSrc;
+
+      btn.addEventListener('mouseenter', function () { img.src = gifSrc; });
+      btn.addEventListener('mouseleave', function () { if (staticSrc) img.src = staticSrc; });
+
+      var menu = document.getElementById('share-menu');
+
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var isMobile = window.matchMedia('(max-width: 640px)').matches;
+        if (isMobile) {
+          var shareUrl = location.href;
+          if (navigator.share) {
+            navigator.share({ title: document.title, url: shareUrl }).catch(function () {});
+          } else if (navigator.clipboard) {
+            navigator.clipboard.writeText(shareUrl).then(function () {
+              btn.title = '링크 복사됨!';
+              setTimeout(function () { btn.title = '공유하기'; }, 1500);
+            });
+          }
+          return;
+        }
+        menu.hidden = !menu.hidden;
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!menu.hidden && !menu.contains(e.target) && e.target !== btn) {
+          menu.hidden = true;
+        }
+      });
+
+      menu.addEventListener('click', function (e) {
+        var actionBtn = e.target.closest('button[data-action]');
+        if (!actionBtn) return;
+        var shareUrl = location.href;
+        var action = actionBtn.getAttribute('data-action');
+
+        if (action === 'telegram') {
+          window.open('https://t.me/share/url?url=' + encodeURIComponent(shareUrl) + '&text=' + encodeURIComponent(document.title), '_blank');
+        } else if (action === 'zalo') {
+          window.open('https://zalo.me/share?u=' + encodeURIComponent(shareUrl), '_blank');
+        } else if (action === 'copy') {
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(shareUrl).then(function () {
+              actionBtn.lastChild.textContent = '복사됨!';
+              setTimeout(function () { actionBtn.lastChild.textContent = '링크 복사'; }, 1500);
+            });
+          }
+        } else if (action === 'native') {
+          if (navigator.share) {
+            navigator.share({ title: document.title, url: shareUrl }).catch(function () {});
+          }
+        }
+        menu.hidden = true;
+      });
+    })();
+  </script>
+  <div class="content">
+    <div class="card-row">
+    
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">수출규제</span>
+          <h2>러트닉, AI칩 청문회 불출석</h2>
+        </div>
+        <p class="summary">상무장관 하워드 러트닉이 다음 주로 예정됐던 의회 청문회에 더 이상 출석하지 않겠다고 밝혔다. 이번 청문회는 첨단 AI 반도체 수출 규제에서 상무부의 역할을 다루기로 돼 있었다. 공화당 존 케네디 상원의원이 이 소식을 전했다. 이는 엔비디아 칩이 제재 대상국으로 유출됐다는 의혹이 커지는 가운데 나온 결정이다. 러트닉의 불출석은 행정부의 AI 반도체 수출 정책에 대한 의회 감독을 피하려는 시도로 해석될 수 있다. 의혹이 해소되지 않을 경우 추가 소환이나 서면 질의 요구가 이어질 가능성이 있다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/administration/6252218-lutnick-refuses-ai-testimony-kennedy/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/11/lutnickhoward_112426gn02_w.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">GOP senator says Lutnick pulled out of scheduled hearing</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">중국</span>
+          <h2>루비오, 엔비디아 칩 中유출 조사</h2>
+        </div>
+        <p class="summary">국무장관 마르코 루비오가 미국산 첨단 AI 반도체가 제재 대상국으로 유출됐을 가능성에 대한 조사가 진행 중이라고 밝혔다. 이는 트럼프 행정부가 엔비디아 칩 유출 의혹에 대해 엇갈린 메시지를 내온 가운데 나온 발언이다. 루비오는 국가안보에 위협이 될 경우 이를 확실히 막겠다는 입장을 강조했다. 아제르바이잔 대통령과의 회동 등 외교 일정 중 나온 언급으로 보인다. 엔비디아 칩의 중국 유출 의혹은 최근 몇 주간 워싱턴 정가의 뜨거운 쟁점으로 떠올랐다. 상무장관 러트닉의 청문회 불출석과 맞물려 행정부 대응에 대한 의문이 커지고 있다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/administration/6252097-trump-administration-nvidia-chip-probe/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26324654165661-e1795199434210.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Rubio indicates ongoing probe into Nvidia chip diversion to Chinese entities</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">트럼프</span>
+          <h2>트럼프, 이란 위협 공조 시사</h2>
+        </div>
+        <p class="summary">트럼프 대통령이 이스라엘의 차기 총리로 거론되는 가디 아이젠코트와 통화한 뒤, 이란 위협에 대해 &quot;같은 입장&quot;이라고 밝혔다. 이 발언은 트럼프가 아제르바이잔 대통령 일함 알리예프와 백악관에서 회동하던 자리에서 나왔다. 아제르바이잔은 이란과 국경을 접하고 있으며 바쿠는 이스라엘과 긴밀한 군사·안보 관계를 맺고 있다. 아이젠코트는 이스라엘 차기 정부 구성을 주도할 것으로 예상되는 인물이다. 트럼프의 발언은 이란을 둘러싼 미국과 이스라엘의 공조 기조를 재확인한 것으로 풀이된다. 중동 정세가 유동적인 가운데 양국 협력 강화 움직임이 주목된다.</p>
+        <a class="source-card" href="https://thehill.com/policy/international/6252331-eisenkot-israel-government-formation-plans/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/11/elsewhere_herzog-eisenkot_110826_ap_ohad-zwigenberg.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Trump, after call, says he&#39;s on &#39;same wavelength&#39; on Iran as Israel&#39;s Gadi Eisenkot</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">트럼프</span>
+          <h2>FAA, 500억달러 예산 질타</h2>
+        </div>
+        <p class="summary">연방항공청(FAA) 청장 브라이언 베드퍼드가 트럼프 행정부의 500억 달러 추가 예산 요청을 두고 초당적 질타를 받았다. 지난달 발생한 전국적 항공관제 중단 사태 이후 나온 요청이라 의회 관심이 집중됐다. 하원 교통인프라위원회 항공소위 의원들은 항공관제 시스템 현대화 취지에는 공감을 표했다. 다만 거액의 예산이 실제로 효과적으로 쓰일지에 대한 우려도 함께 제기됐다. 베드퍼드는 시스템 개선의 필요성을 강조하며 의원들을 설득하려 했다. 예산안 처리 여부는 향후 의회 협상 과정에서 핵심 쟁점이 될 전망이다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/house/6252350-trump-administration-air-traffic-scrutiny/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/10/AP25350644306577.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">FAA chief faces bipartisan grilling over $50 billion request</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">트럼프</span>
+          <h2>민주당, 이민단속 위법 보고서</h2>
+        </div>
+        <p class="summary">미네소타 주지사 팀 월즈가 설립한 위원회가 트럼프 행정부의 이민 단속 작전에 대한 최종 보고서를 발표했다. 332쪽에 달하는 이 보고서는 연방 요원들이 광범위한 법을 위반했다고 결론지었다. 국토안보부가 주도한 &#39;메트로 서지&#39; 등 단속 작전의 여파를 집중적으로 다뤘다. 보고서는 단속 과정에서의 절차적 문제와 주민 피해 사례를 구체적으로 지적했다. 민주당 주지사가 주도한 조사인 만큼 연방정부와의 갈등이 더 커질 가능성이 있다. 트럼프 행정부는 아직 공식 반응을 내놓지 않은 것으로 보인다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/state-watch/6252254-walz-council-immigration-report/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/01/AP26006684710802-e1767730288486.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Minnesota final report on Trump immigration surge says federal agents &#39;violated a wide range&#39; of laws</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">트럼프</span>
+          <h2>오마르, 트럼프 기념물 비판</h2>
+        </div>
+        <p class="summary">민주당 소속 일한 오마르 하원의원이 트럼프 대통령이 워싱턴 일대에서 추진하는 리노베이션·기념물 사업을 &quot;싸구려&quot;라고 비판했다. 소셜미디어 X에 올라온 영상에서 기자 파블로 만리케스의 질문에 답하며 나온 발언이다. 오마르는 트럼프가 자신을 위해 짓는 기념물들이 결국 &quot;저절로 무너질&quot; 수 있다고 꼬집었다. 품질 문제를 지적하며 사업 전반에 대한 회의적 시각을 드러낸 것이다. 트럼프 행정부의 수도권 재개발 사업은 야당 의원들의 반복적인 비판 대상이 돼왔다. 이번 발언 역시 양측의 정치적 갈등이 이어지고 있음을 보여준다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/house/6252071-omar-calls-trump-projects-low-quality/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/03/omarilhan_022426gn05_w.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Omar says &#39;low quality&#39; Trump monuments may simply &#39;demolish&#39; themselves</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">중간선거</span>
+          <h2>슈머, 민주당 상원 대표 재선</h2>
+        </div>
+        <p class="summary">상원 민주당이 척 슈머 원내대표를 차기 상원 민주당 대표로 재선출했다. 진보 성향의 크리스 밴 홀렌 의원의 도전을 물리친 결과다. 이번 선거는 중간선거에서 민주당이 압승을 거둔 이후 당내 쇄신 요구가 커진 가운데 치러졌다. 슈머는 38표, 밴 홀렌은 12표를 얻어 격차가 컸다. 밴 홀렌의 지지는 주로 당 좌파 진영에서 나온 것으로 전해졌다. 하원에서도 지도부 관련 움직임이 이어지는 등 차기 의회 세력 구도가 재편되고 있다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26335540125917-e1796138430189.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Live updates: Schumer beats Van Hollen to lead Senate Dems; GOP revolts over stock ban bill</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">이란</span>
+          <h2>상원, 예산안 합의 임박</h2>
+        </div>
+        <p class="summary">민주당과 공화당 상원의원들이 정부 셧다운을 막기 위한 임시예산안(CR) 협상에서 합의에 다가서고 있다. 국방비 증액과 이란 전쟁 자금 지원 제한을 맞교환하는 방향으로 논의되고 있다. 12월 11일 예산 마감 시한을 앞두고 양당이 속도를 내고 있는 모습이다. 이란 관련 전쟁 비용 지출에 제동을 걸려는 의원들의 목소리가 협상에 영향을 미치고 있다. 합의가 성사되면 셧다운 위기를 넘기는 동시에 이란 정책에도 변화가 생길 수 있다. 최종 합의안은 이번 주 중 윤곽이 드러날 것으로 보인다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/senate/6252417-democrats-republicans-negotiate-cr/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/12/murraypatty_120126gn02_w.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Senators closing in on government funding agreement</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">이란</span>
+          <h2>美 휘발유값 3.5달러 아래로</h2>
+        </div>
+        <p class="summary">미국 평균 휘발유 가격이 지난 3월 초 이후 처음으로 갤런당 3.5달러 밑으로 떨어졌다. AAA에 따르면 이란 전쟁 초기 급등 이후 가장 낮은 수준이다. 화요일 기준 평균 가격은 갤런당 3.49달러를 기록했다. 국제 유가 하락과 겨울철 이동 패턴 변화가 주요 원인으로 꼽힌다. 전쟁 리스크가 완화되며 에너지 시장이 점차 안정세를 찾아가는 모습이다. 다만 겨울철 수요 변화에 따라 가격 흐름은 다시 바뀔 수 있다.</p>
+        <a class="source-card" href="https://thehill.com/business/6252264-oil-prices-drive-fuel-drop/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/09/Gas-prices_100126_Rego-Frazin_AP_Nam-Y-Huh.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Gas prices dip below $3.50 for first time since early March: AAA</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          
+          <h2>독감·코비드 동시 확산 주의</h2>
+        </div>
+        <p class="summary">미국 전역에서 코로나19와 독감이 동시에 확산하며 호흡기 질환 시즌이 본격화됐다. 질병통제예방센터(CDC) 자료에 따르면 17개 주가 독감 활동 수준을 &#39;높음&#39; 또는 &#39;매우 높음&#39;으로 보고했다. 하수 데이터 분석 결과 전국 대부분 지역에서 코로나19 수치도 높게 나타났다. 기온이 낮아지면서 실내 활동이 늘어난 것이 확산 요인으로 지목된다. 보건당국은 백신 접종과 개인 방역 수칙 준수를 당부하고 있다. 연말 연휴 기간 이동량 증가로 추가 확산 우려도 제기된다.</p>
+        <a class="source-card" href="https://thehill.com/policy/healthcare/6252209-respiratory-virus-season-underway/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/09/6ab64dcb058dd5.82904357.jpeg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">COVID and flu activity trending upwards with respiratory season underway</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+    </div>
+  </div>
+</body>
+</html>
