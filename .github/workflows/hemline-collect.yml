@@ -1,0 +1,28 @@
+name: Hemline collect
+on:
+  schedule:
+    - cron: '40 21 * * *'   # 04:40 ICT; The Hill routine runs at 05:53 ICT
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: hemline
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect and fetch prices
+        run: |
+          d=$(TZ=Asia/Ho_Chi_Minh date +%F)
+          python3 -X utf8 hemline/scripts/collect.py hemline/data/collect/$d.json | tee /tmp/collect.txt
+          python3 -X utf8 hemline/scripts/fetch_prices.py hemline/site/data/prices.json > /tmp/prices.txt 2>&1 || echo "prices failed" >> /tmp/prices.txt
+          { echo; echo "## $d"; grep -E 'kept|FAIL' /tmp/collect.txt | sed 's/^/- /'; grep -E 'FAILED|failed|Error' /tmp/prices.txt | sed 's/^/- prices: /'; } >> hemline/data/collect_log.md
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hemline
+          git commit -m "Hemline collect $(TZ=Asia/Ho_Chi_Minh date +%F)" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 15; done
+          exit 1
