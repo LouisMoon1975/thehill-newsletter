@@ -107,6 +107,17 @@
    "img": "https://ustr.gov/sites/default/files/2026-12/Meta%20Tag_4.png"
   },
   {
+   "title": "Singapore export growth plunges sharply in November, missing expectations by a wide margin",
+   "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "date": "Thu, 17 Dec 2026 03:15:57 GMT",
+   "feed": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+   "ok": 1,
+   "region": null,
+   "dek": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+   "site": "CNBC",
+   "img": "https://image.cnbcfm.com/api/v1/image/108572744-1797470953389-gettyimages-2306385148-AFP_D8NJ9G4.jpeg?v=1797471026&w=1920&h=1080"
+  },
+  {
    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
    "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
    "date": "Wed, 16 Dec 2026 01:30:39 GMT",
@@ -183,13 +194,6 @@
    "title": "Lutnick takes defiant tone as he prepares to face Senate",
    "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
    "date": "Wed, 16 Dec 2026 23:05:55 +0000",
-   "feed": "https://thehill.com/news/feed/",
-   "why": "fail HTTPError"
-  },
-  {
-   "title": "Ossoff, DeSantis trade fire over 'Alligator Alcatraz' report",
-   "url": "https://thehill.com/homenews/senate/6286185-ossoff-demands-desantis-answers/",
-   "date": "Wed, 16 Dec 2026 22:25:37 +0000",
    "feed": "https://thehill.com/news/feed/",
    "why": "fail HTTPError"
   },
@@ -391,6 +395,17 @@
    "dek": "Von der Leyen called the agreement the \"Mother Of All Deals\" and said it demonstrated the importance of India as a strategic partner for the European Union",
    "site": "",
    "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/16/thumb/featurecrop/1200X628/1797435025-581.jpeg"
+  },
+  {
+   "title": "Certification being made easy to boost exports: PM Shehbaz",
+   "url": "https://www.dawn.com/news/2051824/certification-being-made-easy-to-boost-exports-pm-shehbaz",
+   "date": "Thu, 17 Dec 2026 07:50:02 +0500",
+   "feed": "https://www.dawn.com/feeds/business",
+   "ok": 1,
+   "region": null,
+   "dek": "Premier calls for greater value addition to improve competitiveness of Pakistani goods on world markets.",
+   "site": "Dawn",
+   "img": "https://i.dawn.com/large/2026/12/1707475480b009d.webp"
   },
   {
    "title": "National Coordination and Management Council takes up legal hurdles to cheaper coal imports",
@@ -982,6 +997,17 @@
  ],
  "bigtech": [
   {
+   "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "date": "Thu, 17 Dec 2026 01:22:57 GMT",
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "ok": 1,
+   "region": null,
+   "dek": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+   "site": "CNBC",
+   "img": "https://image.cnbcfm.com/api/v1/image/106682664-1598633439397-gettyimages-697897004-AFP_PQ15Z.jpeg?v=1756504778&w=1920&h=1080"
+  },
+  {
    "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
    "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html",
    "date": "Thu, 17 Dec 2026 00:27:43 GMT",
@@ -1202,28 +1228,6 @@
    "img": "https://image.cnbcfm.com/api/v1/image/108563750-1796333848085-108563750-1796317024272-gettyimages-2307454543-NVIDIA_SENATE.jpeg?v=1796333878&w=1920&h=1080"
   },
   {
-   "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-   "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-   "date": "Tue, 15 Dec 2026 00:30:14 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-   "ok": 1,
-   "region": null,
-   "dek": "The internet may get a lot scarier before it gets safer, according to Cloudflare CEO Matthew Prince.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108237207-17649373892025-12-05t120145z_1475346012_rc2ldcad4qxk_rtrmadp_0_cloudflare-outages.jpeg?v=1768520371&w=1920&h=1080"
-  },
-  {
-   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-   "date": "Mon, 14 Dec 2026 22:27:41 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-   "ok": 1,
-   "region": null,
-   "dek": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108360783-1788982536486-gettyimages-2293832143-train0827.jpeg?v=1788982572&w=1920&h=1080"
-  },
-  {
    "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
    "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
    "date": "Thu, 17 Dec 2026 01:25:21 +0000",
@@ -1244,6 +1248,17 @@
    "dek": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
    "site": "TechCrunch",
    "img": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+  },
+  {
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "date": "Thu, 17 Dec 2026 00:21:58 +0000",
+   "feed": "https://techcrunch.com/feed/",
+   "ok": 1,
+   "region": null,
+   "dek": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "site": "TechCrunch",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
   }
  ]
 }
