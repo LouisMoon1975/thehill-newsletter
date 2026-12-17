@@ -1,0 +1,7 @@
+name = "hemline-trigger"
+main = "worker.js"
+compatibility_date = "2026-12-16"
+workers_dev = false
+
+[triggers]
+crons = ["40 21 * * *"]  # 04:40 ICT
