@@ -312,21 +312,6 @@ function escapeHtml(str) {
   }[c]));
 }
 
-function buildKakaoTemplate(items, pageUrl) {
-  const top3 = items.slice(0, 3);
-  return {
-    object_type: "list",
-    header_title: `${formatDateKorean()} The Hill Briefing (전체 ${items.length}건)`,
-    header_link: { web_url: pageUrl, mobile_web_url: pageUrl },
-    contents: top3.map((item) => ({
-      title: truncate(item.title_ko, 45),
-      description: truncate(item.description_ko, 70),
-      link: { web_url: item.link, mobile_web_url: item.link },
-    })),
-    button_title: "전체 브리핑 보기",
-  };
-}
-
 function main() {
   const inputPath = process.argv[2];
   const pageUrl = process.argv[3];
@@ -349,13 +334,10 @@ function main() {
   fs.writeFileSync(path.join(archiveDir, `${todayIso}.html`), html, "utf8");
   fs.writeFileSync(path.join(archiveDir, "index.html"), buildArchiveIndexHtml(keptDates), "utf8");
 
-  const template = buildKakaoTemplate(items, pageUrl);
-  fs.writeFileSync(path.join(__dirname, "template.json"), JSON.stringify(template, null, 2), "utf8");
-
   const telegramText = buildTelegramMessage(items, pageUrl);
   fs.writeFileSync(path.join(__dirname, "telegram_message.txt"), telegramText, "utf8");
 
-  console.log(`docs/index.html, docs/archive/${todayIso}.html, template.json, telegram_message.txt 생성 완료 (보관 ${keptDates.length}일치)`);
+  console.log(`docs/index.html, docs/archive/${todayIso}.html, telegram_message.txt 생성 완료 (보관 ${keptDates.length}일치)`);
 }
 
 main();

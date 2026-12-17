@@ -44,7 +44,7 @@ function escapeHtml(str) {
   return String(str).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
 }
 
-// items: [{ title_ko, description_ko, link }] — 전체 목록을 한 메시지에 담는다 (Kakao와 달리 개수 제한 없음).
+// items: [{ title_ko, description_ko, link }] — 전체 목록을 한 메시지에 담는다.
 function buildTelegramMessage(items, pageUrl) {
   const header = `<b>📰 ${formatDateKorean()} The Hill Briefing</b>`;
   const lines = items.map(
