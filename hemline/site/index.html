@@ -137,7 +137,16 @@ body.vid .hd{transform:translateY(-90px)}
 .art a{color:#1D4ED8;display:inline-block;padding:7px 0}
 /* chart */
 .ch h2{font:700 19px Archivo}.ch .pr{font:700 25px Mono,monospace;margin-top:4px}.ch .pr small{font-size:15px;margin-left:8px}
-.ch svg{width:100%;height:190px;display:block;margin-top:10px;touch-action:pan-y}
+.ch svg{width:100%;height:auto;display:block;margin-top:8px;touch-action:pan-y;font-family:Archivo}
+.tb{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.seg{display:flex;border:1px solid #BFC6CE;border-radius:7px;overflow:hidden}
+.seg button,.ind{font:600 12.5px Archivo;height:32px;padding:0 11px;color:var(--mid)}
+.ind{border:1px solid #BFC6CE;border-radius:16px}
+.seg button[aria-pressed=true],.ind[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.kt{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:7px;overflow:hidden;margin-top:12px}
+.kt div{background:#fff;padding:8px 10px;font:700 14px Mono,monospace}
+.kt small{display:block;font:500 11.5px Archivo;color:var(--mid);margin-bottom:2px}
+.note{font:500 11.5px Archivo;color:var(--mid);margin-top:12px}
 .ch .rd{font:500 13px Archivo;color:var(--mid);min-height:18px;margin-top:6px}
 .rg{display:flex;gap:6px;margin-top:10px}
 .rg button{flex:1;height:40px;border-radius:7px;font:600 13.5px Archivo;text-align:center;color:var(--mid);background:#EFF1F3}
@@ -275,19 +284,54 @@ drag($('hd'),'x',d=>{$('dr').classList.add('drag');$('dr').style.visibility='vis
 $('hd').onclick=openDrawer;
 {let x=null,y;const D=$('dr');D.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
  D.addEventListener('touchend',e=>{const a=e.changedTouches[0];if(x!==null&&x-a.clientX>60&&Math.abs(a.clientY-y)<50)back();x=null})}
+/* Chart sheet: closes from prices.json draw at once; data/px/<symbol>.json (open/high/low/close/volume) replaces them when it arrives. */
+const pxName=s=>s.replace(/[^A-Za-z0-9.-]/g,'_');  // same rule as fetch_prices.py
+const ST={ty:'line',iv:'D',ma:0,vol:0,hl:0},PXB={};
+const weekly=B=>{const o=[];B.forEach(r=>{const t=new Date(r[0]+'T00:00Z'),k=new Date(t-((t.getUTCDay()+6)%7)*864e5).toISOString().slice(0,10),w=o.at(-1);
+  if(w&&w.k===k){w[0]=r[0];w[2]=Math.max(w[2],r[2]);w[3]=Math.min(w[3],r[3]);w[4]=r[4];w[5]+=r[5]}else{const n=[...r];n.k=k;o.push(n)}});return o};
+const fv=q=>q>=1e9?(q/1e9).toFixed(1)+'B':q>=1e6?(q/1e6).toFixed(1)+'M':Math.round(q/1e3)+'K';
 function openChart(i){
-  const el=$('cs'),box=el.querySelector('.in');let r=63;
+  const el=$('cs'),box=el.querySelector('.in'),fx=/=|DX-Y/.test(i.s);let r=63,B=PXB[i.s]||i.h.map(([d,c])=>[d,c,c,c,c,0]);
   layer(()=>{el.classList.remove('on');scrim()});
-  const rel=Object.values(ITEMS).find(a=>a.sym?.includes(i.s));
+  const rels=Object.values(ITEMS).filter(a=>a.sym?.includes(i.s));
+  box.dataset.s=i.s;
+  if(!PXB[i.s])get(`data/px/${pxName(i.s)}.json`).then(b=>{PXB[i.s]=b;if(box.dataset.s===i.s&&el.classList.contains('on')){B=b;draw()}}).catch(()=>{});
   const draw=()=>{
-    const h=i.h.slice(-r),v=h.map(p=>p[1]),lo=Math.min(...v),hi=Math.max(...v),W=340,H=190,x=k=>k/(h.length-1)*W,y=p=>H-8-(p-lo)/((hi-lo)||1)*(H-16);
-    const up=v.at(-1)>=v[0],col=up?'#17703B':'#B3261E',base=`${day(h[0][0])} to ${day(h.at(-1)[0])}: ${pct((v.at(-1)/v[0]-1)*100)}`;
-    box.innerHTML=`<h2>${esc(i.n)}</h2><div class="pr">${num(i.p)}<small class="${cls(i.chg)}">${pct(i.chg)}</small></div><div class="rd">${base}</div><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(i.n)} price, ${base}"><path d="M0 ${y(hi)}H${W}M0 ${y(lo)}H${W}" stroke="#DDE0E3" vector-effect="non-scaling-stroke"/><path d="M${v.map((p,k)=>x(k).toFixed(1)+' '+y(p).toFixed(1)).join('L')}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/><path class="cur" stroke="#14202E" vector-effect="non-scaling-stroke"/></svg><div class="rd">High ${num(hi)}, low ${num(lo)} (daily closes)</div><div class="rg">${[[21,'1M'],[63,'3M'],[126,'6M'],[999,'1Y']].map(([n,l])=>`<button data-r="${n}" aria-pressed="${n===r}">${l}</button>`).join('')}</div>${rel?`<button class="go">${esc(rel.t)}</button>`:''}`;
+    const hasV=B.some(b=>b[5]>0),ty=fx?'line':ST.ty,vol=!fx&&ST.vol&&hasV,hl=!fx&&ST.hl,wk=!fx&&ST.iv==='W';
+    const all=wk?weekly(B):B,from=B[Math.max(0,B.length-r)][0],st=Math.max(0,all.findIndex(b=>b[0]>=from)),v=all.slice(st);
+    const ma=!fx&&ST.ma?all.map((b,k)=>k<19?null:all.slice(k-19,k+1).reduce((t,x)=>t+x[4],0)/20).slice(st):null;
+    const W=340,H=vol?232:196,pb=16,vh=vol?38:0,top=14,bot=H-pb-vh-6,CW=W-42;
+    const H52=Math.max(...B.map(b=>b[2])),L52=Math.min(...B.map(b=>b[3])),base=B[Math.max(0,B.length-r-1)][4],last=v.at(-1)[4];
+    let vals=ty==='candle'?v.flatMap(b=>[b[2],b[3]]):v.map(b=>b[4]);if(ma)vals=vals.concat(ma.filter(q=>q!=null));
+    const lo=Math.min(...vals),hi=Math.max(...vals),y=p=>top+(hi-p)/((hi-lo)||1)*(bot-top),x=k=>v.length<2?CW/2:k/(v.length-1)*CW,bw=Math.max(1.2,CW/v.length*.62);
+    const K=last>=base?'#17703B':'#B3261E',up=b=>b[4]>=b[1],rng=`${day(v[0][0])} to ${day(v.at(-1)[0])}: ${pct((last/base-1)*100)}`;
+    let g=`<defs><linearGradient id=gf x1=0 x2=0 y1=0 y2=1><stop offset=0 stop-color="${K}" stop-opacity=.2 /><stop offset=1 stop-color="${K}" stop-opacity=0 /></linearGradient></defs>`;
+    if(hl)[[H52,'52W high'],[L52,'52W low']].forEach(([q,l])=>{const inr=q<=hi+1e-9&&q>=lo-1e-9,yy=inr?y(q):q>hi?top-3:bot+3;
+      g+=(inr?`<line x1=0 x2=${CW} y1=${yy} y2=${yy} stroke="#999" stroke-dasharray="2 3"/>`:'')+`<text x=${CW} y=${q===H52?yy-3:yy+11} text-anchor=end font-size=9.5 fill="#888">${l} ${num(q)}${inr?'':q>hi?' ↑':' ↓'}</text>`});
+    const pts=v.map((b,k)=>x(k).toFixed(1)+','+y(b[4]).toFixed(1)).join(' ');
+    if(ty==='line')g+=`<polygon points="0,${bot} ${pts} ${x(v.length-1)},${bot}" fill="url(#gf)"/><polyline points="${pts}" fill=none stroke="${K}" stroke-width=2 stroke-linejoin=round />`;
+    else g+=v.map((b,k)=>{const c=up(b)?'#17703B':'#B3261E';return `<line x1=${x(k)} x2=${x(k)} y1=${y(b[2])} y2=${y(b[3])} stroke="${c}"/><rect x=${x(k)-bw/2} y=${y(Math.max(b[1],b[4]))} width=${bw} height=${Math.max(1,Math.abs(y(b[1])-y(b[4])))} fill="${c}"/>`}).join('');
+    if(ma){const p=ma.map((q,k)=>q==null?null:x(k).toFixed(1)+','+y(q).toFixed(1)).filter(Boolean).join(' ');if(p)g+=`<polyline points="${p}" fill=none stroke="#E08A00" stroke-width=1.4 /><text x=0 y=10 font-size=10 font-weight=700 fill="#E08A00">MA20</text>`}
+    if(vol){const vm=Math.max(...v.map(b=>b[5]))||1;g+=v.map((b,k)=>`<rect x=${x(k)-bw/2} y=${H-pb-b[5]/vm*vh} width=${bw} height=${b[5]/vm*vh} fill="${up(b)?'#9CC9A8':'#E2A8A0'}"/>`).join('')+`<text x=${W} y=${H-pb-vh+9} text-anchor=end font-size=9.5 fill="#888">Vol</text>`}
+    g+=`<g font-size=10.5 fill="#777"><text x=${W} y=${y(hi)+4} text-anchor=end>${num(hi)}</text><text x=${W} y=${y(lo)+4} text-anchor=end>${num(lo)}</text><text x=0 y=${H-3}>${day(v[0][0])}</text><text x=${CW} y=${H-3} text-anchor=end>${day(v.at(-1)[0])}</text></g><line class=cx y1=${top} y2=${H-pb} stroke="#14202E" visibility=hidden /><circle class=cd r=4 fill="${K}" visibility=hidden />`;
+    const c=B.map(b=>b[4]),z=c.at(-1),ch=n=>c.length>n?(z/c.at(-1-n)-1)*100:null,cell=(k,q)=>`<div><small>${k}</small><span class="${q==null?'fl':cls(q)}">${q==null?'n/a':pct(q)}</span></div>`;
+    const seg=(key,opts)=>`<span class=seg>${opts.map(([k,l])=>`<button data-${key}=${k} aria-pressed="${ST[key]===k}">${l}</button>`).join('')}</span>`;
+    box.innerHTML=`<h2>${esc(i.n)}</h2><div class=pr>${num(i.p)}<small class="${cls(i.chg)}">${pct(i.chg)}</small></div><div class=rd>${rng}</div>`+
+      (fx?'':`<div class=tb>${seg('ty',[['line','Line'],['candle','Candle']])}${seg('iv',[['D','Day'],['W','Week']])}</div><div class=tb>${[['ma','MA 20'],...(hasV?[['vol','Volume']]:[]),['hl','52W high·low']].map(([k,l])=>`<button class=ind data-ind=${k} aria-pressed="${!!ST[k]}">${l}</button>`).join('')}</div>`)+
+      `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(i.n)} price, ${rng}">${g}</svg><div class=rd id=rd2>${wk?'Weekly':'Daily'} bars. Touch the chart to read a day.</div>`+
+      `<div class=rg>${[[5,'1W'],[21,'1M'],[63,'3M'],[126,'6M'],[999,'1Y']].map(([n,l])=>`<button data-r="${n}" aria-pressed="${n===r}">${l}</button>`).join('')}</div>`+
+      `<div class=kt>${cell('1W',ch(5))}${cell('1M',ch(21))}${cell('3M',ch(63))}${cell('1Y',(z/c[0]-1)*100)}<div><small>52-wk high</small>${num(H52)}</div><div><small>52-wk low</small>${num(L52)}</div></div>`+
+      (rels.length?`<div class=lab style="margin-top:16px">Related stories</div>`+rels.map(a=>`<button class=go data-g="${a.id}">${esc(a.t)}</button>`).join(''):'')+
+      `<p class=note>Source: Yahoo Finance daily data. Not investment advice.</p>`;
     box.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{r=+b.dataset.r;draw()});
-    const s=box.querySelector('svg'),rd=box.querySelector('.rd');
-    const at=e=>{const b=s.getBoundingClientRect(),k=Math.max(0,Math.min(h.length-1,Math.round((e.clientX-b.left)/b.width*(h.length-1))));s.querySelector('.cur').setAttribute('d',`M${x(k)} 0V${H}`);rd.textContent=`${day(h[k][0])}: ${num(h[k][1])}`};
-    s.onpointerdown=at;s.onpointermove=at;s.onpointerleave=()=>{s.querySelector('.cur').removeAttribute('d');rd.textContent=base};
-    if(rel)box.querySelector('.go').onclick=()=>{after=()=>{const t=document.querySelector(`[data-i="${rel.id}"]`);t.scrollIntoView({block:'center',behavior:'smooth'});t.classList.add('hit');setTimeout(()=>t.classList.remove('hit'),1600)};history.go(-stack.length)};
+    box.querySelectorAll('[data-ty],[data-iv]').forEach(b=>b.onclick=()=>{b.dataset.ty?ST.ty=b.dataset.ty:ST.iv=b.dataset.iv;draw()});
+    box.querySelectorAll('[data-ind]').forEach(b=>b.onclick=()=>{ST[b.dataset.ind]=ST[b.dataset.ind]?0:1;draw()});
+    const s=box.querySelector('svg'),rd=$('rd2'),cx=s.querySelector('.cx'),cd=s.querySelector('.cd'),idle=rd.textContent;
+    const at=e=>{const bb=s.getBoundingClientRect(),k=Math.max(0,Math.min(v.length-1,Math.round((e.clientX-bb.left)/bb.width*W/CW*(v.length-1)))),q=v[k];
+      cx.setAttribute('x1',x(k));cx.setAttribute('x2',x(k));cd.setAttribute('cx',x(k));cd.setAttribute('cy',y(q[4]));cx.setAttribute('visibility','visible');cd.setAttribute('visibility','visible');
+      rd.textContent=ty==='candle'?`${day(q[0])}: O ${num(q[1])} H ${num(q[2])} L ${num(q[3])} C ${num(q[4])}${q[5]?', Vol '+fv(q[5]):''}`:`${day(q[0])}: ${num(q[4])}${q[5]?', Vol '+fv(q[5]):''}`};
+    s.onpointerdown=at;s.onpointermove=at;s.onpointerleave=()=>{cx.setAttribute('visibility','hidden');cd.setAttribute('visibility','hidden');rd.textContent=idle};
+    box.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{after=()=>{const t=document.querySelector(`[data-i="${b.dataset.g}"]`);t.scrollIntoView({block:'center',behavior:'smooth'});t.classList.add('hit');setTimeout(()=>t.classList.remove('hit'),1600)};history.go(-stack.length)});
   };
   draw();el.classList.add('on');scrim();
 }
