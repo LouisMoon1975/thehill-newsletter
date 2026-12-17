@@ -25,17 +25,17 @@
     {
      "id": "m1",
      "t": "Apple signs an $8.5 billion memory deal with Micron",
-     "d": "Micron shares jumped more than 8% after Apple said it will buy U.S.-made memory for its modems. Micron reports earnings Thursday night.",
+     "d": "Micron shares jumped more than 8% after Apple said it will buy U.S.-made modem memory. Apple calls the deal a reinvestment of its tariff refunds.",
      "b": [
-      "Apple announced an $8.5 billion deal with Micron to boost American-made memory chips while the industry faces a major supply crunch. Micron will make specialty memory for Apple's cellular modems at its Virginia plant.",
-      "Micron shares rose more than 8% and Apple's fell slightly. Apple said the deal is part of how it is reinvesting its tariff refunds in the U.S. Production is expected to start in 2028 and support more than 3,100 jobs.",
-      "The deal covers modem memory, not the main memory chips that remain in short supply. A global memory shortage is raising costs for consumer electronics makers."
+      "Apple announced an $8.5 billion deal with Micron to bolster American-made memory chip production while the industry grapples with a major supply crunch. Micron will make specialty memory for Apple's cellular modems at its Virginia facility. Micron shares jumped more than 8%, and Apple's stock fell slightly.",
+      "Apple told CNBC the deal is part of how it is reinvesting its tariff refunds in the U.S. The deal covers modem memory, not the main memory chips that remain in short supply. A global memory shortage is raising costs for consumer electronics makers, Apple included.",
+      "Production in Virginia is expected to start in 2028 and support more than 3,100 jobs. Micron has been committing billions to the U.S. supply chain, and demand for memory pushed its market value past $1 trillion for the first time this year."
      ],
      "kt": "Apple, Micron과 85억 달러 메모리 계약",
      "kb": [
-      "Apple이 미국산 메모리 칩 생산을 늘리기 위해 Micron과 85억 달러 규모의 계약을 발표했습니다. 업계가 심각한 공급난을 겪는 가운데 나온 계약입니다. Micron은 버지니아 공장에서 Apple 휴대전화 모뎀용 특수 메모리를 생산합니다.",
-      "Micron 주가는 8% 넘게 올랐고 Apple 주가는 소폭 내렸습니다. Apple은 관세 환급금을 미국에 재투자하는 방안의 일환이라고 밝혔습니다. 생산은 2028년 시작될 예정이며 3,100개 넘는 일자리를 뒷받침할 것으로 보입니다.",
-      "이번 계약은 모뎀용 메모리에 한정되며, 여전히 부족한 주력 메모리 칩과는 다릅니다. 전 세계적인 메모리 부족으로 전자제품 업체의 비용이 오르고 있습니다."
+      "Apple이 업계 공급난 속에서 미국산 메모리 칩 생산을 늘리기 위해 Micron과 85억 달러 규모의 계약을 발표했습니다. Micron은 버지니아 공장에서 Apple 휴대전화 모뎀용 특수 메모리를 생산합니다. Micron 주가는 8% 넘게 올랐고 Apple 주가는 소폭 내렸습니다.",
+      "Apple은 CNBC에 이번 계약이 관세 환급금을 미국에 재투자하는 방안의 일환이라고 밝혔습니다. 계약 대상은 모뎀용 메모리이며, 여전히 부족한 주력 메모리 칩은 아닙니다. 전 세계적인 메모리 부족으로 Apple을 포함한 전자제품 업체의 비용이 오르고 있습니다.",
+      "버지니아 공장의 생산은 2028년에 시작될 예정이며 3,100개 넘는 일자리를 뒷받침할 전망입니다. Micron은 최근 미국 반도체 공급망에 수십억 달러를 투자해 왔고, 메모리 수요 덕분에 올해 처음으로 시가총액 1조 달러를 넘었습니다."
      ],
      "src": "CNBC",
      "date": "Dec. 16",
@@ -46,20 +46,25 @@
     },
     {
      "id": "m2",
-     "t": "Singapore's November export growth misses forecasts",
-     "d": "The increase fell short of the 51.1% economists expected and was well below October's multi-decade record of 79.8%.",
+     "t": "Nvidia closes at its lowest level since May 2025",
+     "d": "Shares fell 3.6% to $119.18 on Tuesday as the lift from Jensen Huang's return as CEO faded. They rebounded 3.4% on Wednesday.",
      "b": [
-      "Singapore's non-oil domestic exports grew far less in November than economists polled by Reuters expected. They had forecast 51.1%.",
-      "The figure was also down sharply from October's multi-decade record of 79.8%."
+      "Nvidia shares fell 3.6% to close at $119.18 on Tuesday, the lowest close since May 2025, as the boost from Jensen Huang's return as CEO three weeks earlier faded. The stock had jumped 31% on Nov. 23 when his reinstatement was announced.",
+      "The board is investigating whether Huang's relationship with a former executive at Singapore-based Megaspeed violated U.S. law or company policy. Lawmakers have also pressed Nvidia on how its export-controlled AI chips reached China. StoneX cut its price target to $200 from $270.",
+      "Commerce Secretary Howard Lutnick is due to testify Thursday at a Senate Banking Committee hearing on export controls. Nvidia rebounded 3.4% on Wednesday to close at $123.28. Analysts tracked by LSEG have a median price target of $230."
      ],
-     "kt": "싱가포르 11월 수출 증가율, 예상 크게 밑돌아",
+     "kt": "Nvidia 주가, 2025년 5월 이후 최저 마감",
      "kb": [
-      "로이터가 조사한 이코노미스트들은 싱가포르의 11월 비석유 국내 수출이 51.1% 늘 것으로 예상했지만, 실제 증가폭은 이를 크게 밑돌았습니다.",
-      "10월에 기록한 수십 년 만의 최고치 79.8%에서도 크게 낮아졌습니다."
+      "Nvidia 주가가 화요일 3.6% 하락한 119.18달러로 마감해 2025년 5월 이후 가장 낮은 종가를 기록했습니다. 3주 전 젠슨 황의 CEO 복귀로 얻은 상승 효과가 사라졌습니다. 복귀 발표일인 11월 23일에는 주가가 31% 급등했습니다.",
+      "이사회는 황 CEO와 싱가포르 Megaspeed 전직 임원의 관계가 미국 법이나 회사 규정을 위반했는지 조사하고 있습니다. 의회는 수출 통제 대상 AI 칩이 어떻게 중국에 흘러갔는지도 따져 묻고 있습니다. StoneX는 목표주가를 270달러에서 200달러로 낮췄습니다.",
+      "하워드 러트닉 상무장관은 목요일 상원 은행위원회 청문회에서 수출 통제에 대해 증언할 예정입니다. Nvidia 주가는 수요일 3.4% 반등해 123.28달러로 마감했습니다. LSEG가 집계한 애널리스트들의 목표주가 중간값은 230달러입니다."
      ],
      "src": "CNBC",
-     "date": "Dec. 17",
-     "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+     "date": "Dec. 16",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+     "sym": [
+      "NVDA"
+     ]
     }
    ]
   },
@@ -70,17 +75,17 @@
     {
      "id": "t1",
      "t": "Customs brokers ask a court to halt the U.S. importer rule",
-     "d": "The brokers' group says the Jan. 5 deadline for tighter foreign importer-of-record rules is unrealistic and harmful to small firms.",
+     "d": "A brokers' group filed for an injunction against the Jan. 5 rule that tightens who can act as importer of record, calling the timeline unrealistic.",
      "b": [
-      "The National Customs Brokers & Forwarders Association filed for an injunction at the U.S. Court of International Trade to stop the Jan. 5 start of an interim rule from U.S. Customs and Border Protection. The group calls the timeline unrealistic.",
-      "Under the rule, U.S. incorporation alone no longer qualifies a company as importer of record. At least 51% of beneficial owners must be U.S. citizens or permanent residents with significant control, or the company must own significant U.S. property.",
-      "Foreign importers can file entries only if they belong to CTPAT or use a CTPAT-validated broker. Brokers must also check customers' records first. The group says CBP's concessions still leave too little certainty."
+      "The National Customs Brokers & Forwarders Association filed for an injunction at the U.S. Court of International Trade to halt the Jan. 5 start of a customs rule on foreign importers of record. The group says the timeline is unrealistic and harmful to licensed brokers.",
+      "Under the interim rule from Customs and Border Protection, U.S. incorporation is no longer enough to be an importer of record. At least 51% of beneficial owners must be U.S. citizens or permanent residents with significant operational control, or the firm must own significant U.S. property outright.",
+      "Foreign importers can file entries only if they belong to the CTPAT security program or use a CTPAT-validated broker, and they will not gain CTPAT benefits from doing so. Business groups warn of severe supply chain disruption. The brokers' group said it is working with CBP on a better path."
      ],
-     "kt": "관세사 단체, 미국 수입자 요건 시행 중단을 법원에 요청",
+     "kt": "관세사 단체, 미국 수입자 규정 중단 요청",
      "kb": [
-      "전미관세사·운송주선인협회가 1월 5일 시행 예정인 미국 세관국경보호청(CBP)의 임시 규칙을 막아 달라며 국제무역법원에 가처분을 신청했습니다. 협회는 시행 일정이 비현실적이라고 주장합니다.",
-      "이 규칙에 따르면 미국 법인으로 등록하는 것만으로는 수입 신고 책임자 자격을 얻을 수 없습니다. 실소유자의 51% 이상이 실질적 지배력을 가진 미국 시민이나 영주권자이거나, 회사가 상당한 미국 내 자산을 직접 보유해야 합니다.",
-      "외국 수입자는 CTPAT 회원이거나 CTPAT 인증 관세사를 써야 통관 신고를 할 수 있습니다. 관세사는 고객 서류도 먼저 확인해야 합니다. 협회는 CBP가 일부 양보했지만 확실성이 부족하다고 말합니다."
+      "전미관세사·운송주선인협회가 미국 국제무역법원에 가처분을 신청해, 1월 5일로 예정된 외국인 수입자 관련 세관 규정의 시행을 막아 달라고 요청했습니다. 협회는 시행 일정이 비현실적이며 면허를 가진 관세사에게 해롭다고 주장합니다.",
+      "세관국경보호청의 잠정 규정에 따르면 미국 법인으로 등록하는 것만으로는 수입자 자격을 얻을 수 없습니다. 실질 소유주의 51% 이상이 실질적 경영권을 가진 미국 시민이나 영주권자이거나, 회사가 상당한 미국 내 자산을 직접 보유해야 합니다.",
+      "외국인 수입자는 CTPAT 보안 프로그램에 가입했거나 CTPAT 인증을 받은 관세사를 써야만 통관 신고를 할 수 있으며, 이 경우에도 CTPAT 혜택은 받지 못합니다. 업계는 공급망이 심하게 흔들릴 수 있다고 경고합니다. 협회는 세관 당국과 더 나은 해법을 찾고 있다고 밝혔습니다."
      ],
      "src": "FreightWaves",
      "date": "Dec. 14",
@@ -88,33 +93,41 @@
     },
     {
      "id": "t2",
-     "t": "U.S. and Colombia reach a framework for a reciprocal trade agreement",
-     "d": "USTR published a fact sheet on the framework on Dec. 16, with a statement from Ambassador Greer.",
+     "t": "LA import surge in December could stretch peak season into Q1",
+     "d": "Bookings into Los Angeles and Long Beach are running above last year, and early Lunar New Year orders may keep volumes high into early 2027.",
      "b": [
-      "The U.S. Trade Representative published a fact sheet saying the United States and Colombia have reached a framework for an agreement on reciprocal trade. Ambassador Jamieson Greer also issued a statement."
+      "Import bookings into Los Angeles and Long Beach are running well above year-ago levels in mid-December, when demand usually fades. Southern California truckload rejections have roughly doubled from last December, signaling that peak season may not end with the calendar year.",
+      "The national ocean and intermodal index averaged about 1,968 in December, up 14% from a year earlier and 5% from November. Long Beach's gauge stands at 259, up roughly 52% from a year ago. Rail is absorbing overflow from the LA Basin.",
+      "Early Lunar New Year bookings ahead of factory shutdowns could extend elevated volumes into the first quarter of 2027. Analyst Julie Van de Kamp called it unusually strong for December, though still well below the tariff-driven peaks above 500 in February and July 2025."
      ],
-     "kt": "미국과 콜롬비아, 상호무역협정 틀에 합의",
+     "kt": "12월 LA 수입 급증, 성수기 1분기까지 이어질 수도",
      "kb": [
-      "미국 무역대표부(USTR)는 미국과 콜롬비아가 상호무역협정의 틀에 합의했다는 팩트시트를 공개했습니다. 제이미슨 그리어 대표도 성명을 냈습니다."
+      "12월 중순인데도 로스앤젤레스와 롱비치항의 수입 예약량이 작년보다 크게 높습니다. 보통은 수요가 줄어드는 시기입니다. 남부 캘리포니아의 트럭 운송 거절률도 작년 12월의 약 두 배로 올라, 성수기가 연말에 끝나지 않을 수 있다는 신호입니다.",
+      "전국 해상·복합운송 지수는 12월 평균 약 1,968로 1년 전보다 14%, 11월보다 5% 높습니다. 롱비치 지수는 259로 1년 전보다 약 52% 올랐습니다. LA 지역의 넘치는 물량은 철도가 받아내고 있습니다.",
+      "공장이 쉬기 전에 설 물량을 일찍 예약하면서 높은 물동량이 2027년 1분기까지 이어질 수 있습니다. 분석가 줄리 반 데 캄프는 12월치고는 이례적으로 강하다고 말했습니다. 다만 2025년 2월과 7월 관세 영향으로 500을 넘었던 정점에는 크게 못 미칩니다."
      ],
-     "src": "USTR",
+     "src": "FreightWaves",
      "date": "Dec. 16",
-     "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
+     "url": "https://www.freightwaves.com/news/la-import-surge-in-december-could-stretch-peak-into-q1"
     },
     {
      "id": "t3",
-     "t": "Japan's November export growth is its slowest since February",
-     "d": "Exports grew 11.5% from a year earlier, missing market expectations, while imports overshot forecasts.",
+     "t": "Singapore's November export growth misses forecasts",
+     "d": "Non-oil exports rose 28.3%, short of the 51.1% economists expected and well below October's multi-decade record of 79.8%.",
      "b": [
-      "Japan's exports in November grew 11.5%, the slowest pace since February, and missed market expectations. Imports came in above expectations."
+      "Singapore's non-oil domestic exports rose 28.3% in November from a year earlier, the slowest pace since July. Economists polled by Reuters had expected 51.1%. Growth hit a multi-decade record of 79.8% in October, so November marks a sharp slowdown from that high base.",
+      "The slowdown was mostly in non-electronics exports, with pharmaceuticals down 80.5% on a high base. AI-related demand still helped, led by integrated circuits, disk media and PCs. Shipments to South Korea and Taiwan soared, while those to the U.S. fell 34.3%.",
+      "Singapore's government last month raised its 2026 GDP forecast to around 6%. A DBS economist expects respectable growth next year, though slower than in 2026, and named the sustainability of the global AI investment cycle as a key risk."
      ],
-     "kt": "일본 11월 수출 증가율, 2월 이후 가장 낮아",
+     "kt": "싱가포르 11월 수출 증가율, 예상 크게 밑돌아",
      "kb": [
-      "일본의 11월 수출은 11.5% 늘어 2월 이후 가장 느린 속도를 기록했고 시장 예상에 못 미쳤습니다. 수입은 예상을 웃돌았습니다."
+      "싱가포르의 11월 비석유 국내 수출은 1년 전보다 28.3% 늘어 7월 이후 가장 느린 증가세를 보였습니다. 로이터가 조사한 이코노미스트들의 예상치는 51.1%였습니다. 10월에는 수십 년 만의 최고치인 79.8%를 기록했습니다.",
+      "둔화는 주로 비전자 부문에서 나타났고, 의약품은 기저효과로 80.5% 줄었습니다. 집적회로, 디스크 매체, PC 등 AI 관련 수요는 여전히 수출을 떠받쳤습니다. 한국과 대만으로의 수출은 크게 늘었고 미국행은 34.3% 줄었습니다.",
+      "싱가포르 정부는 지난달 올해 GDP 전망을 약 6%로 올렸습니다. DBS 이코노미스트는 내년에도 올해보다는 느리지만 괜찮은 성장을 예상하며, 글로벌 AI 투자 사이클의 지속 가능성을 핵심 위험으로 꼽았습니다."
      ],
      "src": "CNBC",
-     "date": "Dec. 16",
-     "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+     "date": "Dec. 17",
+     "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
     }
    ]
   },
@@ -125,17 +138,17 @@
     {
      "id": "s1",
      "t": "India and U.S. conclude interim trade deal, with a 17% tariff expected",
-     "d": "Indian textile exporters could gain a 1 to 3 point edge over Vietnam and Bangladesh if the 17% rate holds. Final legal text is still to be signed.",
+     "d": "The terms could give Indian apparel a lower tariff than Bangladesh, Indonesia and Vietnam. The final text and Section 301 outcome are still pending.",
      "b": [
-      "India and the U.S. announced the substantial conclusion of an interim trade agreement on Dec. 14 at the G20 summit in Miami. The legal text still needs to be signed and domestic procedures completed.",
-      "The U.S. takes nearly $10 billion of India's textile and apparel exports. Proposed terms would give eligible Indian goods a 17% tariff, which could put India ahead of Bangladesh, Indonesia and Vietnam.",
-      "A Textile Mechanism would allow certain duty-free exports made with U.S. raw materials. Exporters say tariff details depend on the final text and an ongoing U.S. Section 301 process."
+      "India and the U.S. said on Dec. 14 they had substantially concluded talks on an interim trade agreement after nearly two years. The statement was signed on the sidelines of the G20 summit in Miami. The final legal text still has to be signed and domestic procedures completed.",
+      "Eligible Indian goods are expected to face a 17% tariff, potentially putting India ahead of competitors including Bangladesh, Indonesia and Vietnam. The U.S. buys nearly $10 billion of Indian textiles and apparel and imports about $111 billion in total.",
+      "A Textile Mechanism could allow certain duty-free exports made with U.S. raw materials such as cotton. Exact tariff treatment depends on the final agreement and the ongoing U.S. Section 301 process, and exporters say they need clarity before building the benefit into prices."
      ],
-     "kt": "인도·미국 잠정 무역합의 타결, 17% 관세 예상",
+     "kt": "인도·미국 잠정 무역합의, 관세 17% 전망",
      "kb": [
-      "인도와 미국이 12월 14일 마이애미 G20 정상회의에서 잠정 무역협정의 실질적 타결을 발표했습니다. 법률 문안은 아직 서명되어야 하고 국내 절차도 마쳐야 합니다.",
-      "미국은 인도 섬유·의류 수출의 약 100억 달러를 사들입니다. 제시된 조건대로면 인도산 제품에 17% 관세가 적용되어 방글라데시, 인도네시아, 베트남보다 유리해질 수 있습니다.",
-      "미국산 원료로 만든 일부 제품은 무관세로 수출할 수 있는 섬유 메커니즘도 포함됩니다. 업계는 관세 세부 내용이 최종 문안과 진행 중인 미국 무역법 301조 절차에 달려 있다고 말합니다."
+      "인도와 미국은 12월 14일 약 2년에 걸친 협상 끝에 잠정 무역협정 협상을 사실상 마무리했다고 밝혔습니다. 공동성명은 마이애미 G20 정상회의 계기에 서명됐습니다. 최종 법률 문서 서명과 국내 절차는 아직 남아 있습니다.",
+      "대상 인도 제품에는 17% 관세가 적용될 것으로 보여, 방글라데시, 인도네시아, 베트남 등 경쟁국보다 유리해질 수 있습니다. 미국은 인도산 섬유·의류를 약 100억 달러어치 수입하며, 전체 섬유·의류 수입 규모는 약 1,110억 달러입니다.",
+      "섬유 메커니즘에 따라 미국산 면 같은 원료로 만든 일부 제품은 무관세 수출이 가능해질 수 있습니다. 정확한 관세 적용은 최종 합의문과 진행 중인 미국 301조 절차에 달려 있어, 수출업체들은 가격에 반영하기 전에 명확한 기준이 필요하다고 말합니다."
      ],
      "src": "Apparel Resources",
      "date": "Dec. 15",
@@ -145,15 +158,17 @@
     {
      "id": "s2",
      "t": "Six brands pledge higher prices to cover Bangladesh's new minimum wage",
-     "d": "They will factor the full wage structure into orders. Unrest cost 317 factories $428 million, the BGMEA says.",
+     "d": "The Fair Wear members say they will review prices on existing orders. Unrest cost 317 factories $428 million, and some brands shifted orders elsewhere.",
      "b": [
-      "Six Fair Wear Foundation members (HAKRO, KÜBLER Workwear, Montane, Oberalp, Rab and Zeeman) will raise purchasing prices where needed and review prices on existing orders due after the new minimum wage takes effect. Price changes should reflect all four wage grades, allowances, overtime and benefits.",
-      "They also pledged realistic lead times, prompt payment and stable order volumes. The BGMEA says 18 days of unrest from Nov. 1 cost 317 factories $428 million, and Reuters reported that brands including Zara, M&S and H&M moved about $254 million in orders to rivals such as India."
+      "Six Fair Wear Foundation members, HAKRO, KÜBLER Workwear, Montane, Oberalp, Rab and Zeeman, pledged to factor higher labour costs into future orders. They will also review prices on existing orders scheduled for production after the new minimum wage takes effect.",
+      "The brands said price changes should reflect all four wage grades, allowances, overtime and benefits, not just the lowest grade. They said suppliers should not absorb higher wages through thinner margins, higher targets, excessive overtime or job cuts, and promised realistic lead times and prompt payment.",
+      "The pledge follows November protests, after workers rejected a government board's 36% raise from Tk12,500 to Tk17,000. BGMEA says 18 days of unrest cost 317 factories $428 million. Reuters reported Zara, M&S and H&M shifted about $254 million in orders to rivals such as India."
      ],
-     "kt": "브랜드 6곳, 방글라데시 새 최저임금 반영해 구매 단가 인상 약속",
+     "kt": "브랜드 6곳, 방글라데시 최저임금 인상분 가격 반영 약속",
      "kb": [
-      "Fair Wear Foundation 회원 브랜드 6곳(HAKRO, KÜBLER Workwear, Montane, Oberalp, Rab, Zeeman)은 필요한 경우 구매 단가를 올리고, 새 최저임금이 시행된 뒤 생산 예정인 기존 주문의 단가도 재검토하겠다고 밝혔습니다. 임금 등급 4개와 수당, 초과근무, 복리후생을 모두 반영해야 한다는 입장입니다.",
-      "또 현실적인 납기와 신속한 대금 지급, 안정적인 주문량도 약속했습니다. BGMEA에 따르면 11월 1일부터 18일간의 소요로 공장 317곳이 4억 2,800만 달러의 손실을 봤고, 로이터는 Zara, M&S, H&M 등이 약 2억 5,400만 달러 규모 주문을 인도 등 경쟁국으로 옮겼다고 보도했습니다."
+      "Fair Wear Foundation 회원사인 HAKRO, KÜBLER Workwear, Montane, Oberalp, Rab, Zeeman 여섯 곳이 앞으로의 주문에 높아진 인건비를 반영하겠다고 약속했습니다. 새 최저임금 적용 이후 생산할 기존 주문의 가격도 재검토합니다.",
+      "브랜드들은 가격 조정이 가장 낮은 등급만이 아니라 네 개 임금 등급과 수당, 초과근무, 복리후생 전체를 반영해야 한다고 밝혔습니다. 납품업체가 낮은 마진, 높은 생산 목표, 과도한 초과근무, 인력 감축으로 부담을 떠안아서는 안 된다고 했습니다. 현실적인 납기와 신속한 대금 지급도 약속했습니다.",
+      "이번 약속은 11월 시위 뒤에 나왔습니다. 노동자들은 정부 위원회가 제시한 12,500타카에서 17,000타카로의 36% 인상안을 거부했습니다. BGMEA에 따르면 18일간의 소요로 공장 317곳이 4억 2,800만 달러의 손실을 봤습니다. 로이터는 Zara, M&S, H&M이 약 2억 5,400만 달러 규모 주문을 인도 등 경쟁국으로 옮겼다고 보도했습니다."
      ],
      "src": "Just Style",
      "date": "Dec. 16",
@@ -163,13 +178,17 @@
     {
      "id": "s3",
      "t": "Indonesia targets Jan. 1 for zero tariffs under its EU trade deal",
-     "d": "Jakarta is working to have zero-percent tariffs on its goods entering the EU in place by Jan. 1.",
+     "d": "Jakarta is rushing ratification because its EU duty preferences expire at year-end. Footwear now faces about a 17% EU tariff on average.",
      "b": [
-      "Antara reports that Indonesia is racing to ensure zero-percent import tariffs on Indonesian products entering the European Union under the Indonesia-EU trade agreement (IEU-CEPA) take effect on Jan. 1."
+      "Indonesia is racing to have zero-percent EU import tariffs under its trade agreement with the bloc take effect on Jan. 1, 2027. An economic ministry official said the government has spent two to three weeks finalizing the presidential regulation for ratification.",
+      "The January date matters because Indonesia's Generalized System of Preferences status expires at the end of December. Ratification documents have been submitted to the European Parliament ahead of its recess on Dec. 18. The trade minister has also sought support from the House commission.",
+      "The official cited footwear, which faces an average EU tariff of about 17% and would go to zero. Separately, Indonesia's trade partnership with Canada took effect on Dec. 1. Faster implementation is meant to give exporters targeting the 27-member EU market greater certainty."
      ],
-     "kt": "인도네시아, EU 무역협정 무관세 적용 1월 1일 목표",
+     "kt": "인도네시아, 1월 1일 EU 무관세 시행 목표",
      "kb": [
-      "Antara에 따르면 인도네시아는 인도네시아-EU 포괄적경제동반자협정(IEU-CEPA)에 따라 인도네시아산 제품에 대한 EU의 무관세를 1월 1일부터 적용하려고 서두르고 있습니다."
+      "인도네시아는 EU와 맺은 무역협정에 따른 EU 수입 관세 0%를 2027년 1월 1일부터 적용하려고 서두르고 있습니다. 경제조정부 관계자는 최근 2~3주 동안 비준을 위한 대통령령을 마무리하는 데 힘썼다고 밝혔습니다.",
+      "1월 시행이 중요한 이유는 인도네시아의 일반특혜관세제도(GSP) 지위가 12월 말에 끝나기 때문입니다. 비준 문서는 12월 18일 휴회를 앞둔 유럽의회에 제출됐습니다. 통상장관은 하원 위원회에도 지지를 요청했습니다.",
+      "관계자는 평균 약 17%의 EU 관세를 내는 신발류가 무관세가 된다고 예로 들었습니다. 인도네시아와 캐나다의 무역 파트너십은 12월 1일 발효됐습니다. 빠른 시행은 27개 회원국 시장을 겨냥하는 수출업체에 확실성을 주려는 것입니다."
      ],
      "src": "Antara News",
      "date": "Dec. 17",
@@ -185,13 +204,17 @@
     {
      "id": "v1",
      "t": "Vietnam's PM: U.S. trade deal to be signed 'as soon as possible'",
-     "d": "Prime Minister Le Minh Hung spoke after both sides signed a joint statement announcing the end of negotiations.",
+     "d": "After the two countries concluded talks, the PM said Vietnam's tariff will be far below the level the U.S. recently announced. Rates are not yet public.",
      "b": [
-      "Prime Minister Le Minh Hung said Vietnam and the United States will sign their reciprocal trade agreement as soon as possible. He spoke after the two sides signed a joint statement announcing the conclusion of negotiations."
+      "Vietnam and the U.S. will sign their reciprocal trade agreement as soon as possible, Prime Minister Le Minh Hung said in Da Nang on Tuesday. A joint statement confirmed the two sides had agreed on all provisions. He said the tariff for Vietnam will be far below the threshold the U.S. recently announced.",
+      "The agreement covers tariffs, non-tariff measures, digital trade and economic security. The trade ministry has not disclosed tariff rates or an effective date. President Donald Trump called it a \"gold standard\" deal. Bilateral trade topped $200 billion in the first 11 months of the year.",
+      "A consultant said exporters can expect to avoid tariffs of up to 35% proposed in earlier preliminary findings. An RMIT lecturer cautioned it is not an all-access pass, since Washington can still use Section 301 and Section 232 tools."
      ],
-     "kt": "베트남 총리 \"미국과의 무역협정, 가능한 한 빨리 서명\"",
+     "kt": "베트남 총리 \"미국과 무역협정 최대한 빨리 서명\"",
      "kb": [
-      "레 민 흥 총리는 베트남과 미국이 상호무역협정에 가능한 한 빨리 서명할 것이라고 말했습니다. 양국이 협상 종료를 알리는 공동성명에 서명한 뒤 나온 발언입니다."
+      "레민훙 베트남 총리는 화요일 다낭에서 미국과의 상호무역협정에 가능한 한 빨리 서명하겠다고 밝혔습니다. 양국 공동성명은 모든 조항에 합의했음을 확인했습니다. 총리는 베트남에 적용될 관세율이 미국이 최근 발표한 기준보다 훨씬 낮을 것이라고 말했습니다.",
+      "협정은 관세, 비관세 조치, 디지털 무역, 경제 안보 등을 다룹니다. 산업무역부는 아직 관세율과 발효일을 공개하지 않았습니다. 도널드 트럼프 대통령은 이 협정을 \"황금 기준\"이라고 불렀습니다. 올해 1~11월 양국 교역액은 2,000억 달러를 넘었습니다.",
+      "한 컨설턴트는 앞선 예비 판정에서 제시된 최대 35% 관세를 피할 수 있을 것으로 내다봤습니다. RMIT 강사는 미국이 301조와 232조 같은 수단을 계속 쓸 수 있어 무제한 통행권은 아니라고 지적했습니다."
      ],
      "src": "VnExpress International",
      "date": "Dec. 15",
@@ -199,51 +222,40 @@
     },
     {
      "id": "v2",
-     "t": "Trump praises Vietnam's push to strengthen trade ties",
-     "d": "He met To Lam, Vietnam's Party General Secretary and President, and welcomed the deals between the two countries.",
-     "b": [
-      "U.S. President Donald Trump met Vietnam's Party General Secretary and President To Lam and praised Vietnam's efforts to strengthen bilateral economic and trade ties."
-     ],
-     "kt": "트럼프, 베트남의 경제·무역 관계 강화 노력 높이 평가",
-     "kb": [
-      "도널드 트럼프 미국 대통령은 또 럼 베트남 공산당 서기장 겸 국가주석과 만나 양국 경제·무역 관계를 강화하려는 베트남의 노력을 높이 평가했습니다."
-     ],
-     "src": "VnExpress International",
-     "date": "Dec. 16",
-     "url": "https://e.vnexpress.net/news/business/economy/us-president-donald-trump-welcomes-major-vietnam-us-deals-5156936.html"
-    },
-    {
-     "id": "v3",
      "t": "Vietnam's fruit and vegetable imports from the U.S. top $1 billion",
-     "d": "It is the first time the value has passed that mark in a year.",
+     "d": "U.S. produce now makes up 30.7% of Vietnam's fruit and vegetable imports, up 72.5% in the first 11 months and second only to China.",
      "b": [
-      "Vietnam's fruit and vegetable imports from the United States have exceeded $1 billion in value for the first time this year."
+      "Vietnam's fruit and vegetable imports from the U.S. exceeded $1 billion for the first time this year. The U.S. is the second-largest supplier after China with a 30.7% share, and shipments rose 72.5% year on year in the first 11 months, customs data show.",
+      "Imports from the U.S. were $544 million in 2024 and $900 million last year. A November survey found U.S. nectarines 15 to 20% cheaper than a year earlier and apples down 5 to 10%. Products once sold mainly to hotels now reach supermarkets.",
+      "In November a U.S. Agriculture Department delegation with executives from 43 companies and 37 trade groups visited Vietnam, the largest such farm trade mission to the country. The jump comes as the two sides move to finalize their reciprocal trade agreement."
      ],
-     "kt": "베트남의 미국산 과일·채소 수입, 사상 처음 10억 달러 돌파",
+     "kt": "베트남의 미국산 과일·채소 수입, 사상 첫 10억 달러 돌파",
      "kb": [
-      "베트남의 미국산 과일과 채소 수입액이 올해 처음으로 10억 달러를 넘어섰습니다."
+      "베트남의 미국산 과일·채소 수입이 올해 처음으로 10억 달러를 넘었습니다. 미국은 점유율 30.7%로 중국에 이어 두 번째 공급국이며, 1~11월 수입은 1년 전보다 72.5% 늘었다고 세관 자료는 밝혔습니다.",
+      "미국산 수입액은 2024년 5억 4,400만 달러, 지난해 9억 달러였습니다. 11월 조사에서 미국산 천도복숭아는 1년 전보다 15~20%, 사과는 5~10% 싼 것으로 나타났습니다. 예전에는 호텔과 식당 위주였던 제품이 이제 슈퍼마켓에서도 팔립니다.",
+      "11월에는 43개 기업 임원과 37개 업계 단체가 참여한 미 농무부 대표단이 베트남을 찾았으며, 베트남을 방문한 농업 통상 사절단 중 최대 규모였습니다. 이 증가세는 양국이 상호무역협정을 마무리하는 가운데 나왔습니다."
      ],
      "src": "VnExpress International",
      "date": "Dec. 16",
      "url": "https://e.vnexpress.net/news/business/economy/fruit-vegetable-imports-from-us-top-1b-for-first-time-5156657.html"
     },
     {
-     "id": "v4",
+     "id": "v3",
      "t": "Aeon plans to double its Vietnam investment to $4 billion by 2030",
-     "d": "Japan's largest retailer has invested $2 billion in Vietnam and says it has exported about $5 billion of Vietnamese goods, mainly apparel and food, in a decade.",
+     "d": "Japan's largest retailer has invested $2 billion in Vietnam and will put about 60% of its regional investment there under a five-year plan.",
      "b": [
-      "Aeon announced a five-year plan to double its Vietnam investment to $4 billion by 2030, with about 60% of its regional investment going to Vietnam. It opened four malls this year and plans more in smaller cities.",
-      "The retailer says 90% of merchandise at its Vietnam stores is sourced domestically. Over the past decade about $5 billion worth of Vietnamese goods, mainly apparel and food, were exported through its network.",
-      "Aeon aims to quadruple its Vietnam-made private-label business by 2030, with food first on the list."
+      "Japan's largest retailer Aeon, which has invested $2 billion in Vietnam, plans to double that by 2030 as it expands its retail network and supply chain. It expects to allocate about 60% of its regional investment to Vietnam under a five-year plan announced Monday.",
+      "Aeon opened four malls this year, its fastest pace in Vietnam, and is targeting smaller cities. Next year it plans one mall each in the north and the Mekong Delta, plus a compact department store and supermarket complex in Hanoi.",
+      "Aeon already employs about 13,000 people in Vietnam, and each new mall could create 3,000 to 4,000 jobs. Projects underway include Aeon Phu Ly in Ninh Binh, costing about $36 million, and a mall in Da Nang with an estimated cost of VND4.38 trillion."
      ],
-     "kt": "Aeon, 2030년까지 베트남 투자 40억 달러로 두 배 확대",
+     "kt": "이온, 2030년까지 베트남 투자 40억 달러로 두 배 확대",
      "kb": [
-      "일본 최대 유통업체 Aeon이 2030년까지 베트남 투자를 40억 달러로 두 배 늘리는 5개년 계획을 발표했습니다. 지역 투자의 약 60%가 베트남에 배정됩니다. 올해 쇼핑몰 네 곳을 열었고 중소 도시로 확장할 계획입니다.",
-      "Aeon은 베트남 매장 상품의 90%를 현지에서 조달한다고 밝혔습니다. 지난 10년간 자사 유통망을 통해 의류와 식품을 중심으로 약 50억 달러어치 베트남 제품이 수출되었습니다.",
-      "Aeon은 2030년까지 베트남산 자체 브랜드 사업을 네 배로 키우는 것이 목표이며, 식품이 가장 우선입니다."
+      "일본 최대 유통업체 Aeon이 지금까지 베트남에 20억 달러를 투자했으며, 소매망과 공급망 확장을 위해 2030년까지 이를 두 배로 늘릴 계획입니다. 월요일 발표한 5개년 계획에서 지역 투자의 약 60%를 베트남에 배정할 예정입니다.",
+      "Aeon은 올해 쇼핑몰 네 곳을 열어 베트남 진출 이후 가장 빠른 속도로 확장했으며, 중소 도시를 겨냥하고 있습니다. 내년에는 북부와 메콩델타에 쇼핑몰을 하나씩 열고, 하노이에는 소형 백화점·슈퍼마켓 복합시설을 짓습니다.",
+      "Aeon은 이미 베트남에서 약 13,000명을 고용하고 있으며, 새 쇼핑몰마다 3,000~4,000개의 일자리가 생길 수 있습니다. 진행 중인 사업에는 약 3,600만 달러가 드는 닌빈성 Aeon Phu Ly와 추정 사업비 4조 3,800억 동의 다낭 쇼핑몰이 있습니다."
      ],
      "src": "VnExpress International",
-     "date": "Dec. 14",
+     "date": "Dec. 15",
      "url": "https://e.vnexpress.net/news/business/companies/japan-s-largest-retailer-aeon-set-to-double-vietnam-investment-to-4b-5156240.html"
     }
    ]
@@ -256,15 +268,17 @@
     {
      "id": "f1",
      "t": "Fed raises rates a quarter point in a unanimous vote",
-     "d": "The Dec. 9 decision lifted the target range for the federal funds rate to 4.00–4.25%, with all 12 members in favor.",
+     "d": "The FOMC lifted the target range to 4% to 4.25% by a 12-0 vote and said inflation remains elevated while economic activity is expanding at a strong pace.",
      "b": [
-      "The Federal Open Market Committee voted 12–0 on Dec. 9 to raise the target range for the federal funds rate by a quarter percentage point, to 4.00–4.25%.",
-      "The next scheduled meeting is Jan. 26–27, 2027."
+      "The Federal Open Market Committee raised the target range for the federal funds rate by a quarter point to 4% to 4.25% by a 12-0 vote. It said the move supports the Fed's dual mandate and will help bring inflation back to 2% in a timely way.",
+      "The statement said economic activity is expanding at a strong pace and domestic spending has been resilient. Productivity growth is strong and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.",
+      "It also said inflation remains elevated and uncertainty is elevated, in part because of geopolitical developments. The Committee will keep maintaining ample reserves in the banking system. Updated economic projections from the Dec. 8 to 9 meeting were released alongside the decision."
      ],
-     "kt": "연준, 만장일치로 기준금리 0.25%포인트 인상",
+     "kt": "연준, 만장일치로 0.25%포인트 금리 인상",
      "kb": [
-      "미국 연방공개시장위원회(FOMC)가 12월 9일 찬성 12, 반대 0으로 기준금리 목표 범위를 0.25%포인트 올려 4.00–4.25%로 정했습니다.",
-      "다음 정례회의는 2027년 1월 26–27일입니다."
+      "연방공개시장위원회는 12 대 0 만장일치로 연방기금금리 목표 범위를 0.25%포인트 올려 4~4.25%로 정했습니다. 연준은 이번 조치가 물가·고용 이중 책무를 뒷받침하고 물가가 2% 목표로 제때 돌아오도록 도울 것이라고 밝혔습니다.",
+      "성명은 경제 활동이 강한 속도로 확대되고 있으며 국내 소비가 견조하다고 평가했습니다. 생산성 증가율이 높고 설비투자도 탄탄합니다. 일자리 증가는 노동력 증가와 보조를 맞췄고 실업률은 거의 변하지 않았습니다.",
+      "성명은 물가가 여전히 높고, 지정학적 상황 등으로 불확실성도 크다고 밝혔습니다. 위원회는 은행 시스템의 충분한 지급준비금을 계속 유지합니다. 12월 8~9일 회의의 경제전망도 함께 공개됐습니다."
      ],
      "src": "Federal Reserve",
      "date": "Dec. 9",
@@ -279,13 +293,17 @@
     {
      "id": "b1",
      "t": "Microsoft and Amazon join a voluntary White House AI safety pact",
-     "d": "They are two of eight tech companies in the pact, which calls for internal safety teams, independent audits and board oversight.",
+     "d": "The accord, signed by six other tech companies in September, asks firms to monitor advanced models for safety risks and set up internal safety teams.",
      "b": [
-      "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight. The pact is voluntary."
+      "Amazon and Microsoft have joined a voluntary White House AI safety accord that six other companies signed in September. President Donald Trump said he gave both the go-ahead. Amazon plans to work with other signatories through the Frontier Model Forum on industry safety standards.",
+      "Google, Anthropic, Meta, OpenAI, Nvidia and Elon Musk, for SpaceX's AI unit, signed on Sept. 29. The pact asks companies to monitor advanced models for safety risks during training and deployment and set up internal teams. Trump called it \"morally binding.\"",
+      "The original signers agreed on Dec. 3 to hire outside auditors and publish internal-control plans by Dec. 31, with minimum standards due Jan. 31. Trump did not say whether Amazon and Microsoft follow that timetable. Microsoft's Brad Smith has urged Congress to pass AI safety legislation in early 2027."
      ],
-     "kt": "Microsoft·Amazon, 백악관 자율 AI 안전 협약에 참여",
+     "kt": "Microsoft·Amazon, 백악관 AI 안전 협약에 참여",
      "kb": [
-      "Amazon과 Microsoft가 다른 기술 기업 6곳과 함께 백악관의 AI 안전 협약에 참여했습니다. 협약은 내부 AI 안전 조직, 독립 감사, 이사회 감독을 요구하며 자율 참여 방식입니다."
+      "Amazon과 Microsoft가 9월에 다른 여섯 개 기업이 서명한 백악관의 자발적 AI 안전 협약에 합류했습니다. 도널드 트럼프 대통령은 두 회사에 참여를 허락했다고 밝혔습니다. Amazon은 Frontier Model Forum을 통해 다른 서명사들과 업계 안전 기준을 만들 계획입니다.",
+      "Google, Anthropic, Meta, OpenAI, Nvidia와 SpaceX AI 부문을 대표한 일론 머스크가 9월 29일 서명했습니다. 협약은 첨단 AI 모델을 훈련과 배포 단계에서 안전 위험이 있는지 점검하고 내부 대응팀을 두도록 요구합니다. 트럼프 대통령은 이를 \"도덕적 구속력\"이 있다고 불렀습니다.",
+      "기존 서명사들은 12월 3일 외부 감사인을 두고 12월 31일까지 내부 통제 계획을 공개하기로 했으며, 최소 기준은 1월 31일까지 마련해야 합니다. 트럼프 대통령은 Amazon과 Microsoft가 같은 일정을 따르는지는 밝히지 않았습니다. Microsoft의 브래드 스미스는 의회에 2027년 상반기 AI 안전 입법을 촉구했습니다."
      ],
      "src": "CNBC",
      "date": "Dec. 17",
@@ -298,28 +316,39 @@
     {
      "id": "b2",
      "t": "Samsung raises its Texas investment to $133 billion",
-     "d": "The company will build three more chip plants as the race among Texas fabs heats up.",
+     "d": "The chipmaker will build three more fabs at 2-nanometer or better, and TSMC confirmed a $22.6 billion Texas fab complex the same day.",
      "b": [
-      "Samsung is raising its Texas spending to $133 billion for three new U.S. chip plants, CNBC reports, as the race to build fabs in Texas heats up."
+      "Samsung is raising its Texas investment to up to $133 billion and will build three more chip plants making advanced chips at the 2-nanometer node or better. They add to two facilities underway in Taylor. Fab 1 is operating, and Fab 2 aims to start production by 2030.",
+      "Tesla is the anchor customer under a $16.5 billion deal running through 2033. Korean media reports say AMD and Nvidia will also be customers, and Samsung confirmed it will make base dies for high-bandwidth memory in Taylor. The fabs could offer an alternative to TSMC, where AI firms compete for capacity.",
+      "TSMC separately picked Brazos County, Texas, for a $22.6 billion chip complex that Gov. Greg Abbott said will create more than 2,000 jobs in its first phase. Texas Instruments and Elon Musk's Terafab are also building in the state."
      ],
-     "kt": "Samsung, 텍사스 투자를 1,330억 달러로 확대",
+     "kt": "Samsung, 텍사스 투자 1,330억 달러로 확대",
      "kb": [
-      "CNBC에 따르면 Samsung은 미국 반도체 공장 3곳을 더 짓기 위해 텍사스 투자액을 1,330억 달러로 늘립니다. 텍사스의 공장 유치 경쟁도 한층 뜨거워지고 있습니다."
+      "Samsung이 텍사스 투자를 최대 1,330억 달러로 늘리고, 2나노 이하 첨단 칩을 만드는 공장 세 곳을 더 짓겠다고 밝혔습니다. 텍사스 테일러에서 이미 진행 중인 두 공장에 더해지는 것입니다. 1공장은 가동 중이고 2공장은 2030년까지 생산 시작을 목표로 합니다.",
+      "Tesla는 2033년까지 이어지는 165억 달러 계약의 핵심 고객입니다. 한국 언론은 AMD와 Nvidia도 고객이 될 것이라고 보도했고, Samsung은 테일러에서 고대역폭메모리용 베이스 다이를 생산한다고 확인했습니다. AI 기업들이 생산 물량을 두고 다투는 TSMC의 대안이 될 수 있습니다.",
+      "TSMC도 텍사스 브라조스 카운티에 226억 달러 규모의 반도체 단지를 짓기로 했으며, 그렉 애벗 주지사는 1단계에서 2,000개 넘는 일자리가 생길 것이라고 밝혔습니다. Texas Instruments와 일론 머스크의 Terafab도 텍사스에 공장을 짓고 있습니다."
      ],
      "src": "CNBC",
      "date": "Dec. 16",
-     "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+     "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+     "sym": [
+      "TSM"
+     ]
     },
     {
      "id": "b3",
      "t": "Four states sue Anthropic, OpenAI, Meta, SpaceX and Alphabet",
-     "d": "The attorneys general want mandatory independent safety oversight and whistleblower protections.",
+     "d": "The attorneys general ask a federal court to require independent safety oversight and to block training and release of frontier models until they are shown safe.",
      "b": [
-      "Four states have sued Anthropic, OpenAI, Meta, SpaceX and Alphabet over safety concerns. The attorneys general are seeking mandatory independent safety oversight and protections for whistleblowers, among other measures."
+      "Attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued several AI companies in federal court in Rhode Island. They say the firms are racing to build more advanced models without addressing existing safety issues. They want independent safety oversight and whistleblower protections.",
+      "The suit names Anthropic, OpenAI, Meta, SpaceX, Google and Alphabet, plus China's Alibaba, DeepSeek, Moonshot AI and Z.ai. A motion for a preliminary injunction would block the U.S. companies from training or releasing cutting-edge models until they establish their systems are appropriately safe.",
+      "\"AI companies should not be their own safety inspectors,\" the attorneys general said. Anthropic said it disagrees with the claims but supports strong government oversight and will keep working with states and Washington. The case adds to pressure on OpenAI and Anthropic after several cybersecurity incidents."
      ],
      "kt": "4개 주, Anthropic·OpenAI·Meta·SpaceX·Alphabet 제소",
      "kb": [
-      "주 4곳이 안전 문제를 이유로 Anthropic, OpenAI, Meta, SpaceX, Alphabet을 제소했습니다. 주 법무장관들은 독립적인 안전 감독의 의무화와 내부고발자 보호 등을 요구하고 있습니다."
+      "로드아일랜드, 켄터키, 뉴멕시코, 뉴햄프셔 주 법무장관들이 로드아일랜드 연방법원에 여러 AI 기업을 제소했습니다. 이들은 기업들이 기존 안전 문제를 해결하지 않은 채 더 고도화된 모델을 만들려고 경쟁하고 있다고 주장합니다. 독립적인 안전 감독과 내부 고발자 보호를 요구합니다.",
+      "피고에는 Anthropic, OpenAI, Meta, SpaceX, Google과 그 모회사 Alphabet, 그리고 중국의 Alibaba, DeepSeek, Moonshot AI, Z.ai가 포함됐습니다. 가처분 신청은 미국 기업들이 시스템이 충분히 안전하다고 입증하기 전까지 최첨단 모델의 훈련과 출시를 막아 달라는 내용입니다.",
+      "법무장관들은 \"AI 기업이 스스로 안전 검사관이 되어서는 안 된다\"고 밝혔습니다. Anthropic은 소송 주장에는 동의하지 않지만 강력한 정부 감독을 지지하며 주 정부와 연방 정부에 계속 협력하겠다고 말했습니다. 이번 소송은 여러 보안 사고 이후 OpenAI와 Anthropic에 쏠린 압박을 더합니다."
      ],
      "src": "CNBC",
      "date": "Dec. 16",
@@ -329,28 +358,6 @@
       "META",
       "ANT",
       "SPCX"
-     ]
-    },
-    {
-     "id": "b4",
-     "t": "Nvidia closes at its lowest level since May 2025",
-     "d": "Shares fell 3.6% to $119.18 on Tuesday, erasing the gain from Jensen Huang's return as CEO. They rebounded 3.4% on Wednesday.",
-     "b": [
-      "Nvidia fell 3.6% to $119.18 on Tuesday, its lowest close since May 2025, as the lift from CEO Jensen Huang's return three weeks ago faded. Shares had jumped 31% on Nov. 23 after his reinstatement was announced.",
-      "Nvidia's board is investigating whether Huang's relationship with a former Megaspeed executive violated U.S. law or company policy. StoneX cut its price target to $200 from $270 and kept a buy rating.",
-      "Commerce Secretary Howard Lutnick testifies Thursday at a Senate Banking hearing on export controls. Nvidia rose 3.4% to $123.28 on Wednesday."
-     ],
-     "kt": "Nvidia, 2025년 5월 이후 최저 종가",
-     "kb": [
-      "Nvidia 주가가 화요일 3.6% 내린 119.18달러로 마감해 2025년 5월 이후 가장 낮았습니다. 3주 전 젠슨 황의 CEO 복귀로 얻은 상승 효과가 사라졌습니다. 11월 23일 복귀 발표 때 주가는 31% 뛰었습니다.",
-      "이사회는 황 CEO와 Megaspeed 전직 임원의 관계가 미국 법이나 회사 규정을 어겼는지 조사하고 있습니다. StoneX는 목표 주가를 270달러에서 200달러로 낮추고 매수 의견은 유지했습니다.",
-      "하워드 러트닉 상무장관은 목요일 상원 은행위원회 수출통제 청문회에서 증언합니다. Nvidia는 수요일 3.4% 올라 123.28달러가 되었습니다."
-     ],
-     "src": "CNBC",
-     "date": "Dec. 15",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-     "sym": [
-      "NVDA"
      ]
     }
    ]
