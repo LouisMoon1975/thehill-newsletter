@@ -470,6 +470,17 @@
    "img": "https://cdn.antaranews.com/cache/1200x800/2026/12/16/style3d.jpg"
   },
   {
+   "title": "Ley antilavado en Guatemala: qué cambia para los agricultores, ganaderos y agroexportadores",
+   "url": "https://www.prensalibre.com/economia/ley-antilavado-en-guatemala-que-cambia-para-los-agricultores-ganaderos-y-agroexportadores/",
+   "date": "Thu, 17 Dec 2026 01:00:00 +0000",
+   "feed": "https://www.prensalibre.com/feed/",
+   "ok": 1,
+   "region": "Americas",
+   "dek": "Las personas obligadas por la ley antilavado deberán cumplir las disposiciones del reglamento a partir del martes 22 de diciembre, cuando este entre en vigor, mientras se insta a los diferentes sec…",
+   "site": "Prensa Libre",
+   "img": "https://www.prensalibre.com/wp-content/uploads/2026/12/Agropecuarios-en-Guatemala.jpeg"
+  },
+  {
    "title": "Salario mínimo 2027 queda en manos de Arévalo tras falta de consenso entre trabajadores y empleadores",
    "url": "https://www.prensalibre.com/economia/salario-minimo-2027-queda-en-manos-de-arevalo-tras-falta-de-consenso-entre-trabajadores-y-empleadores-breaking/",
    "date": "Wed, 16 Dec 2026 18:01:19 +0000",
@@ -479,17 +490,6 @@
    "dek": "Diputados del bloque VOS piden un incremento salarial de al menos 10%, mientras que el Mintrab señala que la decisión final corresponde al presidente Bernardo Arévalo.",
    "site": "Prensa Libre",
    "img": "https://www.prensalibre.com/wp-content/uploads/2026/12/HZrQRmCWoAAqxzj.jpg"
-  },
-  {
-   "title": "Aumenta el salario mínimo en EE. UU: estos son los nuevos pagos que entrarán en vigor en 2027",
-   "url": "https://www.prensalibre.com/internacional/aumenta-el-salario-minimo-en-ee-uu-estos-son-los-nuevos-pagos-que-entraran-en-vigor-en-2027/",
-   "date": "Tue, 15 Dec 2026 21:02:06 +0000",
-   "feed": "https://www.prensalibre.com/feed/",
-   "ok": 1,
-   "region": "Americas",
-   "dek": "Para millones de hogares, este ajuste representa un alivio frente al encarecimiento de la vivienda, los alimentos y el transporte en Estados Unidos.",
-   "site": "Prensa Libre",
-   "img": "https://www.prensalibre.com/wp-content/uploads/2026/12/Dolares.jpeg"
   }
  ],
  "vietnam": [
@@ -982,6 +982,17 @@
  ],
  "bigtech": [
   {
+   "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
+   "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html",
+   "date": "Thu, 17 Dec 2026 00:27:43 GMT",
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "ok": 1,
+   "region": null,
+   "dek": "CNBC's Jim Cramer said investors considering owning Anthropic for the long term, should wait for a pullback.",
+   "site": "CNBC",
+   "img": "https://image.cnbcfm.com/api/v1/image/108556475-1795186492969-gettyimages-2305372283-AFP_D8394NG.jpeg?v=1795186549&w=1920&h=1080"
+  },
+  {
    "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
    "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
    "date": "Wed, 16 Dec 2026 23:18:14 GMT",
@@ -1213,37 +1224,26 @@
    "img": "https://image.cnbcfm.com/api/v1/image/108360783-1788982536486-gettyimages-2293832143-train0827.jpeg?v=1788982572&w=1920&h=1080"
   },
   {
-   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-   "date": "Mon, 14 Dec 2026 20:12:47 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-   "ok": 1,
-   "region": null,
-   "dek": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108369620-1790703036232-gettyimages-2297209357-20090101260929-99-803103.jpeg?v=1792535657&w=1920&h=1080"
-  },
-  {
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "date": "Thu, 17 Dec 2026 00:21:58 +0000",
+   "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+   "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+   "date": "Thu, 17 Dec 2026 01:25:21 +0000",
    "feed": "https://techcrunch.com/feed/",
    "ok": 1,
    "region": null,
-   "dek": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "dek": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
    "site": "TechCrunch",
-   "img": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
+   "img": "https://techcrunch.com/wp-content/uploads/2025/10/Apple-Vision-Pro-M5-and-R1-chips-251015_big.jpg.large_2x.jpg?w=1200"
   },
   {
-   "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-   "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-   "date": "Wed, 16 Dec 2026 22:30:49 +0000",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "date": "Thu, 17 Dec 2026 01:09:22 +0000",
    "feed": "https://techcrunch.com/feed/",
    "ok": 1,
    "region": null,
-   "dek": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+   "dek": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
    "site": "TechCrunch",
-   "img": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801"
+   "img": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
   }
  ]
 }
