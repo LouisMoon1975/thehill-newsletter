@@ -27,7 +27,7 @@
    "url": "https://ustr.gov/about-us/policy-offices/press-office/blog/weekly-trade-focus-apec",
    "date": "Mon, 20 Jul 2009 18:28:39 +0000",
    "feed": "https://ustr.gov/rss.xml",
-   "why": "short 623"
+   "why": "short 617"
   },
   {
    "title": "Ambassador Greer Issues a Statement on Framework for Agreement on Reciprocal Trade with Colombia",
@@ -107,9 +107,9 @@
    "img": "https://ustr.gov/sites/default/files/2026-12/Meta%20Tag_4.png"
   },
   {
-   "title": "Singapore export growth plunges sharply in November, missing expectations by a wide margin",
+   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
    "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "date": "Thu, 17 Dec 2026 03:15:57 GMT",
+   "date": "Thu, 17 Dec 2026 03:52:12 GMT",
    "feed": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
    "ok": 1,
    "region": null,
@@ -191,13 +191,6 @@
    "why": "fail HTTPError"
   },
   {
-   "title": "Lutnick takes defiant tone as he prepares to face Senate",
-   "url": "https://thehill.com/policy/technology/6286359-lutnick-defiant-chip-controls-senate-banking-hearing/",
-   "date": "Wed, 16 Dec 2026 23:05:55 +0000",
-   "feed": "https://thehill.com/news/feed/",
-   "why": "fail HTTPError"
-  },
-  {
    "title": "CBP eases upcoming import rule changes after stakeholder outcry",
    "url": "https://www.supplychaindive.com/news/cbp-eases-upcoming-import-rule-changes-after-stakeholder-outcry/877220/",
    "date": "Tue, 15 Dec 2026 10:13:00 -0500",
@@ -242,6 +235,16 @@
    "agency": "Trade Representative, Office of United States",
    "ok": 1,
    "dek": "The United States Trade Representative (Trade Representative) has determined that Bangladesh's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action includes additional duties on all products of Bangladesh except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
+   "site": "Federal Register"
+  },
+  {
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Indonesia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24544/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "feed": "federalregister.gov",
+   "agency": "Trade Representative, Office of United States",
+   "ok": 1,
+   "dek": "The United States Trade Representative (Trade Representative) has determined that Indonesia's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action includes additional duties on all products of Indonesia except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
    "site": "Federal Register"
   }
  ],
@@ -309,6 +312,28 @@
    "img": "https://apparelresources.com/wp-content/uploads/2026/12/96816_11zon.jpg"
   },
   {
+   "title": "India-EU FTA to boost gem, jewellery exports to $5 billion in 3 years: GJEPC",
+   "url": "https://www.thehindubusinessline.com/markets/gold/india-eu-fta-to-boost-gem-jewellery-exports-to-5-billion-in-3-years-gjepc/article71825503.ece",
+   "date": "Thu, 17 Dec 2026 09:32:21 +0530",
+   "feed": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "GJEPC says India-EU FTA will lift gem and jewellery exports to $5B in 3 years, boosting MSMEs and manufacturing hubs nationwide.",
+   "site": "BusinessLine",
+   "img": "https://bl-i.thgim.com/public/incoming/er6mgb/article71825581.ece/alternates/LANDSCAPE_1200/BIZ-ADITYA-BIRLGNAGE1FL5.3.jpg.jpg"
+  },
+  {
+   "title": "AIRIA sees export opportunities for non-tyre rubber sector under India-US trade pact",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/airia-sees-export-opportunities-for-non-tyre-rubber-sector-under-india-us-trade-pact/article71821976.ece",
+   "date": "Thu, 17 Dec 2026 06:51:08 +0530",
+   "feed": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "AIRIA hails India-US trade pact as a catalyst for non-tyre rubber exports, MSME growth, and global sourcing of engineered rubber components.",
+   "site": "BusinessLine",
+   "img": "https://bl-i.thgim.com/public/incoming/xaoazv/article71822312.ece/alternates/LANDSCAPE_1200/IMG_Rubber-farmers-_G9EE_2_1_SCENUTLT.jpg"
+  },
+  {
    "title": "Indian auto component exporters may face further US tariffs amid excess capacity probe: ACMA",
    "url": "https://www.thehindubusinessline.com/economy/indian-auto-component-exporters-may-face-further-us-tariffs-amid-excess-capacity-probe-acma/article71823284.ece",
    "date": "Wed, 16 Dec 2026 21:09:47 +0530",
@@ -329,28 +354,6 @@
    "dek": "The interim bilateral trade deal between India and the US, if signed, is expected to not just enhance the supply of LPG and LNG to New Delhi, but could also allow American investments in strategic petroleum reserves and help restore export of domestic solar PV modules to Washington.",
    "site": "BusinessLine",
    "img": "https://bl-i.thgim.com/public/incoming/k1oofj/article71823707.ece/alternates/LANDSCAPE_1200/iStock-1405793294.jpg"
-  },
-  {
-   "title": "EU lifts restrictions on ferrous scrap exports to India",
-   "url": "https://www.thehindubusinessline.com/economy/eu-lifts-restrictions-on-ferrous-scrap-exports-to-india/article71823279.ece",
-   "date": "Wed, 16 Dec 2026 20:23:55 +0530",
-   "feed": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Trade Secretary Rajesh Agrawal says move removes risk ahead of India-EU trade deal; two Indian ship-recycling yards also approved",
-   "site": "BusinessLine",
-   "img": "https://bl-i.thgim.com/public/incoming/9zsqp5/article71811322.ece/alternates/LANDSCAPE_1200/iStock-914754038.jpg"
-  },
-  {
-   "title": "Auto components may face another 10% US tariff",
-   "url": "https://www.thehindubusinessline.com/economy/auto-components-may-face-another-10-us-tariff/article71823131.ece",
-   "date": "Wed, 16 Dec 2026 20:14:46 +0530",
-   "feed": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "ACMA reports 24.4% H1 FY27 growth for auto components, potential 10% US tariffs amid capacity probes, and brighter export opportunities under FTAs.",
-   "site": "BusinessLine",
-   "img": "https://bl-i.thgim.com/public/incoming/1dduqy/article71823667.ece/alternates/LANDSCAPE_1200/IMG_Workers_assemble_car_2_1_7HDSIR0A.jpg"
   },
   {
    "title": "India-EU FTA to boost electronic payments, GCCs and IT services exports",
@@ -508,6 +511,28 @@
   }
  ],
  "vietnam": [
+  {
+   "title": "Tet flights sell out early on some routes",
+   "url": "https://e.vnexpress.net/news/business/economy/tet-flights-sell-out-early-on-some-routes-5157046.html",
+   "date": "Thu, 17 Dec 2026 11:18:30 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Many flights between Ho Chi Minh City and destinations in central and northern Vietnam are sold out on peak travel days before and after Lunar New Year, nearly two months ahead of the festival next February.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/233a2051-1797472718-7505-1797472857.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=OygrIwu6o0eq3ONIrE_05g"
+  },
+  {
+   "title": "Chinese mandarins flood Vietnam, down to record low prices",
+   "url": "https://e.vnexpress.net/news/business/economy/chinese-mandarins-flood-vietnam-down-to-record-low-prices-5157089.html",
+   "date": "Thu, 17 Dec 2026 11:01:31 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Chinese mandarins are selling at VND25,000 (US$0.96) per kilogram in Vietnam, a record low price and down 35% from a year ago, amid a supply glut.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/quyt-1797478680-4413-1797478686.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=GzJquJQnkc4LNzLrsRk8Kg"
+  },
   {
    "title": "US President Donald Trump welcomes major Vietnam–US deals",
    "url": "https://e.vnexpress.net/news/business/economy/us-president-donald-trump-welcomes-major-vietnam-us-deals-5156936.html",
@@ -749,28 +774,6 @@
    "dek": "After more than 20 months of negotiations, Vietnam and the United States have reached an agreement on a reciprocal trade agreement, paving the way for its signing and implementation.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
    "img": "https://vcdn1-english.vnecdn.net/2026/12/15/957156360-1797297124-8716-1797297145.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=9PvPpH5zGA-TnyPJ6-BaLg"
-  },
-  {
-   "title": "Philippine billionaire Manuel Villar's Vista Land sees bond rating slashed from top tier to near default",
-   "url": "https://e.vnexpress.net/news/business/companies/philippine-billionaire-manuel-villar-s-vista-land-sees-bond-rating-slashed-from-top-tier-to-near-default-5156012.html",
-   "date": "Mon, 14 Dec 2026 19:04:14 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Credit rating agency Philippine Rating Services has downgraded a bond issued by billionaire Manuel Villar's property developer Vista Land & Lifescapes to near-default level from a top-tier grade.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/14/0x0-1797241495-4490-1797241744.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=DxoNAGidOuP9FM6RKRKKZQ"
-  },
-  {
-   "title": "Gold prices decline by 0.37%",
-   "url": "https://e.vnexpress.net/news/business/markets/gold-prices-decline-by-0-37-5156017.html",
-   "date": "Mon, 14 Dec 2026 15:27:31 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Vietnam's gold prices fell on Monday amid a drop in global bullion rates.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/14/233a0910-1797236481-5168-1797236517.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=qqqYffsgRhXw1tnvKCsXpg"
   }
  ],
  "fed": [
