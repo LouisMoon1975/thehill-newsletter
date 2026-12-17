@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-17",
+ "dateline": "Thursday, Dec. 17, 2026",
+ "short": "Dec. 17",
+ "no": "",
+ "today": [
+  {
+   "t": "Vietnam's PM: sign U.S. trade deal soon",
+   "id": "v1"
+  },
+  {
+   "t": "Brands pledge higher prices for Bangladesh wage",
+   "id": "s1"
+  },
+  {
+   "t": "Brokers ask court to pause importer crackdown",
+   "id": "t1"
+  }
+ ],
+ "sections": [
+  {
+   "id": "markets",
+   "name": "Markets",
+   "items": [
+    {
+     "id": "m1",
+     "t": "Micron heads into earnings after an Apple memory deal",
+     "d": "Micron reports Thursday night. The stock has had a run of wins lately, and the results will show whether the streak can continue.",
+     "b": [
+      "CNBC's Investing Club says a lot is going right for Micron and its stock lately, including a new memory deal with Apple.",
+      "Micron reports earnings Thursday night, which will show whether the streak can continue."
+     ],
+     "kt": "Micron, 애플과의 메모리 계약 뒤 실적 발표 앞두고",
+     "kb": [
+      "CNBC 투자 클럽은 최근 Micron과 주가에 좋은 소식이 이어지고 있다고 전했습니다. Apple과 맺은 새 메모리 계약도 그 가운데 하나입니다.",
+      "Micron은 목요일 밤 실적을 발표합니다. 이 결과가 상승세가 이어질지 가늠하게 해 줄 것입니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 16",
+     "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+     "sym": [
+      "AAPL"
+     ]
+    },
+    {
+     "id": "m2",
+     "t": "Singapore's November export growth misses forecasts",
+     "d": "The increase fell short of the 51.1% economists expected and was well below October's multi-decade record of 79.8%.",
+     "b": [
+      "Singapore's non-oil domestic exports grew far less in November than economists polled by Reuters expected. They had forecast 51.1%.",
+      "The figure was also down sharply from October's multi-decade record of 79.8%."
+     ],
+     "kt": "싱가포르 11월 수출 증가율, 예상 크게 밑돌아",
+     "kb": [
+      "로이터가 조사한 이코노미스트들은 싱가포르의 11월 비석유 국내 수출이 51.1% 늘 것으로 예상했지만, 실제 증가폭은 이를 크게 밑돌았습니다.",
+      "10월에 기록한 수십 년 만의 최고치 79.8%에서도 크게 낮아졌습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 17",
+     "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "name": "Trade",
+   "items": [
+    {
+     "id": "t1",
+     "t": "Brokers ask a court to pause the U.S. crackdown on foreign importers",
+     "d": "Dozens of trade associations say shippers have not had enough time to comply with tighter customs enforcement and will be harmed.",
+     "b": [
+      "Dozens of trade associations are asking U.S. Customs to slow down plans to tighten enforcement on imports, FreightWaves reports. They say domestic shippers have not had sufficient time to comply."
+     ],
+     "kt": "관세사들, 해외 수입자 단속 강화 중단을 법원에 요청",
+     "kb": [
+      "수십 개 무역 단체가 미국 세관에 수입 단속 강화 계획을 늦춰 달라고 요청했다고 FreightWaves가 전했습니다. 이들은 국내 화주들이 대응할 시간이 충분하지 않았다고 주장합니다."
+     ],
+     "src": "FreightWaves",
+     "date": "Dec. 14",
+     "url": "https://www.freightwaves.com/news/customs-brokers-ask-court-to-pause-us-crackdown-on-foreign-importers"
+    },
+    {
+     "id": "t2",
+     "t": "U.S. and Colombia reach a framework for a reciprocal trade agreement",
+     "d": "USTR published a fact sheet on the framework on Dec. 16, with a statement from Ambassador Greer.",
+     "b": [
+      "The U.S. Trade Representative published a fact sheet saying the United States and Colombia have reached a framework for an agreement on reciprocal trade. Ambassador Jamieson Greer also issued a statement."
+     ],
+     "kt": "미국과 콜롬비아, 상호무역협정 틀에 합의",
+     "kb": [
+      "미국 무역대표부(USTR)는 미국과 콜롬비아가 상호무역협정의 틀에 합의했다는 팩트시트를 공개했습니다. 제이미슨 그리어 대표도 성명을 냈습니다."
+     ],
+     "src": "USTR",
+     "date": "Dec. 16",
+     "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
+    },
+    {
+     "id": "t3",
+     "t": "Japan's November export growth is its slowest since February",
+     "d": "Exports grew 11.5% from a year earlier, missing market expectations, while imports overshot forecasts.",
+     "b": [
+      "Japan's exports in November grew 11.5%, the slowest pace since February, and missed market expectations. Imports came in above expectations."
+     ],
+     "kt": "일본 11월 수출 증가율, 2월 이후 가장 낮아",
+     "kb": [
+      "일본의 11월 수출은 11.5% 늘어 2월 이후 가장 느린 속도를 기록했고 시장 예상에 못 미쳤습니다. 수입은 예상을 웃돌았습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 16",
+     "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+    }
+   ]
+  },
+  {
+   "id": "sourcing",
+   "name": "Sourcing",
+   "items": [
+    {
+     "id": "s1",
+     "t": "Six brands pledge higher prices to cover Bangladesh's new minimum wage",
+     "d": "They will factor the full wage structure into orders. Unrest cost 317 factories $428 million, the BGMEA says.",
+     "b": [
+      "Six Fair Wear Foundation members (HAKRO, KÜBLER Workwear, Montane, Oberalp, Rab and Zeeman) will raise purchasing prices where needed and review prices on existing orders due after the new minimum wage takes effect. Price changes should reflect all four wage grades, allowances, overtime and benefits.",
+      "They also pledged realistic lead times, prompt payment and stable order volumes. The BGMEA says 18 days of unrest from Nov. 1 cost 317 factories $428 million, and Reuters reported that brands including Zara, M&S and H&M moved about $254 million in orders to rivals such as India."
+     ],
+     "kt": "브랜드 6곳, 방글라데시 새 최저임금 반영해 구매 단가 인상 약속",
+     "kb": [
+      "Fair Wear Foundation 회원 브랜드 6곳(HAKRO, KÜBLER Workwear, Montane, Oberalp, Rab, Zeeman)은 필요한 경우 구매 단가를 올리고, 새 최저임금이 시행된 뒤 생산 예정인 기존 주문의 단가도 재검토하겠다고 밝혔습니다. 임금 등급 4개와 수당, 초과근무, 복리후생을 모두 반영해야 한다는 입장입니다.",
+      "또 현실적인 납기와 신속한 대금 지급, 안정적인 주문량도 약속했습니다. BGMEA에 따르면 11월 1일부터 18일간의 소요로 공장 317곳이 4억 2,800만 달러의 손실을 봤고, 로이터는 Zara, M&S, H&M 등이 약 2억 5,400만 달러 규모 주문을 인도 등 경쟁국으로 옮겼다고 보도했습니다."
+     ],
+     "src": "Just Style",
+     "date": "Dec. 16",
+     "url": "https://www.just-style.com/news/bangladesh-fashion-brands-wage/",
+     "tag": "Asia"
+    },
+    {
+     "id": "s2",
+     "t": "U.S. apparel imports grew 'unusually rapidly' in October",
+     "d": "Seven of the top 10 supplier countries shipped more to the U.S. Volume this year has been more volatile.",
+     "b": [
+      "Just Style reports that U.S. apparel import growth was unusually rapid in October, with seven of the top 10 supplier countries recording growth in shipments.",
+      "It ties this year's more volatile import volume to trade policy changes and ongoing tariff uncertainty. The full analysis is behind a paywall."
+     ],
+     "kt": "10월 미국 의류 수입, 이례적으로 빠르게 증가",
+     "kb": [
+      "Just Style에 따르면 10월 미국 의류 수입 증가세가 이례적으로 빨랐고, 상위 공급국 10곳 중 7곳의 선적이 늘었습니다.",
+      "올해 수입량이 이전보다 불안정했던 것은 통상정책 변화와 관세 불확실성 때문이라고 설명합니다. 전체 분석은 유료 기사입니다."
+     ],
+     "src": "Just Style",
+     "date": "Dec. 15",
+     "url": "https://www.just-style.com/news/us-books-unusually-rapid-apparel-import-growth-in-october/",
+     "tag": "Americas"
+    },
+    {
+     "id": "s3",
+     "t": "Indonesia targets Jan. 1 for zero tariffs under its EU trade deal",
+     "d": "Jakarta is working to have zero-percent tariffs on its goods entering the EU in place by Jan. 1.",
+     "b": [
+      "Antara reports that Indonesia is racing to ensure zero-percent import tariffs on Indonesian products entering the European Union under the Indonesia-EU trade agreement (IEU-CEPA) take effect on Jan. 1."
+     ],
+     "kt": "인도네시아, EU 무역협정 무관세 적용 1월 1일 목표",
+     "kb": [
+      "Antara에 따르면 인도네시아는 인도네시아-EU 포괄적경제동반자협정(IEU-CEPA)에 따라 인도네시아산 제품에 대한 EU의 무관세를 1월 1일부터 적용하려고 서두르고 있습니다."
+     ],
+     "src": "Antara News",
+     "date": "Dec. 17",
+     "url": "https://en.antaranews.com/news/450365/indonesia-targets-january-1-rollout-for-zero-percent-ieu-cepa-tariffs",
+     "tag": "Asia"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "items": [
+    {
+     "id": "v1",
+     "t": "Vietnam's PM: U.S. trade deal to be signed 'as soon as possible'",
+     "d": "Prime Minister Le Minh Hung spoke after both sides signed a joint statement announcing the end of negotiations.",
+     "b": [
+      "Prime Minister Le Minh Hung said Vietnam and the United States will sign their reciprocal trade agreement as soon as possible. He spoke after the two sides signed a joint statement announcing the conclusion of negotiations."
+     ],
+     "kt": "베트남 총리 \"미국과의 무역협정, 가능한 한 빨리 서명\"",
+     "kb": [
+      "레 민 흥 총리는 베트남과 미국이 상호무역협정에 가능한 한 빨리 서명할 것이라고 말했습니다. 양국이 협상 종료를 알리는 공동성명에 서명한 뒤 나온 발언입니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 15",
+     "url": "https://e.vnexpress.net/news/business/economy/vietnam-us-to-sign-reciprocal-trade-agreement-as-soon-as-possible-pm-says-5156496.html"
+    },
+    {
+     "id": "v2",
+     "t": "Trump praises Vietnam's push to strengthen trade ties",
+     "d": "He met To Lam, Vietnam's Party General Secretary and President, and welcomed the deals between the two countries.",
+     "b": [
+      "U.S. President Donald Trump met Vietnam's Party General Secretary and President To Lam and praised Vietnam's efforts to strengthen bilateral economic and trade ties."
+     ],
+     "kt": "트럼프, 베트남의 경제·무역 관계 강화 노력 높이 평가",
+     "kb": [
+      "도널드 트럼프 미국 대통령은 또 럼 베트남 공산당 서기장 겸 국가주석과 만나 양국 경제·무역 관계를 강화하려는 베트남의 노력을 높이 평가했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 16",
+     "url": "https://e.vnexpress.net/news/business/economy/us-president-donald-trump-welcomes-major-vietnam-us-deals-5156936.html"
+    },
+    {
+     "id": "v3",
+     "t": "Vietnam's fruit and vegetable imports from the U.S. top $1 billion",
+     "d": "It is the first time the value has passed that mark in a year.",
+     "b": [
+      "Vietnam's fruit and vegetable imports from the United States have exceeded $1 billion in value for the first time this year."
+     ],
+     "kt": "베트남의 미국산 과일·채소 수입, 사상 처음 10억 달러 돌파",
+     "kb": [
+      "베트남의 미국산 과일과 채소 수입액이 올해 처음으로 10억 달러를 넘어섰습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 16",
+     "url": "https://e.vnexpress.net/news/business/economy/fruit-vegetable-imports-from-us-top-1b-for-first-time-5156657.html"
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "name": "Fed",
+   "fixed": "Target range 4.00–4.25%. Next meeting Jan. 26–27.",
+   "items": [
+    {
+     "id": "f1",
+     "t": "Fed raises rates a quarter point in a unanimous vote",
+     "d": "The Dec. 9 decision lifted the target range for the federal funds rate to 4.00–4.25%, with all 12 members in favor.",
+     "b": [
+      "The Federal Open Market Committee voted 12–0 on Dec. 9 to raise the target range for the federal funds rate by a quarter percentage point, to 4.00–4.25%.",
+      "The next scheduled meeting is Jan. 26–27, 2027."
+     ],
+     "kt": "연준, 만장일치로 기준금리 0.25%포인트 인상",
+     "kb": [
+      "미국 연방공개시장위원회(FOMC)가 12월 9일 찬성 12, 반대 0으로 기준금리 목표 범위를 0.25%포인트 올려 4.00–4.25%로 정했습니다.",
+      "다음 정례회의는 2027년 1월 26–27일입니다."
+     ],
+     "src": "Federal Reserve",
+     "date": "Dec. 9",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+   ]
+  },
+  {
+   "id": "bigtech",
+   "name": "Big Tech",
+   "items": [
+    {
+     "id": "b1",
+     "t": "Microsoft and Amazon join a voluntary White House AI safety pact",
+     "d": "They are two of eight tech companies in the pact, which calls for internal safety teams, independent audits and board oversight.",
+     "b": [
+      "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight. The pact is voluntary."
+     ],
+     "kt": "Microsoft·Amazon, 백악관 자율 AI 안전 협약에 참여",
+     "kb": [
+      "Amazon과 Microsoft가 다른 기술 기업 6곳과 함께 백악관의 AI 안전 협약에 참여했습니다. 협약은 내부 AI 안전 조직, 독립 감사, 이사회 감독을 요구하며 자율 참여 방식입니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 17",
+     "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+     "sym": [
+      "MSFT",
+      "AMZN"
+     ]
+    },
+    {
+     "id": "b2",
+     "t": "Samsung raises its Texas investment to $133 billion",
+     "d": "The company will build three more chip plants as the race among Texas fabs heats up.",
+     "b": [
+      "Samsung is raising its Texas spending to $133 billion for three new U.S. chip plants, CNBC reports, as the race to build fabs in Texas heats up."
+     ],
+     "kt": "Samsung, 텍사스 투자를 1,330억 달러로 확대",
+     "kb": [
+      "CNBC에 따르면 Samsung은 미국 반도체 공장 3곳을 더 짓기 위해 텍사스 투자액을 1,330억 달러로 늘립니다. 텍사스의 공장 유치 경쟁도 한층 뜨거워지고 있습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 16",
+     "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+    },
+    {
+     "id": "b3",
+     "t": "Four states sue Anthropic, OpenAI, Meta, SpaceX and Alphabet",
+     "d": "The attorneys general want mandatory independent safety oversight and whistleblower protections.",
+     "b": [
+      "Four states have sued Anthropic, OpenAI, Meta, SpaceX and Alphabet over safety concerns. The attorneys general are seeking mandatory independent safety oversight and protections for whistleblowers, among other measures."
+     ],
+     "kt": "4개 주, Anthropic·OpenAI·Meta·SpaceX·Alphabet 제소",
+     "kb": [
+      "주 4곳이 안전 문제를 이유로 Anthropic, OpenAI, Meta, SpaceX, Alphabet을 제소했습니다. 주 법무장관들은 독립적인 안전 감독의 의무화와 내부고발자 보호 등을 요구하고 있습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 16",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "sym": [
+      "GOOGL",
+      "META",
+      "ANT",
+      "SPCX"
+     ]
+    }
+   ]
+  }
+ ]
+}
