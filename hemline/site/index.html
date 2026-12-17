@@ -244,9 +244,13 @@ function buildDrawer(P){
     P.groups.map(g=>`<h3>${esc(g.name)}</h3>`+g.items.map(i=>`<button class="q${big(i)?' big':''}" data-s="${esc(i.s)}"><span>${esc(i.n)}${i.d!==close?` <small class="fl">${day(i.d)}</small>`:''}</span><em>${num(i.p)}</em><u class="${cls(i.chg)}">${pct(i.chg)}</u></button>`).join('')).join('');
   $('dr').querySelector('.x').onclick=()=>back();
   $('dr').querySelectorAll('.q').forEach(b=>b.onclick=()=>openChart(PX[b.dataset.s]));
-  if(n){$('hd').innerHTML=`<b>${n}</b>`;$('hd').classList.add('ping');$('hd').setAttribute('aria-label',`Open markets panel, ${n} large moves`)}
+  /* The badge counts today's large moves until the reader opens the panel once; new prices bring it back. */
+  SEEN=P.built;let seen;try{seen=localStorage.getItem('hh-seen')}catch(e){}
+  if(n&&seen!==SEEN){$('hd').innerHTML=`<b>${n}</b>`;$('hd').classList.add('ping');$('hd').setAttribute('aria-label',`Open markets panel, ${n} large moves`)}
 }
-function openDrawer(){if($('dr').classList.contains('on'))return;layer(()=>{$('dr').classList.remove('on');scrim()});$('dr').classList.add('on');scrim()}
+let SEEN;
+function openDrawer(){if($('dr').classList.contains('on'))return;layer(()=>{$('dr').classList.remove('on');scrim()});$('dr').classList.add('on');scrim();
+  $('hd').innerHTML='';$('hd').classList.remove('ping');$('hd').setAttribute('aria-label','Open markets panel');try{localStorage.setItem('hh-seen',SEEN)}catch(e){}}
 drag($('hd'),'x',d=>{$('dr').classList.add('drag');$('dr').style.visibility='visible';$('dr').style.transform=`translateX(${Math.min(0,d-$('dr').offsetWidth)}px)`},(d,v,moved)=>{$('dr').classList.remove('drag');$('dr').style.transform='';$('dr').style.visibility='';if(d>40)openDrawer()});
 /* A tap opens on click, not pointerup: otherwise the same tap lands on the new scrim and closes it. */
 $('hd').onclick=openDrawer;
@@ -282,7 +286,7 @@ document.querySelectorAll('.share').forEach(b=>{b.innerHTML=SEW;b.onclick=async(
 
 /* page */
 function build(d){
-  IS=d;$('dt').textContent=`${d.dateline} · ${d.no}`;
+  IS=d;$('dt').textContent=d.no?`${d.dateline} · ${d.no}`:d.dateline;
   $('nav').innerHTML=d.sections.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('');
   $('main').innerHTML=`<div class="today"><div class="lab">Today</div><ul>${d.today.map(b=>`<li><button data-go="${esc(b.id)}"><span>${esc(b.t)}</span></button></li>`).join('')}</ul></div>`+d.sections.map(s=>`<section id="${s.id}"><h2>${esc(s.name)}</h2>${s.fixed?`<div class="fixed">${esc(s.fixed)}</div>`:''}${s.items.map((i,n)=>{i.sec=s.name;ITEMS[i.id]=i;
     return `<button class="it${n?'':' lead'}" data-i="${i.id}"><span><span class="t">${esc(i.t)}</span><span class="d">${esc(i.d)}</span><span class="s">${i.tag?`<b>${esc(i.tag)}</b>, `:''}${esc(i.src)}, ${esc(i.date)}</span></span>${i.v?`<span class="th"><img src="https://i.ytimg.com/vi/${esc(i.v.id)}/mqdefault.jpg" alt="Video"><i>${esc(i.v.len)}</i></span>`:''}</button>`}).join('')}</section>`).join('');
