@@ -9,11 +9,11 @@
    "id": "v1"
   },
   {
-   "t": "Brands pledge higher prices for Bangladesh wage",
+   "t": "India-U.S. deal may give India a tariff edge",
    "id": "s1"
   },
   {
-   "t": "Brokers ask court to pause importer crackdown",
+   "t": "Brokers ask court to halt U.S. importer rule",
    "id": "t1"
   }
  ],
@@ -24,20 +24,22 @@
    "items": [
     {
      "id": "m1",
-     "t": "Micron heads into earnings after an Apple memory deal",
-     "d": "Micron reports Thursday night. The stock has had a run of wins lately, and the results will show whether the streak can continue.",
+     "t": "Apple signs an $8.5 billion memory deal with Micron",
+     "d": "Micron shares jumped more than 8% after Apple said it will buy U.S.-made memory for its modems. Micron reports earnings Thursday night.",
      "b": [
-      "CNBC's Investing Club says a lot is going right for Micron and its stock lately, including a new memory deal with Apple.",
-      "Micron reports earnings Thursday night, which will show whether the streak can continue."
+      "Apple announced an $8.5 billion deal with Micron to boost American-made memory chips while the industry faces a major supply crunch. Micron will make specialty memory for Apple's cellular modems at its Virginia plant.",
+      "Micron shares rose more than 8% and Apple's fell slightly. Apple said the deal is part of how it is reinvesting its tariff refunds in the U.S. Production is expected to start in 2028 and support more than 3,100 jobs.",
+      "The deal covers modem memory, not the main memory chips that remain in short supply. A global memory shortage is raising costs for consumer electronics makers."
      ],
-     "kt": "Micron, 애플과의 메모리 계약 뒤 실적 발표 앞두고",
+     "kt": "Apple, Micron과 85억 달러 메모리 계약",
      "kb": [
-      "CNBC 투자 클럽은 최근 Micron과 주가에 좋은 소식이 이어지고 있다고 전했습니다. Apple과 맺은 새 메모리 계약도 그 가운데 하나입니다.",
-      "Micron은 목요일 밤 실적을 발표합니다. 이 결과가 상승세가 이어질지 가늠하게 해 줄 것입니다."
+      "Apple이 미국산 메모리 칩 생산을 늘리기 위해 Micron과 85억 달러 규모의 계약을 발표했습니다. 업계가 심각한 공급난을 겪는 가운데 나온 계약입니다. Micron은 버지니아 공장에서 Apple 휴대전화 모뎀용 특수 메모리를 생산합니다.",
+      "Micron 주가는 8% 넘게 올랐고 Apple 주가는 소폭 내렸습니다. Apple은 관세 환급금을 미국에 재투자하는 방안의 일환이라고 밝혔습니다. 생산은 2028년 시작될 예정이며 3,100개 넘는 일자리를 뒷받침할 것으로 보입니다.",
+      "이번 계약은 모뎀용 메모리에 한정되며, 여전히 부족한 주력 메모리 칩과는 다릅니다. 전 세계적인 메모리 부족으로 전자제품 업체의 비용이 오르고 있습니다."
      ],
      "src": "CNBC",
      "date": "Dec. 16",
-     "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+     "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
      "sym": [
       "AAPL"
      ]
@@ -67,14 +69,18 @@
    "items": [
     {
      "id": "t1",
-     "t": "Brokers ask a court to pause the U.S. crackdown on foreign importers",
-     "d": "Dozens of trade associations say shippers have not had enough time to comply with tighter customs enforcement and will be harmed.",
+     "t": "Customs brokers ask a court to halt the U.S. importer rule",
+     "d": "The brokers' group says the Jan. 5 deadline for tighter foreign importer-of-record rules is unrealistic and harmful to small firms.",
      "b": [
-      "Dozens of trade associations are asking U.S. Customs to slow down plans to tighten enforcement on imports, FreightWaves reports. They say domestic shippers have not had sufficient time to comply."
+      "The National Customs Brokers & Forwarders Association filed for an injunction at the U.S. Court of International Trade to stop the Jan. 5 start of an interim rule from U.S. Customs and Border Protection. The group calls the timeline unrealistic.",
+      "Under the rule, U.S. incorporation alone no longer qualifies a company as importer of record. At least 51% of beneficial owners must be U.S. citizens or permanent residents with significant control, or the company must own significant U.S. property.",
+      "Foreign importers can file entries only if they belong to CTPAT or use a CTPAT-validated broker. Brokers must also check customers' records first. The group says CBP's concessions still leave too little certainty."
      ],
-     "kt": "관세사들, 해외 수입자 단속 강화 중단을 법원에 요청",
+     "kt": "관세사 단체, 미국 수입자 요건 시행 중단을 법원에 요청",
      "kb": [
-      "수십 개 무역 단체가 미국 세관에 수입 단속 강화 계획을 늦춰 달라고 요청했다고 FreightWaves가 전했습니다. 이들은 국내 화주들이 대응할 시간이 충분하지 않았다고 주장합니다."
+      "전미관세사·운송주선인협회가 1월 5일 시행 예정인 미국 세관국경보호청(CBP)의 임시 규칙을 막아 달라며 국제무역법원에 가처분을 신청했습니다. 협회는 시행 일정이 비현실적이라고 주장합니다.",
+      "이 규칙에 따르면 미국 법인으로 등록하는 것만으로는 수입 신고 책임자 자격을 얻을 수 없습니다. 실소유자의 51% 이상이 실질적 지배력을 가진 미국 시민이나 영주권자이거나, 회사가 상당한 미국 내 자산을 직접 보유해야 합니다.",
+      "외국 수입자는 CTPAT 회원이거나 CTPAT 인증 관세사를 써야 통관 신고를 할 수 있습니다. 관세사는 고객 서류도 먼저 확인해야 합니다. 협회는 CBP가 일부 양보했지만 확실성이 부족하다고 말합니다."
      ],
      "src": "FreightWaves",
      "date": "Dec. 14",
@@ -118,6 +124,26 @@
    "items": [
     {
      "id": "s1",
+     "t": "India and U.S. conclude interim trade deal, with a 17% tariff expected",
+     "d": "Indian textile exporters could gain a 1 to 3 point edge over Vietnam and Bangladesh if the 17% rate holds. Final legal text is still to be signed.",
+     "b": [
+      "India and the U.S. announced the substantial conclusion of an interim trade agreement on Dec. 14 at the G20 summit in Miami. The legal text still needs to be signed and domestic procedures completed.",
+      "The U.S. takes nearly $10 billion of India's textile and apparel exports. Proposed terms would give eligible Indian goods a 17% tariff, which could put India ahead of Bangladesh, Indonesia and Vietnam.",
+      "A Textile Mechanism would allow certain duty-free exports made with U.S. raw materials. Exporters say tariff details depend on the final text and an ongoing U.S. Section 301 process."
+     ],
+     "kt": "인도·미국 잠정 무역합의 타결, 17% 관세 예상",
+     "kb": [
+      "인도와 미국이 12월 14일 마이애미 G20 정상회의에서 잠정 무역협정의 실질적 타결을 발표했습니다. 법률 문안은 아직 서명되어야 하고 국내 절차도 마쳐야 합니다.",
+      "미국은 인도 섬유·의류 수출의 약 100억 달러를 사들입니다. 제시된 조건대로면 인도산 제품에 17% 관세가 적용되어 방글라데시, 인도네시아, 베트남보다 유리해질 수 있습니다.",
+      "미국산 원료로 만든 일부 제품은 무관세로 수출할 수 있는 섬유 메커니즘도 포함됩니다. 업계는 관세 세부 내용이 최종 문안과 진행 중인 미국 무역법 301조 절차에 달려 있다고 말합니다."
+     ],
+     "src": "Apparel Resources",
+     "date": "Dec. 15",
+     "url": "https://apparelresources.com/business-news/trade-business-news/india-us-deal-3-ways-textile-exporters-stand-gain/",
+     "tag": "Asia"
+    },
+    {
+     "id": "s2",
      "t": "Six brands pledge higher prices to cover Bangladesh's new minimum wage",
      "d": "They will factor the full wage structure into orders. Unrest cost 317 factories $428 million, the BGMEA says.",
      "b": [
@@ -133,24 +159,6 @@
      "date": "Dec. 16",
      "url": "https://www.just-style.com/news/bangladesh-fashion-brands-wage/",
      "tag": "Asia"
-    },
-    {
-     "id": "s2",
-     "t": "U.S. apparel imports grew 'unusually rapidly' in October",
-     "d": "Seven of the top 10 supplier countries shipped more to the U.S. Volume this year has been more volatile.",
-     "b": [
-      "Just Style reports that U.S. apparel import growth was unusually rapid in October, with seven of the top 10 supplier countries recording growth in shipments.",
-      "It ties this year's more volatile import volume to trade policy changes and ongoing tariff uncertainty. The full analysis is behind a paywall."
-     ],
-     "kt": "10월 미국 의류 수입, 이례적으로 빠르게 증가",
-     "kb": [
-      "Just Style에 따르면 10월 미국 의류 수입 증가세가 이례적으로 빨랐고, 상위 공급국 10곳 중 7곳의 선적이 늘었습니다.",
-      "올해 수입량이 이전보다 불안정했던 것은 통상정책 변화와 관세 불확실성 때문이라고 설명합니다. 전체 분석은 유료 기사입니다."
-     ],
-     "src": "Just Style",
-     "date": "Dec. 15",
-     "url": "https://www.just-style.com/news/us-books-unusually-rapid-apparel-import-growth-in-october/",
-     "tag": "Americas"
     },
     {
      "id": "s3",
@@ -218,6 +226,25 @@
      "src": "VnExpress International",
      "date": "Dec. 16",
      "url": "https://e.vnexpress.net/news/business/economy/fruit-vegetable-imports-from-us-top-1b-for-first-time-5156657.html"
+    },
+    {
+     "id": "v4",
+     "t": "Aeon plans to double its Vietnam investment to $4 billion by 2030",
+     "d": "Japan's largest retailer has invested $2 billion in Vietnam and says it has exported about $5 billion of Vietnamese goods, mainly apparel and food, in a decade.",
+     "b": [
+      "Aeon announced a five-year plan to double its Vietnam investment to $4 billion by 2030, with about 60% of its regional investment going to Vietnam. It opened four malls this year and plans more in smaller cities.",
+      "The retailer says 90% of merchandise at its Vietnam stores is sourced domestically. Over the past decade about $5 billion worth of Vietnamese goods, mainly apparel and food, were exported through its network.",
+      "Aeon aims to quadruple its Vietnam-made private-label business by 2030, with food first on the list."
+     ],
+     "kt": "Aeon, 2030년까지 베트남 투자 40억 달러로 두 배 확대",
+     "kb": [
+      "일본 최대 유통업체 Aeon이 2030년까지 베트남 투자를 40억 달러로 두 배 늘리는 5개년 계획을 발표했습니다. 지역 투자의 약 60%가 베트남에 배정됩니다. 올해 쇼핑몰 네 곳을 열었고 중소 도시로 확장할 계획입니다.",
+      "Aeon은 베트남 매장 상품의 90%를 현지에서 조달한다고 밝혔습니다. 지난 10년간 자사 유통망을 통해 의류와 식품을 중심으로 약 50억 달러어치 베트남 제품이 수출되었습니다.",
+      "Aeon은 2030년까지 베트남산 자체 브랜드 사업을 네 배로 키우는 것이 목표이며, 식품이 가장 우선입니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 14",
+     "url": "https://e.vnexpress.net/news/business/companies/japan-s-largest-retailer-aeon-set-to-double-vietnam-investment-to-4b-5156240.html"
     }
    ]
   },
@@ -302,6 +329,28 @@
       "META",
       "ANT",
       "SPCX"
+     ]
+    },
+    {
+     "id": "b4",
+     "t": "Nvidia closes at its lowest level since May 2025",
+     "d": "Shares fell 3.6% to $119.18 on Tuesday, erasing the gain from Jensen Huang's return as CEO. They rebounded 3.4% on Wednesday.",
+     "b": [
+      "Nvidia fell 3.6% to $119.18 on Tuesday, its lowest close since May 2025, as the lift from CEO Jensen Huang's return three weeks ago faded. Shares had jumped 31% on Nov. 23 after his reinstatement was announced.",
+      "Nvidia's board is investigating whether Huang's relationship with a former Megaspeed executive violated U.S. law or company policy. StoneX cut its price target to $200 from $270 and kept a buy rating.",
+      "Commerce Secretary Howard Lutnick testifies Thursday at a Senate Banking hearing on export controls. Nvidia rose 3.4% to $123.28 on Wednesday."
+     ],
+     "kt": "Nvidia, 2025년 5월 이후 최저 종가",
+     "kb": [
+      "Nvidia 주가가 화요일 3.6% 내린 119.18달러로 마감해 2025년 5월 이후 가장 낮았습니다. 3주 전 젠슨 황의 CEO 복귀로 얻은 상승 효과가 사라졌습니다. 11월 23일 복귀 발표 때 주가는 31% 뛰었습니다.",
+      "이사회는 황 CEO와 Megaspeed 전직 임원의 관계가 미국 법이나 회사 규정을 어겼는지 조사하고 있습니다. StoneX는 목표 주가를 270달러에서 200달러로 낮추고 매수 의견은 유지했습니다.",
+      "하워드 러트닉 상무장관은 목요일 상원 은행위원회 수출통제 청문회에서 증언합니다. Nvidia는 수요일 3.4% 올라 123.28달러가 되었습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 15",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+     "sym": [
+      "NVDA"
      ]
     }
    ]
