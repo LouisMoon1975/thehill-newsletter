@@ -1,5 +1,7 @@
 """Collector: RSS -> keep only articles whose link opens -> the JSON path given as the only argument.
-Runs daily in GitHub Actions (.github/workflows/hemline-collect.yml) during the source trial."""
+Runs daily in GitHub Actions (.github/workflows/hemline-collect.yml) during the source trial.
+Optional second argument: path for article text (first 4,000 characters per kept link; some sites put a few hundred characters of link lists first). The workflow encrypts
+that file before committing, because the repo is public and the text belongs to the publishers."""
 import json, re, sys, html, pathlib, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
@@ -71,7 +73,12 @@ def opens(item):
         st, final, h = get(item['url'])
     except Exception as e:
         item['why'] = f'fail {type(e).__name__}'; return item
-    text = ' '.join(re.sub(r'<[^>]+>', '', p) for p in re.findall(r'<p[^>]*>(.*?)</p>', h, re.S | re.I))
+    paras = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', p))).strip() for p in re.findall(r'<p[^>]*>(.*?)</p>', h, re.S | re.I)]
+    # for the saved text: drop site menus (header/nav/script blocks), then keep sentence-like paragraphs
+    m = re.search(r'<article\b.*</article>', h, re.S | re.I)  # the story itself, when the site marks it
+    body = re.sub(r'<(header|nav|script|style|footer|aside|form)\b.*?</\1>', ' ', m.group(0) if m else h, flags=re.S | re.I)
+    body = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', p))).strip() for p in re.findall(r'<p[^>]*>(.*?)</p>', body, re.S | re.I)]
+    text = ' '.join(paras)
     if host(final) != host(item['url']): item['why'] = f'redirected to {host(final)}'
     elif SPONSORED.search(final): item['why'] = 'sponsored'
     elif st != 200: item['why'] = f'status {st}'
@@ -79,7 +86,8 @@ def opens(item):
     elif len(text) < 800: item['why'] = f'short {len(text)}'
     else:
         item.update(ok=1, url=final, region='Americas' if host(final).endswith(AMERICAS) else None, dek=meta(h, 'og:description') or meta(h, 'description'),
-                    site=meta(h, 'og:site_name'), img=meta(h, 'og:image'))
+                    site=meta(h, 'og:site_name'), img=meta(h, 'og:image'),
+                    body=' '.join(p for p in body if len(p) > 80 and '. ' in p + ' ')[:4000])  # short or period-less <p> are menus and captions
     return item
 
 def fedreg():
@@ -91,7 +99,7 @@ def fedreg():
     return [{'title': d['title'], 'url': d['html_url'], 'date': d['publication_date'], 'feed': 'federalregister.gov',
              'agency': ', '.join(a.get('name', '') for a in d.get('agencies', [])), 'abstract': d.get('abstract')} for d in docs]
 
-def main(out):
+def main(out, bodies=None):
     res = {}
     for sec, urls in FEEDS.items():
         pool = [i for u in urls for i in feed(u)] + (fedreg() if sec == 'trade' else [])
@@ -104,7 +112,9 @@ def main(out):
         res[sec] = checked
         print(sec, 'kept', sum(1 for c in checked if c.get('ok')), 'of', len(checked),
               '| dropped:', [c['why'] for c in checked if not c.get('ok')])
+    text = {c['url']: c.pop('body') for v in res.values() for c in v if 'body' in c}  # never left in the public file
     pathlib.Path(out).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding='utf-8')
+    if bodies: pathlib.Path(bodies).write_text(json.dumps(text, ensure_ascii=False), encoding='utf-8')
 
 if __name__ == '__main__':
-    main(sys.argv[1])
+    main(*sys.argv[1:3])

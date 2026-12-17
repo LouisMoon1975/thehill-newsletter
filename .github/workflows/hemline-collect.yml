@@ -13,11 +13,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Collect and fetch prices
+        env:
+          HEMLINE_KEY: ${{ secrets.HEMLINE_KEY }}
         run: |
           d=$(TZ=Asia/Ho_Chi_Minh date +%F)
-          python3 -X utf8 hemline/scripts/collect.py hemline/data/collect/$d.json | tee /tmp/collect.txt
+          python3 -X utf8 hemline/scripts/collect.py hemline/data/collect/$d.json /tmp/body.json | tee /tmp/collect.txt
+          # Article text is publishers' work and this repo is public: commit it only encrypted, keep 14 days.
+          # The writing routine decrypts with: openssl enc -d -aes-256-cbc -pbkdf2 -a -pass env:HEMLINE_KEY -in <file>
+          if [ -n "$HEMLINE_KEY" ]; then
+            openssl enc -aes-256-cbc -pbkdf2 -salt -a -pass env:HEMLINE_KEY -in /tmp/body.json -out hemline/data/collect/$d.body.enc
+          else echo "no HEMLINE_KEY: article text not saved" | tee -a /tmp/collect.txt; fi
+          cut=$(TZ=Asia/Ho_Chi_Minh date -d '14 days ago' +%F)
+          for f in hemline/data/collect/*.body.enc; do [ -e "$f" ] && [[ "$(basename "$f" .body.enc)" < "$cut" ]] && rm "$f"; done
           python3 -X utf8 hemline/scripts/fetch_prices.py hemline/site/data/prices.json > /tmp/prices.txt 2>&1 || echo "prices failed" >> /tmp/prices.txt
-          { echo; echo "## $d"; grep -E 'kept|FAIL' /tmp/collect.txt | sed 's/^/- /'; grep -E 'FAILED|failed|Error' /tmp/prices.txt | sed 's/^/- prices: /'; } >> hemline/data/collect_log.md
+          { echo; echo "## $d"; grep -E 'kept|FAIL|HEMLINE_KEY' /tmp/collect.txt | sed 's/^/- /'; grep -E 'FAILED|failed|Error' /tmp/prices.txt | sed 's/^/- prices: /'; } >> hemline/data/collect_log.md
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
