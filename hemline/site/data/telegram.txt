@@ -1,5 +1,8 @@
-The Hemline Herald · test
+The Hemline Herald · Fri, Dec. 18
 
-Telegram now goes through GitHub Actions (hemline-notify). If you can read this, the new path works.
+Today
+▪ Trump welcomes Vietnam-U.S. trade deal
+▪ Lutnick: chips smuggled to China to be 'bricked'
+▪ India loses EU apparel share as China gains
 
 https://hemline-herald.pages.dev/
