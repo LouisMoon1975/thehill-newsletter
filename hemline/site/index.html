@@ -33,6 +33,24 @@ button{font:inherit;color:inherit;background:none;border:0;text-align:left;curso
 @keyframes thread{0%{opacity:1;clip-path:inset(0 100% 0 0)}25%{clip-path:inset(0 0 0 0)}85%{opacity:1}100%{opacity:0;clip-path:inset(0 0 0 0)}}
 .band .share{position:absolute;right:10px;top:calc(50% - 22px + env(safe-area-inset-top,0px)/2)}
 .share svg{width:29px;height:29px;overflow:visible}
+/* past issues: calendar pages flip up, list opens under the header */
+.band .cal{position:absolute;right:54px;top:calc(50% - 22px + env(safe-area-inset-top,0px)/2);width:44px;height:44px;display:grid;place-items:center;color:#fff}
+.cal svg{width:27px;height:27px;overflow:visible}
+.cal .pg{transform-box:fill-box;transform-origin:50% 0;opacity:0}
+.cal.flip .pg{animation:pg .22s ease-in 3}
+@keyframes pg{0%{transform:none;opacity:1}100%{transform:translateY(-6px) scaleY(.1);opacity:1}}
+.cal[aria-expanded=true]{color:var(--gold)}
+.ar{display:grid;grid-template-rows:0fr;transition:grid-template-rows .32s var(--ease);background:#34373B;color:#fff}
+.ar.on{grid-template-rows:1fr}
+.ar>div{overflow:hidden}
+.ar .lab{color:var(--gold);padding:12px 22px 4px}
+.ai{display:flex;gap:12px;width:100%;padding:11px 18px 11px 22px;border-top:1px solid rgba(255,255,255,.1);border-left:3px solid transparent}
+.ai b{flex:none;width:82px;font:600 13px/1.35 Archivo;color:#D4D6D9}
+.ai span{font:500 14px/1.35 Archivo;min-width:0}
+.ai[aria-current]{border-left-color:var(--gold);background:rgba(255,255,255,.06)}
+.ar small{display:block;font:500 11.5px Archivo;color:#9EA1A5;padding:8px 22px 14px}
+.old{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:44px;margin-top:10px;padding:0 14px;border-radius:7px;background:#FFF3D6;font:600 13.5px Archivo}
+.old u{text-decoration:none;color:#1D4ED8}
 .mini{position:fixed;top:0;left:0;right:0;height:46px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 22px;z-index:20;transform:translateY(-100%);visibility:hidden;transition:transform .2s,visibility .2s}
 .mini.on{transform:none;visibility:visible}
 .mini b{font:700 18px Domine,Georgia,serif}
@@ -143,11 +161,12 @@ body.vid .hd{transform:translateY(-90px)}
 .pl.mini2 .bar .x{height:34px;width:38px}
 .toast{position:fixed;left:50%;bottom:calc(26px + var(--sab));transform:translateX(-50%);background:var(--ink);color:#fff;font:500 14px Archivo;padding:11px 16px;border-radius:8px;z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}
-@media (max-width:374px){nav{padding:0 6px 0 10px}nav a{font-size:13px;padding-left:3px;padding-right:3px}}
+@media (max-width:374px){.band h1{font-size:22px}nav{padding:0 6px 0 10px}nav a{font-size:13px;padding-left:3px;padding-right:3px}}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style></head><body>
 <div class="mini" id="mini"><b>The Hemline Herald</b><button class="share" aria-label="Share this issue"></button><i class="thread"></i></div>
-<header class="band"><div class="dt" id="dt">&nbsp;</div><h1>The Hemline Herald</h1><p>Trade, sourcing and markets for garment makers</p><button class="share" aria-label="Share this issue"></button><i class="thread"></i></header>
+<header class="band"><div class="dt" id="dt">&nbsp;</div><h1>The Hemline Herald</h1><p>Trade, sourcing and markets for garment makers</p><button class="cal" id="cal" aria-label="Past issues" aria-expanded="false" aria-controls="ar"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="2.5"/><path d="M5 12.5h22M11 4.5v5M21 4.5v5M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/><g class="pg"><path d="M5 12.5h22V24.5a2.5 2.5 0 0 1-2.5 2.5h-17A2.5 2.5 0 0 1 5 24.5z" fill="var(--navy)"/><path d="M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/></g></svg></button><button class="share" aria-label="Share this issue"></button><i class="thread"></i></header>
+<div class="ar" id="ar"><div id="arl"></div></div>
 <nav id="nav" aria-label="Sections"></nav>
 <main id="main"></main>
 <footer id="ft"></footer>
@@ -285,25 +304,51 @@ document.querySelectorAll('.share').forEach(b=>{b.innerHTML=SEW;b.onclick=async(
 }});
 
 /* page */
+let TODAY=null,OLD=null,SPY=()=>{};
 function build(d){
-  IS=d;$('dt').textContent=d.no?`${d.dateline} · ${d.no}`:d.dateline;
+  IS=d;ITEMS={};$('dt').textContent=d.no?`${d.dateline} · ${d.no}`:d.dateline;
   $('nav').innerHTML=d.sections.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('');
-  $('main').innerHTML=`<div class="today"><div class="lab">Today</div><ul>${d.today.map(b=>`<li><button data-go="${esc(b.id)}"><span>${esc(b.t)}</span></button></li>`).join('')}</ul></div>`+d.sections.map(s=>`<section id="${s.id}"><h2>${esc(s.name)}</h2>${s.fixed?`<div class="fixed">${esc(s.fixed)}</div>`:''}${s.items.map((i,n)=>{i.sec=s.name;ITEMS[i.id]=i;
+  $('main').innerHTML=(OLD?`<button class="old" id="old"><span>${esc(d.dateline)}</span><u>Back to today</u></button>`:'')+`<div class="today"><div class="lab">${OLD?'In this issue':'Today'}</div><ul>${d.today.map(b=>`<li><button data-go="${esc(b.id)}"><span>${esc(b.t)}</span></button></li>`).join('')}</ul></div>`+d.sections.map(s=>`<section id="${s.id}"><h2>${esc(s.name)}</h2>${s.fixed?`<div class="fixed">${esc(s.fixed)}</div>`:''}${s.items.map((i,n)=>{i.sec=s.name;ITEMS[i.id]=i;
     return `<button class="it${n?'':' lead'}" data-i="${i.id}"><span><span class="t">${esc(i.t)}</span><span class="d">${esc(i.d)}</span><span class="s">${i.tag?`<b>${esc(i.tag)}</b>, `:''}${esc(i.src)}, ${esc(i.date)}</span></span>${i.v?`<span class="th"><img src="https://i.ytimg.com/vi/${esc(i.v.id)}/mqdefault.jpg" alt="Video"><i>${esc(i.v.len)}</i></span>`:''}</button>`}).join('')}</section>`).join('');
   $('ft').textContent='Every story links to a source we opened and read. Prices are daily closes from Yahoo Finance. Nothing here is investment advice.';
   document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const t=document.querySelector(`[data-i="${b.dataset.go}"]`);t.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});t.classList.add('hit');setTimeout(()=>t.classList.remove('hit'),1600)});
   document.querySelectorAll('.it').forEach(b=>b.onclick=()=>{const i=ITEMS[b.dataset.i];i.v?V.open(i):openArt(i)});
   const links=[...$('nav').children],secs=links.map(a=>$(a.hash.slice(1)));
   links.forEach((a,k)=>a.onclick=e=>{e.preventDefault();secs[k].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
-  let cur=-1;const spy=()=>{
+  if(OLD)$('old').onclick=()=>back();
+  let cur=-1;SPY=()=>{
     const past=scrollY>document.querySelector('.band').offsetHeight-46;$('mini').classList.toggle('on',past);$('nav').classList.toggle('low',past);
     let k=0;secs.forEach((s,n)=>{if(s.getBoundingClientRect().top<130)k=n});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)k=secs.length-1;
     if(k!==cur){cur=k;links.forEach((a,n)=>{a.classList.toggle('on',n===k);n===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});const a=links[k];$('nav').scrollTo({left:a.offsetLeft-$('nav').clientWidth/2+a.offsetWidth/2})}
   };
-  addEventListener('scroll',spy,{passive:true});spy();
+  SPY();
 }
+addEventListener('scroll',()=>SPY(),{passive:true});
+/* Past issues. The list owns one history entry; an old issue owns another, so back returns to today. */
+function openArchive(){
+  const c=$('cal');if($('ar').classList.contains('on'))return back();
+  c.classList.remove('flip');void c.offsetWidth;c.classList.add('flip');setTimeout(()=>c.classList.remove('flip'),700);
+  load('data/archive/index.json').then(L=>{
+    const cur=OLD||TODAY?.date;
+    $('arl').innerHTML=`<div class="lab">Past issues</div>`+L.map(e=>`<button class="ai" data-d="${esc(e.date)}"${e.date===cur?' aria-current="true"':''}><b>${esc(e.day)}, ${esc(e.short)}</b><span>${esc(e.lead)}</span></button>`).join('')+`<small>Issues are kept for 90 days.</small>`;
+    $('arl').querySelectorAll('.ai').forEach(b=>b.onclick=()=>pick(b.dataset.d));
+    layer(()=>{$('ar').classList.remove('on');c.setAttribute('aria-expanded','false')});
+    setTimeout(()=>{$('ar').classList.add('on');c.setAttribute('aria-expanded','true')},matchMedia('(prefers-reduced-motion:reduce)').matches?0:250);
+  }).catch(()=>toast('Past issues could not be loaded.'));
+}
+function pick(date){
+  back(()=>{
+    if(date===(OLD||TODAY.date))return;
+    if(date===TODAY.date)return back();
+    load(`data/archive/${date}.json`).then(d=>{
+      if(!OLD)layer(()=>{OLD=null;build(TODAY);scrollTo(0,0)});
+      OLD=date;build(d);scrollTo(0,0);
+    }).catch(()=>toast('That issue could not be loaded.'));
+  });
+}
+$('cal').onclick=openArchive;
 const get=f=>fetch(f,{signal:AbortSignal.timeout(8000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
 const load=f=>get(f).catch(()=>new Promise(r=>setTimeout(r,1500)).then(()=>get(f)));
-load('data/issue.json').then(build).catch(()=>{$('main').innerHTML='<div class="today"><p>Today\'s issue could not be loaded. Pull down to refresh.</p></div>'});
+load('data/issue.json').then(d=>{TODAY=d;build(d)}).catch(()=>{$('main').innerHTML='<div class="today"><p>Today\'s issue could not be loaded. Pull down to refresh.</p></div>'});
 load('data/prices.json').then(buildDrawer).catch(()=>{$('hd').hidden=true});
 </script></body></html>
