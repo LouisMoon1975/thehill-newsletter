@@ -5,7 +5,7 @@ workers_dev = true  # URL for the manual re-collect (POST with RUN_KEY)
 preview_urls = false
 
 [triggers]
-crons = ["40 21 * * *"]  # 04:40 ICT
+crons = ["40 21 * * *", "45 22 * * *"]  # 04:40 ICT start the collect; 05:45 ICT check the issue went live
 
 [observability]
 enabled = true

@@ -5,3 +5,6 @@ node_modules/
 selected.json
 template.json
 telegram_message.txt
+
+# wrangler cache (account id, email) - never commit
+.wrangler/

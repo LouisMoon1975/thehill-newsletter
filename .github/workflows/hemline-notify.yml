@@ -1,0 +1,25 @@
+name: Hemline notify
+# The writing routine writes the day's message to hemline/site/data/telegram.txt and pushes.
+# This sends it, so the routine itself needs no Telegram token.
+# Secrets TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID: pushed from the PC vault (SECURE_PROJECT_TEMPLATE\vault.ps1).
+on:
+  push:
+    branches: [main]
+    paths: ['hemline/site/data/telegram.txt']
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          [ -n "$TOKEN" ] && [ -n "$CHAT" ] || { echo "Telegram secrets missing"; exit 1; }
+          curl -sf -X POST "https://api.telegram.org/bot$TOKEN/sendMessage" \
+            --data-urlencode "chat_id=$CHAT" --data-urlencode "text@hemline/site/data/telegram.txt" -o /dev/null
+          echo sent

@@ -1,0 +1,5 @@
+The Hemline Herald · test
+
+Telegram now goes through GitHub Actions (hemline-notify). If you can read this, the new path works.
+
+https://hemline-herald.pages.dev/
