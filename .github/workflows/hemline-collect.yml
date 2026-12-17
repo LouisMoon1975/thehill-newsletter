@@ -2,6 +2,7 @@ name: Hemline collect
 on:
   schedule:
     - cron: '40 21 * * *'   # 04:40 ICT; The Hill routine runs at 05:53 ICT
+    - cron: '56 0 * * *'   # TEMP schedule test 12-17, remove after
   workflow_dispatch:
 permissions:
   contents: write
