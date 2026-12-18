@@ -13,8 +13,8 @@
    "id": "b1"
   },
   {
-   "t": "India loses EU apparel share as China gains",
-   "id": "s1"
+   "t": "Chip stocks rally ahead of Nvidia hearing",
+   "id": "m1"
   }
  ],
  "sections": [
@@ -25,43 +25,53 @@
     {
      "id": "m1",
      "t": "Chip stocks rally ahead of Lutnick's Nvidia hearing",
-     "d": "Micron rose nearly 8% on its Apple deal and chip shares climbed worldwide. A tech-led rebound is keeping the S&P 500 positive for 2026.",
+     "d": "Micron jumped nearly 8% on its Apple memory deal and chip shares rose worldwide. A tech-led rebound is keeping the S&P 500 positive for 2026.",
      "b": [
-      "Chip stocks rallied as Commerce Secretary Howard Lutnick prepared to testify to senators on whether his department moved fast enough to stop advanced Nvidia chips from reaching China. A tech-led rebound is helping keep the S&P 500 in positive territory for 2026.",
-      "Micron led the gains, rising nearly 8% on Wednesday after Apple announced an $8.5 billion deal with the chipmaker. It was up another 1.4% in extended trading Thursday, with AMD and Qualcomm also higher. In early European trade, BE Semiconductor, ASM International and STMicroelectronics rose more than 4%.",
+      "Chip stocks rallied as Commerce Secretary Howard Lutnick prepared to testify to senators on whether his department acted fast enough to stop advanced Nvidia chips from reaching China. A tech-led rebound is helping keep the S&P 500 in positive territory for 2026.",
+      "Micron led the move, rising nearly 8% on Wednesday after Apple announced an $8.5 billion deal with the chipmaker. Shares were up another 1.4% in extended trading Thursday, with AMD and Qualcomm also higher. In early European trade, BE Semiconductor, ASM International and STMicroelectronics each gained more than 4%.",
       "Analyst Dan Ives called a Commerce timeline on Megaspeed, a former Nvidia customer under investigation over suspected chip diversion, the \"whole ballgame\" for CEO Jensen Huang. It says Nvidia put the company on a no-sell list about a month after investigators asked for sales records."
      ],
      "kt": "엔비디아 청문회를 앞두고 반도체주 반등",
      "kb": [
-      "하워드 러트닉 상무장관이 첨단 엔비디아 칩이 중국으로 흘러가는 것을 상무부가 충분히 빨리 막았는지 묻는 상원 청문회를 앞두고 반도체주가 올랐습니다. 기술주 반등에 힘입어 S&P 500은 올해 상승률을 플러스로 유지하고 있습니다.",
-      "상승을 이끈 것은 마이크론입니다. 애플이 85억 달러 규모 계약을 발표한 수요일 마이크론은 8% 가까이 올랐고, 목요일 시간외 거래에서도 1.4% 더 올랐습니다. AMD와 퀄컴도 시간외에서 강세였고, 유럽 장 초반에는 BE세미컨덕터, ASM인터내셔널, ST마이크로일렉트로닉스가 4% 넘게 올랐습니다.",
-      "댄 아이브스 애널리스트는 칩 불법 유출 혐의로 조사받는 엔비디아의 전 고객사 메가스피드에 관한 상무부 일정표가 젠슨 황 CEO에게 \"승부를 가르는 자료\"라고 말했습니다. 일정표에 따르면 엔비디아는 수사관이 판매 기록을 요청한 지 약 한 달 뒤 이 회사를 판매 금지 목록에 올렸습니다."
+      "하워드 러트닉 상무장관이 첨단 엔비디아 칩의 중국 유입을 상무부가 충분히 빨리 막았는지를 두고 상원에서 증언할 예정인 가운데 반도체주가 올랐습니다. 기술주 반등에 힘입어 S&P 500은 올해 상승률을 플러스로 유지하고 있습니다.",
+      "상승을 이끈 것은 마이크론입니다. 애플이 85억 달러 규모의 계약을 발표한 수요일에 8% 가까이 올랐고, 목요일 시간외 거래에서도 1.4% 더 올랐습니다. AMD와 퀄컴도 시간외에서 강세였으며, 유럽 장 초반에는 BE세미컨덕터, ASM인터내셔널, ST마이크로일렉트로닉스가 모두 4% 넘게 올랐습니다.",
+      "댄 아이브스 애널리스트는 칩 불법 유출 혐의로 조사받는 엔비디아의 전 고객사 메가스피드에 관한 상무부 일정표가 젠슨 황 CEO에게 \"모든 것을 좌우할\" 자료라고 말했습니다. 일정표에 따르면 엔비디아는 수사관이 판매 기록을 요청한 지 약 한 달 만에 이 회사를 판매 금지 목록에 올렸습니다."
      ],
      "src": "CNBC",
      "date": "Dec. 17",
      "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
      "sym": [
-      "NVDA"
-     ]
+      "NVDA",
+      "^GSPC"
+     ],
+     "v": {
+      "id": "WjZWnKRiBZ0",
+      "len": "3:58",
+      "title": "Market Close: Stocks Rally, Dow Gains 1,000, Congress Acts on Epstein Files 12/17/26"
+     }
     },
     {
      "id": "m2",
      "t": "Wall Street grows wary of AI data center debt",
      "d": "Morgan Stanley expects credit markets to fund more than half of about $3.8 trillion in hyperscaler spending through 2028, but lenders are getting pickier.",
      "b": [
-      "Lenders are raising the bar for financing the global data center build-out. Morgan Stanley expects credit markets to fund more than half of roughly $3.8 trillion in hyperscaler spending from 2026 through 2028. S&P Global Ratings says the worry is whether companies can generate enough cash to justify spending on that scale.",
-      "Costs are rising. The Bank for International Settlements found five-year credit default swap spreads for AI hyperscalers widened 36 basis points between June 1 and Oct. 21, versus 8 basis points for other tech firms. Single-A data center asset-backed securities priced at 257 basis points over Treasurys, up from 195 in the first quarter.",
-      "Expected Fed rate hikes in 2027 add pressure. S&P's Naveen Sarma said financing is more expensive and harder, but deals are still getting done. He pointed to SpaceX's $44 billion debt package for Nvidia chips, with more than $25 billion priced above 8%."
+      "Lenders are raising the bar for financing the global data center build-out. Morgan Stanley estimates credit markets could fund more than half of roughly $3.8 trillion in hyperscaler spending from 2026 through 2028. S&P Global Ratings says investors doubt companies can generate enough cash to justify the scale.",
+      "Costs are rising. The Bank for International Settlements found five-year credit default swap spreads for AI hyperscalers widened 36 basis points between June 1 and Oct. 21, versus 8 basis points for other tech companies. Some double-A-rated deals have priced at 6% or 7%.",
+      "S&P's Naveen Sarma said financing is more expensive and difficult, but deals are still getting done. Expectations of further Federal Reserve rate hikes in 2027 add pressure, and some companies have delayed transactions as investors become more selective about which AI projects they fund."
      ],
-     "kt": "월가, AI 데이터센터 부채에 경계심",
+     "kt": "월가, AI 데이터센터 부채에 경계감",
      "kb": [
-      "대규모 데이터센터 건설에 대한 금융 문턱이 높아지고 있습니다. 모건스탠리는 2026년부터 2028년까지 약 3조 8,000억 달러로 추산되는 대형 클라우드 업체의 투자 가운데 절반 이상을 신용시장이 조달할 것으로 봅니다. S&P글로벌레이팅스는 기업이 이 정도 규모의 투자를 정당화할 만큼 현금을 벌 수 있는지가 우려라고 말합니다.",
-      "비용은 오르고 있습니다. 국제결제은행에 따르면 6월 1일부터 10월 21일 사이 AI 대형 업체의 5년 만기 CDS 스프레드 중간값은 36bp 확대됐고, AI와 무관한 기술기업은 8bp 확대됐습니다. 단일 A 등급 데이터센터 자산유동화증권은 국채 대비 257bp에 발행돼 1분기의 195bp보다 높아졌습니다.",
-      "2027년 연준 추가 인상 전망도 부담을 키웁니다. S&P의 나빈 사르마는 자금 조달이 더 비싸고 어려워졌지만 거래는 계속 성사되고 있다고 말했습니다. 그는 엔비디아 칩 구매를 위한 스페이스X의 440억 달러 부채 패키지 가운데 250억 달러 이상이 8%를 넘는 금리로 발행됐다고 짚었습니다."
+      "데이터센터 건설 자금을 대는 은행과 투자자들이 심사 기준을 높이고 있습니다. 모건스탠리는 2026년부터 2028년까지 하이퍼스케일러 투자 약 3조 8천억 달러의 절반 이상을 신용시장이 조달할 수 있다고 추정합니다. S&P 글로벌 레이팅스는 기업들이 이렇게 큰 투자를 정당화할 만큼 현금을 벌 수 있는지가 문제라고 봅니다.",
+      "비용도 오르고 있습니다. 국제결제은행에 따르면 AI 하이퍼스케일러의 5년 만기 CDS 스프레드 중간값은 6월 1일부터 10월 21일까지 36bp 올랐고, 다른 기술 기업은 8bp 오르는 데 그쳤습니다. 일부 더블A 등급 기업의 거래는 금리가 6~7%에 책정됐습니다.",
+      "S&P의 나빈 사르마는 자금 조달이 더 비싸고 어려워졌지만 거래는 계속 성사되고 있다고 말했습니다. 2027년 연준의 추가 금리 인상 전망까지 더해지면서 일부 기업은 거래를 미루고 있고, 투자자들은 어떤 AI 프로젝트에 돈을 댈지 더 가려서 고르고 있습니다."
      ],
      "src": "CNBC",
      "date": "Dec. 17",
-     "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html"
+     "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+     "sym": [
+      "MSFT",
+      "GOOGL"
+     ]
     }
    ]
   },
@@ -72,17 +82,17 @@
     {
      "id": "t1",
      "t": "U.S. container imports hit 2.41 million TEUs in November",
-     "d": "Imports rose 10.3% from a year earlier, the second-highest November on record. China-origin volume fell 18.5% from October to 804,843 TEUs.",
+     "d": "Descartes counted 2,407,104 TEUs, up 10.3% from a year earlier, though China-origin volume fell 18.5% from October to 804,843 TEUs.",
      "b": [
-      "U.S. container imports reached 2,407,104 twenty-foot equivalent units in November, up 10.3% from a year earlier and the second-highest November on record, according to Descartes Systems Group. Through the first 11 months of 2026, imports totaled 26.6 million TEUs, up 2.9%.",
-      "Imports from China fell 18.5% from October to 804,843 TEUs, ending four straight monthly increases and accounting for more than two-thirds of the decline in total imports. China-origin volume was still 12.9% higher than a year earlier. Nine of the top 10 U.S. ports recorded lower monthly volumes.",
-      "Descartes flagged three shipping risks for 2027: security concerns in the Middle East, changes to Suez Canal routings and renewed draft restrictions at the Panama Canal. The November drop is a normal seasonal decline from an October record, and year-to-date imports are still growing."
+      "U.S. container imports totaled 2,407,104 twenty-foot equivalent units in November, the second-highest November on record, according to Descartes Systems Group. Volumes were up 10.3% from a year earlier, though lower than October's record, which Descartes called a normal seasonal decline.",
+      "Imports from China dropped 18.5% from October to 804,843 TEUs, ending four straight monthly gains and accounting for more than two-thirds of the overall decline. China-origin volume was still 12.9% above a year earlier. Year to date, imports are 26.6 million TEUs, up 2.9%.",
+      "Nine of the top 10 ports posted lower volumes than in October, and transit delays eased at seven of them. Descartes flagged three risks for 2027: Middle East maritime security, Suez Canal rerouting and renewed draft restrictions at the Panama Canal."
      ],
-     "kt": "미국 11월 컨테이너 수입 241만 TEU",
+     "kt": "11월 미국 컨테이너 수입 241만 TEU",
      "kb": [
-      "디스카트 시스템스 그룹에 따르면 11월 미국 컨테이너 수입은 240만 7,104TEU로 1년 전보다 10.3% 늘어 11월 기준 역대 두 번째로 많았습니다. 올해 1~11월 누적 수입은 2,661만 TEU로 2.9% 증가했습니다.",
-      "중국발 물량은 10월보다 18.5% 줄어든 80만 4,843TEU로, 4개월 연속 증가세가 끝났습니다. 전체 감소분의 3분의 2 이상이 중국발에서 나왔지만 1년 전보다는 12.9% 많은 수준입니다. 미국 상위 10개 항만 가운데 9곳이 전월보다 물량이 줄었습니다.",
-      "디스카트는 2027년 해운 위험으로 중동 안보 문제, 수에즈 운하 항로 변경, 파나마 운하의 흘수 제한 재개를 꼽았습니다. 이번 감소는 10월 기록적 물량 이후의 계절적 감소이고, 누적 수입은 여전히 늘고 있습니다."
+      "디스카르테스 시스템스 그룹에 따르면 11월 미국 컨테이너 수입은 2,407,104TEU로 역대 두 번째로 많은 11월 물량이었습니다. 전년 같은 달보다 10.3% 늘었지만 10월의 기록적인 물량에서는 줄었습니다.",
+      "중국발 수입은 10월보다 18.5% 감소한 804,843TEU였습니다. 4개월 연속 증가세가 끝났고, 전체 감소분의 3분의 2 이상을 차지했습니다. 그래도 중국발 물량은 전년보다 12.9% 많았습니다. 올해 1~11월 누적 수입은 2,661만 TEU로 2.9% 늘었습니다.",
+      "상위 10개 항만 중 9곳은 10월보다 물량이 줄었고, 7곳에서는 통관 지연이 완화됐습니다. 디스카르테스는 2027년을 앞둔 위험 요인으로 중동 해상 안보, 수에즈 운하 우회, 파나마 운하의 흘수 제한 재개를 꼽았습니다."
      ],
      "src": "FreightWaves",
      "date": "Dec. 17",
@@ -91,34 +101,36 @@
     {
      "id": "t2",
      "t": "U.S. and Colombia reach a framework for reciprocal trade",
-     "d": "USTR Greer says the deal secures the elimination of all Colombian tariffs on U.S. agricultural goods and lays the base for a full agreement.",
+     "d": "Washington says Colombia will eliminate all tariffs on U.S. farm goods. The two sides plan to finalize and sign the full agreement in the coming weeks.",
      "b": [
-      "U.S. Trade Representative Jamieson Greer welcomed a joint statement with Colombia setting a framework for an Agreement on Reciprocal Trade, announced by President Trump. He said it secures the elimination of all Colombian tariffs on U.S. agricultural goods.",
-      "Greer said the announcement lays the foundation for a full agreement that deepens economic and strategic ties and creates opportunities for American farmers, workers and manufacturers. He thanked Colombia's trade minister, Diana Gómez Amín, for engaging constructively. A joint statement and fact sheet were published."
+      "The United States and Colombia reached a framework for an Agreement on Reciprocal Trade, President Trump announced. The U.S. Trade Representative says it will give American exporters greater access to Colombia's market of more than 50 million consumers.",
+      "Ambassador Jamieson Greer said the deal secures the elimination of all Colombian tariffs on U.S. agricultural goods and lays the foundation for a wider agreement on economic and strategic ties. He thanked Colombian minister Gómez Amín for his constructive engagement.",
+      "In the coming weeks, the two countries will finalize the Agreement on Reciprocal Trade and prepare it for signature. The announcement adds to a run of U.S. framework deals in Latin America and Asia, including the recently concluded talks with Vietnam and India."
      ],
-     "kt": "미국-콜롬비아, 상호무역 협정 틀에 합의",
+     "kt": "미국·콜롬비아, 상호 무역 협정 틀에 합의",
      "kb": [
-      "제이미슨 그리어 미국 무역대표부(USTR) 대표는 트럼프 대통령이 발표한 콜롬비아와의 상호무역협정 틀에 관한 공동성명을 환영했습니다. 그는 콜롬비아가 미국산 농산물에 대한 모든 관세를 없애기로 했다고 밝혔습니다.",
-      "그리어 대표는 이번 발표가 경제·전략 관계를 심화하고 미국 농민, 노동자, 제조업체에 기회를 주는 본 협정의 토대가 된다고 말했습니다. 그는 건설적으로 협상에 임한 콜롬비아 무역장관에게 감사를 전했습니다. 공동성명과 팩트시트도 함께 공개됐습니다."
+      "미국과 콜롬비아가 상호 무역 협정의 틀에 합의했다고 트럼프 대통령이 발표했습니다. 미국무역대표부는 이 합의로 미국 수출업체가 소비자 5천만 명 이상의 콜롬비아 시장에 더 쉽게 접근할 수 있게 된다고 밝혔습니다.",
+      "제이미슨 그리어 대표는 콜롬비아가 미국산 농산물에 대한 관세를 전면 철폐하기로 했으며, 이 합의가 더 넓은 경제·전략 협력 협정의 토대가 된다고 말했습니다. 그는 콜롬비아의 고메스 아민 장관이 건설적으로 협상에 임했다고 감사를 표했습니다.",
+      "두 나라는 앞으로 몇 주 안에 상호 무역 협정을 마무리하고 서명을 준비할 계획입니다. 이번 발표는 최근 타결된 베트남, 인도와의 협상에 이어 중남미와 아시아에서 미국이 틀 합의를 늘려 가는 흐름을 보여 줍니다."
      ],
      "src": "USTR",
      "date": "Dec. 16",
-     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-framework-agreement-reciprocal-trade-colombia"
+     "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
     },
     {
      "id": "t3",
      "t": "No U.S.-Mexico trade deal at the G20, and tariff risk lingers",
-     "d": "Trump and Sheinbaum left Miami without an interim deal. Greer also raised possible Section 301 tariffs on Mexico over overcapacity and China-linked supply chains.",
+     "d": "Trump and Sheinbaum left Miami without an interim pact. Greer also raised possible Section 301 tariffs on Mexico over industrial overcapacity.",
      "b": [
-      "President Trump and Mexican President Claudia Sheinbaum left the G20 summit in Miami without a new trade agreement. The two sides had discussed an interim deal cutting U.S. tariffs on Mexican autos, steel and aluminum in exchange for tighter limits on Chinese investment and components. U.S. officials said a deal could still come before year-end.",
-      "Washington has also proposed that at least 50% of vehicle parts originate in the U.S. USTR Greer said talks on Section 232 tariffs with Mexico and Canada were nearing agreement, but also raised possible Section 301 tariffs on Mexico over industrial overcapacity and supply chains involving products from China and Vietnam.",
-      "Mexico's Ministry of Economy rejected that characterization and said it remains willing to negotiate. A Reliance Partners executive said firms already in Mexico keep reinvesting, but uncertainty is dampening enthusiasm among new entrants. Prolonged doubt over tariffs and the USMCA's future could increasingly hold back new investment."
+      "President Trump and Mexican President Claudia Sheinbaum left the G20 summit in Miami without a trade agreement. They had been negotiating an interim deal that would cut U.S. tariffs on Mexican autos, steel and aluminum in return for tighter limits on Chinese investment and components.",
+      "U.S. officials said an agreement could still come before year-end. Trade Representative Jamieson Greer said Washington was close to deals with Mexico and Canada on Section 232 tariffs, but he also raised possible Section 301 tariffs on Mexico over overcapacity and supply chains involving China and Vietnam.",
+      "Mexico's Economy Ministry rejected that characterization. Logistics executives say companies already in Mexico keep reinvesting, but uncertainty over tariffs and USMCA is dampening enthusiasm among newcomers. Washington has also proposed that at least 50% of vehicle parts originate in the U.S."
      ],
-     "kt": "G20서 미국-멕시코 무역 합의 불발",
+     "kt": "G20서 미국·멕시코 무역 합의 불발",
      "kb": [
-      "트럼프 대통령과 클라우디아 셰인바움 멕시코 대통령은 마이애미 G20 정상회의에서 새 무역 합의 없이 헤어졌습니다. 양측은 중국 투자와 부품을 더 엄격히 제한하는 대신 멕시코산 자동차, 철강, 알루미늄에 대한 미국 관세를 낮추는 잠정 합의를 논의해 왔습니다. 미국 당국자들은 연말 전에 합의가 나올 수 있다고 밝혔습니다.",
-      "미국은 차량 부품의 50% 이상을 미국산으로 채우는 조건도 제안했습니다. 그리어 대표는 멕시코, 캐나다와의 232조 관세 협상이 타결에 가까워졌다고 밝히는 동시에, 산업 과잉설비와 중국·베트남산 제품이 얽힌 공급망을 이유로 멕시코에 301조 관세를 추가로 부과할 가능성도 언급했습니다.",
-      "멕시코 경제부는 이런 평가를 반박하며 협상 의지는 있다고 밝혔습니다. 리라이언스 파트너스의 한 임원은 이미 멕시코에서 사업하는 기업은 계속 재투자하지만 불확실성이 신규 진출 의욕을 꺾고 있다고 말했습니다."
+      "트럼프 대통령과 클라우디아 셰인바움 멕시코 대통령은 마이애미 G20 정상회의에서 무역 합의 없이 헤어졌습니다. 두 나라는 중국 투자와 부품에 대한 제한을 강화하는 대가로 멕시코산 자동차, 철강, 알루미늄에 대한 미국 관세를 낮추는 잠정 합의를 협상해 왔습니다.",
+      "미국 측은 연말 전에 합의가 나올 수 있다고 밝혔습니다. 제이미슨 그리어 무역대표는 멕시코, 캐나다와 232조 관세 합의에 근접했다고 말하면서도, 과잉 설비와 중국·베트남이 얽힌 공급망을 이유로 멕시코에 301조 관세를 추가로 매길 수 있다고 언급했습니다.",
+      "멕시코 경제부는 이런 평가를 받아들이지 않았습니다. 물류업계 임원들은 이미 멕시코에 진출한 기업은 계속 재투자하지만 관세와 USMCA를 둘러싼 불확실성 때문에 신규 진출 의욕은 꺾이고 있다고 말합니다. 미국은 자동차 부품의 50% 이상을 미국산으로 채우는 요건도 제안했습니다."
      ],
      "src": "FreightWaves",
      "date": "Dec. 17",
@@ -135,15 +147,15 @@
      "t": "India's share of EU apparel imports slips as China gains",
      "d": "India's EU apparel exports fell 11.17% to €3.26 billion in January-September, while Vietnam's rose 5.73%. The India-EU FTA could remove duties of up to 12%.",
      "b": [
-      "India's apparel exports to the EU fell 11.17% to €3.26 billion in January-September 2026, cutting its share of EU apparel imports from 5.85% to 5.26%. Total EU apparel imports slipped 1.33% to €62.01 billion. Apparel Resources says the India-EU trade deal could remove duties of up to 12%.",
-      "China widened its lead, with exports up 10.59% to €19.13 billion and a 30.85% share. Bangladesh stayed second at €12.67 billion despite a 11.98% drop. Vietnam grew 5.73% to €2.89 billion, while Pakistan, Sri Lanka and Indonesia fell 10.08%, 9% and 8.19%.",
-      "India ranks third in both knitted and woven apparel. Knitted imports from India fell 13.35% to €1.59 billion, and woven fell 9.02% to €1.68 billion. In woven, India's unit value of €27.80 per kg beat China's €20.91 and Bangladesh's €15.62; Vietnam reached €28.97."
+      "India's apparel exports to the EU fell 11.17% to €3.26 billion in January-September 2026, cutting its share of EU apparel imports from 5.85% to 5.26%. The EU's total apparel imports slipped 1.33% to €62.01 billion, according to Apparel Resources.",
+      "China widened its lead, with exports up 10.59% to €19.13 billion and a 30.85% share. Bangladesh stayed second at €12.67 billion despite a 11.98% decline. Vietnam grew 5.73% to €2.89 billion, while Pakistan, Sri Lanka and Indonesia fell 8% to 10%.",
+      "India's new trade deal with the EU could remove import duties of up to 12%, which exporters hope will win back orders. Knitwear, 53.9% of EU apparel imports, was hit hardest, with India's shipments there down 13.35% in value."
      ],
-     "kt": "인도의 EU 의류 시장 점유율 하락, 중국은 확대",
+     "kt": "인도의 EU 의류 수입 점유율 하락, 중국은 상승",
      "kb": [
-      "인도의 올해 1~9월 EU 의류 수출은 11.17% 줄어든 32억 6,000만 유로로, EU 의류 수입에서 차지하는 비중이 5.85%에서 5.26%로 내려갔습니다. EU 전체 의류 수입은 1.33% 감소한 620억 1,000만 유로였습니다. 어패럴 리소시스는 인도-EU 무역협정으로 최대 12%의 관세가 사라질 수 있다고 전했습니다.",
-      "중국은 수출이 10.59% 늘어 191억 3,000만 유로, 점유율 30.85%로 격차를 벌렸습니다. 방글라데시는 11.98% 줄었지만 126억 7,000만 유로로 2위를 지켰습니다. 베트남은 5.73% 늘어 28억 9,000만 유로였고, 파키스탄, 스리랑카, 인도네시아는 각각 10.08%, 9%, 8.19% 줄었습니다.",
-      "인도는 니트와 직물 모두 3위입니다. 인도산 니트 수입은 13.35% 줄어 15억 9,000만 유로, 직물은 9.02% 줄어 16억 8,000만 유로였습니다. 직물 단가는 인도가 kg당 27.80유로로 중국의 20.91유로, 방글라데시의 15.62유로보다 높았고 베트남은 28.97유로였습니다."
+      "인도의 1~9월 EU 의류 수출은 11.17% 줄어든 32억 6천만 유로로, EU 의류 수입에서 차지하는 비중이 5.85%에서 5.26%로 떨어졌습니다. 어패럴 리소시스에 따르면 같은 기간 EU의 전체 의류 수입은 1.33% 감소한 620억 1천만 유로였습니다.",
+      "중국은 수출이 10.59% 늘어 191억 3천만 유로, 점유율 30.85%로 선두를 넓혔습니다. 방글라데시는 11.98% 줄었지만 126억 7천만 유로로 2위를 지켰습니다. 베트남은 5.73% 늘어 28억 9천만 유로였고, 파키스탄, 스리랑카, 인도네시아는 8~10% 감소했습니다.",
+      "인도가 EU와 맺은 무역협정은 최대 12%의 수입 관세를 없앨 수 있어, 수출업체들은 잃은 주문을 되찾기를 기대합니다. EU 의류 수입의 53.9%를 차지하는 니트웨어가 특히 타격이 커서 인도의 이 분야 수출액은 13.35% 줄었습니다."
      ],
      "src": "Apparel Resources",
      "date": "Dec. 17",
@@ -153,17 +165,17 @@
     {
      "id": "s2",
      "t": "Pakistan's PM orders action on value-added textile hurdles",
-     "d": "Shehbaz Sharif told officials to clear obstacles for the sector, which he said makes up about 59% of exports. He cited a policy rate cut from 22% to 12%.",
+     "d": "Shehbaz Sharif met exporters as textiles and apparel, about 59% of national exports, grew in the first five months of the fiscal year.",
      "b": [
-      "Pakistan Prime Minister Shehbaz Sharif directed officials on Thursday to take coordinated action to remove obstacles facing the value-added textile industry, after meeting a sector delegation in Islamabad. He called the rise in textile and apparel exports in the first five months of the fiscal year welcome.",
-      "He said the government has cut business costs, expanded export finance and brought the policy rate down from 22% to 12%, and that agencies are ensuring timely payment of exporters' refunds. He urged firms to invest in research, technology and higher capacity, and promised continued support for small and medium-sized enterprises.",
-      "Sharif said the industry must move beyond traditional products toward high-value apparel and technical textiles rather than raw materials. He described textile and apparel as the backbone of the economy, accounting for roughly 59% of national exports."
+      "Pakistan's Prime Minister Shehbaz Sharif directed officials to take coordinated action to remove obstacles facing the value-added textile industry. He met a sector delegation in Islamabad on Thursday and welcomed the rise in textile and apparel exports in the first five months of the fiscal year.",
+      "He said the policy rate had fallen from 22% to 12% and that export finance has expanded, with exporters' refunds being paid on time. He also cited lower industrial electricity tariffs and customs reforms, and urged firms to invest in research and technology.",
+      "Textiles and apparel account for about 59% of Pakistan's exports and 40% of industrial jobs, he said. He wants a shift to high-value apparel and technical textiles, and a day earlier promised simpler certification so Pakistani products can reach more international markets."
      ],
-     "kt": "파키스탄 총리, 부가가치 섬유 업계 장애물 해소 지시",
+     "kt": "파키스탄 총리, 부가가치 섬유 업계 장애물 제거 지시",
      "kb": [
-      "셰바즈 샤리프 파키스탄 총리는 목요일 이슬라마바드에서 부가가치 섬유업계 대표단을 만난 뒤 관계 당국에 업계 장애물을 조율해 해소하라고 지시했습니다. 그는 올해 회계연도 첫 5개월 동안 섬유·의류 수출이 늘어난 점을 환영했습니다.",
-      "총리는 정부가 사업 비용을 낮추고 수출 금융을 확대했으며 기준금리를 22%에서 12%로 내렸다고 말했습니다. 또 관계 기관이 수출업체 환급금을 제때 지급하고 있다고 밝혔습니다. 기업에는 연구개발, 기술, 생산능력에 투자하라고 촉구했고 중소기업을 계속 지원하겠다고 약속했습니다.",
-      "샤리프 총리는 섬유업계가 전통 제품에서 벗어나 원자재가 아닌 고부가가치 의류와 기능성 섬유를 수출해야 한다고 강조했습니다. 그는 섬유·의류 산업이 전체 수출의 약 59%를 차지하는 경제의 근간이라고 말했습니다."
+      "샤바즈 샤리프 파키스탄 총리가 부가가치 섬유 산업이 겪는 장애물을 없애기 위해 관계 당국이 협력해 조치하라고 지시했습니다. 총리는 목요일 이슬라마바드에서 업계 대표단을 만나, 이번 회계연도 첫 5개월 동안 섬유·의류 수출이 늘어난 것을 환영했습니다.",
+      "총리는 기준금리가 22%에서 12%로 내렸고 수출 금융이 확대됐으며 수출업체 환급금이 제때 지급되고 있다고 말했습니다. 산업용 전기요금 인하와 통관 개혁도 성과로 들었고, 기업들에 연구개발과 신기술 투자를 당부했습니다.",
+      "총리에 따르면 섬유·의류는 파키스탄 수출의 약 59%, 산업 일자리의 40%를 차지합니다. 총리는 고부가가치 의류와 기술 섬유로 옮겨 가야 한다고 말했고, 하루 전에는 파키스탄 제품이 해외 시장에 더 쉽게 진출하도록 인증 절차를 간소화하겠다고 밝혔습니다."
      ],
      "src": "Dawn",
      "date": "Dec. 17",
@@ -172,23 +184,23 @@
     },
     {
      "id": "s3",
-     "t": "Deloitte: India-U.S. deal could lift India's textile exports",
-     "d": "India and the U.S. concluded first-phase talks on Dec. 12 and aim to double trade to $500 billion by 2030. Deloitte says final tariff terms still matter.",
+     "t": "Guatemala's 2027 minimum wage to stay split by region",
+     "d": "The labor minister says the government proposed a 4% to 7% raise, including for the maquila and export sector. President Arévalo will decide in the coming days.",
      "b": [
-      "Deloitte says the India-U.S. interim trade agreement should boost India's exports, manufacturing and investment and strengthen its position as a sourcing destination. The two countries announced the substantial conclusion of first-phase talks on Dec. 12, aiming to double two-way trade to $500 billion by 2030.",
-      "Partner Gulzar Didwania said labour-intensive sectors such as textiles, leather and engineering goods could gain. India sells about $10 billion of textiles to the U.S., which imports around $111 billion of textiles and apparel. Closer cooperation on standards could cut duplicate testing and delays.",
-      "He cautioned that final tariff commitments, rules of origin, conformity assessment requirements and implementation timelines will be critical, and that the proposed standards arrangements need more clarity before their effect on Indian businesses can be judged."
+      "Guatemala will keep different minimum wages for the capital department and the rest of the country in 2027, Labor Minister Miriam Roquel said. The wage covers three activities, including maquila and export work. President Bernardo Arévalo will announce the increase in the coming days.",
+      "The national wage commission failed to reach consensus among government, employers and labor. The government's technical proposal, based on a formula, is a 4% to 7% increase. Labor asked for 10%, and employers named no figure but asked for a formula.",
+      "Roquel said that even if a single percentage is applied, the absolute raise will differ by zone because current wages differ. The decision will set labor costs for Guatemala's maquila and export sector next year."
      ],
-     "kt": "딜로이트 \"인도-미국 합의, 인도 섬유 수출에 기회\"",
+     "kt": "과테말라 2027년 최저임금, 지역별 차등 유지",
      "kb": [
-      "딜로이트는 인도-미국 잠정 무역협정이 인도의 수출, 제조업, 투자를 늘리고 조달처로서의 위상을 높일 것이라고 말했습니다. 양국은 12월 12일 1단계 협상의 실질적 타결을 발표했고, 2030년까지 양방향 교역을 5,000억 달러로 두 배 늘리는 것을 목표로 합니다.",
-      "굴자르 디드와니 파트너는 섬유, 가죽, 엔지니어링 제품 같은 노동집약 분야가 수혜를 볼 수 있다고 말했습니다. 인도의 대미 섬유 수출은 약 100억 달러이고, 미국의 섬유·의류 수입은 약 1,110억 달러입니다. 표준 분야 협력은 중복 시험과 지연을 줄일 수 있습니다.",
-      "그는 최종 관세 약속, 원산지 규정, 적합성 평가 요건, 시행 일정이 중요하다고 짚었습니다. 표준 관련 합의도 인도 기업에 미칠 영향을 판단하려면 더 명확해져야 한다고 덧붙였습니다."
+      "미리암 로켈 노동부 장관은 2027년 과테말라 최저임금이 수도 지역과 나머지 지역으로 계속 나뉜다고 밝혔습니다. 최저임금은 의류 조립을 포함한 마킬라·수출 부문 등 세 가지 경제활동에 적용됩니다. 인상 폭은 베르나르도 아레발로 대통령이 며칠 안에 발표합니다.",
+      "국가임금위원회에서는 정부, 사용자, 노동계가 합의에 이르지 못했습니다. 정부의 기술안은 공식에 따라 4~7% 인상입니다. 노동계는 10%를 요구했고, 사용자 측은 구체적 수치 없이 산정 공식이 필요하다고 주장했습니다.",
+      "로켈 장관은 하나의 비율을 적용하더라도 현재 임금이 다르기 때문에 인상액은 지역마다 달라진다고 설명했습니다. 이 결정은 내년 과테말라 마킬라·수출 부문의 인건비를 정하게 됩니다."
      ],
-     "src": "Business Standard",
+     "src": "Prensa Libre",
      "date": "Dec. 17",
-     "url": "https://www.business-standard.com/economy/news/india-us-pact-to-open-up-export-investment-opportunities-deloitte-126121700858_1.html",
-     "tag": "Asia"
+     "url": "https://www.prensalibre.com/economia/salario-minimo-2027-mantendra-la-diferenciacion-por-circunscripciones-economicas/",
+     "tag": "Americas"
     }
    ]
   },
@@ -199,17 +211,17 @@
     {
      "id": "v1",
      "t": "Trump welcomes Vietnam-U.S. deals after trade talks conclude",
-     "d": "The leaders met in Miami and agreed to finish procedures soon to sign the reciprocal trade agreement. Trump backed Vietnam's hosting of APEC in 2027.",
+     "d": "Trump met To Lam in Miami and praised Vietnam's economic ties. Both leaders agreed to finish procedures to sign the reciprocal trade agreement soon.",
      "b": [
-      "U.S. President Donald Trump met Vietnam's Party General Secretary and President To Lam in Miami and praised Vietnam's efforts to strengthen economic and trade ties. They called the joint statement on concluding talks on the Agreement on Reciprocal, Fair, and Balanced Trade a milestone, and agreed to finish procedures soon so the deal can be signed and implemented.",
-      "Trump welcomed major contracts between businesses in the two countries and said the conclusion of talks would open new opportunities. At the signing of the joint statement, he said Vietnam is the seventh-largest U.S. trading partner and cited Vietnamese purchases of U.S. farm products and Boeing aircraft.",
-      "Lam invited Trump to attend APEC Economic Leaders' Week in Phu Quoc in 2027 and asked for U.S. support for Vietnam as host. Trump affirmed that support and said he hopes to return to Vietnam soon."
+      "President Donald Trump met Vietnam's Party General Secretary and President To Lam in Miami and praised Vietnam's efforts to strengthen economic and trade ties. They called the joint statement concluding talks on the Agreement on Reciprocal, Fair, and Balanced Trade a milestone, and agreed to complete procedures soon to sign it.",
+      "The two leaders signed the joint statement in Florida on Monday. Trump said Vietnam is the seventh-largest U.S. trading partner and cited Vietnamese commitments to buy U.S. farm products and Boeing aircraft, and to cooperate on aircraft engine maintenance in Vietnam.",
+      "Lam renewed an invitation for Trump to attend the 2027 APEC leaders' week in Phu Quoc and asked for U.S. support in hosting it. Trump affirmed his support and said he hopes to return to Vietnam soon. The deal's tariff terms for apparel were not detailed in the report."
      ],
-     "kt": "트럼프, 베트남-미국 무역 합의 환영",
+     "kt": "트럼프, 베트남 협상 타결 후 미·베트남 합의 환영",
      "kb": [
-      "도널드 트럼프 미국 대통령은 마이애미에서 또 럼 베트남 당 총서기 겸 국가주석을 만나 경제·무역 관계 강화를 위한 베트남의 노력을 높이 평가했습니다. 두 정상은 상호·공정·균형 무역협정 협상 타결을 알리는 공동성명이 이정표라며, 협정에 서명하고 이행하기 위한 절차를 서둘러 마치기로 했습니다.",
-      "트럼프 대통령은 양국 기업 간 대형 계약을 환영하며 협상 타결이 새로운 협력 기회를 열 것이라고 말했습니다. 공동성명 서명식에서는 베트남이 미국의 7번째 교역 상대국이라고 밝히고, 베트남 기업의 미국 농산물과 보잉 항공기 구매를 사례로 들었습니다.",
-      "럼 주석은 트럼프 대통령을 2027년 푸꾸옥에서 열리는 APEC 정상주간에 초청하고, 개최국 베트남에 대한 미국의 지원을 요청했습니다. 트럼프 대통령은 지원 의사를 밝히고 조만간 베트남을 다시 찾고 싶다고 말했습니다."
+      "도널드 트럼프 대통령은 마이애미에서 또 럼 베트남 당 서기장 겸 국가주석을 만나 경제·무역 관계를 강화하려는 베트남의 노력을 높이 평가했습니다. 두 정상은 상호·공정·균형 무역 협정 협상 타결을 알리는 공동성명이 이정표라고 평가하고, 서명을 위한 절차를 빨리 마치기로 했습니다.",
+      "두 정상은 월요일 플로리다에서 공동성명에 서명했습니다. 트럼프 대통령은 베트남이 미국의 7번째 교역 상대국이라고 말했고, 베트남 기업의 미국산 농산물과 보잉 항공기 구매, 베트남 내 항공기 엔진 정비 협력 약속을 사례로 들었습니다.",
+      "럼 주석은 트럼프 대통령에게 2027년 푸꾸옥 APEC 정상주간 참석을 다시 초청하고 개최 지원을 요청했습니다. 트럼프 대통령은 지지 입장을 밝히고 조만간 베트남을 다시 찾고 싶다고 말했습니다. 보도에는 의류 관세 등 협정의 구체적 조건은 나와 있지 않습니다."
      ],
      "src": "VnExpress International",
      "date": "Dec. 16",
@@ -218,36 +230,39 @@
     {
      "id": "v2",
      "t": "Vietnam's central exchange rate hits a record VND25,717",
-     "d": "The State Bank raised the rate 0.04%, up 2.4% this year. Vietcombank sold dollars at VND26,300, and analysts see VND26,400-26,600 by year-end.",
+     "d": "The State Bank raised the rate 0.04% for a second straight day. The dollar has gained 2.4% this year, and banks quote it near VND26,300.",
      "b": [
-      "The State Bank of Vietnam raised its central exchange rate by 0.04% to a record VND25,717 per U.S. dollar on Thursday, the second straight increase. The rate is up 2.4% since the start of the year, and banks may trade within a 5% band, from VND24,431 to VND27,002.",
-      "Vietcombank quoted a selling rate of VND26,300, up 0.15%, and Agribank, BIDV and VietinBank raised rates by 0.19% to 0.24%. Some exchange outlets in Ho Chi Minh City sold at VND26,300. The dollar index held above 106, which VietinBank says plus year-end payment demand could keep rates elevated.",
-      "Yuanta Securities Vietnam said the Fed's rate increase and signal of more tightening next year make monetary policy harder to manage. Export, remittance and FDI inflows should limit pressure, and most analysts expect VND26,400 to VND26,600 by year-end."
+      "The State Bank of Vietnam raised its central exchange rate by 0.04% to a record VND25,717 per dollar on Thursday, the second straight daily increase. The rate is up 2.4% since the start of the year, and banks may trade within a 5% band around it.",
+      "Vietcombank quoted a selling rate of VND26,300, up 0.15%, and other state banks raised theirs 0.19% to 0.24%. Some street exchange outlets in Ho Chi Minh City sold at VND26,300. The dollar index held above 106, sharply higher than at the start of the month.",
+      "VietinBank said a strong dollar index and year-end payment demand could keep the rate elevated. Analysts at Yuanta said the Fed's rate rise and signal of more tightening complicate policy. Most expect the rate to end the year at VND26,400 to VND26,600."
      ],
-     "kt": "베트남 기준환율 사상 최고",
+     "kt": "베트남 중앙환율 사상 최고 25,717동",
      "kb": [
-      "베트남 중앙은행은 목요일 기준환율을 0.04% 올려 사상 최고인 달러당 25,717동으로 고시했습니다. 이틀 연속 인상이며 올해 초보다 2.4% 올랐습니다. 은행들은 기준환율의 5% 범위인 24,431~27,002동 안에서 거래할 수 있습니다.",
-      "비엣콤은행의 매도 환율은 26,300동으로 0.15% 올랐고, 아그리뱅크, BIDV, 비엣틴은행은 0.19~0.24% 올렸습니다. 호찌민시 일부 환전소도 26,300동에 달러를 팔았습니다. 달러지수가 106 위에 머물고 연말 결제 수요가 있어 환율이 당분간 높을 수 있다고 비엣틴은행은 전했습니다.",
-      "유안타증권 베트남은 연준의 금리 인상과 내년 추가 긴축 신호로 통화정책 운용이 더 어려워졌다고 말했습니다. 수출, 송금, 외국인직접투자 유입이 압력을 줄여줄 것으로 보이며, 대부분의 분석가는 연말 환율을 26,400~26,600동으로 예상합니다."
+      "베트남 국가은행은 목요일 중앙환율을 0.04% 올려 사상 최고인 달러당 25,717동으로 고시했습니다. 이틀 연속 인상이며 올해 들어 2.4% 올랐습니다. 상업은행은 이 환율을 기준으로 5% 범위 안에서 거래할 수 있습니다.",
+      "비엣콤은행은 달러 매도 환율을 0.15% 올린 26,300동으로 제시했고, 다른 국영 은행들은 0.19~0.24% 올렸습니다. 호찌민시 일부 환전소도 26,300동에 팔았습니다. 달러 지수는 106 위에서 유지되며 이달 초보다 크게 높아졌습니다.",
+      "비엣틴은행은 달러 강세와 연말 결제 수요 때문에 환율이 당분간 높게 유지될 수 있다고 전했습니다. 유안타 증권 베트남 애널리스트들은 연준의 금리 인상과 추가 긴축 신호가 통화정책 운용을 더 어렵게 한다고 봤습니다. 다수 전문가는 연말 환율을 26,400~26,600동으로 예상합니다."
      ],
      "src": "VnExpress International",
      "date": "Dec. 17",
-     "url": "https://e.vnexpress.net/news/business/markets/vietnam-s-central-exchange-rate-hits-record-high-5157242.html"
+     "url": "https://e.vnexpress.net/news/business/markets/vietnam-s-central-exchange-rate-hits-record-high-5157242.html",
+     "sym": [
+      "VND=X"
+     ]
     },
     {
      "id": "v3",
      "t": "Tet flights sell out early on some Vietnam routes",
-     "d": "Flights from Ho Chi Minh City to central and northern cities are full on peak days, and airlines plan more than 41,000 flights, up 21%.",
+     "d": "Flights from Ho Chi Minh City to central and northern cities are full on peak days, though airlines plan more than 41,000 Tet flights, up 21%.",
      "b": [
-      "Many flights between Ho Chi Minh City and central and northern Vietnam are sold out on peak days around Lunar New Year, nearly two months ahead of the holiday. The seven-day Tet break begins Feb. 4. Da Nang flights are full on Jan. 30, and return flights are full from Feb. 9 to 14.",
-      "Vietnam Airlines and Vietjet Air have sold out on the Ho Chi Minh City-Hue route, and Vinh, Thanh Hoa and Dong Hoi are also full on peak days. A travel agency chief said routes with only two or three carriers sell out first, and a group of four to Chu Lai could pay about VND20 million for economy.",
-      "The Civil Aviation Authority says airlines expect more than 41,000 flights from Jan. 21 to Feb. 20, up 21%, with nearly nine million seats. Most added flights are on high-demand routes, including 839 more between Ho Chi Minh City and Da Nang."
+      "Many flights between Ho Chi Minh City and central and northern Vietnam are sold out on peak days before and after Lunar New Year, nearly two months ahead of the festival. The seven-day holiday begins on Feb. 4, and Da Nang flights are full for Jan. 30.",
+      "The Civil Aviation Authority says airlines expect to operate more than 41,000 flights between Jan. 21 and Feb. 20, up 21%, with nearly nine million seats. Most added flights are on high-demand routes, including 839 more between Ho Chi Minh City and Da Nang.",
+      "Routes served by only two or three carriers sell out first, and travelers face steep jumps to business-class fares. Vietnam Airlines is seeking to wet-lease two aircraft, but adding flights also depends on airport capacity. For factories, the rush signals early worker departures before Tet."
      ],
-     "kt": "베트남 설 연휴 항공편 일부 노선 조기 매진",
+     "kt": "일부 베트남 노선 설 항공편 조기 매진",
      "kb": [
-      "설 연휴를 두 달 가까이 앞두고 호찌민시와 중·북부 지역을 잇는 항공편이 연휴 앞뒤 성수기 날짜에 대거 매진됐습니다. 7일간의 설 연휴는 2월 4일 시작합니다. 다낭행은 1월 30일이, 반대 방향은 2월 9~14일이 모두 찼습니다.",
-      "호찌민-후에 노선은 베트남항공과 비엣젯항공 모두 매진됐고, 빈, 타인호아, 동허이행도 성수기 날짜에 만석입니다. 여행사 대표는 항공사가 두세 곳뿐인 노선이 먼저 찬다고 설명했습니다. 네 명이 꾸억라이로 가면 이코노미 좌석에도 약 2,000만 동이 들 수 있습니다.",
-      "베트남 민간항공국은 항공사들이 1월 21일부터 2월 20일까지 전년보다 21% 많은 4만 1,000편 이상, 좌석 약 900만 석을 운항할 것으로 예상합니다. 늘어난 편은 대부분 수요가 많은 노선에 몰리며, 호찌민-다낭 노선에는 839편이 추가됩니다."
+      "호찌민시와 중부·북부 지역을 잇는 많은 항공편이 설 연휴 전후 성수기 날짜에 매진됐습니다. 명절을 두 달 가까이 앞둔 시점입니다. 7일간의 연휴는 2월 4일에 시작하며, 다낭행 항공편은 1월 30일 자리가 다 찼습니다.",
+      "베트남 민간항공국은 항공사들이 1월 21일부터 2월 20일까지 4만 1천 편 이상, 좌석으로는 900만 석 가까이 운항할 것으로 보며 이는 지난해보다 21% 많다고 밝혔습니다. 증편은 대부분 수요가 많은 노선에 몰려 있고, 호찌민시와 다낭 사이에 가장 많은 839편이 추가됩니다.",
+      "취항 항공사가 두세 곳뿐인 노선이 먼저 매진되고, 이코노미가 다 차면 비즈니스석 요금이 크게 뜁니다. 베트남항공은 항공기 2대를 임차하려 하지만 증편은 공항 수용 능력에도 좌우됩니다. 공장 입장에서는 설 전에 직원들이 일찍 빠져나갈 수 있다는 신호입니다."
      ],
      "src": "VnExpress International",
      "date": "Dec. 17",
@@ -263,17 +278,17 @@
     {
      "id": "f1",
      "t": "Fed proposes updating 20-plus fixed-dollar bank rule thresholds",
-     "d": "The proposal would index the thresholds every five years so they track U.S. economic activity. Comments are due 60 days after Federal Register publication.",
+     "d": "The Board invited comment on indexing thresholds to the economy, with automatic adjustments every five years. Comments are due 60 days after publication.",
      "b": [
-      "The Federal Reserve Board on Thursday invited comment on a proposal to update more than 20 fixed-dollar thresholds in its banking regulations to reflect changes in the economy. It would keep the thresholds proportional to overall U.S. economic activity.",
-      "The proposal would also set an automatic indexing mechanism that adjusts the thresholds every five years. The Board said periodic updates restore the intended stringency of requirements. Vice Chair for Supervision Michelle Bowman said small and regional banks have become subject to rules designed for larger banks.",
-      "Comments are due 60 days after the proposal is published in the Federal Register. The proposal is about bank regulation, not monetary policy, and the Fed's policy rate range is unchanged since the Dec. 9 decision."
+      "The Federal Reserve Board on Thursday invited public comment on a proposal to update more than 20 fixed-dollar thresholds in its banking regulations to reflect changes in the economy. The proposal would keep the thresholds proportional to overall U.S. economic activity.",
+      "It would also create an automatic indexing mechanism that adjusts the thresholds every five years. The Board said periodic updates restore the intended stringency of rules, because over time small and regional banks have become subject to requirements designed for larger banks.",
+      "\"With all regulations, it's important to revisit and periodically update them,\" said Vice Chair for Supervision Michelle Bowman. Comments are due 60 days after the proposal is published in the Federal Register. The proposal does not change interest rate policy."
      ],
-     "kt": "연준, 은행 규제 금액 기준 20여 개 조정 제안",
+     "kt": "연준, 은행 규제 20여 개 금액 기준 조정 제안",
      "kb": [
-      "연준 이사회는 목요일 은행 규제에 쓰이는 20여 개 고정 금액 기준을 경제 변화에 맞춰 조정하는 방안에 대해 의견을 구했습니다. 기준 금액이 미국 경제 활동 규모와 비례하도록 유지하는 것이 목적입니다.",
-      "제안에는 5년마다 기준을 자동으로 조정하는 지수화 장치도 담겼습니다. 이사회는 주기적 조정이 규제 본래의 강도를 되살린다고 설명했습니다. 미셸 보우먼 감독 담당 부의장은 소형·지역 은행이 대형 은행용으로 설계된 규제를 적용받게 됐다고 말했습니다.",
-      "의견 접수는 연방관보에 게재된 뒤 60일 동안 가능합니다. 이 제안은 통화정책이 아닌 은행 규제에 관한 것이며, 연준의 기준금리 범위는 12월 9일 결정 이후 그대로입니다."
+      "연준 이사회는 목요일 은행 규제에 들어 있는 20개 이상의 고정 금액 기준을 경제 변화에 맞게 조정하는 안에 대해 의견을 받는다고 밝혔습니다. 이 안은 기준 금액이 미국 경제 전체 규모와 비례 관계를 유지하도록 합니다.",
+      "또한 5년마다 기준 금액을 자동으로 조정하는 지수화 장치를 두기로 했습니다. 연준은 시간이 지나면서 중소 지역은행이 대형 은행용으로 설계된 요건을 적용받게 됐다며, 주기적 조정이 규제 본래의 강도를 되살린다고 설명했습니다.",
+      "미셸 보먼 감독 담당 부의장은 모든 규제는 주기적으로 점검하고 갱신하는 것이 중요하다고 말했습니다. 의견 제출 기한은 연방 관보 게재 60일 뒤입니다. 이 제안은 기준금리 정책을 바꾸는 것은 아닙니다."
      ],
      "src": "Federal Reserve",
      "date": "Dec. 17",
@@ -288,58 +303,67 @@
     {
      "id": "b1",
      "t": "Lutnick: chips smuggled into China should be 'bricked'",
-     "d": "At a Senate hearing, the Commerce chief said a rule is coming within about a month requiring chipmakers to disable restricted chips that reach China.",
+     "d": "At a Senate hearing, the Commerce Secretary said a rule within a month would require chipmakers to build in location tracking that disables chips sent to China.",
      "b": [
-      "Commerce Secretary Howard Lutnick told the Senate Banking Committee that his department is working on a rule requiring chipmakers to build location-tracking software into restricted chips so they shut down if they reach China. \"I think you'll see that over the next month,\" he said.",
-      "Lutnick acknowledged that smuggling is happening and said Commerce has limited resources to stop all of it, so companies need to carry more responsibility. He named Nvidia as a company that should provide the tech, and said the rule would cover chipmakers broadly, including Intel and AMD.",
-      "TechCrunch noted that Nvidia already requires non-U.S. neocloud providers to use its Fleet Intelligence tracking software, but that disabling chips would go much further. It also warned that false positives would be costly given GPU prices."
+      "Commerce Secretary Howard Lutnick told the Senate Banking Committee his department is working on a rule requiring chipmakers to put \"the equivalent of a GPS\" in their software so that restricted chips \"brick and shut down\" if they reach China. He said it should come \"over the next month.\"",
+      "Lutnick said smuggling is happening and Commerce has limited resources to stop it, so companies must carry more of the burden. He named Nvidia as a company that should deliver the technology, adding that the rule would apply to chipmakers broadly, including Intel and AMD.",
+      "Nvidia said last month it would require non-U.S. neocloud providers to use its Fleet Intelligence tracking software, which depends on government audits. Bricking would go further, and TechCrunch noted that false positives would be costly and chipmakers are unlikely to welcome the idea."
      ],
-     "kt": "러트닉 \"중국 유입 칩은 작동 중단시켜야\"",
+     "kt": "러트닉 \"중국 밀반입 칩은 작동 불능으로 만들어야\"",
      "kb": [
-      "하워드 러트닉 상무장관은 상원 은행위원회에서 상무부가 제한 대상 칩에 위치 추적 소프트웨어를 넣어 중국으로 들어가면 작동이 멈추게 하는 규칙을 준비 중이라고 밝혔습니다. 그는 \"앞으로 한 달 안에 보실 수 있을 것\"이라고 말했습니다.",
-      "러트닉 장관은 밀수가 일어나고 있고 상무부 자원으로는 모두 막기 어려워 기업이 더 큰 책임을 져야 한다고 말했습니다. 그는 엔비디아를 해당 기술을 제공해야 할 회사로 꼽았고, 규칙은 인텔과 AMD를 포함한 칩 업체 전반에 적용된다고 설명했습니다.",
-      "테크크런치는 엔비디아가 이미 미국 밖 네오클라우드 업체에 자사 위치 추적 소프트웨어 사용을 요구하고 있지만, 칩을 꺼버리는 것은 훨씬 강한 조치라고 짚었습니다. GPU 가격을 감안하면 오작동 시 비용도 클 것이라고 덧붙였습니다."
+      "하워드 러트닉 상무장관은 상원 은행위원회에서 상무부가 칩 제조사에 소프트웨어에 \"GPS와 같은 기능\"을 넣게 하는 규정을 준비 중이라고 밝혔습니다. 수출이 제한된 칩이 중국에 들어가면 작동이 멈추게 하는 방식이며, 그는 \"다음 한 달 안에\" 나올 것이라고 말했습니다.",
+      "러트닉 장관은 밀반입이 일어나고 있고 상무부의 자원이 한정돼 있어 기업이 더 많은 책임을 져야 한다고 말했습니다. 엔비디아를 이 기술을 내놓아야 할 회사로 지목했고, 규정은 인텔과 AMD를 포함한 칩 제조사 전반에 적용된다고 덧붙였습니다.",
+      "엔비디아는 지난달 미국 밖 네오클라우드 업체에 위치 추적 소프트웨어 플릿 인텔리전스를 쓰게 하겠다고 했지만, 이는 정부 감사에 의존합니다. 칩을 아예 멈추게 하는 것은 한 단계 더 나아간 것이며, 테크크런치는 오작동 비용이 크고 칩 업체들이 반길 가능성이 낮다고 짚었습니다."
      ],
      "src": "TechCrunch",
      "date": "Dec. 17",
      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
      "sym": [
       "NVDA"
-     ]
+     ],
+     "v": {
+      "id": "BiZXKJcDHdI",
+      "len": "3:10",
+      "title": "Key moments from Howard Lutnick's Senate hearing"
+     }
     },
     {
      "id": "b2",
      "t": "OpenAI hires for retail investor relations ahead of IPO",
-     "d": "The new role would build a retail investor program. OpenAI filed confidentially in June, and a 2027 debut is widely expected.",
+     "d": "A new job posting points to a retail share allocation in a debut widely expected in 2027. Anthropic gave retail about 15% of its November offering.",
      "b": [
-      "OpenAI is hiring an investor relations role dedicated to retail investors. The hire will report to the head of investor relations, \"shape how retail investors understand OpenAI's business and long-term strategy,\" and lead a retail investor engagement program, per the job posting.",
-      "OpenAI confidentially filed its prospectus with the SEC in June, and a debut is widely expected in 2027. President Greg Brockman has urged employees to prepare for the scrutiny of being public, as the lab faces pressure to prove revenue can cover large infrastructure costs. CFO Sarah Friar said in April that retail will \"for sure\" get a slice.",
-      "Anthropic allocated roughly 15% of shares to retail in its record November offering, and SpaceX allocated about 20% when it listed in June. Both had volatile starts; Anthropic shares are up roughly 22% since debut."
+      "OpenAI is hiring an investor relations role dedicated to retail investors, a signal of how it is preparing for a possible IPO. The hire will report to the head of investor relations and build a \"retail investor engagement program,\" according to the job posting.",
+      "OpenAI confidentially filed its prospectus with the SEC in June, and a debut is widely expected in 2027. CFO Sarah Friar said in April the company will \"for sure\" hold a slice of shares for retail. President Greg Brockman has told staff to prepare for more scrutiny.",
+      "Anthropic allocated roughly 15% of shares to retail investors in its record offering in November, and its stock is up about 22% since debut. SpaceX gave retail roughly 20% in its June Nasdaq listing, and its shares are mostly flat."
      ],
-     "kt": "오픈AI, IPO 앞두고 개인투자자 담당 IR 채용",
+     "kt": "OpenAI, IPO 앞두고 개인투자자 담당 IR 채용",
      "kb": [
-      "오픈AI가 개인투자자를 전담하는 투자자관계(IR) 담당자를 뽑고 있습니다. 채용 공고에 따르면 이 담당자는 IR 총괄에게 보고하며 \"개인투자자가 오픈AI의 사업과 장기 전략을 이해하도록 돕고\" 개인투자자 소통 프로그램을 이끕니다.",
-      "오픈AI는 6월 증권거래위원회에 비공개로 신고서를 냈고, 상장은 2027년으로 널리 예상됩니다. 그레그 브록먼 사장은 직원들에게 상장사가 되면 더 큰 검증을 받을 것이라며 준비를 당부했습니다. 사라 프라이어 CFO는 4월 개인투자자 몫이 \"반드시\" 있을 것이라고 말했습니다.",
-      "앤트로픽은 11월 사상 최대 상장에서 주식의 약 15%를, 6월 상장한 스페이스X는 약 20%를 개인투자자에게 배정했습니다. 두 회사 모두 초반 변동성이 컸고, 앤트로픽 주가는 상장 이후 약 22% 올랐습니다."
+      "OpenAI가 개인투자자 전담 투자자관계 담당자를 채용합니다. 기업공개 준비 방향을 보여 주는 신호입니다. 채용 공고에 따르면 신규 인력은 IR 총괄에게 보고하며 \"개인투자자 소통 프로그램\"을 만들게 됩니다.",
+      "OpenAI는 6월 SEC에 상장 서류를 비공개로 제출했고, 상장은 2027년으로 널리 예상됩니다. 사라 프라이어 CFO는 4월에 개인투자자 몫의 주식을 \"반드시\" 배정하겠다고 말했습니다. 그레그 브록먼 사장은 직원들에게 높아질 감시에 대비하라고 당부했습니다.",
+      "앤트로픽은 11월 사상 최대 규모 공모에서 주식의 약 15%를 개인투자자에게 배정했고, 상장 후 주가는 약 22% 올랐습니다. 스페이스X는 6월 나스닥 상장 때 약 20%를 개인에게 배정했으며 주가는 대체로 제자리입니다."
      ],
      "src": "CNBC",
      "date": "Dec. 17",
-     "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+     "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+     "sym": [
+      "ANT",
+      "SPCX"
+     ]
     },
     {
      "id": "b3",
      "t": "Anthropic adds voice features days after OpenAI's Skydive",
-     "d": "Claude's new quick write beta lets users dictate into almost any app, and voice mode now supports 50 languages, up from 15.",
+     "d": "Claude gets a \"quick write\" dictation tool and voice mode that can complete tasks, now in 50 languages instead of 15.",
      "b": [
-      "Anthropic announced new voice features for Claude. Quick write, in beta, lets users talk instead of type into almost any app or website on a computer: click where to write, then hold a keyboard shortcut to start transcribing. It is available to free, Pro, Max and Ultra users.",
-      "Voice mode, previously used mostly for conversation, can now carry out tasks. Users can keep talking while Claude builds a presentation, updates a spreadsheet or writes a document. The number of supported languages rises from 15 to 50.",
-      "The launch comes days after OpenAI unveiled Skydive, an interface for controlling a computer by speaking. The two rivals are racing to win enterprise customers, and Anthropic completed the largest IPO in history in November while OpenAI is preparing to list next year."
+      "Anthropic announced new voice features for Claude. \"Quick write\" is a beta that lets users talk instead of type into almost any app or website on a computer: click where to write, then hold a keyboard shortcut to start transcribing.",
+      "Voice mode, previously used mostly for conversation, can now be directed to complete tasks, and users can keep talking while Claude builds a presentation, updates a spreadsheet or writes a document. Voice mode now supports 50 languages, up from 15.",
+      "The launch comes days after OpenAI announced Skydive, an interface for controlling a computer by speaking. Quick write is available to free, Pro, Max and Ultra users, but not yet to Team and Enterprise. Anthropic held the largest IPO in history in November."
      ],
-     "kt": "앤트로픽, 오픈AI 스카이다이브 며칠 뒤 음성 기능 확대",
+     "kt": "OpenAI 스카이다이브 며칠 뒤, 앤트로픽도 음성 기능 추가",
      "kb": [
-      "앤트로픽은 클로드의 새 음성 기능을 발표했습니다. 베타 기능인 퀵라이트는 컴퓨터의 거의 모든 앱과 웹사이트에서 입력 대신 말로 쓸 수 있게 합니다. 글을 쓸 위치를 클릭한 뒤 단축키를 누르고 있으면 받아쓰기가 시작되며, 무료와 프로, 맥스, 울트라 사용자가 쓸 수 있습니다.",
-      "그동안 주로 대화에 쓰이던 음성 모드는 이제 작업도 수행합니다. 클로드가 발표 자료를 만들거나 스프레드시트를 고치고 문서를 쓰는 동안에도 계속 말로 지시할 수 있습니다. 지원 언어는 15개에서 50개로 늘었습니다.",
-      "이번 발표는 오픈AI가 말로 컴퓨터를 제어하는 인터페이스 스카이다이브를 공개한 지 며칠 만에 나왔습니다. 두 회사는 기업 고객을 두고 경쟁하고 있으며, 앤트로픽은 11월 사상 최대 규모 IPO를 마쳤고 오픈AI는 내년 상장을 준비하고 있습니다."
+      "앤트로픽이 클로드의 새 음성 기능을 발표했습니다. 베타 기능인 \"퀵 라이트\"는 컴퓨터의 거의 모든 앱이나 웹사이트에서 타자 대신 말로 입력하게 해 줍니다. 쓸 위치를 클릭한 뒤 키보드 단축키를 누르고 있으면 받아쓰기가 시작됩니다.",
+      "그동안 주로 대화에 쓰이던 음성 모드는 이제 작업을 지시할 수 있습니다. 클로드가 발표 자료를 만들고, 스프레드시트를 고치고, 문서를 쓰는 동안에도 계속 말할 수 있습니다. 음성 모드가 지원하는 언어는 15개에서 50개로 늘었습니다.",
+      "이번 발표는 OpenAI가 말로 컴퓨터를 제어하는 인터페이스 스카이다이브를 내놓은 지 며칠 만에 나왔습니다. 퀵 라이트는 무료, Pro, Max, Ultra 사용자에게 제공되며 Team과 Enterprise 사용자는 아직 쓸 수 없습니다. 앤트로픽은 11월에 사상 최대 규모의 IPO를 마쳤습니다."
      ],
      "src": "CNBC",
      "date": "Dec. 17",
@@ -351,24 +375,29 @@
     {
      "id": "b4",
      "t": "NYC Council passes bill targeting Amazon's delivery network",
-     "d": "The Delivery Protection Act passed 41-8 and heads to Mayor Mamdani, who is expected to sign. Amazon had warned of surcharges and moving operations.",
+     "d": "The Delivery Protection Act passed 41-8 and goes to Mayor Mamdani, who has 30 days to sign. Amazon had warned of surcharges and moving operations.",
      "b": [
-      "The New York City Council approved the Delivery Protection Act, 41 to 8, over Amazon's warnings that it would levy surcharges on residents and move operations elsewhere. It now goes to Mayor Zohran Mamdani, who has 30 days to sign or veto and is widely expected to sign it.",
-      "The first-of-its-kind law sets rules for how Amazon and other warehouse operators work with the companies that deliver packages to doorsteps. Mamdani said Amazon spent more than $10 million on lobbyists, ads and push notifications to scare New Yorkers out of passing it.",
-      "Amazon's Delivery Service Partner program, started in 2018, includes thousands of contracted firms employing more than 200,000 U.S. drivers. Critics argue Amazon is effectively their employer; Amazon says the partners hire, pay and manage their own drivers."
+      "The New York City Council approved the Delivery Protection Act by 41 votes to 8, despite Amazon's warnings that it would add surcharges and move operations elsewhere. The bill goes to Mayor Zohran Mamdani, who has 30 days to sign or veto and is widely expected to sign.",
+      "The first-of-its-kind law sets rules for how Amazon and other warehouse operators work with delivery companies. An amended version offers four options: directly employ drivers, use established carriers, use gig workers through Flex, or keep Delivery Service Partners only if they operate with genuine independence.",
+      "Amazon had warned the bill could \"add up to $5 per order,\" and a group it mainly funds spent more than $10.4 million lobbying against it this year. Its DSP program covers thousands of contracted firms employing more than 200,000 U.S. drivers."
      ],
-     "kt": "뉴욕시의회, 아마존 배송망 겨냥한 법안 통과",
+     "kt": "뉴욕시의회, 아마존 배송망 겨냥 법안 통과",
      "kb": [
-      "뉴욕시의회는 아마존이 주민에게 추가 요금을 물리고 사업장을 옮기겠다고 경고했지만 배송보호법을 찬성 41표, 반대 8표로 통과시켰습니다. 법안은 조란 맘다니 시장에게 넘어갔고, 시장은 30일 안에 서명하거나 거부할 수 있습니다. 서명할 것으로 널리 예상됩니다.",
-      "이 법은 처음으로 아마존 같은 물류창고 운영업체가 고객 문 앞까지 배송하는 업체와 일하는 방식을 규정합니다. 맘다니 시장은 아마존이 로비스트, 광고, 푸시 알림에 1,000만 달러 넘게 써서 뉴욕 시민이 법안 통과를 포기하도록 겁을 줬다고 말했습니다.",
-      "아마존의 배송 서비스 파트너 프로그램은 2018년 시작됐고, 계약 업체 수천 곳이 미국에서 20만 명 넘는 기사를 고용합니다. 비판하는 쪽은 아마존이 사실상 고용주라고 주장하고, 아마존은 파트너가 기사를 직접 채용하고 급여를 주고 관리한다고 말합니다."
+      "뉴욕시의회가 찬성 41표, 반대 8표로 배송보호법을 통과시켰습니다. 아마존은 추가 요금을 물리고 사업장을 다른 곳으로 옮기겠다고 경고했습니다. 법안은 조란 맘다니 시장에게 넘어가며, 시장은 30일 안에 서명하거나 거부할 수 있고 서명할 것으로 널리 예상됩니다.",
+      "이 법은 아마존 같은 물류창고 운영업체가 배송 업체와 일하는 방식에 규칙을 정한 첫 사례입니다. 수정안은 네 가지 선택지를 줍니다. 기사를 직접 고용하거나, 기존 운송업체를 쓰거나, 플렉스를 통해 긱 노동자를 쓰거나, 배송 서비스 파트너가 실질적으로 독립해 운영할 때만 이를 유지하는 것입니다.",
+      "아마존은 이 법이 \"주문당 최대 5달러\"를 더할 수 있다고 경고했고, 아마존이 주로 자금을 댄 단체는 올해 반대 로비에 1,040만 달러 넘게 썼습니다. 아마존의 DSP 프로그램은 미국에서 기사 20만 명 이상을 고용한 수천 개 계약 업체로 이뤄져 있습니다."
      ],
      "src": "CNBC",
      "date": "Dec. 17",
      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
      "sym": [
       "AMZN"
-     ]
+     ],
+     "v": {
+      "id": "vtFdupq5bkQ",
+      "len": "4:25",
+      "title": "NYC delivery bill vote could force Amazon changes, aid FedEx"
+     }
     }
    ]
   }
