@@ -99,6 +99,33 @@ def fedreg():
     return [{'title': d['title'], 'url': d['html_url'], 'date': d['publication_date'], 'feed': 'federalregister.gov',
              'agency': ', '.join(a.get('name', '') for a in d.get('agencies', [])), 'abstract': d.get('abstract')} for d in docs]
 
+# Video candidates for the writing step to pair with a story (only when it is clearly the same news). Channel RSS needs no key.
+CHANNELS = {'CNBC Television': 'UCrp_UI8XtuYfpiqluWLD7Lw', 'Bloomberg Television': 'UCIALMKvObZNtJ6AmdCLP7Lg', 'Yahoo Finance': 'UCEAZeUIeJs0IjQiqTCdVSIg',
+            'Reuters': 'UChqUTb7kYRX8-EiaN3XFrSQ', 'Wall Street Journal': 'UCK7tptUDHh-RYDsdxO1-5QQ', 'Fox Business': 'UCCXoCcu9Rp7NPbTzIvogpZg'}
+
+def video(v):
+    """Watch page gives length and whether other sites may embed it. If YouTube blocks the page, keep the video without a length."""
+    try:
+        h = get('https://www.youtube.com/watch?v=' + v['id'], 3000000)[2]
+        m = re.search(r'"lengthSeconds":"(\d+)"', h)
+        if '"playableInEmbed":false' in h: v['why'] = 'no embed'
+        elif m:
+            n = int(m.group(1)); v['len'] = f'{n // 60}:{n % 60:02d}'
+            if not 60 <= n <= 600: v['why'] = f'{n}s'
+    except Exception as e: v['note'] = 'length unknown'
+    return v
+
+def videos():
+    import datetime as dt
+    since, out = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=30), []
+    for name, cid in CHANNELS.items():
+        for e in feed('https://www.youtube.com/feeds/videos.xml?channel_id=' + cid)[:15]:
+            if '/shorts/' in e['url'] or not e['date'] or dt.datetime.fromisoformat(e['date']) < since: continue
+            out.append({'id': urllib.parse.parse_qs(urllib.parse.urlsplit(e['url']).query).get('v', [''])[0], 'title': e['title'], 'ch': name, 'date': e['date']})
+    with ThreadPoolExecutor(8) as ex: out = list(ex.map(video, [v for v in out if v['id']]))
+    print('video kept', sum(1 for v in out if 'why' not in v), 'of', len(out), '| dropped:', [v['why'] for v in out if 'why' in v])
+    return [v for v in out if 'why' not in v]
+
 def main(out, bodies=None):
     res = {}
     for sec, urls in FEEDS.items():
@@ -112,6 +139,7 @@ def main(out, bodies=None):
         res[sec] = checked
         print(sec, 'kept', sum(1 for c in checked if c.get('ok')), 'of', len(checked),
               '| dropped:', [c['why'] for c in checked if not c.get('ok')])
+    res['video'] = videos()
     text = {c['url']: c.pop('body') for v in res.values() for c in v if 'body' in c}  # never left in the public file
     pathlib.Path(out).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding='utf-8')
     if bodies: pathlib.Path(bodies).write_text(json.dumps(text, ensure_ascii=False), encoding='utf-8')
