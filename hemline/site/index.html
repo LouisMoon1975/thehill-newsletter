@@ -346,8 +346,8 @@ const SEW='<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor"
 const toast=t=>{$('to').textContent=t;$('to').classList.add('on');setTimeout(()=>$('to').classList.remove('on'),2200)};
 document.querySelectorAll('.share').forEach(b=>{b.innerHTML=SEW;b.onclick=async()=>{
   const bar=b.parentElement;b.classList.add('sewing');bar.classList.add('stitching');setTimeout(()=>{b.classList.remove('sewing');bar.classList.remove('stitching')},3000);
-  /* Let the stitch show for a moment before the share sheet covers the screen; short enough to keep the tap's permission to share. */
-  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)await new Promise(r=>setTimeout(r,600));
+  /* Let the stitch show for a moment before the share sheet covers the screen; 0.9 s stays inside iPhone Safari's roughly 1 s window to share after a tap. */
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)await new Promise(r=>setTimeout(r,900));
   const url=location.origin+location.pathname,d={title:'The Hemline Herald',text:`${IS.short}: ${IS.today.map(b=>b.t).join('; ')}`,url};
   try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(url);toast('Link copied')}}catch(e){if(e.name!=='AbortError')toast('Could not share. Copy the address instead.')}
 }});
