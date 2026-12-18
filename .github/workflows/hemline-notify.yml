@@ -6,6 +6,7 @@ on:
   push:
     branches: [main]
     paths: ['hemline/site/data/telegram.txt']
+  workflow_dispatch:   # resend today's message by hand: gh workflow run hemline-notify.yml
 permissions:
   contents: read
 jobs:

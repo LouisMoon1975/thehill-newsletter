@@ -172,6 +172,28 @@ body.vid .hd{transform:translateY(-90px)}
 .pl.mini2 .bar .x{height:34px;width:38px}
 .toast{position:fixed;left:50%;bottom:calc(26px + var(--sab));transform:translateX(-50%);background:var(--ink);color:#fff;font:500 14px Archivo;padding:11px 16px;border-radius:8px;z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}
+/* Wide screens (unfolded foldables, tablets): list on the left, the open story or chart in a pane on the right. JS sets html.wide so the switch can run inside a view transition. */
+.wide{--lw:min(44vw,460px)}
+.wide .band,.wide .ar,.wide nav,.wide main,.wide footer{width:var(--lw)}
+.wide .mini{right:auto;width:var(--lw)}
+.wide .band,.wide main,.wide nav{border-right:1px solid var(--line)}
+.wide .sheet{left:var(--lw);top:0;max-height:none;border-radius:0;transform:translateX(102%);box-shadow:none}
+.wide .sheet.on{transform:none}
+.wide .sheet .grab{visibility:hidden;height:18px}
+.wide .sheet .in{max-width:640px;width:100%;margin:0 auto;padding:10px 36px calc(30px + var(--sab))}
+.wide .s2.on{z-index:42}
+.wide .art h2{font-size:28px}
+.wide .art p{font-size:17px}
+.wide .it.sel{background:#F3F1EC;box-shadow:inset 3px 0 var(--burg);margin-left:-14px;padding-left:14px;width:calc(100% + 14px)}
+.wide .pl.sheetv{left:var(--lw)}
+main{view-transition-name:list}#as{view-transition-name:art}#cs{view-transition-name:chart}.band{view-transition-name:band}
+.mini{view-transition-name:mini}nav{view-transition-name:nav}
+/* Bars of text would smear if stretched: they swap at once and only the list and the pane move. */
+::view-transition-group(mini),::view-transition-group(nav),::view-transition-group(band),::view-transition-old(mini),::view-transition-old(nav),::view-transition-old(band),::view-transition-new(mini),::view-transition-new(nav),::view-transition-new(band){animation:none}
+::view-transition-old(mini),::view-transition-old(nav),::view-transition-old(band){opacity:0}
+::view-transition-group(*){animation-duration:.45s;animation-timing-function:cubic-bezier(.22,.8,.3,1)}
+::view-transition-new(art),::view-transition-new(chart),::view-transition-new(list){animation:.45s cubic-bezier(.22,.8,.3,1) both vtin}
+@keyframes vtin{from{opacity:0;filter:blur(8px)}}
 @media (max-width:374px){.band h1{font-size:22px}nav{padding:0 6px 0 10px}nav a{font-size:13px;padding-left:3px;padding-right:3px}}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style></head><body>
@@ -206,8 +228,9 @@ function layer(close){
 function back(fn){after=fn||null;history.back()}
 addEventListener('popstate',e=>{const n=e.state?.n||0;while(stack.length>n)stack.pop()();const f=after;after=null;f&&f()});
 history.replaceState({n:0},'');
-const lock=()=>document.body.classList.toggle('lock',!!document.querySelector('.drawer.on,.sheet.on'));
-const scrim=()=>{const a=$('as').classList.contains('on'),c=$('cs').classList.contains('on'),d=$('dr').classList.contains('on');$('sc').classList.toggle('on',a||c||d);$('sc').style.zIndex=a||c?39:30;lock();V.place()};
+const WIDE=()=>document.documentElement.classList.contains('wide');
+const lock=()=>document.body.classList.toggle('lock',!!document.querySelector(WIDE()?'.drawer.on':'.drawer.on,.sheet.on'));
+const scrim=()=>{rest();const w=WIDE(),a=!w&&$('as').classList.contains('on'),c=!w&&$('cs').classList.contains('on'),d=$('dr').classList.contains('on');$('sc').classList.toggle('on',a||c||d);$('sc').style.zIndex=a||c?39:30;lock();V.place()};
 $('sc').onclick=()=>back();
 
 /* Drag on a handle. axis y: down = positive. done(distance, velocity) */
@@ -224,7 +247,17 @@ sheetDrag($('as'));sheetDrag($('cs'));
 /* articles */
 function artHTML(it){const k=lang==='ko';return `<div class="row"><span class="lab">${esc(it.sec)}</span><span class="lg"><button data-l="en" aria-pressed="${!k}">EN</button><button data-l="ko" aria-pressed="${k}">KO</button></span></div><h2 lang="${lang}">${esc(k?it.kt:it.t)}</h2>${(k?it.kb:it.b).map(p=>`<p lang="${lang}">${esc(p)}</p>`).join('')}<div class="src">${esc(it.src)}, ${esc(it.date)}<br><a href="${link(it.url)}" target="_blank" rel="noopener">${k?'원문 보기':'Read the original'}</a></div>`}
 function paint(el,it){el.classList.toggle('ko',lang==='ko');el.innerHTML=artHTML(it);el.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.hhLang=lang}catch(e){}paint(el,it)})}
-function openArt(it){const el=$('as'),i=el.querySelector('.in');layer(()=>{el.classList.remove('on');scrim()});paint(i,it);i.scrollTop=0;el.classList.add('on');scrim()}
+function openArt(it){const el=$('as'),i=el.querySelector('.in');layer(()=>{el.classList.remove('on');scrim()});delete el.dataset.rest;paint(i,it);i.scrollTop=0;el.classList.add('on');sel(it.id);scrim()}
+const sel=id=>document.querySelectorAll('.it').forEach(b=>b.classList.toggle('sel',b.dataset.i===id));
+/* On a wide screen the pane is never empty: with nothing open it shows the day's lead story, without a history entry. Folding back removes that resting story. */
+function rest(){const el=$('as');
+  if(!WIDE()){if(el.dataset.rest){delete el.dataset.rest;el.classList.remove('on')}return}
+  if(!IS||el.classList.contains('on')&&!el.dataset.rest)return;const it=ITEMS[IS.today[0].id];if(!it)return;
+  if(el.dataset.rest!==it.id){paint(el.querySelector('.in'),it);el.querySelector('.in').scrollTop=0}el.dataset.rest=it.id;el.classList.add('on');sel(it.id)}
+let ww=null;function fit(){const w=innerWidth>=700;if(w===ww)return;const first=ww===null;ww=w;
+  const go=()=>{document.documentElement.classList.toggle('wide',w);scrim();document.querySelector('.it.sel')?.scrollIntoView({block:'nearest'});SPY()};
+  if(first||!document.startViewTransition||matchMedia('(prefers-reduced-motion:reduce)').matches)go();else document.startViewTransition(go)}
+addEventListener('resize',fit);
 
 /* video */
 const V={state:null,it:null,yt:null,
@@ -370,7 +403,7 @@ function build(d){
     let k=0;secs.forEach((s,n)=>{if(s.getBoundingClientRect().top<130)k=n});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)k=secs.length-1;
     if(k!==cur){cur=k;links.forEach((a,n)=>{a.classList.toggle('on',n===k);n===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});const a=links[k];$('nav').scrollTo({left:a.offsetLeft-$('nav').clientWidth/2+a.offsetWidth/2})}
   };
-  SPY();
+  SPY();if($('as').dataset.rest)delete $('as').dataset.rest,$('as').classList.remove('on');scrim();
 }
 addEventListener('scroll',()=>SPY(),{passive:true});
 /* Past issues. The list owns one history entry; an old issue owns another, so back returns to today. */
@@ -398,6 +431,6 @@ function pick(date){
 $('cal').onclick=openArchive;
 const get=f=>fetch(f,{signal:AbortSignal.timeout(8000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
 const load=f=>get(f).catch(()=>new Promise(r=>setTimeout(r,1500)).then(()=>get(f)));
-load('data/issue.json').then(d=>{TODAY=d;build(d)}).catch(()=>{$('main').innerHTML='<div class="today"><p>Today\'s issue could not be loaded. Pull down to refresh.</p></div>'});
+fit();load('data/issue.json').then(d=>{TODAY=d;build(d)}).catch(()=>{$('main').innerHTML='<div class="today"><p>Today\'s issue could not be loaded. Pull down to refresh.</p></div>'});
 load('data/prices.json').then(buildDrawer).catch(()=>{$('hd').hidden=true});
 </script></body></html>
