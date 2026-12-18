@@ -184,23 +184,23 @@
    "img": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/Screenshot-2026-12-15-at-6.23.00-PM.png"
   },
   {
-   "title": "Trump says Lutnick 'defended himself very well' in Senate",
-   "url": "https://thehill.com/homenews/administration/6289031-trump-praises-lutnick-senate-hearing/",
-   "date": "Thu, 17 Dec 2026 20:50:46 +0000",
+   "title": "Howard Lutnick deflected blame for Nvidia’s chip scandal. Here is who he said was responsible",
+   "url": "https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling/",
+   "date": "Thu, 17 Dec 2026 23:57:23 +0000",
    "feed": "https://thehill.com/news/feed/",
    "why": "fail HTTPError"
   },
   {
-   "title": "Lutnick tussles with senators in fiery hearing: 5 takeaways",
-   "url": "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/",
-   "date": "Thu, 17 Dec 2026 20:50:42 +0000",
+   "title": "Lutnick spars with Senate panel",
+   "url": "https://thehill.com/newsletters/technology/6289464-lutnick-spars-with-senate-panel/",
+   "date": "Thu, 17 Dec 2026 22:34:39 +0000",
    "feed": "https://thehill.com/news/feed/",
    "why": "fail HTTPError"
   },
   {
-   "title": "Live updates: Senate joins House in override of Trump's Epstein bill veto; Lutnick clashes with Senate panel",
-   "url": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
-   "date": "Thu, 17 Dec 2026 19:05:54 +0000",
+   "title": "'Unanswered questions' from Lutnick's testimony",
+   "url": "https://thehill.com/newsletters/business-economy/6289444-unanswered-questions-from-lutnicks-testimony/",
+   "date": "Thu, 17 Dec 2026 22:33:23 +0000",
    "feed": "https://thehill.com/news/feed/",
    "why": "fail HTTPError"
   },
@@ -517,6 +517,50 @@
  ],
  "vietnam": [
   {
+   "title": "From banking scion to tech billionaire: 3 Singapore-based honorees make Forbes Asia's philanthropy heroes list",
+   "url": "https://e.vnexpress.net/news/business/billionaires/from-banking-scion-to-tech-billionaire-3-singapore-based-honorees-make-forbes-asia-s-philanthropy-heroes-list-5155822.html",
+   "date": "Fri, 18 Dec 2026 07:03:16 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "The family of a late Singapore banking tycoon, along with a tech billionaire and his wife based in the city-state, have been featured on Forbes Asia's list honoring notable philanthropists across the region.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/14/mixcollage14dec20261128am9542-9121-6265-1797222586.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=t2mloV9UwwfmC_g6PqWlwg"
+  },
+  {
+   "title": "Jakarta, Kuala Lumpur among world’s cheapest major cities for apartment rent",
+   "url": "https://e.vnexpress.net/news/business/economy/jakarta-kuala-lumpur-among-world-s-cheapest-major-cities-for-apartment-rent-5157111.html",
+   "date": "Fri, 18 Dec 2026 07:03:02 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Jakarta and Kuala Lumpur had the second- and third-lowest apartment rents among 48 major cities in a recent study.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/nour-betar-iztgba99qqi-unsplas-8119-4521-1797478533.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=zguZQptJ4qM2ALP5HAhkdg"
+  },
+  {
+   "title": "Which Southeast Asian country consumes the most coffee?",
+   "url": "https://e.vnexpress.net/news/business/quiz/which-southeast-asian-country-consumes-the-most-coffee-5157280.html",
+   "date": "Fri, 18 Dec 2026 06:49:19 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "This country consumed an estimated 6.61 million 60-kilogram bags of coffee in 2025/26.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/nathandumlao6vhpy27jdpsunsplas-3138-3894-1797500446.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=M_s7XCH-m-Hhyn2ertXtKA"
+  },
+  {
+   "title": "Japan crab restaurant bans Singaporeans after group allegedly cancels reservation last minute",
+   "url": "https://e.vnexpress.net/news/business/money/japan-crab-restaurant-bans-singaporeans-after-group-allegedly-cancels-reservation-last-minute-5157069.html",
+   "date": "Fri, 18 Dec 2026 06:44:46 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "A crab restaurant in Japan has prohibited Singaporeans from dining there after a group allegedly canceled their reservation just an hour before the scheduled time.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/tixung117473611251747361137969-4502-5820-1797474938.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=2Ot7rvFm8jd33DakRZbtIg"
+  },
+  {
    "title": "HCMC pushes for investment in six industrial parks worth over $2B",
    "url": "https://e.vnexpress.net/infographics/business/hcmc-pushes-for-investment-in-six-industrial-parks-worth-over-2b-5157351.html",
    "date": "Thu, 17 Dec 2026 21:00:00 +0700",
@@ -526,6 +570,17 @@
    "dek": "Ho Chi Minh City is promoting investment in six large-scale industrial parks spanning over 4,000 hectares, with total capital exceeding VND57 trillion (US$2.18 billion), to expand industrial space and attract new manufacturing investments.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
    "img": "https://vcdn1-english.vnecdn.net/2026/12/17/banner-settop-1797504077.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=77U2K2EsuuD1NMIhiXRD3A"
+  },
+  {
+   "title": "Gasoline prices slip",
+   "url": "https://e.vnexpress.net/news/business/markets/gasoline-prices-slip-5157316.html",
+   "date": "Thu, 17 Dec 2026 18:00:00 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Gasoline and diesel prices fell in Vietnam on Thursday after global fuel prices declined.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/cg2a7346-1797499348-7987-1797499409.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=32081bvlw9zMTwGC5wGlfA"
   },
   {
    "title": "Vietnam’s central exchange rate hits record high",
@@ -724,61 +779,6 @@
    "dek": "Ho Chi Minh City aims for economic growth of 10.4% in 2027, with per capita GRDP reaching US$10,561 and an additional 12,000 social housing units developed.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
    "img": "https://vcdn1-english.vnecdn.net/2026/12/15/images-11-jfif-1797309233.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=SJm-btJKGR0Oh0J-o7jbig"
-  },
-  {
-   "title": "Gold prices edge down 0.37%",
-   "url": "https://e.vnexpress.net/news/business/markets/gold-prices-edge-down-0-37-5156290.html",
-   "date": "Tue, 15 Dec 2026 14:07:41 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Vietnam’s Saigon Jewelry Company gold bar price fell 0.37% to VND135 million (US$5,192.71) per tael on Tuesday.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/a-mua-vang-quynhtran-179730664-3857-9659-1797306817.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=4vI3evkqoG5OUXRQvoUooQ"
-  },
-  {
-   "title": "Dollar gains 0.08% against dong",
-   "url": "https://e.vnexpress.net/news/business/markets/dollar-gains-0-08-against-dong-5156314.html",
-   "date": "Tue, 15 Dec 2026 14:07:27 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "The U.S. dollar on Tuesday rose 0.08% against the Vietnamese dong and remained steady against major peers.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/u-s-dollar-banknotes-are-displ-9252-7651-1797308539.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=I9WSeh2aFhmTYfr-2y-r4w"
-  },
-  {
-   "title": "Home Credit named among Vietnam's top 100 sustainable businesses for fifth year",
-   "url": "https://e.vnexpress.net/news/business/home-credit-named-among-vietnam-s-top-100-sustainable-businesses-for-fifth-year-5156100.html",
-   "date": "Tue, 15 Dec 2026 14:00:00 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Home Credit has been named among Vietnam's Top 100 Sustainable Businesses for five consecutive years, reflecting its efforts to integrate environmental, social and governance (ESG) principles into corporate governance, responsible lending and sustainable consumption.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/2-hinh-dai-dien-hc-nhan-giai-1-3024-5773-1797318050.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=PVBVNWIGPMC1p9hqxyymtw"
-  },
-  {
-   "title": "Japan’s largest retailer Aeon set to double Vietnam investment to $4B",
-   "url": "https://e.vnexpress.net/news/business/companies/japan-s-largest-retailer-aeon-set-to-double-vietnam-investment-to-4b-5156240.html",
-   "date": "Tue, 15 Dec 2026 10:38:54 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Japan’s largest retailer Aeon, which has invested US$2 billion in Vietnam, plans to double that amount by 2030 as it expands its retail network and supply chain.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/01-jpg-1797305640-5568-1797305665.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=JKtVkiAiNmlVGW0clz3sbw"
-  },
-  {
-   "title": "Warren Buffett's will leaves wife $100M, children $20M each and longtime staff at least $100,000 apiece",
-   "url": "https://e.vnexpress.net/news/business/billionaires/warren-buffett-s-will-leaves-wife-100m-children-20m-each-and-longtime-staff-at-least-100-000-apiece-5156218.html",
-   "date": "Tue, 15 Dec 2026 10:36:19 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Warren Buffett's will leaves his wife $100 million and each of his three children $20 million, while also providing money for longtime employees at Berkshire Hathaway's headquarters.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/ap26259792866156-1797301101-9978-1797301541.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=3xcM07uakr-cuSt-iASKqQ"
   }
  ],
  "fed": [
@@ -1005,6 +1005,28 @@
  ],
  "bigtech": [
   {
+   "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+   "date": "Thu, 17 Dec 2026 23:33:36 GMT",
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "ok": 1,
+   "region": null,
+   "dek": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+   "site": "CNBC",
+   "img": "https://image.cnbcfm.com/api/v1/image/108569700-1797029885010-gettyimages-2308858587-ag_musk_court_09.jpeg?v=1797541983&w=1920&h=1080"
+  },
+  {
+   "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+   "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+   "date": "Thu, 17 Dec 2026 21:40:31 GMT",
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "ok": 1,
+   "region": null,
+   "dek": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+   "site": "CNBC",
+   "img": "https://image.cnbcfm.com/api/v1/image/108573776-1797537791267-gettyimages-2262849824-house_gop_104_022426.jpeg?v=1797540939&w=1920&h=1080"
+  },
+  {
    "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
    "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
    "date": "Thu, 17 Dec 2026 18:01:52 GMT",
@@ -1203,26 +1225,15 @@
    "img": "https://image.cnbcfm.com/api/v1/image/108571101-1797356797283-gettyimages-2283532807-NTIA_hearing_241_063026.jpeg?v=1797377683&w=1920&h=1080"
   },
   {
-   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "date": "Wed, 16 Dec 2026 19:15:44 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+   "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+   "date": "Thu, 17 Dec 2026 22:55:45 +0000",
+   "feed": "https://techcrunch.com/feed/",
    "ok": 1,
    "region": null,
-   "dek": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080"
-  },
-  {
-   "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
-   "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-   "date": "Wed, 16 Dec 2026 14:45:46 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-   "ok": 1,
-   "region": null,
-   "dek": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108441771-1792585938123-gettyimages-2204055550-UKRAINE_STARLINK.jpeg?v=1792783422&w=1920&h=1080"
+   "dek": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+   "site": "TechCrunch",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805"
   },
   {
    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
@@ -1256,17 +1267,6 @@
    "dek": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
    "site": "TechCrunch",
    "img": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632"
-  },
-  {
-   "title": "Mistral takes aim at China’s open AI dominance with two new models",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "date": "Thu, 17 Dec 2026 18:29:37 +0000",
-   "feed": "https://techcrunch.com/feed/",
-   "ok": 1,
-   "region": null,
-   "dek": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "site": "TechCrunch",
-   "img": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
   }
  ]
 }
