@@ -1,0 +1,390 @@
+{
+ "date": "2026-12-19",
+ "dateline": "Saturday, Dec. 19, 2026",
+ "short": "Dec. 19",
+ "no": "",
+ "today": [
+  {
+   "t": "Lutnick grilled on Nvidia; chip stocks jump",
+   "id": "b1"
+  },
+  {
+   "t": "India seals U.S., EU and Canada trade deals",
+   "id": "t1"
+  },
+  {
+   "t": "Micron falls 6% despite earnings beat",
+   "id": "m1"
+  }
+ ],
+ "sections": [
+  {
+   "id": "markets",
+   "name": "Markets",
+   "items": [
+    {
+     "id": "m1",
+     "t": "Micron falls 6% despite earnings beat and bullish AI outlook",
+     "d": "Micron projected revenue nearly tripling year over year, but its shares fell about 6% as investors worry about 2028 and the post-peak memory market.",
+     "b": [
+      "Micron closed out 2026 with a message of no slowdown. \"Frankly, we do not see when supply catches up with demand,\" CEO Sanjay Mehrotra told CNBC. The company topped estimates and guided for revenue to almost triple year over year this quarter, yet the stock fell about 6% on Friday.",
+      "Micron is down 24% for the quarter but up more than 180% for the year. Mehrotra said its high-bandwidth memory is sold out through 2027 with pricing finalized, and that DRAM demand will stay very tight. Counterpoint Research sees no letup in U.S. DRAM pricing through 2027, which could push up consumer electronics prices.",
+      "Investors are looking past 2027. Analyst Ben Bajarin said the worry is what happens in 2028 and in post-peak memory. The Nasdaq has dropped 9% in the fourth quarter as of Thursday's close, as tighter credit markets and Nvidia's China scrutiny weigh on the AI trade."
+     ],
+     "kt": "마이크론, 실적 호조에도 6% 하락",
+     "kb": [
+      "마이크론은 2026년을 수요 둔화는 없다는 메시지로 마무리했습니다. 산제이 메로트라 CEO는 CNBC 인터뷰에서 공급이 언제 수요를 따라잡을지 솔직히 보이지 않는다고 말했습니다. 회사는 시장 예상을 웃돌았고 이번 분기 매출이 전년 대비 거의 세 배가 될 것으로 내다봤지만, 주가는 금요일 약 6% 하락했습니다.",
+      "마이크론 주가는 이번 분기 24% 내렸지만 올해 전체로는 180% 넘게 올랐습니다. 메로트라 CEO는 고대역폭 메모리가 2027년까지 완판됐고 가격도 확정됐다고 밝혔으며, D램 수요도 계속 매우 빠듯할 것이라고 말했습니다. 카운터포인트리서치는 2027년까지 미국 D램 가격이 꺾이지 않을 것으로 보며, 이는 가전제품 가격 상승으로 이어질 수 있습니다.",
+      "투자자들은 2027년 너머를 보고 있습니다. 벤 바자린 애널리스트는 2028년과 메모리 정점 이후가 어떻게 될지가 걱정이라고 말했습니다. 신용시장이 조여지고 엔비디아의 대중국 문제가 부담으로 작용하면서 나스닥은 목요일 종가 기준 4분기에 9% 하락했습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 18",
+     "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+     "v": {
+      "id": "knHD7ax4lBE",
+      "title": "Why did Micron's stock fall after a good quarter? | The 8:30"
+     }
+    },
+    {
+     "id": "m2",
+     "t": "U.S. current account deficit widens 39% to $361.4 billion",
+     "d": "AI-related imports pushed goods imports to a record $1.01 trillion in the third quarter, well above forecasts, even with tariffs in place.",
+     "b": [
+      "The U.S. current account deficit widened sharply in the third quarter, the Commerce Department said Friday. It rose $101.4 billion, or 39.0%, to $361.4 billion, the highest since early 2025. Economists polled by Reuters had expected $320.0 billion. The gap equaled 4.4% of GDP, up from 3.2% in the second quarter.",
+      "Aggressive business spending on artificial intelligence lifted goods imports to a record $1.01 trillion from $935.2 billion. Goods exports fell to $618.0 billion from $640.3 billion. The goods trade deficit widened to $392.2 billion and cut 3.21 percentage points from third-quarter GDP growth.",
+      "The deficit grew despite President Donald Trump's import tariffs. Reuters said the trade deficit kept worsening early in the fourth quarter, with AI-related imports the main driver, and resilient consumer spending also adding to imports. Second-quarter data was revised to a $260.0 billion shortfall."
+     ],
+     "kt": "미국 경상적자 39% 늘어 3,614억 달러",
+     "kb": [
+      "미국 상무부는 금요일 3분기 경상수지 적자가 1,014억 달러, 39.0% 늘어난 3,614억 달러로 커졌다고 밝혔습니다. 2025년 1분기 이후 최대입니다. 로이터 조사 전문가 예상치는 3,200억 달러였습니다. GDP 대비 비율은 2분기 3.2%에서 4.4%로 높아졌습니다.",
+      "기업들의 공격적인 인공지능 투자로 상품 수입이 9,352억 달러에서 사상 최대인 1조 100억 달러로 늘었습니다. 상품 수출은 6,403억 달러에서 6,180억 달러로 줄었습니다. 상품수지 적자는 3,922억 달러로 확대되어 3분기 GDP 성장률을 3.21%포인트 깎았습니다.",
+      "트럼프 대통령의 수입 관세에도 적자는 커졌습니다. 로이터는 4분기 초에도 무역적자가 악화됐고 AI 관련 수입이 주된 원인이며, 견조한 소비도 수입을 늘렸다고 전했습니다. 2분기 적자는 2,600억 달러로 상향 수정됐습니다."
+     ],
+     "src": "Business Recorder",
+     "date": "Dec. 18",
+     "url": "https://www.brecorder.com/news/40454280/us-current-account-widens-sharply-in-third-quarter-as-ai-spending-boosts-imports"
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "name": "Trade",
+   "items": [
+    {
+     "id": "t1",
+     "t": "India seals U.S., EU and Canada trade deals within days",
+     "d": "Modi signed an EU free trade pact and concluded U.S. and Canada deals. Nomura says India's 17% U.S. tariff beats several Asian rivals.",
+     "b": [
+      "Indian Prime Minister Narendra Modi has finalized trade deals with the U.S., the European Union and Canada in a few days. On Wednesday he signed a free trade agreement with the EU that gives 99.5% of India's exports preferential access, after concluding an interim U.S. pact on Monday and a Canada deal.",
+      "Nomura expects the 17% U.S. levy on Indian goods, lower than for several Asian competitors, to bring longer-term advantages. The final U.S. tariffs will be locked in only once the deal is ratified. State Street's economist said tangible gains could start in the financial year beginning March 2027.",
+      "India targets $2 trillion in exports by 2031, from under $1 trillion last fiscal year. Exports are up 15.3% to $645 billion through November. Experts warned that shipments will grow only if Indian businesses can use the new access."
+     ],
+     "kt": "인도, 미국·EU·캐나다와 잇따라 무역협정",
+     "kb": [
+      "나렌드라 모디 인도 총리가 며칠 사이 미국, 유럽연합, 캐나다와 무역협정을 마무리했습니다. 수요일에는 EU와 자유무역협정에 서명해 인도 수출품의 99.5%가 우대 시장 접근을 받게 됐습니다. 앞서 월요일에는 미국과 잠정 협정을 타결했고 캐나다와도 합의했습니다.",
+      "노무라는 인도산 제품에 대한 17% 미국 관세가 일부 아시아 경쟁국보다 낮아 장기적으로 유리하다고 내다봅니다. 최종 미국 관세는 협정이 비준돼야 확정됩니다. 스테이트스트리트 이코노미스트는 2027년 3월 시작하는 회계연도부터 실질적인 성과가 나타날 수 있다고 말했습니다.",
+      "인도는 지난 회계연도 1조 달러 미만이던 수출을 2031년까지 2조 달러로 늘리는 것이 목표입니다. 올해는 11월까지 수출이 15.3% 늘어난 6,450억 달러입니다. 전문가들은 인도 기업이 새 시장 접근을 활용해야 수출이 늘 것이라고 경고했으며."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 17",
+     "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+    },
+    {
+     "id": "t2",
+     "t": "Los Angeles import bookings stay hot into December",
+     "d": "Long Beach bookings are up about 52% year over year and Southern California truck rejections have roughly doubled, with Lunar New Year loads still ahead.",
+     "b": [
+      "Import bookings into Los Angeles and Long Beach are running well above year-ago levels in mid-December, when demand usually fades. FreightWaves said the national Intermodal and Ocean Trade Index averaged about 1,968 so far in December, up 14% from a year earlier and 5% from November.",
+      "Long Beach's index stands at 259, up roughly 52% from the same week last year and higher for six straight weeks. Southern California truckload rejections have roughly doubled from last December. Rail is absorbing the overflow, with international import containers moving inland by rail up about 17%.",
+      "Analyst Julie Van de Kamp said a rise like this in December is unusual. Early Lunar New Year bookings ahead of factory shutdowns could stretch elevated volumes into the first quarter of 2027, putting pressure on drayage, transloading and truck capacity in January."
+     ],
+     "kt": "LA항 12월 수입 예약, 이례적으로 강세",
+     "kb": [
+      "로스앤젤레스와 롱비치항으로 들어오는 수입 예약이 보통 수요가 줄어드는 12월 중순에도 작년보다 크게 많습니다. 프라이트웨이브에 따르면 전국 복합운송·해상무역지수는 12월 들어 평균 약 1,968로 전년 대비 14%, 11월 대비 5% 높습니다.",
+      "롱비치 지수는 259로 작년 같은 주보다 약 52% 높고 6주 연속 올랐습니다. 남부 캘리포니아의 트럭 운송 거절률은 작년 12월의 약 두 배입니다. 넘치는 물량은 철도가 흡수하고 있으며, 철도로 내륙 이동하는 수입 컨테이너가 약 17% 늘었습니다.",
+      "줄리 판 드 캄프 애널리스트는 12월에 이런 증가는 이례적이라고 말했습니다. 공장 휴무 전 설 연휴 물량이 일찍 예약되면서 높은 물동량이 2027년 1분기까지 이어질 수 있고, 1월 항만 인근 운송과 트럭 공급에 부담이 될 전망입니다."
+     ],
+     "src": "FreightWaves",
+     "date": "Dec. 16",
+     "url": "https://www.freightwaves.com/news/la-import-surge-in-december-could-stretch-peak-into-q1"
+    },
+    {
+     "id": "t3",
+     "t": "USTR: India to cut tariffs and buy $500 billion of U.S. goods",
+     "d": "Greer said India would eliminate or reduce tariffs on all U.S. industrial goods and buy U.S. energy, aircraft, technology and coal over five years.",
+     "b": [
+      "U.S. Trade Representative Jamieson Greer issued a statement after President Donald Trump and Prime Minister Narendra Modi announced the substantial conclusion of the U.S.-India Bilateral Trade Agreement. Greer said it will lower long-standing barriers and open India's market of more than 1.4 billion consumers.",
+      "Under the deal, India committed to eliminate or reduce tariffs on all U.S. industrial goods and many food and agricultural products. India also committed to buy $500 billion of U.S. energy products, aircraft and parts, technology products and coal over the next five years.",
+      "Greer said the agreement keeps important tariff protections in place for American workers. The announcement was made at the G20 meeting in Miami. The legal text still has to be signed and ratified before the terms, including final U.S. tariff rates on Indian goods, take effect."
+     ],
+     "kt": "USTR, 인도가 관세 낮추고 5,000억 달러 구매",
+     "kb": [
+      "제이미슨 그리어 미국 무역대표부 대표는 트럼프 대통령과 모디 총리가 미·인도 양자 무역협정의 실질적 타결을 발표한 뒤 성명을 냈습니다. 그리어 대표는 이 협정이 오랜 무역 장벽을 낮추고 14억 명 이상의 인도 시장을 열 것이라고 말했습니다.",
+      "인도는 미국산 공산품 전체에 대한 관세를 없애거나 낮추고 여러 식품과 농산물에도 같은 조치를 하기로 했습니다. 또 앞으로 5년간 미국산 에너지, 항공기와 부품, 기술 제품, 석탄을 5,000억 달러어치 구매하기로 약속했습니다.",
+      "그리어 대표는 이 협정이 미국 노동자를 위한 중요한 관세 보호 장치를 유지한다고 말했습니다. 발표는 마이애미 G20 회의에서 이뤄졌습니다. 최종 미국 관세율을 포함한 조건은 법적 문안이 서명되고 비준돼야 발효됩니다."
+     ],
+     "src": "USTR",
+     "date": "Dec. 14",
+     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+    }
+   ]
+  },
+  {
+   "id": "sourcing",
+   "name": "Sourcing",
+   "items": [
+    {
+     "id": "s1",
+     "t": "Global textile industry stays in contraction, ITMF survey finds",
+     "d": "The business-situation balance was -25 points, with order intake positive only in South and Southeast Asia and capacity utilization stuck at 71%.",
+     "b": [
+      "The 41st ITMF Global Textile Industry Survey recorded a global business-situation balance of -25 percentage points, broadly unchanged from September. No region reported positive current conditions, though South Asia and Southeast Asia were closest to balance. East Asia and the Americas were weakest, while Europe improved markedly.",
+      "Order intake was weak globally and positive only in South Asia and Southeast Asia. The order backlog shortened to about two months, and capacity utilization held at 71%, below levels before late 2022. Almost two-thirds of respondents named weak demand as the main concern.",
+      "Firms are adapting to tariffs by investing in automation, seeking markets outside the U.S. and sometimes absorbing costs. Fewer said they could share tariff costs with U.S. buyers than at the start of the year. Expectations for the next six months stayed positive in all regions."
+     ],
+     "kt": "ITMF 조사, 세계 섬유산업 부진 지속",
+     "kb": [
+      "ITMF의 제41차 세계 섬유산업 조사에서 세계 경기 판단 지수는 마이너스 25포인트로 9월과 비슷했습니다. 현재 상황이 긍정적이라고 답한 지역은 없었고, 남아시아와 동남아시아가 균형에 가장 가까웠습니다. 동아시아와 미주가 가장 부진했고 유럽은 크게 나아졌습니다.",
+      "주문은 전 세계적으로 약했으며 남아시아와 동남아시아에서만 증가했습니다. 수주 잔량은 약 두 달 치로 줄었고 가동률은 71%로 2022년 말 이전 수준을 밑돌았습니다. 응답자의 거의 3분의 2가 수요 부진을 가장 큰 우려로 꼽았습니다.",
+      "기업들은 자동화 투자, 미국 외 시장 개척, 일부는 관세 비용 흡수로 대응하고 있습니다. 올해 초보다 관세 비용을 미국 바이어와 나눌 수 있다고 답한 곳은 줄었습니다. 향후 6개월 전망은 모든 지역에서 긍정적이었습니다."
+     ],
+     "src": "Just Style",
+     "date": "Dec. 18",
+     "url": "https://www.just-style.com/news/itmf-textile-industry-demand/",
+     "tag": "Asia"
+    },
+    {
+     "id": "s2",
+     "t": "Pakistan's textile exports rise 7.21% in first five months",
+     "d": "Exports reached $8.379 billion in July-November, led by readymade garments, which grew 13.65% in value, and cotton yarn.",
+     "b": [
+      "Pakistan's textile and clothing exports grew 7.21% to $8.379 billion in July-November of fiscal 2027 from $7.815 billion a year earlier, the Pakistan Bureau of Statistics said. Readymade garments, cotton yarn and knitwear drove the increase. November exports rose 11.09% year over year to $1.581 billion but fell 7.18% from October.",
+      "Readymade garments rose 13.65% in value and 14.48% in volume over the five months, accounting for more than 43% of the overall increase. Knitwear grew 4.20% in value, towels 11.41% and cotton yarn 31.13%. Cotton cloth fell 2.60% and synthetic textiles 8.34%.",
+      "The textile group's import bill rose 10.34% to $3.115 billion. Raw cotton imports jumped 29.97% in value to $788 million, and second-hand clothing imports rose 15.87%. Pakistan is a direct competitor to Vietnamese makers in U.S. and European garment orders."
+     ],
+     "kt": "파키스탄 섬유 수출, 5개월간 7.21% 증가",
+     "kb": [
+      "파키스탄 통계국에 따르면 2027 회계연도 7~11월 섬유·의류 수출은 전년 같은 기간 78억 1,500만 달러에서 7.21% 늘어난 83억 7,900만 달러였습니다. 기성복, 면사, 니트웨어가 증가를 이끌었습니다. 11월 수출은 전년 대비 11.09% 늘어난 15억 8,100만 달러였지만 10월보다는 7.18% 줄었습니다.",
+      "기성복은 5개월간 금액 기준 13.65%, 수량 기준 14.48% 늘어 전체 증가분의 43% 넘게 차지했습니다. 니트웨어는 4.20%, 타월은 11.41%, 면사는 31.13% 증가했고, 면직물은 2.60%, 합성섬유는 8.34% 감소했습니다.",
+      "섬유 부문 수입액은 10.34% 늘어난 31억 1,500만 달러였습니다. 원면 수입은 금액 기준 29.97% 늘어 7억 8,800만 달러였고 중고 의류 수입도 15.87% 증가했습니다. 파키스탄은 미국과 유럽 의류 주문에서 베트남 업체와 직접 경쟁합니다."
+     ],
+     "src": "Dawn",
+     "date": "Dec. 18",
+     "url": "https://www.dawn.com/news/2052026",
+     "tag": "Asia"
+    },
+    {
+     "id": "s3",
+     "t": "India's textile exporters weigh U.S. deal's 17% tariff edge",
+     "d": "Industry groups say India gains one to three points over Vietnam and Bangladesh, but warn tariffs alone will not bring orders.",
+     "b": [
+      "India and the U.S. announced the substantial conclusion of an interim trade agreement on Dec. 14 at the G20 in Miami. The U.S. is India's biggest textile and apparel market, with exports of nearly $10 billion out of roughly $111 billion in U.S. imports. Final legal text and U.S. Section 301 outcomes are still pending.",
+      "Eligible Indian goods are expected to face a 17% tariff, potentially ahead of Bangladesh, Indonesia and Vietnam. One industry executive said India would be one to three points ahead of main competitors. A \"Textile Mechanism\" would allow some duty-free exports made with U.S. raw materials, rewarding traceable supply chains.",
+      "Industry bodies including CITI and AEPC welcomed the deal. Analysts cautioned that a lower tariff does not automatically bring more orders, since manufacturers still compete on cost, quality and delivery. Exporters want clearer rules before building the benefits into pricing and order commitments."
+     ],
+     "kt": "인도 섬유업계, 미국 협정의 17% 관세 우위 주목",
+     "kb": [
+      "인도와 미국은 12월 14일 마이애미 G20에서 잠정 무역협정의 실질적 타결을 발표했습니다. 미국은 인도 섬유·의류의 최대 시장으로 수출액이 약 100억 달러이며, 미국의 전체 섬유·의류 수입은 약 1,110억 달러입니다. 최종 법적 문안과 미국 무역법 301조 조사 결과는 아직 남아 있습니다.",
+      "인도산 대상 제품에는 17% 관세가 적용될 것으로 예상되며, 이는 방글라데시, 인도네시아, 베트남보다 유리할 수 있습니다. 한 업계 임원은 주요 경쟁국보다 1~3%포인트 앞선다고 말했습니다. 미국산 원료를 쓴 일부 제품을 무관세로 수출하게 하는 섬유 메커니즘은 원산지를 증명할 수 있는 공급망에 유리합니다.",
+      "CITI와 AEPC 등 업계 단체는 환영했습니다. 다만 분석가들은 관세가 낮아도 자동으로 주문이 늘지는 않으며 제조업체는 여전히 비용, 품질, 납기로 경쟁해야 한다고 지적했습니다. 수출업체들은 가격과 주문에 혜택을 반영하기 전에 더 명확한 규정을 원합니다."
+     ],
+     "src": "Apparel Resources",
+     "date": "Dec. 15",
+     "url": "https://apparelresources.com/business-news/trade-business-news/india-us-deal-3-ways-textile-exporters-stand-gain/",
+     "tag": "Asia"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "items": [
+    {
+     "id": "v1",
+     "t": "Vietnam's U.S. fruit and vegetable imports top $1 billion",
+     "d": "Imports from the U.S. rose 72.5% in the first 11 months, making it Vietnam's second-largest supplier at 30.7% of the total.",
+     "b": [
+      "Vietnam's fruit and vegetable imports from the U.S. have exceeded $1 billion for the first time this year, up 72.5% year over year in the first 11 months, according to customs data. The U.S. accounts for 30.7% of Vietnam's total and ranks second after China.",
+      "Imports from the U.S. were $544 million in 2024 and $900 million last year. A November survey found U.S. nectarines 15-20% cheaper than a year earlier and apples 5-10% cheaper. In November, a record U.S. agricultural delegation of 43 companies and 37 organizations visited Vietnam.",
+      "Vietnam also sells to the U.S. market: its fruit and vegetable exports there were worth $619 million in the first 11 months."
+     ],
+     "kt": "베트남 미국산 과일·채소 수입 10억 달러 첫 돌파",
+     "kb": [
+      "올해 베트남의 미국산 과일·채소 수입이 처음으로 10억 달러를 넘었습니다. 세관 통계로 1~11월 수입은 전년 대비 72.5% 늘었습니다. 미국은 베트남 전체 수입의 30.7%를 차지해 중국에 이어 두 번째 공급국입니다.",
+      "미국산 수입은 2024년 5억 4,400만 달러, 지난해 9억 달러였습니다. 11월 조사에서 미국산 천도복숭아는 1년 전보다 15~20%, 사과는 5~10% 쌌습니다. 11월에는 43개 기업과 37개 단체로 이뤄진 역대 최대 미국 농업 사절단이 베트남을 찾았습니다.",
+      "베트남도 미국에 과일과 채소를 팔고 있으며 1~11월 수출액은 6억 1,900만 달러입니다. "
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 16",
+     "url": "https://e.vnexpress.net/news/business/economy/fruit-vegetable-imports-from-us-top-1b-for-first-time-5156657.html"
+    },
+    {
+     "id": "v2",
+     "t": "Dollar falls 0.23% against dong as global greenback steadies",
+     "d": "Vietcombank sold dollars at VND26,230, while the black market added 0.27% to VND26,290. The dollar index slipped to 105.979.",
+     "b": [
+      "Vietcombank sold the U.S. dollar at VND26,230 on Friday, down 0.23% from Thursday. On the black market the greenback added 0.27% to VND26,290. For garment exporters who are paid in dollars and pay local costs in dong, the exchange rate directly affects margins.",
+      "Globally the dollar was steady after retreating from a 21-month high on Thursday. The dollar index, which measures the greenback against a basket of currencies, slipped 0.05% to 105.979. Reuters reported that the dollar has risen sharply in recent weeks on expectations of a hawkish Federal Reserve and an equity selloff.",
+      "BBVA's Roberto Cobo described a sustained period of very strong dollar appreciation, noting that the euro tends not to react well to positive news. Vietnam's central exchange rate hit a record this week."
+     ],
+     "kt": "달러, 동 대비 0.23% 하락",
+     "kb": [
+      "비엣콤은행은 금요일 달러 매도 환율을 전날보다 0.23% 내린 26,230동으로 고시했습니다. 암시장에서는 달러가 0.27% 올라 26,290동이었습니다. 달러로 대금을 받고 현지 비용을 동으로 내는 봉제 수출업체에는 환율이 곧 마진에 영향을 줍니다.",
+      "세계 시장에서 달러는 목요일 21개월 최고치에서 물러난 뒤 안정세였습니다. 주요 통화 대비 달러 가치를 나타내는 달러지수는 0.05% 내린 105.979였습니다. 로이터는 연준의 매파적 기조 기대와 주식 매도세로 최근 몇 주간 달러가 크게 올랐다고 전했습니다.",
+      "BBVA의 로베르토 코보 전략가는 달러가 오랜 기간 매우 강하게 올랐고 유로는 호재에도 반응이 좋지 않은 경향이 있다고 말했습니다. 베트남 중앙환율은 이번 주 사상 최고치를 기록했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 18",
+     "url": "https://e.vnexpress.net/news/business/markets/dollar-drops-0-23-against-dong-5157593.html",
+     "sym": [
+      "VND=X",
+      "DX-Y.NYB"
+     ]
+    },
+    {
+     "id": "v3",
+     "t": "HCMC promotes six industrial parks worth $2.18 billion",
+     "d": "The parks span more than 4,000 hectares and need over VND57 trillion in capital to expand industrial space and attract new manufacturing investment.",
+     "b": [
+      "Ho Chi Minh City is promoting investment in six large-scale industrial parks covering more than 4,000 hectares, with total capital above VND57 trillion ($2.18 billion), VnExpress reported. The aim is to expand industrial space and attract new manufacturing investment."
+     ],
+     "kt": "호찌민시, 21억 8천만 달러 규모 산업단지 6곳 투자 유치",
+     "kb": [
+      "호찌민시는 면적이 4,000헥타르가 넘고 총 자본금이 57조 동(21억 8천만 달러)을 웃도는 대규모 산업단지 6곳에 대한 투자 유치에 나섰다고 VnExpress가 전했습니다. 산업 용지를 넓히고 신규 제조 투자를 끌어들이는 것이 목표입니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 17",
+     "url": "https://e.vnexpress.net/infographics/business/hcmc-pushes-for-investment-in-six-industrial-parks-worth-over-2b-5157351.html"
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "name": "Fed",
+   "fixed": "Target range 4.00–4.25%. Next meeting Jan. 26–27.",
+   "items": [
+    {
+     "id": "f1",
+     "t": "Agencies finalize capital rules expected to ease bank requirements",
+     "d": "The rule, effective Jan. 1, 2028, streamlines capital for banks of all sizes. Agencies expect modest cuts for large banks and moderate cuts for smaller ones.",
+     "b": [
+      "The federal bank regulatory agencies finalized a rule to modernize the regulatory capital framework for banks of all sizes, the Federal Reserve said Dec. 10. It streamlines requirements, makes them more risk-sensitive and implements the final parts of the Basel III standards. The final rule is generally similar to proposals issued in March.",
+      "Large, internationally active banks will use one set of calculations instead of two. The rule reduces disincentives for mortgage lending, and banks with $100 billion or more in assets must reflect unrealized gains and losses on certain securities in capital, with a transition period. The Fed also issued a second final rule on measuring systemic risk for the largest bank holding companies.",
+      "The agencies expect capital requirements to decrease modestly for large banks and moderately for smaller banks. The rules take effect on Jan. 1, 2028, with transition periods for some provisions. The action concerns bank supervision, not interest rate policy."
+     ],
+     "kt": "규제당국, 은행 자본 규제 개편안 확정",
+     "kb": [
+      "연방 은행 규제당국은 모든 규모의 은행을 대상으로 한 자본 규제 체계 개편안을 확정했다고 연준이 12월 10일 밝혔습니다. 요건을 간소화하고 위험 민감도를 높이며 바젤 III 기준의 마지막 부분을 반영합니다. 최종안은 3월 제안과 대체로 비슷합니다.",
+      "국제적으로 활동하는 대형 은행은 두 가지가 아닌 한 가지 계산 방식을 쓰게 됩니다. 주택담보대출을 꺼리게 하는 요인도 줄였으며, 자산 1,000억 달러 이상 은행은 일부 증권의 미실현 손익을 자본에 반영해야 하고 이행 기간이 주어집니다. 연준은 대형 은행지주회사의 시스템 위험 측정을 위한 두 번째 최종 규정도 내놓았습니다.",
+      "규제당국은 자본 요건이 대형 은행에서는 소폭, 소형 은행에서는 중간 정도 줄 것으로 예상합니다. 규정은 2028년 1월 1일부터 시행되며 일부 조항에는 이행 기간이 있습니다. 이번 조치는 은행 감독에 관한 것으로 기준금리 정책과는 무관합니다."
+     ],
+     "src": "Federal Reserve",
+     "date": "Dec. 10",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    }
+   ]
+  },
+  {
+   "id": "bigtech",
+   "name": "Big Tech",
+   "items": [
+    {
+     "id": "b1",
+     "t": "Lutnick faces Nvidia grilling; chip stocks jump 8%",
+     "d": "Commerce Secretary Lutnick faced hours of questions on chip diversion to China. Nvidia rose nearly 12% Thursday and the Philadelphia semiconductor index gained over 8%.",
+     "b": [
+      "Commerce Secretary Howard Lutnick faced hours of tense Senate questioning on Thursday over whether his department had done enough to stop advanced AI chips from being diverted to China. He tried to shift blame within the administration and said he expected an indictment soon against former Megaspeed executive Alice Huang.",
+      "Nvidia shares rose nearly 12%, the biggest gain since Jensen Huang returned as CEO in November. The Philadelphia Semiconductor Index rose more than 8%, AMD closed up over 11%, and Nebius and CoreWeave gained nearly 10%. Analyst Dan Ives said the hearing did \"nothing to make Jensen's position at the company worse.\"",
+      "The hearing showed bipartisan support for tighter export controls. Lawmakers are weighing legislation requiring chipmakers to verify where processors end up. Senate Banking Chair Tim Scott said the investigation continues into next year, and the SEC, Justice and Commerce departments and state authorities remain active."
+     ],
+     "kt": "러트닉 청문회 후 엔비디아·반도체주 급등",
+     "kb": [
+      "하워드 러트닉 상무장관은 목요일 첨단 AI 칩이 중국으로 빠져나가는 것을 상무부가 충분히 막았는지를 두고 몇 시간 동안 팽팽한 상원 질의를 받았습니다. 러트닉 장관은 책임을 행정부 내 다른 곳으로 돌리려 했고, 전 메가스피드 임원 앨리스 황에 대한 기소가 곧 있을 것으로 예상한다고 말했습니다.",
+      "엔비디아 주가는 거의 12% 올라 젠슨 황이 11월 CEO로 복귀한 이후 가장 큰 상승폭을 기록했습니다. 필라델피아 반도체지수는 8% 넘게 올랐고 AMD는 11% 넘게, 네비우스와 코어위브는 10% 가까이 상승했습니다. 댄 아이브스 애널리스트는 청문회가 젠슨 황의 입지를 악화시키지 않았다고 평가했습니다.",
+      "청문회는 수출 통제를 강화하자는 초당적 지지를 보여줬습니다. 의회는 칩 제조사가 프로세서의 최종 목적지를 확인하도록 하는 법안을 검토하고 있습니다. 팀 스콧 상원 은행위원장은 조사가 내년까지 이어진다고 밝혔고, SEC와 법무부, 상무부, 주 당국의 조사도 계속되고 있습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 18",
+     "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+     "sym": [
+      "NVDA"
+     ],
+     "v": {
+      "id": "F1L6M18c_vo",
+      "title": "Lutnick Hearing Exposes Cabinet Rift"
+     }
+    },
+    {
+     "id": "b2",
+     "t": "Nvidia makes AI cloud providers police customers' customers",
+     "d": "Documents seen by CNBC show Nvidia wants neoclouds to report suspected export violations and vet downstream users. Some chip shipments may be delayed.",
+     "b": [
+      "Nvidia is asking AI compute providers, known as neoclouds, to report known or suspected violations of new U.S. export controls directly to the chipmaker, CNBC reported from compliance documents. The providers must also vet companies that use computing power downstream and give Nvidia records of those checks on request.",
+      "The documents were shared after new U.S. rules on Nov. 19 cracked down on China's remote access to AI chips. Two people said neoclouds expect some delays in Nvidia chip shipments. Even small cluster sales face new compliance steps, and some GPUs meant for overseas data centers serving Chinese customers returned to the market.",
+      "CEO Jensen Huang told senators on Dec. 3 it is nearly impossible to know who uses chips several layers down. He said leakages happened \"somewhere down the road from our customer's customer's customer.\" Nvidia declined to comment."
+     ],
+     "kt": "엔비디아, AI 클라우드 업체에 고객의 고객까지 감시 요구",
+     "kb": [
+      "CNBC가 입수한 준법 문서에 따르면 엔비디아는 네오클라우드로 불리는 AI 컴퓨팅 업체들에 새 미국 수출 통제의 위반이나 위반 의심 사례를 엔비디아에 직접 보고하라고 요구하고 있습니다. 또 하위 단계에서 컴퓨팅 자원을 쓰는 기업을 심사하고 요청 시 그 기록을 제출해야 합니다.",
+      "이 문서는 중국의 AI 칩 원격 접속을 막는 새 미국 규정이 11월 19일 나온 뒤 업체들에 전달됐습니다. 두 관계자는 네오클라우드가 일부 엔비디아 칩 출하 지연을 예상한다고 말했습니다. 소규모 클러스터 판매에도 새 준법 절차가 적용되며, 중국 고객을 겨냥한 해외 데이터센터용 GPU 일부가 다시 시장에 나왔습니다.",
+      "젠슨 황 CEO는 12월 3일 상원에서 칩이 여러 단계 아래에서 누구에게 쓰이는지 알기는 거의 불가능하다고 말했습니다. 유출은 고객의 고객의 고객 어딘가에서 일어났다고 했습니다. 엔비디아는 논평을 거부했습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 18",
+     "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+     "sym": [
+      "NVDA"
+     ]
+    },
+    {
+     "id": "b3",
+     "t": "Google launches Gemini Helium to cut coding costs",
+     "d": "Google says the model cuts some coding task costs by 20% to 30% and is priced 25% below comparable OpenAI and Anthropic models.",
+     "b": [
+      "Google released Gemini Helium on Friday, an AI model it says can cut the cost of some coding tasks by 20% to 30%. It is built for high-volume work such as fixing bugs and multistep office tasks, and completes coding turns up to twice as fast as Gemini Hydrogen. The savings are Google's own estimates.",
+      "In Google's Antigravity coding platform, a larger model plans complex projects while several Helium instances handle smaller tasks. Developers canceled or reversed Helium's edits 40% less often than its predecessor's. Google is charging 25% less than OpenAI and Anthropic charge for comparable models.",
+      "Helium is rolling out to developers and paying Gemini, Search and Workspace subscribers, with some free users included. Google topped OpenRouter's daily spending list at the end of November for the first time this year, after falling behind rivals in agentic coding."
+     ],
+     "kt": "구글, 코딩 비용 낮추는 제미나이 헬륨 출시",
+     "kb": [
+      "구글은 금요일 일부 코딩 작업 비용을 20~30% 줄일 수 있다는 AI 모델 제미나이 헬륨을 내놓았습니다. 버그 수정이나 여러 단계의 사무 작업 같은 대량 작업용이며, 기존 모델 제미나이 하이드로젠보다 코딩 처리 속도가 최대 두 배 빠르다고 합니다. 절감 효과는 구글의 자체 추정입니다.",
+      "구글의 코딩 플랫폼 안티그래비티에서는 더 큰 모델이 복잡한 프로젝트를 계획하고 여러 헬륨이 작은 작업을 동시에 처리합니다. 개발자가 헬륨의 수정을 취소하거나 되돌리는 비율은 이전 모델보다 40% 낮았습니다. 가격은 OpenAI와 앤트로픽의 비슷한 모델보다 25% 저렴합니다.",
+      "헬륨은 개발자와 제미나이 앱, 검색, 워크스페이스 유료 구독자에게 순차 제공되며 일부 무료 사용자도 쓸 수 있습니다. 구글은 11월 말 오픈라우터의 일일 지출 순위에서 올해 처음 1위를 했는데, 에이전트형 코딩에서 경쟁사에 뒤처졌던 흐름이 바뀐 것입니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 18",
+     "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+     "sym": [
+      "GOOGL"
+     ],
+     "v": {
+      "id": "dqvnZj0SdKo",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs"
+     }
+    },
+    {
+     "id": "b4",
+     "t": "Amazon taps rival Zipline for drone deliveries",
+     "d": "Starting next year, Zipline drones will carry Amazon Now orders and some same-day deliveries, a shift from Amazon's Prime Air-only approach.",
+     "b": [
+      "Amazon is enlisting rival Zipline to handle some of its drone deliveries as it seeks to bring the technology to more of the U.S. Starting next year, Zipline drones will carry orders for Amazon Now, its 30-minute delivery service launched last year, and same-day deliveries at some warehouses.",
+      "The deal is a strategic shift for Amazon, which has relied only on its own Prime Air service. Prime Air is available in 13 states, and an executive projected 1 million drone deliveries this year. Rollout has been slowed by technical problems, regulatory delays, staff cuts and noise complaints.",
+      "Zipline closed a $1.5 billion funding round last month at a $21.5 billion valuation, and has made more than 2.5 million commercial deliveries. Amazon said Zipline will add ultrafast delivery capacity and Prime Air will keep growing."
+     ],
+     "kt": "아마존, 경쟁사 집라인과 드론 배송 제휴",
+     "kb": [
+      "아마존이 미국 더 많은 지역에 드론 배송을 도입하려고 경쟁사 집라인에 일부 드론 배송을 맡깁니다. 내년부터 집라인 드론이 지난해 시작한 30분 배송 서비스 아마존 나우의 주문과 일부 물류센터의 당일 배송을 맡습니다.",
+      "자체 서비스 프라임 에어만 써온 아마존으로서는 전략 변화입니다. 프라임 에어는 13개 주에서 제공되며, 한 임원은 올해 100만 건의 드론 배송을 예상했습니다. 기술 문제, 규제 지연, 인력 감축, 소음 민원이 확대 속도를 늦췄습니다.",
+      "집라인은 지난달 15억 달러 투자를 유치해 기업가치 215억 달러를 인정받았고 누적 상업 배송은 250만 건이 넘습니다. 아마존은 집라인이 초고속 배송 용량을 더하고 프라임 에어도 계속 성장할 것이라고 밝혔습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 18",
+     "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+     "sym": [
+      "AMZN"
+     ]
+    }
+   ]
+  }
+ ]
+}
