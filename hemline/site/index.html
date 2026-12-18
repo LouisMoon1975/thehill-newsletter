@@ -22,6 +22,7 @@ body{background:#fff;color:var(--ink);font-family:Body,Georgia,serif;overscroll-
 body.lock{overflow:hidden}
 button{font:inherit;color:inherit;background:none;border:0;text-align:left;cursor:pointer}
 :focus-visible{outline:2px solid #1D4ED8;outline-offset:2px}
+.ptr :focus-visible{outline:none}
 /* header */
 .band{background:var(--navy);color:#fff;padding:calc(12px + env(safe-area-inset-top,0px)) 18px 13px 22px;position:relative}
 .band .dt{font:500 12px Archivo;color:#B7B9BC}
@@ -172,21 +173,32 @@ body.vid .hd{transform:translateY(-90px)}
 .pl.mini2 .bar .x{height:34px;width:38px}
 .toast{position:fixed;left:50%;bottom:calc(26px + var(--sab));transform:translateX(-50%);background:var(--ink);color:#fff;font:500 14px Archivo;padding:11px 16px;border-radius:8px;z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}
-/* Wide screens (unfolded foldables, tablets): list on the left, the open story or chart in a pane on the right. JS sets html.wide so the switch can run inside a view transition. */
-.wide{--lw:min(44vw,460px)}
-.wide .band,.wide .ar,.wide nav,.wide main,.wide footer{width:var(--lw)}
-.wide .mini{right:auto;width:var(--lw)}
-.wide .band,.wide main,.wide nav{border-right:1px solid var(--line)}
-.wide .sheet{left:var(--lw);top:0;max-height:none;border-radius:0;transform:translateX(102%);box-shadow:none}
-.wide .sheet.on{transform:none}
-.wide .sheet .grab{visibility:hidden;height:18px}
-.wide .sheet .in{max-width:640px;width:100%;margin:0 auto;padding:10px 36px calc(30px + var(--sab))}
+/* Wide screens (unfolded foldables, tablets): the list stays on the left at a slightly larger size; a story, chart or video opens as a card in the space to the right.
+   Very wide (tablet landscape): the markets panel stays open as a first column with its own scroll. JS sets html.wide / html.wide3 so the switch can run inside a view transition. */
+.wide{--mw:0px;--mg:0px;--lw:max(390px,46vw);--z:1;--o:max(16px,calc((100vw - var(--mw) - var(--mg) - var(--lw) - 700px) / 2));--l:calc(var(--o) + var(--mw) + var(--mg));--x:calc(var(--l) + var(--lw) + 20px);--cw:min(680px,calc(100vw - var(--x) - 16px))}
+.wide3{--mw:300px;--mg:20px;--lw:520px;--z:1.1}
+.wide body{background:#EFECE5}
+/* The list is a card that scrolls with the page; markets and the story are cards that scroll on their own. The three sit centred as one group. */
+#col{background:#fff}
+.wide #col{position:fixed;top:20px;bottom:20px;left:var(--l);width:var(--lw);overflow-y:auto;overscroll-behavior:contain;border-radius:14px;box-shadow:0 6px 28px rgba(20,24,30,.13);scrollbar-width:thin}
+.wide #col>*{zoom:var(--z)}
+.wide .mini{left:var(--l);top:20px;right:auto;width:var(--lw);border-radius:14px 14px 0 0}
+.wide #cs svg{max-width:520px}
+.wide .sheet,.wide .pl.sheetv{left:var(--x);right:auto;top:20px;bottom:auto;width:var(--cw);max-height:calc(100dvh - 40px);border-radius:14px;box-shadow:0 6px 28px rgba(20,24,30,.13);transform:translateY(14px);opacity:0;transition:transform .3s var(--ease),opacity .25s,visibility .3s}
+.wide .sheet.on,.wide .pl.sheetv{transform:none;opacity:1}
+.wide .sheet .grab{display:none}
+.wide .sheet .in{padding:18px 58px 26px 30px;zoom:var(--z)}
 .wide .s2.on{z-index:42}
-.wide .art h2{font-size:28px}
-.wide .art p{font-size:17px}
+.cx2{display:none}.wide .cx2{display:grid;position:absolute;top:8px;right:8px;z-index:1}
+.wide .pl.sheetv{overflow:hidden;padding:0}
+.wide .pl.sheetv .bar:before{display:none}
+.wide .pl.sheetv .inf{display:block;max-height:calc(100dvh - 80px - var(--cw) * .5625)}
+.wide .pl.mini2{left:calc(var(--x) + var(--cw) - 320px);right:auto;bottom:20px;width:320px;min-width:0;border-radius:10px;overflow:hidden}
 .wide .it.sel{background:#F3F1EC;box-shadow:inset 3px 0 var(--burg);margin-left:-14px;padding-left:14px;width:calc(100% + 14px)}
-.wide .pl.sheetv{left:var(--lw)}
-main{view-transition-name:list}#as{view-transition-name:art}#cs{view-transition-name:chart}.band{view-transition-name:band}
+.wide3 .drawer{left:var(--o);top:20px;bottom:20px;transform:none;visibility:visible;width:var(--mw);max-width:none;z-index:20;border-radius:14px;box-shadow:0 6px 28px rgba(20,24,30,.13);padding-top:6px}
+.wide3 .drawer header .x,.wide3 .hd{display:none}
+button:focus:not(:focus-visible){outline:none}
+#col{view-transition-name:list}#as{view-transition-name:art}#cs{view-transition-name:chart}.band{view-transition-name:band}
 .mini{view-transition-name:mini}nav{view-transition-name:nav}
 /* Bars of text would smear if stretched: they swap at once and only the list and the pane move. */
 ::view-transition-group(mini),::view-transition-group(nav),::view-transition-group(band),::view-transition-old(mini),::view-transition-old(nav),::view-transition-old(band),::view-transition-new(mini),::view-transition-new(nav),::view-transition-new(band){animation:none}
@@ -198,16 +210,16 @@ main{view-transition-name:list}#as{view-transition-name:art}#cs{view-transition-
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style></head><body>
 <div class="mini" id="mini"><b>The Hemline Herald</b><button class="share" aria-label="Share this issue"></button><i class="thread"></i></div>
-<header class="band"><div class="dt" id="dt">&nbsp;</div><h1>The Hemline Herald</h1><p>Trade, sourcing and markets for garment makers</p><button class="cal" id="cal" aria-label="Past issues" aria-expanded="false" aria-controls="ar"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="2.5"/><path d="M5 12.5h22M11 4.5v5M21 4.5v5M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/><g class="pg"><path d="M5 12.5h22V24.5a2.5 2.5 0 0 1-2.5 2.5h-17A2.5 2.5 0 0 1 5 24.5z" fill="var(--navy)"/><path d="M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/></g></svg></button><button class="share" aria-label="Share this issue"></button><i class="thread"></i></header>
+<div id="col"><header class="band"><div class="dt" id="dt">&nbsp;</div><h1>The Hemline Herald</h1><p>Trade, sourcing and markets for garment makers</p><button class="cal" id="cal" aria-label="Past issues" aria-expanded="false" aria-controls="ar"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="2.5"/><path d="M5 12.5h22M11 4.5v5M21 4.5v5M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/><g class="pg"><path d="M5 12.5h22V24.5a2.5 2.5 0 0 1-2.5 2.5h-17A2.5 2.5 0 0 1 5 24.5z" fill="var(--navy)"/><path d="M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/></g></svg></button><button class="share" aria-label="Share this issue"></button><i class="thread"></i></header>
 <div class="ar" id="ar"><div id="arl"></div></div>
 <nav id="nav" aria-label="Sections"></nav>
 <main id="main"></main>
-<footer id="ft"></footer>
+<footer id="ft"></footer></div>
 <button class="hd" id="hd" aria-label="Open markets panel"></button>
 <div class="scrim" id="sc"></div>
 <aside class="drawer" id="dr" aria-label="Stocks and currencies"></aside>
-<div class="sheet s2" id="cs" role="dialog" aria-label="Price chart"><div class="grab"></div><div class="in ch"></div></div>
-<div class="sheet" id="as" role="dialog" aria-label="Article"><div class="grab"></div><div class="in art"></div></div>
+<div class="sheet s2" id="cs" role="dialog" aria-label="Price chart"><div class="grab"></div><button class="x cx2" aria-label="Close"></button><div class="in ch"></div></div>
+<div class="sheet" id="as" role="dialog" aria-label="Article"><div class="grab"></div><button class="x cx2" aria-label="Close"></button><div class="in art"></div></div>
 <div class="pl" id="pl" role="dialog" aria-label="Video"><div class="bar" id="pb"><button class="x f" aria-label="Full screen"></button><button class="x m" aria-label="Shrink to small player"></button><button class="x c" aria-label="Close video"></button></div><div class="fr" id="fr"></div><div class="inf art" id="pi"></div></div>
 <div class="toast" id="to" role="status"></div>
 <script>
@@ -222,15 +234,19 @@ let IS,PX={},ITEMS={},lang='en';try{lang=localStorage.hhLang||'en'}catch(e){}
 /* Layers: every open layer owns one history entry, so the phone's back button closes the top one. */
 const stack=[];let after=null;
 function layer(close){
-  if(V.state==='sheet'&&stack.at(-1)===V.back){V.mini();stack[stack.length-1]=close;return}
+  /* Phones: anything opened over a playing video shrinks it. Wide screens: only another card does (past issues and the markets panel sit elsewhere). */
+  if(V.state==='sheet'&&stack.at(-1)===V.back&&(close.card||!WIDE())){V.mini();stack[stack.length-1]=close;return}
+  if(close.card&&WIDE()){if(V.state==='sheet')V.mini();if(stack.at(-1)?.card){stack.pop()();stack.push(close);return}}
   stack.push(close);history.pushState({n:stack.length},'');
 }
 function back(fn){after=fn||null;history.back()}
 addEventListener('popstate',e=>{const n=e.state?.n||0;while(stack.length>n)stack.pop()();const f=after;after=null;f&&f()});
 history.replaceState({n:0},'');
+/* Focus rings only for keyboard use: a tap or click hides them, a key brings them back. */
+addEventListener('pointerdown',()=>document.documentElement.classList.add('ptr'),true);addEventListener('keydown',()=>document.documentElement.classList.remove('ptr'),true);
 const WIDE=()=>document.documentElement.classList.contains('wide');
 const lock=()=>document.body.classList.toggle('lock',!!document.querySelector(WIDE()?'.drawer.on':'.drawer.on,.sheet.on'));
-const scrim=()=>{rest();const w=WIDE(),a=!w&&$('as').classList.contains('on'),c=!w&&$('cs').classList.contains('on'),d=$('dr').classList.contains('on');$('sc').classList.toggle('on',a||c||d);$('sc').style.zIndex=a||c?39:30;lock();V.place()};
+const scrim=()=>{const w=WIDE(),a=!w&&$('as').classList.contains('on'),c=!w&&$('cs').classList.contains('on'),d=$('dr').classList.contains('on');$('sc').classList.toggle('on',a||c||d);$('sc').style.zIndex=a||c?39:30;lock();V.place()};
 $('sc').onclick=()=>back();
 
 /* Drag on a handle. axis y: down = positive. done(distance, velocity) */
@@ -243,19 +259,15 @@ function drag(el,axis,move,done){
 }
 function sheetDrag(el){drag(el.querySelector('.grab'),'y',d=>{el.classList.add('drag');el.style.transform=`translateY(${Math.max(0,d)}px)`},(d,v)=>{el.classList.remove('drag');el.style.transform='';if(d>90||v>.6)back()})}
 sheetDrag($('as'));sheetDrag($('cs'));
+document.querySelectorAll('.cx2').forEach(b=>{b.innerHTML=X;b.onclick=()=>back()});
 
 /* articles */
 function artHTML(it){const k=lang==='ko';return `<div class="row"><span class="lab">${esc(it.sec)}</span><span class="lg"><button data-l="en" aria-pressed="${!k}">EN</button><button data-l="ko" aria-pressed="${k}">KO</button></span></div><h2 lang="${lang}">${esc(k?it.kt:it.t)}</h2>${(k?it.kb:it.b).map(p=>`<p lang="${lang}">${esc(p)}</p>`).join('')}<div class="src">${esc(it.src)}, ${esc(it.date)}<br><a href="${link(it.url)}" target="_blank" rel="noopener">${k?'원문 보기':'Read the original'}</a></div>`}
 function paint(el,it){el.classList.toggle('ko',lang==='ko');el.innerHTML=artHTML(it);el.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.hhLang=lang}catch(e){}paint(el,it)})}
-function openArt(it){const el=$('as'),i=el.querySelector('.in');layer(()=>{el.classList.remove('on');scrim()});delete el.dataset.rest;paint(i,it);i.scrollTop=0;el.classList.add('on');sel(it.id);scrim()}
+function openArt(it){const el=$('as'),i=el.querySelector('.in');layer(Object.assign(()=>{el.classList.remove('on');scrim()},{card:1}));paint(i,it);i.scrollTop=0;el.classList.add('on');sel(it.id);scrim()}
 const sel=id=>document.querySelectorAll('.it').forEach(b=>b.classList.toggle('sel',b.dataset.i===id));
-/* On a wide screen the pane is never empty: with nothing open it shows the day's lead story, without a history entry. Folding back removes that resting story. */
-function rest(){const el=$('as');
-  if(!WIDE()){if(el.dataset.rest){delete el.dataset.rest;el.classList.remove('on')}return}
-  if(!IS||el.classList.contains('on')&&!el.dataset.rest)return;const it=ITEMS[IS.today[0].id];if(!it)return;
-  if(el.dataset.rest!==it.id){paint(el.querySelector('.in'),it);el.querySelector('.in').scrollTop=0}el.dataset.rest=it.id;el.classList.add('on');sel(it.id)}
-let ww=null;function fit(){const w=innerWidth>=700;if(w===ww)return;const first=ww===null;ww=w;
-  const go=()=>{document.documentElement.classList.toggle('wide',w);scrim();document.querySelector('.it.sel')?.scrollIntoView({block:'nearest'});SPY()};
+let ww=null;function fit(){const w=innerWidth>=1200?3:innerWidth>=700?2:0;if(w===ww)return;const first=ww===null;ww=w;
+  const go=()=>{document.documentElement.classList.toggle('wide',w>0);document.documentElement.classList.toggle('wide3',w===3);if(w===3&&$('dr').classList.contains('on'))back();scrim();document.querySelector('.it.sel')?.scrollIntoView({block:'nearest'});SPY()};
   if(first||!document.startViewTransition||matchMedia('(prefers-reduced-motion:reduce)').matches)go();else document.startViewTransition(go)}
 addEventListener('resize',fit);
 
@@ -263,14 +275,14 @@ addEventListener('resize',fit);
 const V={state:null,it:null,yt:null,
   back(){V.kill?V.stop():V.mini();V.kill=false},
   set(s){V.state=s;const p=$('pl');p.classList.toggle('sheetv',s==='sheet');p.classList.toggle('mini2',s==='mini');p.classList.remove('tall');document.body.classList.toggle('vid',s==='sheet');V.place()},
-  place(){const a=document.querySelector('.sheet.on');$('pl').style.bottom=V.state==='mini'&&a?(Math.min(a.offsetHeight,innerHeight*.69)+8)+'px':''},
+  place(){const a=!WIDE()&&document.querySelector('.sheet.on');$('pl').style.bottom=V.state==='mini'&&a?(Math.min(a.offsetHeight,innerHeight*.69)+8)+'px':''},
   mini(){V.set('mini')},
   stop(){V.set(null);V.yt?.destroy?.();V.yt=null;$('fr').innerHTML='';V.it=null},
   close(){if(V.state==='sheet'){V.kill=true;back()}else V.stop()},
   expand(){if(V.state!=='mini')return;V.set('sheet');stack.push(V.back);history.pushState({n:stack.length},'')},
   open(it){
-    const same=V.it===it;V.it=it;paint($('pi'),it);$('pb').dataset.t=it.v.title;
-    if(V.state!=='sheet'){V.set('sheet');stack.push(V.back);history.pushState({n:stack.length},'')}
+    const same=V.it===it;V.it=it;sel(it.id);paint($('pi'),it);$('pb').dataset.t=it.v.title;
+    if(V.state!=='sheet'){V.set('sheet');if(WIDE()&&stack.at(-1)?.card){stack.pop()();stack.push(V.back)}else{stack.push(V.back);history.pushState({n:stack.length},'')}}
     if(same&&V.yt)return;
     if(V.yt?.loadVideoById){V.yt.loadVideoById(it.v.id);return}
     const fail=()=>{$('fr').innerHTML=`<div class="msg">This video cannot play here.<br><a href="https://www.youtube.com/watch?v=${esc(it.v.id)}" target="_blank" rel="noopener">Watch on YouTube</a></div>`;V.yt=null};
@@ -318,7 +330,7 @@ drag($('hd'),'x',d=>{$('dr').classList.add('drag');$('dr').style.visibility='vis
 /* A tap opens on click, not pointerup: otherwise the same tap lands on the new scrim and closes it. */
 $('hd').onclick=openDrawer;
 {let x=null,y;const D=$('dr');D.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
- D.addEventListener('touchend',e=>{const a=e.changedTouches[0];if(x!==null&&x-a.clientX>60&&Math.abs(a.clientY-y)<50)back();x=null})}
+ D.addEventListener('touchend',e=>{const a=e.changedTouches[0];if(x!==null&&!document.documentElement.classList.contains('wide3')&&x-a.clientX>60&&Math.abs(a.clientY-y)<50)back();x=null})}
 /* Chart sheet: closes from prices.json draw at once; data/px/<symbol>.json (open/high/low/close/volume) replaces them when it arrives. */
 const pxName=s=>s.replace(/[^A-Za-z0-9.-]/g,'_');  // same rule as fetch_prices.py
 const ST={ty:'line',iv:'D',ma:0,vol:0,hl:0},PXB={};
@@ -327,7 +339,7 @@ const weekly=B=>{const o=[];B.forEach(r=>{const t=new Date(r[0]+'T00:00Z'),k=new
 const fv=q=>q>=1e9?(q/1e9).toFixed(1)+'B':q>=1e6?(q/1e6).toFixed(1)+'M':Math.round(q/1e3)+'K';
 function openChart(i){
   const el=$('cs'),box=el.querySelector('.in'),fx=/=|DX-Y/.test(i.s);let r=63,B=PXB[i.s]||i.h.map(([d,c])=>[d,c,c,c,c,0]);
-  layer(()=>{el.classList.remove('on');scrim()});
+  layer(Object.assign(()=>{el.classList.remove('on');scrim()},{card:1}));
   const rels=Object.values(ITEMS).filter(a=>a.sym?.includes(i.s));
   box.dataset.s=i.s;
   if(!PXB[i.s])get(`data/px/${pxName(i.s)}.json`).then(b=>{PXB[i.s]=b;if(box.dataset.s===i.s&&el.classList.contains('on')){B=b;draw()}}).catch(()=>{});
@@ -399,13 +411,14 @@ function build(d){
   links.forEach((a,k)=>a.onclick=e=>{e.preventDefault();secs[k].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
   if(OLD)$('old').onclick=()=>back();
   let cur=-1;SPY=()=>{
-    const past=scrollY>document.querySelector('.band').offsetHeight-46;$('mini').classList.toggle('on',past);$('nav').classList.toggle('low',past);
-    let k=0;secs.forEach((s,n)=>{if(s.getBoundingClientRect().top<130)k=n});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)k=secs.length-1;
+    const C=$('col'),w=WIDE(),y=w?C.scrollTop:scrollY,past=y>document.querySelector('.band').offsetHeight-46;$('mini').classList.toggle('on',past);$('nav').classList.toggle('low',past);
+    let k=0;secs.forEach((s,n)=>{if(s.getBoundingClientRect().top<(w?150:130))k=n});if(w?y+C.clientHeight>=C.scrollHeight-4:innerHeight+y>=document.documentElement.scrollHeight-4)k=secs.length-1;
     if(k!==cur){cur=k;links.forEach((a,n)=>{a.classList.toggle('on',n===k);n===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});const a=links[k];$('nav').scrollTo({left:a.offsetLeft-$('nav').clientWidth/2+a.offsetWidth/2})}
   };
-  SPY();if($('as').dataset.rest)delete $('as').dataset.rest,$('as').classList.remove('on');scrim();
+  SPY();
 }
-addEventListener('scroll',()=>SPY(),{passive:true});
+addEventListener('scroll',()=>SPY(),{passive:true});$('col').addEventListener('scroll',()=>SPY(),{passive:true});
+const toTop=()=>{scrollTo(0,0);$('col').scrollTo(0,0)};
 /* Past issues. The list owns one history entry; an old issue owns another, so back returns to today. */
 function openArchive(){
   const c=$('cal');if($('ar').classList.contains('on'))return back();
@@ -423,8 +436,8 @@ function pick(date){
     if(date===(OLD||TODAY.date))return;
     if(date===TODAY.date)return back();
     load(`data/archive/${date}.json`).then(d=>{
-      if(!OLD)layer(()=>{OLD=null;build(TODAY);scrollTo(0,0)});
-      OLD=date;build(d);scrollTo(0,0);
+      if(!OLD)layer(()=>{OLD=null;build(TODAY);toTop()});
+      OLD=date;build(d);toTop();
     }).catch(()=>toast('That issue could not be loaded.'));
   });
 }
