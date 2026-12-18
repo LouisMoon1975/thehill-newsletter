@@ -175,9 +175,9 @@ body.vid .hd{transform:translateY(-90px)}
 .toast.on{opacity:1}
 /* Wide screens (unfolded foldables, tablets): the list stays on the left at a slightly larger size; a story, chart or video opens as a card in the space to the right.
    Very wide (tablet landscape): the markets panel stays open as a first column with its own scroll. JS sets html.wide / html.wide3 so the switch can run inside a view transition. */
-.wide{--mw:0px;--mg:0px;--lw:max(390px,46vw);--z:1;--o:max(16px,calc((100vw - var(--mw) - var(--mg) - var(--lw) - 700px) / 2));--l:calc(var(--o) + var(--mw) + var(--mg));--x:calc(var(--l) + var(--lw) + 20px);--cw:min(680px,calc(100vw - var(--x) - 16px))}
-.wide3{--mw:300px;--mg:20px;--lw:520px;--z:1.1}
-.wide body{background:#EFECE5}
+.wide{--mw:0px;--mg:0px;--lw:max(390px,46vw);--z:1;--hd:#F1F0EC;--ar:#E6E5E0;--hl:#E2E0DA;--e:16px;--o:max(var(--e),calc((100vw - var(--mw) - var(--mg) - var(--lw) - 692px) / 2));--l:calc(var(--o) + var(--mw) + var(--mg));--x:calc(var(--l) + var(--lw) + 12px);--cw:min(680px,calc(100vw - var(--x) - var(--e)))}
+.wide3{--e:24px;--mw:300px;--mg:12px;--lw:520px;--z:1.1}
+.wide body{background:#666A6F}
 /* The list is a card that scrolls with the page; markets and the story are cards that scroll on their own. The three sit centred as one group. */
 #col{background:#fff}
 .wide #col{position:fixed;top:20px;bottom:20px;left:var(--l);width:var(--lw);overflow-y:auto;overscroll-behavior:contain;border-radius:14px;box-shadow:0 6px 28px rgba(20,24,30,.13);scrollbar-width:thin}
@@ -194,10 +194,30 @@ body.vid .hd{transform:translateY(-90px)}
 .wide .pl.sheetv .bar:before{display:none}
 .wide .pl.sheetv .inf{display:block;max-height:calc(100dvh - 80px - var(--cw) * .5625)}
 .wide .pl.mini2{left:calc(var(--x) + var(--cw) - 320px);right:auto;bottom:20px;width:320px;min-width:0;border-radius:10px;overflow:hidden}
-.wide .it.sel{background:#F3F1EC;box-shadow:inset 3px 0 var(--burg);margin-left:-14px;padding-left:14px;width:calc(100% + 14px)}
+.wide .it.sel{background:var(--hd);box-shadow:inset 3px 0 var(--burg);margin-left:-14px;padding-left:14px;width:calc(100% + 14px)}
 .wide3 .drawer{left:var(--o);top:20px;bottom:20px;transform:none;visibility:visible;width:var(--mw);max-width:none;z-index:20;border-radius:14px;box-shadow:0 6px 28px rgba(20,24,30,.13);padding-top:6px}
 .wide3 .drawer header .x,.wide3 .hd{display:none}
 button:focus:not(:focus-visible){outline:none}
+/* Charcoal desk, white cards, each with an off-white header band (--navy is charcoal, the name is old). */
+.wide #col,.wide .sheet,.wide3 .drawer,.wide .pl.sheetv{box-shadow:0 0 0 1px rgba(255,255,255,.06)}
+.wide .band,.wide .mini{background:var(--hd);color:var(--navy)}
+.wide .band{border-bottom:1px solid var(--hl)}
+.wide .band .dt,.wide .band p{color:#55575A}
+.wide .band h1,.wide .mini b{-webkit-text-stroke-color:var(--navy)}
+.wide .share:not(.sewing),.wide .cal{color:var(--navy)}
+.wide .share.sewing,.wide .cal[aria-expanded=true]{color:var(--burg)}
+.wide .ar{background:var(--ar);color:var(--navy)}
+.wide .ar .lab{color:var(--burg)}.wide .ar small{color:#6B6D70}
+.wide .ai{border-top-color:rgba(0,0,0,.08)}.wide .ai b{color:#4A4C50}
+.wide .ai[aria-current]{border-left-color:var(--burg);background:rgba(0,0,0,.04)}
+.wide .sheet{overflow:hidden}.wide .sheet .cx2{z-index:3}
+.mt{display:none}.wide .mt{display:inline;font-style:normal;font-weight:500;letter-spacing:0;text-transform:none;color:#6B6D70}
+.wide .art .row,.wide .ch h2{position:sticky;top:-18px;z-index:1;margin:-18px -58px 16px -30px;padding:10px 58px 10px 30px;min-height:58px;background:var(--hd);border-bottom:1px solid var(--hl)}
+.wide .ch h2{padding-top:16px}
+.wide .pl .art .row{top:-6px;margin:-6px -20px 14px;padding:10px 20px}
+.wide .pl .bar{background:var(--hd);border-bottom:1px solid var(--hl)}
+.wide3 .drawer{padding-top:0}
+.wide3 .drawer header{position:sticky;top:0;z-index:1;background:var(--hd);padding:14px 8px 12px 18px;border-bottom:1px solid var(--hl);margin-bottom:6px}
 #col{view-transition-name:list}#as{view-transition-name:art}#cs{view-transition-name:chart}.band{view-transition-name:band}
 .mini{view-transition-name:mini}nav{view-transition-name:nav}
 /* Bars of text would smear if stretched: they swap at once and only the list and the pane move. */
@@ -262,7 +282,7 @@ sheetDrag($('as'));sheetDrag($('cs'));
 document.querySelectorAll('.cx2').forEach(b=>{b.innerHTML=X;b.onclick=()=>back()});
 
 /* articles */
-function artHTML(it){const k=lang==='ko';return `<div class="row"><span class="lab">${esc(it.sec)}</span><span class="lg"><button data-l="en" aria-pressed="${!k}">EN</button><button data-l="ko" aria-pressed="${k}">KO</button></span></div><h2 lang="${lang}">${esc(k?it.kt:it.t)}</h2>${(k?it.kb:it.b).map(p=>`<p lang="${lang}">${esc(p)}</p>`).join('')}<div class="src">${esc(it.src)}, ${esc(it.date)}<br><a href="${link(it.url)}" target="_blank" rel="noopener">${k?'원문 보기':'Read the original'}</a></div>`}
+function artHTML(it){const k=lang==='ko';return `<div class="row"><span class="lab">${esc(it.sec)}<i class="mt"> &middot; ${esc(it.src)}, ${esc(it.date)}</i></span><span class="lg"><button data-l="en" aria-pressed="${!k}">EN</button><button data-l="ko" aria-pressed="${k}">KO</button></span></div><h2 lang="${lang}">${esc(k?it.kt:it.t)}</h2>${(k?it.kb:it.b).map(p=>`<p lang="${lang}">${esc(p)}</p>`).join('')}<div class="src">${esc(it.src)}, ${esc(it.date)}<br><a href="${link(it.url)}" target="_blank" rel="noopener">${k?'원문 보기':'Read the original'}</a></div>`}
 function paint(el,it){el.classList.toggle('ko',lang==='ko');el.innerHTML=artHTML(it);el.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.hhLang=lang}catch(e){}paint(el,it)})}
 function openArt(it){const el=$('as'),i=el.querySelector('.in');layer(Object.assign(()=>{el.classList.remove('on');scrim()},{card:1}));paint(i,it);i.scrollTop=0;el.classList.add('on');sel(it.id);scrim()}
 const sel=id=>document.querySelectorAll('.it').forEach(b=>b.classList.toggle('sel',b.dataset.i===id));
