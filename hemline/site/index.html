@@ -175,9 +175,9 @@ body.vid .hd{transform:translateY(-90px)}
 .toast.on{opacity:1}
 /* Wide screens (unfolded foldables, tablets): the list stays on the left at a slightly larger size; a story, chart or video opens as a card in the space to the right.
    Very wide (tablet landscape): the markets panel stays open as a first column with its own scroll. JS sets html.wide / html.wide3 so the switch can run inside a view transition. */
-.wide{--mw:0px;--mg:0px;--lw:max(390px,46vw);--z:1;--hd:#F1F0EC;--ar:#E6E5E0;--hl:#E2E0DA;--e:16px;--o:max(var(--e),calc((100vw - var(--mw) - var(--mg) - var(--lw) - 692px) / 2));--l:calc(var(--o) + var(--mw) + var(--mg));--x:calc(var(--l) + var(--lw) + 12px);--cw:min(680px,calc(100vw - var(--x) - var(--e)))}
+.wide{--mw:0px;--mg:0px;--lw:max(390px,46vw);--z:1;--hd:#E6E4DE;--ar:#DCDAD3;--hl:#D3D0C8;--e:16px;--o:max(var(--e),calc((100vw - var(--mw) - var(--mg) - var(--lw) - 692px) / 2));--l:calc(var(--o) + var(--mw) + var(--mg));--x:calc(var(--l) + var(--lw) + 12px);--cw:min(680px,calc(100vw - var(--x) - var(--e)))}
 .wide3{--e:24px;--mw:300px;--mg:12px;--lw:520px;--z:1.1}
-.wide body{background:#666A6F}
+.wide body{background:#9CA0A5}
 /* The list is a card that scrolls with the page; markets and the story are cards that scroll on their own. The three sit centred as one group. */
 #col{background:#fff}
 .wide #col{position:fixed;top:20px;bottom:20px;left:var(--l);width:var(--lw);overflow-y:auto;overscroll-behavior:contain;border-radius:14px;box-shadow:0 6px 28px rgba(20,24,30,.13);scrollbar-width:thin}
@@ -207,11 +207,11 @@ button:focus:not(:focus-visible){outline:none}
 .wide .share:not(.sewing),.wide .cal{color:var(--navy)}
 .wide .share.sewing,.wide .cal[aria-expanded=true]{color:var(--burg)}
 .wide .ar{background:var(--ar);color:var(--navy)}
-.wide .ar .lab{color:var(--burg)}.wide .ar small{color:#6B6D70}
+.wide .ar .lab{color:var(--burg)}.wide .ar small{color:#55575A}
 .wide .ai{border-top-color:rgba(0,0,0,.08)}.wide .ai b{color:#4A4C50}
 .wide .ai[aria-current]{border-left-color:var(--burg);background:rgba(0,0,0,.04)}
 .wide .sheet{overflow:hidden}.wide .sheet .cx2{z-index:3}
-.mt{display:none}.wide .mt{display:inline;font-style:normal;font-weight:500;letter-spacing:0;text-transform:none;color:#6B6D70}
+.mt{display:none}.wide .mt{display:inline;font-style:normal;font-weight:500;letter-spacing:0;text-transform:none;color:#55575A}
 .wide .art .row,.wide .ch h2{position:sticky;top:-18px;z-index:1;margin:-18px -58px 16px -30px;padding:10px 58px 10px 30px;min-height:58px;background:var(--hd);border-bottom:1px solid var(--hl)}
 .wide .ch h2{padding-top:16px}
 .wide .pl .art .row{top:-6px;margin:-6px -20px 14px;padding:10px 20px}
