@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-20",
+ "dateline": "Sunday, Dec. 20, 2026",
+ "short": "Dec. 20",
+ "no": "",
+ "today": [
+  {
+   "t": "Anthropic tops $2 trillion after 12% jump",
+   "id": "m1"
+  },
+  {
+   "t": "Indonesia locks in 18% cap on U.S. tariffs",
+   "id": "s1"
+  },
+  {
+   "t": "Judge opens tariff refunds to small importers",
+   "id": "t2"
+  }
+ ],
+ "sections": [
+  {
+   "id": "markets",
+   "name": "Markets",
+   "items": [
+    {
+     "id": "m1",
+     "t": "Anthropic closes above $2 trillion market cap after 12% jump",
+     "d": "Anthropic shares rose 12% on Friday, pushing its value past $2 trillion for the first time, a month after a record IPO that started rockily.",
+     "b": [
+      "Anthropic shares closed up 12% on Friday, lifting the AI company's market capitalization above $2 trillion for the first time. The company carried out a record IPO in November, but trading began rockily as Wall Street grew weary of the industry's multitrillion-dollar infrastructure buildout.",
+      "Confidence in the AI trade has since rebounded, and Anthropic has posted only two down days since Nov. 25. The company is expected to join the Nasdaq-100 when the market opens on Monday, which likely helped this week's rally. Piper Sandler also initiated coverage with an overweight rating and a $170 price target.",
+      "Investors are bullish on Anthropic's position in the enterprise market and its ability to help companies harden systems against a growing wave of AI-enabled cyberattacks. For apparel makers, the AI rally matters mainly through its pull on U.S. stock indexes and consumer wealth."
+     ],
+     "kt": "앤트로픽, 시가총액 2조 달러 첫 돌파",
+     "kb": [
+      "앤트로픽 주가가 금요일 12% 급등하며 마감해 시가총액이 처음으로 2조 달러를 넘었습니다. 회사는 11월 사상 최대 규모의 기업공개를 마쳤지만, 업계의 수조 달러 규모 인프라 투자가 타당한지에 대한 월가의 피로감 속에 초반 거래는 순탄치 않았습니다.",
+      "이후 AI 거래에 대한 신뢰가 회복됐고, 앤트로픽은 11월 25일 이후 하락한 날이 이틀뿐입니다. 월요일 장 개시와 함께 나스닥100에 편입될 것으로 예상되는 점도 이번 주 상승에 힘을 보탰을 것으로 보입니다. 파이퍼샌들러는 투자의견 비중확대, 목표주가 170달러로 분석을 개시했습니다.",
+      "투자자들은 기업 시장에서의 입지와 AI를 이용한 사이버 공격 증가에 대응해 기업의 시스템을 강화하도록 돕는 능력을 높이 평가합니다. 의류 제조업체에는 AI 랠리가 미국 증시와 소비자 자산에 미치는 영향이 주로 중요합니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 18",
+     "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+     "sym": [
+      "ANT",
+      "^IXIC"
+     ]
+    },
+    {
+     "id": "m2",
+     "t": "Lenders grow wary of AI debt, tightening data center financing",
+     "d": "Lenders are getting pickier about funding the data center boom as costs rise; Morgan Stanley expects credit markets to fund over half of $3.8 trillion in spending.",
+     "b": [
+      "Lenders are increasingly wary of financing the global data center build-out and its mounting debt load, raising the bar for projects they will fund and the price they charge. Morgan Stanley expects credit markets to finance more than half of roughly $3.8 trillion in hyperscaler spending from 2026 through 2028.",
+      "S&P Global Ratings says investors are not questioning AI demand but whether companies can generate enough cash to support the scale of spending. The Bank for International Settlements found credit default swap spreads for AI hyperscalers rose 36 basis points between June 1 and Oct. 21, versus 8 for other tech firms.",
+      "Expectations of further Fed rate hikes in 2027 add pressure. Still, S&P's Naveen Sarma said financing is more expensive and difficult but deals are still moving forward. Investors are becoming more selective about which AI projects they fund."
+     ],
+     "kt": "월가, AI 부채 경계 확대 데이터센터 대출 문턱 높아져",
+     "kb": [
+      "대출 기관들이 전 세계 데이터센터 건설과 늘어나는 부채 부담에 대한 경계를 높이고 있으며, 자금을 대는 프로젝트의 기준과 금리도 높아지고 있습니다. 모건스탠리는 2026년부터 2028년까지 약 3조 8,000억 달러에 이르는 하이퍼스케일러 지출의 절반 넘게를 신용시장이 조달할 것으로 예상합니다.",
+      "S&P글로벌레이팅스는 투자자들이 AI 수요가 아니라 기업이 막대한 투자를 뒷받침할 현금을 충분히 만들 수 있는지를 따진다고 설명합니다. 국제결제은행에 따르면 AI 하이퍼스케일러의 신용부도스와프 스프레드는 6월 1일부터 10월 21일까지 36bp 올라, 다른 기술 기업의 8bp를 크게 웃돌았습니다.",
+      "2027년 연준의 추가 금리 인상 전망도 부담을 더합니다. 다만 S&P의 나빈 사르마는 자금 조달이 더 비싸고 어려워졌지만 거래는 계속 진행되고 있다고 말했습니다. 투자자들은 어떤 AI 프로젝트에 돈을 댈지 더 가려 보고 있습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 17",
+     "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+     "sym": [
+      "NVDA",
+      "MSFT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "name": "Trade",
+   "items": [
+    {
+     "id": "t1",
+     "t": "U.S. container imports hit 2.41 million TEUs in November, up 10.3%",
+     "d": "Descartes data show the second-highest November on record, though China-origin volume fell 18.5% from October after four straight monthly gains.",
+     "b": [
+      "U.S. container imports in November totaled 2,407,104 TEUs, up 10.3% from a year earlier and the second-highest November on record, according to Descartes Systems Group's December Global Shipping Report. Imports from China fell 18.5% from October to 804,843 TEUs, ending four straight monthly increases.",
+      "China-origin volume was still 12.9% above a year earlier. Through the first 11 months of 2026, imports reached 26.6 million TEUs, up 2.9% from the same period in 2025. Nine of the top 10 U.S. ports recorded lower volumes than in October, and delays eased at seven of ten.",
+      "Descartes listed three shipping risks for 2027: security concerns in the Middle East, changes to Suez Canal routings, and renewed draft restrictions at the Panama Canal. It called November's drop a normal seasonal decline from an October record."
+     ],
+     "kt": "미국 11월 컨테이너 수입 241만 TEU, 10.3% 증가",
+     "kb": [
+      "디카르트 시스템즈 그룹의 12월 글로벌 해운 보고서에 따르면 11월 미국 컨테이너 수입은 240만 7,104TEU로 전년 대비 10.3% 늘었으며 11월 기준 역대 두 번째로 많았습니다. 중국발 물량은 10월보다 18.5% 줄어든 80만 4,843TEU로, 4개월 연속 증가세가 끝났습니다.",
+      "그래도 중국발 물량은 1년 전보다 12.9% 많았습니다. 올해 1~11월 수입은 2,661만 TEU로 지난해 같은 기간보다 2.9% 늘었습니다. 미국 주요 10개 항만 가운데 9곳은 10월보다 물량이 줄었고, 7곳은 지연이 완화됐습니다.",
+      "디카르트는 2027년 해운 위험 요인으로 중동 보안 문제, 수에즈 운하 항로 변화, 파나마 운하의 흘수 제한 재개를 꼽았습니다. 11월 감소는 10월 기록적 물량에서 오는 계절적 감소라고 설명했습니다."
+     ],
+     "src": "FreightWaves",
+     "date": "Dec. 17",
+     "url": "https://www.freightwaves.com/news/us-container-imports-reached-2-41-million-teus-in-november-up-10-3-year-over-year"
+    },
+    {
+     "id": "t2",
+     "t": "Judge opens tariff refunds to smaller importers, up to $30 billion",
+     "d": "A Manhattan judge ordered the government to widen its refund system within 60 days for importers shut out of IEEPA tariff reimbursements.",
+     "b": [
+      "The Trump administration agreed Friday to begin processing potentially billions of dollars in refunds for smaller importers excluded from earlier reimbursements of tariffs the Supreme Court found were illegally collected. Judge Richard Eaton in Manhattan ordered the government to update its refund system and open access to more importers within 60 days.",
+      "The ruling could let smaller importers recover as much as $30 billion in IEEPA tariffs. Customs officials said that as of Nov. 24 they had returned $138 billion of an estimated $166 billion collected. The government is considering appealing, but Eaton said he is not inclined to delay implementation if it does.",
+      "Attorneys for the importers said the order clears the way for tens of thousands of firms to get refunds without filing their own lawsuits. The earlier system favored large companies with resources to file applications, even though smaller importers paid most of the duties."
+     ],
+     "kt": "판사, 중소 수입업체에도 관세 환급 확대 명령",
+     "kb": [
+      "트럼프 행정부는 금요일 대법원이 불법 징수라고 판단한 관세에 대해 기존 환급에서 제외된 중소 수입업체의 환급 처리를 시작하기로 했습니다. 맨해튼의 리처드 이턴 판사는 정부가 60일 안에 환급 시스템을 개선해 더 많은 수입업체가 이용할 수 있게 하라고 명령했습니다.",
+      "이번 판결로 중소 수입업체는 IEEPA 관세를 최대 300억 달러까지 돌려받을 수 있습니다. 세관 당국은 11월 24일 기준 징수액으로 추정되는 1,660억 달러 가운데 1,380억 달러를 환급했다고 밝혔습니다. 정부는 항소를 검토 중이지만 이턴 판사는 항소하더라도 시행을 늦출 생각이 없다고 밝혔습니다.",
+      "수입업체 측 변호인단은 수만 개 기업이 자체 소송 없이 환급받을 길이 열렸다고 평가했습니다. 기존 시스템은 신청 여력이 있는 대기업에 유리했고, 관세를 낸 기업 대다수는 중소 업체였습니다."
+     ],
+     "src": "The Daily Star (Reuters)",
+     "date": "Dec. 20",
+     "url": "https://www.thedailystar.net/business/global-economy/news/us-agrees-extend-trump-tariff-refunds-smaller-importers-4364886"
+    },
+    {
+     "id": "t3",
+     "t": "U.S. and Colombia reach framework for reciprocal trade agreement",
+     "d": "The White House says the deal opens Colombia's market of more than 50 million consumers to U.S. goods, with a final text to be prepared in coming weeks.",
+     "b": [
+      "The United States and Colombia reached a framework for an Agreement on Reciprocal Trade, according to a USTR fact sheet. President Trump announced the deal, which the White House says will give American products greater access to Colombia's market of more than 50 million consumers.",
+      "The two countries will finalize the agreement and prepare it for signature in the coming weeks. The fact sheet says the deal will eliminate long-standing trade barriers facing U.S. exporters. For Vietnam's apparel makers, it shows Washington is still signing bilateral frameworks with its trading partners."
+     ],
+     "kt": "미국·콜롬비아, 상호 무역협정 틀에 합의",
+     "kb": [
+      "미국과 콜롬비아가 상호 무역협정의 틀에 합의했다고 미 무역대표부(USTR)가 밝혔습니다. 트럼프 대통령이 발표한 이번 합의로 미국 제품이 5,000만 명이 넘는 콜롬비아 소비자 시장에 더 쉽게 진출할 수 있다고 백악관은 설명합니다.",
+      "양국은 앞으로 몇 주 안에 협정을 마무리해 서명을 준비할 예정입니다. USTR은 이번 합의로 미국 수출업체가 겪던 오랜 무역 장벽이 사라질 것이라고 밝혔습니다. 베트남 의류업체에는 미국이 여러 교역 상대국과 양자 합의를 계속 맺고 있다는 신호입니다."
+     ],
+     "src": "USTR",
+     "date": "Dec. 16",
+     "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
+    }
+   ]
+  },
+  {
+   "id": "sourcing",
+   "name": "Sourcing",
+   "items": [
+    {
+     "id": "s1",
+     "t": "Indonesia secures 18% cap on additional U.S. tariffs",
+     "d": "An amendment to the reciprocal trade agreement holds Indonesia's tariff at 18% and keeps special terms for textiles and footwear, the economy minister said.",
+     "b": [
+      "Indonesia's Coordinating Minister for Economic Affairs Airlangga Hartarto said the country secured an 18% cap on additional U.S. tariffs through an amendment to its Agreement on Reciprocal Trade. He said the deal came from direct talks between President Prabowo Subianto and President Trump.",
+      "Indonesia faced a 32% tariff threat in April 2025, which was cut to 19% in February 2026. After a U.S. Supreme Court ruling, Jakarta returned to negotiations. It had also faced the threat of up to 25% in extra tariffs under a Section 301 investigation over forced labor and excess capacity.",
+      "The amendment keeps zero tariffs on 1,819 listed products, including palm oil, rubber, coffee and cocoa. It also provides special trade facilities for labor-intensive industries, particularly textiles and footwear, a direct competitor to Vietnam's exports."
+     ],
+     "kt": "인도네시아, 미국 추가 관세 18% 상한 확보",
+     "kb": [
+      "인도네시아의 아이를랑가 하르타르토 경제조정장관은 상호무역협정 수정안을 통해 미국의 추가 관세에 18% 상한을 확보했다고 밝혔습니다. 그는 이번 합의가 프라보워 수비안토 대통령과 트럼프 대통령의 직접 협상에서 나왔다고 말했습니다.",
+      "인도네시아는 2025년 4월 32% 관세 위협을 받았고 2026년 2월 19%로 낮췄습니다. 이후 미국 대법원 판결로 다시 협상에 나섰습니다. 강제노동과 과잉 설비를 이유로 한 301조 조사에서 최대 25% 추가 관세 가능성도 있었습니다.",
+      "수정안은 팜유, 고무, 커피, 코코아 등 1,819개 품목의 무관세를 유지합니다. 또한 섬유와 신발 등 노동집약 산업에 특별한 무역 편의를 제공하는데, 이는 베트남 수출품의 직접적인 경쟁 상대입니다."
+     ],
+     "src": "Antara",
+     "date": "Dec. 19",
+     "url": "https://en.antaranews.com/news/450686/indonesia-secures-18-percent-cap-on-additional-us-tariffs-minister",
+     "tag": "Asia"
+    },
+    {
+     "id": "s2",
+     "t": "India says its U.S. tariff will always stay below competitors'",
+     "d": "Commerce Minister Piyush Goyal said full trade agreement talks with Washington resume after the holidays and could add services and critical minerals.",
+     "b": [
+      "India's Commerce Minister Piyush Goyal said Friday that India will keep a tariff advantage over its competitors in the U.S. market and will benefit from any future changes in U.S. tariff rates. He said talks on a full bilateral trade agreement will resume after the Christmas and New Year holidays.",
+      "Goyal said India has accepted the current U.S. tariff rates given prevailing circumstances. \"However, if there are any changes in the future, they would be downward only rather than an increase,\" he told reporters. He said the tariff rate will always remain lower than that of competing countries.",
+      "The fuller agreement could cover additional areas including services, critical minerals and technology partnerships. Goyal expressed confidence the pact would be concluded at an early date. Indian apparel makers are already seen as gaining a tariff edge over rivals such as Vietnam."
+     ],
+     "kt": "인도 상무장관 \"미국 관세, 경쟁국보다 항상 낮을 것\"",
+     "kb": [
+      "피유시 고얄 인도 상무장관은 금요일 인도가 미국 시장에서 경쟁국보다 유리한 관세를 계속 누리고, 앞으로 미국 관세율이 바뀌면 그 혜택도 함께 받을 것이라고 말했습니다. 포괄적인 양자 무역협정 협상은 크리스마스와 새해 연휴가 지난 뒤 재개됩니다.",
+      "고얄 장관은 인도가 현 상황을 고려해 현재의 미국 관세율을 받아들였다고 설명했습니다. 그는 앞으로 변화가 있다면 인상이 아니라 인하 방향일 것이라고 기자들에게 말했고, 인도의 관세율은 늘 경쟁국보다 낮을 것이라고 덧붙였습니다.",
+      "확대된 협정에는 서비스, 핵심 광물, 기술 협력 등 추가 분야가 포함될 수 있습니다. 고얄 장관은 협정이 조만간 타결될 것이라고 자신했습니다. 인도 의류업체는 베트남 등 경쟁국보다 관세 면에서 유리해질 것으로 평가됩니다."
+     ],
+     "src": "The Hindu BusinessLine",
+     "date": "Dec. 19",
+     "url": "https://www.thehindubusinessline.com/economy/india-to-always-retain-lower-us-tariff-than-competitors-full-bta-talks-to-resume-soon/article71834026.ece",
+     "tag": "Asia"
+    },
+    {
+     "id": "s3",
+     "t": "Spain bright spot as Bangladesh knitwear exports to EU fall",
+     "d": "Spain's imports of Bangladeshi knitwear rose 3.33% to €1.61 billion in January-October, while Bangladesh's garment exports to the EU fell 9.25%.",
+     "b": [
+      "Spain's imports of Bangladeshi knitwear grew 3.33% in the first ten months of 2026 to €1.61 billion, according to Eurostat data. The rise is a rare bright spot as Bangladesh's overall ready-made garment exports to the EU-27 fell 9.25% to €15.13 billion from €16.67 billion a year earlier.",
+      "Germany remained the largest EU market for Bangladeshi knitwear at €1.99 billion, but imports fell 17.75%. The Netherlands (€1.09 billion) fell 16.17% and France (€927.30 million) fell 15.61%. Poland slipped 0.18% to €812.22 million. Spain was the only growing market among the major destinations.",
+      "Knitwear made up €9.08 billion of Bangladesh's EU garment exports and woven garments €6.05 billion. The report says the figures underline the importance of diversifying export markets and improving competitiveness to sustain Bangladesh's position in the EU."
+     ],
+     "kt": "방글라데시 니트웨어, EU 수출 부진 속 스페인만 성장",
+     "kb": [
+      "유로스타트 자료에 따르면 올해 1~10월 스페인의 방글라데시산 니트웨어 수입은 3.33% 늘어난 16억 1,000만 유로였습니다. 방글라데시의 EU 27개국 대상 기성복 수출이 전년 166억 7,000만 유로에서 151억 3,000만 유로로 9.25% 줄어든 가운데 드문 호재입니다.",
+      "독일은 19억 9,000만 유로로 여전히 최대 시장이지만 수입이 17.75% 줄었습니다. 네덜란드는 10억 9,000만 유로로 16.17%, 프랑스는 9억 2,730만 유로로 15.61% 감소했고 폴란드는 0.18% 줄어든 8억 1,222만 유로였습니다. 주요 시장 가운데 성장한 곳은 스페인뿐이었습니다.",
+      "방글라데시의 EU 대상 의류 수출 가운데 니트웨어는 90억 8,000만 유로, 우븐은 60억 5,000만 유로였습니다. 보도는 수출 시장 다변화와 경쟁력 개선이 중요하다고 강조했습니다."
+     ],
+     "src": "The Daily Star",
+     "date": "Dec. 20",
+     "url": "https://www.thedailystar.net/business/global-economy/news/spanish-market-shines-knitwear-exporters-4364896",
+     "tag": "Asia"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "items": [
+    {
+     "id": "v1",
+     "t": "HCMC draws record $22 billion in foreign investment in 2026",
+     "d": "Ho Chi Minh City's foreign investment shifted toward infrastructure and technology, led by the nearly $4.93 billion Can Gio transshipment port.",
+     "b": [
+      "Foreign direct investment was a major bright spot for Ho Chi Minh City's economy in 2026, with record inflows of about $22 billion. The increase in registered capital came alongside a shift toward infrastructure and technology projects, VnExpress reported.",
+      "The largest was the Can Gio International Transshipment Port, with nearly $4.93 billion in registered capital, covering about 571 hectares. It could contribute VND34-40 trillion ($1.3-1.53 billion) a year to the state budget, lower logistics costs and improve competitiveness for importers and exporters.",
+      "HCMC also drew major data center investments, including a nearly $2 billion AI complex in Tan Phu Trung Industrial Park and a Starmason data center worth over $480 million at Saigon Hi-Tech Park, where construction began Dec. 3."
+     ],
+     "kt": "호찌민시, 올해 외국인 투자 사상 최대 220억 달러 유치",
+     "kb": [
+      "외국인직접투자는 올해 호찌민시 경제의 큰 호재였으며, 유입액은 약 220억 달러로 사상 최대를 기록했다고 VnExpress가 전했습니다. 등록 자본 증가와 함께 인프라와 기술 프로젝트로의 이동도 나타났습니다.",
+      "가장 큰 사업은 등록 자본이 약 49억 3,000만 달러에 달하는 껀저 국제 환적항으로, 면적은 약 571헥타르입니다. 완공되면 국가 예산에 연간 34조~40조 동(13억~15억 3,000만 달러)을 기여하고 물류비를 낮춰 수출입업체의 경쟁력을 높일 수 있습니다.",
+      "호찌민시는 데이터센터 투자도 대거 유치했습니다. 떤푸쭝 산업단지에 약 20억 달러 규모의 AI 단지가 들어서며, 사이공 하이테크파크에서는 4억 8,000만 달러가 넘는 스타메이슨 데이터센터가 12월 3일 착공했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 19",
+     "url": "https://e.vnexpress.net/news/business/hcmc-attracts-record-22b-in-foreign-investment-5157738.html"
+    },
+    {
+     "id": "v2",
+     "t": "Vietnam labor productivity doubles since 2010, but pay lags",
+     "d": "A report by the statistics office and ILO says real earnings rose only 74% from 2010 to 2024, and earnings were 57.8% of productivity last year.",
+     "b": [
+      "Vietnam's labor productivity more than doubled between 2010 and 2024, but real earnings rose just 74%, according to a report from the National Statistics Office and the ILO. Productivity rose from VND50.2 million to nearly VND103 million per worker, while earnings rose from VND34.1 million to VND59.3 million.",
+      "The ratio of earnings to productivity fell from 67.8% in 2010 to 56.8% in 2023, then edged up to 57.8% in 2024. In construction the ratio dropped from 72.9% to 49.5%. Mining was the only industry where earnings grew faster than productivity, 36% against 19%.",
+      "Capital investment drove more than 47% of productivity growth over 15 years, while labor quality and numbers contributed 23%, an official said. The ILO's Felix Weidenkaff said the goal is to make firms competitive while workers also benefit."
+     ],
+     "kt": "베트남 노동생산성 2010년 이후 2배, 임금은 뒤처져",
+     "kb": [
+      "국가통계국과 국제노동기구(ILO) 보고서에 따르면 베트남의 노동생산성은 2010년부터 2024년까지 두 배 넘게 늘었지만 실질 임금은 74% 오르는 데 그쳤습니다. 근로자 1인당 생산성은 5,020만 동에서 약 1억 300만 동으로, 임금은 3,410만 동에서 5,930만 동으로 올랐습니다.",
+      "임금 대비 생산성 비율은 2010년 67.8%에서 2023년 56.8%로 떨어졌다가 2024년 57.8%로 소폭 올랐습니다. 건설업은 72.9%에서 49.5%로 하락했습니다. 임금이 생산성보다 빨리 오른 업종은 광업뿐이며 각각 36%와 19%였습니다.",
+      "국가통계국 관계자는 지난 15년간 생산성 증가의 47% 이상이 자본 투자에서 나왔고 노동의 질과 규모 기여는 23%였다고 밝혔습니다. ILO의 펠릭스 바이덴카프는 기업 경쟁력을 높이면서 근로자도 혜택을 누리게 하는 것이 목표라고 말했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 19",
+     "url": "https://e.vnexpress.net/news/business/economy/vietnam-labor-productivity-doubles-but-earnings-lag-behind-5157296.html"
+    },
+    {
+     "id": "v3",
+     "t": "Vietnam sets record central exchange rate of VND25,717 per dollar",
+     "d": "The State Bank raised its reference rate 0.04% for a second straight session; it is up 2.4% this year as the dollar index holds above 106.",
+     "b": [
+      "The State Bank of Vietnam raised its central exchange rate by 0.04% to a record VND25,717 per U.S. dollar on Thursday, its second straight increase. The rate is up 2.4% since the start of the year. Banks can trade within a 5% band, from VND24,431 to VND27,002.",
+      "Vietcombank quoted a selling rate of VND26,300, up 0.15%, and Agribank, BIDV and VietinBank raised theirs by 0.19% to 0.24%. Some exchange outlets in Ho Chi Minh City sold the dollar 0.38% higher at VND26,300. The gap between official and unofficial rates has narrowed since midyear.",
+      "The dollar index held above 106, well above its level at the start of the month. VietinBank's FX center said a strong index and year-end payment demand could keep the rate elevated in the near term."
+     ],
+     "kt": "베트남 기준환율 사상 최고 달러당 25,717동",
+     "kb": [
+      "베트남 중앙은행은 목요일 기준환율을 0.04% 올려 사상 최고인 달러당 2만 5,717동으로 고시했습니다. 2거래일 연속 인상이며 연초 이후 2.4% 올랐습니다. 상업은행은 기준환율 대비 5% 범위인 2만 4,431동~2만 7,002동 안에서 거래할 수 있습니다.",
+      "비엣콤은행은 매도 환율을 0.15% 오른 2만 6,300동으로 제시했고, 아그리뱅크, BIDV, 비엣틴뱅크는 0.19%~0.24% 올렸습니다. 호찌민시 일부 환전소는 달러를 0.38% 오른 2만 6,300동에 팔았습니다. 공식 환율과 비공식 환율의 격차는 연중반 이후 좁혀졌습니다.",
+      "달러지수는 106 위에서 유지되며 이달 초보다 크게 높아졌습니다. 비엣틴뱅크 외환센터는 강한 달러지수와 연말 결제 수요로 환율이 단기적으로 높은 수준을 유지할 수 있다고 밝혔습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 17",
+     "url": "https://e.vnexpress.net/news/business/markets/vietnam-s-central-exchange-rate-hits-record-high-5157242.html",
+     "sym": [
+      "VND=X"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "name": "Fed",
+   "fixed": "Target range 4.00–4.25%. Next meeting Jan. 26–27.",
+   "items": [
+    {
+     "id": "f1",
+     "t": "Fed proposes updating 20+ fixed-dollar bank rule thresholds",
+     "d": "The proposal would index thresholds to economic activity every five years; comments are due 60 days after Federal Register publication.",
+     "b": [
+      "The Federal Reserve Board on Thursday invited comment on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy. It would keep the thresholds in proportion to overall U.S. economic activity.",
+      "The proposal would also set up an automatic indexing mechanism that adjusts the thresholds every five years. Vice Chair for Supervision Michelle Bowman said small and regional banks have become subject to requirements designed for larger banks over time.",
+      "Comments are due 60 days after the proposal is published in the Federal Register. The action concerns bank regulation, not interest rate policy; the Fed raised its target range to 4% to 4.25% on Dec. 9."
+     ],
+     "kt": "연준, 은행 규제 고정 금액 기준 20여 개 조정안 공개",
+     "kb": [
+      "연준 이사회는 목요일 경제 변화를 반영해 은행 규제에 포함된 20여 개 고정 금액 기준을 조정하는 안에 대한 의견 수렴에 들어갔습니다. 기준을 미국 경제 활동 규모와 비례하게 유지하는 것이 목적입니다.",
+      "제안에는 5년마다 기준을 자동으로 조정하는 지수화 장치도 포함됩니다. 미셸 보먼 감독 담당 부의장은 시간이 지나면서 중소·지역 은행이 대형 은행용으로 설계된 요건의 적용을 받게 됐다고 말했습니다.",
+      "의견 제출 기한은 연방관보 게재 후 60일입니다. 이번 조치는 은행 규제에 관한 것으로 금리 정책과는 무관하며, 연준은 12월 9일 기준금리 목표 범위를 4~4.25%로 인상했습니다."
+     ],
+     "src": "Federal Reserve",
+     "date": "Dec. 17",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+    }
+   ]
+  },
+  {
+   "id": "bigtech",
+   "name": "Big Tech",
+   "items": [
+    {
+     "id": "b1",
+     "t": "OpenAI hires for retail investor relations ahead of expected 2027 IPO",
+     "d": "A job posting shows OpenAI is building a retail investor program; Anthropic gave retail about 15% of its November offering.",
+     "b": [
+      "OpenAI is hiring an investor relations role dedicated to retail investors, a sign of how it is planning for a possible IPO. The hire will build and lead a \"retail investor engagement program\" and report to the head of investor relations.",
+      "OpenAI confidentially filed its prospectus with the SEC in June, and a debut is widely expected in 2027. President Greg Brockman urged employees to prepare for \"increasing scrutiny,\" as the lab faces pressure to show it can earn enough revenue to cover immense infrastructure costs.",
+      "Anthropic allocated roughly 15% of shares to retail in its November offering, and SpaceX about 20% in June. Both companies saw volatile early trading. Anthropic shares are up about 22% since debut, while SpaceX shares are mostly flat."
+     ],
+     "kt": "오픈AI, 2027년 IPO 앞두고 개인투자자 담당 채용",
+     "kb": [
+      "오픈AI가 개인투자자 전담 투자자관계 담당자를 채용하고 있어, 기업공개 준비 상황을 엿볼 수 있습니다. 채용자는 투자자관계 책임자에게 보고하며 개인투자자 참여 프로그램을 만들고 이끌게 됩니다.",
+      "오픈AI는 6월 미 증권거래위원회에 기밀 방식으로 사업설명서를 제출했으며 상장은 2027년으로 널리 예상됩니다. 그레그 브록먼 사장은 직원들에게 높아질 감시에 대비하라고 당부했고, 회사는 막대한 인프라 비용을 감당할 만큼 매출을 낼 수 있음을 증명해야 하는 압박을 받고 있습니다.",
+      "앤트로픽은 11월 공모에서 지분의 약 15%를, 스페이스X는 6월 약 20%를 개인에게 배정했습니다. 앤트로픽 주가는 상장 이후 약 22% 올랐고 스페이스X는 대체로 보합입니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 17",
+     "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+    },
+    {
+     "id": "b2",
+     "t": "Microsoft moves post-quantum security deadline up to end of 2027",
+     "d": "The company cut its target from 2029 after an NSA warning, as AI advances put encryption at risk; crypto sold off on the news.",
+     "b": [
+      "Microsoft is moving up its goal to secure products and services against encryption attacks to the end of 2027. It had targeted 2033 in 2025 and moved that to 2029 in June. CEO Satya Nadella said advancing the AI frontier requires advancing security \"with equal urgency.\"",
+      "The move follows an NSA call earlier this month for vendors to speed up the shift to post-quantum cryptography. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing the guidance. Cryptocurrencies sold off as investors panicked.",
+      "Azure technology chief Mark Russinovich urged companies to move workloads off on-premises data centers, install patches and inventory their encryption. Microsoft says it will provide additional details on its plan and roadmap in late January 2027."
+     ],
+     "kt": "마이크로소프트, 양자내성암호 전환 시한 2027년 말로 앞당겨",
+     "kb": [
+      "마이크로소프트는 제품과 서비스를 암호 공격으로부터 보호하는 목표 시한을 2027년 말로 앞당겼습니다. 2025년에는 2033년을 목표로 했고 올해 6월 2029년으로 당겼습니다. 사티아 나델라 CEO는 AI 최전선을 넓히는 만큼 보안도 같은 긴박감으로 높여야 한다고 말했습니다.",
+      "이번 결정은 NSA가 이달 초 공급업체들에 양자내성암호 전환을 서두르라고 촉구한 데 따른 것입니다. 아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, 오픈AI, 오라클은 이 지침을 지지하는 공동 성명을 냈습니다. 투자자들이 동요하며 암호화폐는 하락했습니다.",
+      "애저의 마크 러시노비치 기술책임자는 기업들에 온프레미스 데이터센터의 워크로드를 옮기고 보안 패치를 설치하며 사용 중인 암호 방식을 점검하라고 권고했습니다. 마이크로소프트는 2027년 1월 말 구체적 로드맵을 공개할 예정입니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 18",
+     "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+     "sym": [
+      "MSFT"
+     ]
+    },
+    {
+     "id": "b3",
+     "t": "NYC Council passes bill targeting Amazon's delivery network",
+     "d": "The Delivery Protection Act passed 41-8 and heads to Mayor Mamdani, who is expected to sign it despite Amazon warnings of surcharges.",
+     "b": [
+      "The New York City Council on Thursday approved the Delivery Protection Act, which sets rules for how Amazon and other warehouse operators work with companies that deliver packages. It passed 41 to 8 and now goes to Mayor Zohran Mamdani, who has 30 days to sign or veto and is widely expected to sign.",
+      "Amazon had warned it would levy surcharges on residents and move operations elsewhere. Mamdani said Amazon spent more than $10 million on lobbyists, ads and push notifications to scare New Yorkers out of passing the bill.",
+      "The bill targets Amazon's Delivery Service Partner program, which includes thousands of contracted companies employing more than 200,000 U.S. drivers. Critics argue Amazon should be treated as the direct employer of those drivers; Amazon says the partners hire and manage their own drivers."
+     ],
+     "kt": "뉴욕시의회, 아마존 배송망 겨냥한 법안 통과",
+     "kb": [
+      "뉴욕시의회는 목요일 아마존 등 물류창고 운영업체가 택배 배송업체와 일하는 방식을 규정하는 배송보호법을 찬성 41표, 반대 8표로 통과시켰습니다. 법안은 조란 맘다니 시장에게 넘어갔으며, 시장은 30일 안에 서명하거나 거부할 수 있고 서명할 것으로 널리 예상됩니다.",
+      "아마존은 주민들에게 추가 요금을 부과하고 사업장을 다른 곳으로 옮기겠다고 경고했습니다. 맘다니 시장은 아마존이 로비스트, 광고, 푸시 알림에 1,000만 달러 넘게 써서 시민들을 겁주려 했다고 비판했습니다.",
+      "이 법안은 미국에서 20만 명 넘는 운전기사를 고용한 수천 개 계약업체로 이뤄진 아마존의 배송서비스파트너(DSP) 프로그램을 겨냥합니다. 비판하는 쪽은 아마존이 이들 운전기사의 직접 고용주로 취급돼야 한다고 주장하고, 아마존은 파트너사가 운전기사를 직접 채용하고 관리한다고 말합니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 17",
+     "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+     "sym": [
+      "AMZN"
+     ]
+    }
+   ]
+  }
+ ]
+}
