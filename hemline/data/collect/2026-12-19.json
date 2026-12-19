@@ -206,13 +206,6 @@
    "img": "https://theloadstar.com/wp-content/uploads/eed02126e7d4051cab8c02387a0bbd26-680x0-c-default.png"
   },
   {
-   "title": "Khanna, Newsom trade jabs over potential 2028 runs",
-   "url": "https://thehill.com/homenews/campaign/6291480-newsom-khanna-democrat-2028-presidential-spat/",
-   "date": "Fri, 18 Dec 2026 19:47:57 +0000",
-   "feed": "https://thehill.com/news/feed/",
-   "why": "fail HTTPError"
-  },
-  {
    "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
    "url": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
    "date": "Fri, 18 Dec 2026 10:41:33 -0500",
@@ -244,6 +237,16 @@
    "agency": "Trade Representative, Office of United States",
    "ok": 1,
    "dek": "The United States Trade Representative (Trade Representative) has determined that India's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action include additional duties up to all products of India, except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
+   "site": "Federal Register"
+  },
+  {
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "feed": "federalregister.gov",
+   "agency": "Trade Representative, Office of United States",
+   "ok": 1,
+   "dek": "The United States Trade Representative (Trade Representative) has determined that China's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action include additional duties on all products of China except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
    "site": "Federal Register"
   }
  ],
@@ -388,72 +391,6 @@
    "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-01/19/thumb/fitandfill/1200X628/1737265889-5509.jpg"
   },
   {
-   "title": "Textile exports rise 7.21pc YoY in first five months of FY27",
-   "url": "https://www.dawn.com/news/2052026",
-   "date": "Fri, 18 Dec 2026 08:15:24 +0500",
-   "feed": "https://www.dawn.com/feeds/business",
-   "ok": 1,
-   "region": null,
-   "dek": "Readymade garments were among the few categories that registered growth over the preceding month.",
-   "site": "Dawn",
-   "img": "https://i.dawn.com/large/2023/06/14084502c3bf0ba.jpg"
-  },
-  {
-   "title": "Planning minister eyes $100bn export target",
-   "url": "https://www.dawn.com/news/2052030",
-   "date": "Fri, 18 Dec 2026 07:48:24 +0500",
-   "feed": "https://www.dawn.com/feeds/business",
-   "ok": 1,
-   "region": null,
-   "dek": "Ahsan Iqbal says a commitment is needed to a unified, long-term economic plan for the next 15 to 20 years.",
-   "site": "Dawn",
-   "img": "https://i.dawn.com/large/2025/11/0313260367ba131.webp"
-  },
-  {
-   "title": "PM orders coordinated action to remove obstacles facing value-added textile sector",
-   "url": "https://www.dawn.com/news/2051881/pm-orders-coordinated-action-to-remove-obstacles-facing-value-added-textile-sector",
-   "date": "Thu, 17 Dec 2026 17:32:54 +0500",
-   "feed": "https://www.dawn.com/feeds/business",
-   "ok": 1,
-   "region": null,
-   "dek": "Emphasises the need for the government and the private sector to work together to make Pakistan a strong, self-reliant, export-led economy.",
-   "site": "Dawn",
-   "img": "https://i.dawn.com/large/2026/12/171721132401ace.webp"
-  },
-  {
-   "title": "Certification being made easy to boost exports: PM Shehbaz",
-   "url": "https://www.dawn.com/news/2051824/certification-being-made-easy-to-boost-exports-pm-shehbaz",
-   "date": "Thu, 17 Dec 2026 07:50:02 +0500",
-   "feed": "https://www.dawn.com/feeds/business",
-   "ok": 1,
-   "region": null,
-   "dek": "Premier calls for greater value addition to improve competitiveness of Pakistani goods on world markets.",
-   "site": "Dawn",
-   "img": "https://i.dawn.com/large/2026/12/1707475480b009d.webp"
-  },
-  {
-   "title": "Japan's biggest postwar military buildup reaches factories and homes",
-   "url": "https://www.brecorder.com/news/40454283/japans-biggest-postwar-military-buildup-reaches-factories-and-homes",
-   "date": "Fri, 18 Dec 2026 21:04:39 +0500",
-   "feed": "https://www.brecorder.com/feeds/latest-news",
-   "ok": 1,
-   "region": null,
-   "dek": "Tokyo raises five-year military spending 54% to $410 billion",
-   "site": "Business Recorder",
-   "img": "https://i.brecorder.com/large/2024/07/1618593616b1538.jpg"
-  },
-  {
-   "title": "US current account widens sharply in third quarter as AI spending boosts imports",
-   "url": "https://www.brecorder.com/news/40454280/us-current-account-widens-sharply-in-third-quarter-as-ai-spending-boosts-imports",
-   "date": "Fri, 18 Dec 2026 19:42:46 +0500",
-   "feed": "https://www.brecorder.com/feeds/latest-news",
-   "ok": 1,
-   "region": null,
-   "dek": "The US current account deficit is rapidly widening, driven by aggressive AI spending and resilient consumer demand",
-   "site": "Business Recorder",
-   "img": "https://i.brecorder.com/large/2023/07/19081134f922383.jpg"
-  },
-  {
    "title": "Encora Deal Tests Coforge’s Nearshore Execution",
    "url": "https://nearshoreamericas.com/encora-deal-tests-coforges-nearshore-execution/",
    "date": "Thu, 17 Dec 2026 14:20:48 GMT",
@@ -463,9 +400,42 @@
    "dek": "Back-to-back deals puts a heavier set of expectations on the shoulders of Coforge. As a result, success will largely hinge on scale and capability in the Nearshore.",
    "site": "Nearshore Americas",
    "img": "https://nearshoreamericas.com/content/images/2026/12/Untitled-Design--1--1.png"
+  },
+  {
+   "title": "Exportaciones de acuicultura y pesca de Guatemala podrían caer hasta un 3% en el 2027",
+   "url": "https://www.prensalibre.com/economia/exportaciones-de-acuicultura-y-pesca-de-guatemala-podrian-caer-hasta-un-3-en-el-2027/",
+   "date": "Sat, 19 Dec 2026 00:11:07 +0000",
+   "feed": "https://www.prensalibre.com/feed/",
+   "ok": 1,
+   "region": "Americas",
+   "dek": "La competencia internacional, las exigencias regulatorias y el fenómeno de El Niño figuran entre los desafíos que enfrentará la industria, que busca diversificar sus productos y ampliar sus mercado…",
+   "site": "Prensa Libre",
+   "img": "https://www.prensalibre.com/wp-content/uploads/2024/12/salario-minimo-actividad-no-agricola.jpg"
   }
  ],
  "vietnam": [
+  {
+   "title": "Singapore’s first Thai food street opens in Orchard",
+   "url": "https://e.vnexpress.net/news/business/companies/singapore-s-first-thai-food-street-opens-in-orchard-5154727.html",
+   "date": "Sat, 19 Dec 2026 07:46:59 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Singapore’s first Thai food street, Soi Stories, has opened at The Centrepoint shopping mall in the city-state’s popular Orchard Road shopping district.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/10/saveinta-com-n-1796893227-7800-1796893344.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=zyrKdSH3NgRMWiJs3phkrg"
+  },
+  {
+   "title": "Vietnam labor productivity doubles, but earnings lag behind",
+   "url": "https://e.vnexpress.net/news/business/economy/vietnam-labor-productivity-doubles-but-earnings-lag-behind-5157296.html",
+   "date": "Sat, 19 Dec 2026 07:46:09 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Vietnam’s labor productivity more than doubled between 2010 and 2024, but real earnings growth lagged far behind with just a 74% increase.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/phu-quoc-jpg-1797498857-2411-1797502175.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=l2g2SmPmbg00QWShDx2O5A"
+  },
   {
    "title": "Luxury home in Hong Kong’s wealthy Repulse Bay yields $29.5M gain after selling for over 60 times its 1978 price",
    "url": "https://e.vnexpress.net/news/business/property/luxury-home-in-hong-kong-s-wealthy-repulse-bay-yields-29-5m-gain-after-selling-for-over-60-times-its-1978-price-5157486.html",
@@ -475,7 +445,7 @@
    "region": null,
    "dek": "A luxury home in Repulse Bay, one of Hong Kong’s wealthiest neighborhoods, has sold for 63.5 times its 1978 purchase price, earning its owners a gain of HK$231.3 million (US$29.5 million).",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/18/ryan-le-ti6buagiigw-unsplash-1-3735-8874-1797560792.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=3vFJF8AYAaxqyp8j_ODKTQ"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/ryan-le-ti6buagiigw-unsplash-1-3735-8874-1797560792.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=3vFJF8AYAaxqyp8j_ODKTQ"
   },
   {
    "title": "Economists lift Singapore’s 2027 GDP growth forecast to 3.8% on sustained AI investment",
@@ -486,7 +456,7 @@
    "region": null,
    "dek": "Economists have upgraded their forecast for Singapore’s economic growth in 2027 from 3.1% to 3.8%, supported by continued investment in artificial intelligence and moderating energy prices.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/16/vacationtravelinsider-comgx0bj-2661-9781-1797411980.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=n8pIMbRmj-7XJgKul4zNPw"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/vacationtravelinsider-comgx0bj-2661-9781-1797411980.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=n8pIMbRmj-7XJgKul4zNPw"
   },
   {
    "title": "Vietravel Airlines chaired by banking tycoon Do Quang Hien’s son rebrands as Viet Phoenix Air",
@@ -497,7 +467,7 @@
    "region": null,
    "dek": "Vietravel Airlines has become Viet Phoenix Air two years after being acquired by conglomerate T&T Group, according to a filing made with the National Business Registration Portal on Thursday.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/18/hi-nh-1797568776-1984-1797578438.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=JEedRu7wbAUdM0h6jE6ksA"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/hi-nh-1797568776-1984-1797578438.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=JEedRu7wbAUdM0h6jE6ksA"
   },
   {
    "title": "Dollar drops 0.23% against dong",
@@ -508,7 +478,7 @@
    "region": null,
    "dek": "Vietcombank sold the U.S. dollar at VND26,230 on Friday, down 0.23% from Thursday.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/18/u-s-dollar-and-euro-banknotes-3004-9960-1797569826.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=H5efhpV8iJpAEr4Cm1KVZQ"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/u-s-dollar-and-euro-banknotes-3004-9960-1797569826.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=H5efhpV8iJpAEr4Cm1KVZQ"
   },
   {
    "title": "Gold prices add 0.37%",
@@ -519,7 +489,7 @@
    "region": null,
    "dek": "Saigon Jewelry Company gold bar price rose 0.37% to VND136 million (US$5,207.24) per tael on Friday.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/18/a-person-holds-gold-bars-in-ha-8674-2606-1797563240.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=XKty6y9_R1pr2YJ0GtGSBQ"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/18/a-person-holds-gold-bars-in-ha-8674-2606-1797563240.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=XKty6y9_R1pr2YJ0GtGSBQ"
   },
   {
    "title": "From banking scion to tech billionaire: 3 Singapore-based honorees make Forbes Asia's philanthropy heroes list",
@@ -530,7 +500,7 @@
    "region": null,
    "dek": "The family of a late Singapore banking tycoon, along with a tech billionaire and his wife based in the city-state, have been featured on Forbes Asia's list honoring notable philanthropists across the region.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/14/mixcollage14dec20261128am9542-9121-6265-1797222586.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=t2mloV9UwwfmC_g6PqWlwg"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/14/mixcollage14dec20261128am9542-9121-6265-1797222586.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=t2mloV9UwwfmC_g6PqWlwg"
   },
   {
    "title": "Jakarta, Kuala Lumpur among world’s cheapest major cities for apartment rent",
@@ -541,7 +511,7 @@
    "region": null,
    "dek": "Jakarta and Kuala Lumpur had the second- and third-lowest apartment rents among 48 major cities in a recent study.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/17/nour-betar-iztgba99qqi-unsplas-8119-4521-1797478533.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=zguZQptJ4qM2ALP5HAhkdg"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/nour-betar-iztgba99qqi-unsplas-8119-4521-1797478533.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=zguZQptJ4qM2ALP5HAhkdg"
   },
   {
    "title": "Which Southeast Asian country consumes the most coffee?",
@@ -552,7 +522,7 @@
    "region": null,
    "dek": "This country consumed an estimated 6.61 million 60-kilogram bags of coffee in 2025/26.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/17/nathandumlao6vhpy27jdpsunsplas-3138-3894-1797500446.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=M_s7XCH-m-Hhyn2ertXtKA"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/nathandumlao6vhpy27jdpsunsplas-3138-3894-1797500446.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=M_s7XCH-m-Hhyn2ertXtKA"
   },
   {
    "title": "Japan crab restaurant bans Singaporeans after group allegedly cancels reservation last minute",
@@ -563,7 +533,7 @@
    "region": null,
    "dek": "A crab restaurant in Japan has prohibited Singaporeans from dining there after a group allegedly canceled their reservation just an hour before the scheduled time.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/17/tixung117473611251747361137969-4502-5820-1797474938.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=2Ot7rvFm8jd33DakRZbtIg"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/tixung117473611251747361137969-4502-5820-1797474938.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=2Ot7rvFm8jd33DakRZbtIg"
   },
   {
    "title": "HCMC pushes for investment in six industrial parks worth over $2B",
@@ -574,7 +544,7 @@
    "region": null,
    "dek": "Ho Chi Minh City is promoting investment in six large-scale industrial parks spanning over 4,000 hectares, with total capital exceeding VND57 trillion (US$2.18 billion), to expand industrial space and attract new manufacturing investments.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/17/banner-settop-1797504077.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=77U2K2EsuuD1NMIhiXRD3A"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/banner-settop-1797504077.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=77U2K2EsuuD1NMIhiXRD3A"
   },
   {
    "title": "Gasoline prices slip",
@@ -585,7 +555,7 @@
    "region": null,
    "dek": "Gasoline and diesel prices fell in Vietnam on Thursday after global fuel prices declined.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/17/cg2a7346-1797499348-7987-1797499409.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=32081bvlw9zMTwGC5wGlfA"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/cg2a7346-1797499348-7987-1797499409.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=32081bvlw9zMTwGC5wGlfA"
   },
   {
    "title": "Nam Long awards 76 scholarships worth over $42,000 to university students",
@@ -596,7 +566,7 @@
    "region": null,
    "dek": "Nam Long Group has awarded 76 scholarships worth more than VND1.1 billion (US$42,102) to students from six universities in Ho Chi Minh City through its 17th Swing for Dreams program.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/17/thumbnail-1797481630-5434-1797481713.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=-shu4GulZnIViQg0WNN-Ng"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/thumbnail-1797481630-5434-1797481713.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=-shu4GulZnIViQg0WNN-Ng"
   },
   {
    "title": "Vietnam’s central exchange rate hits record high",
@@ -607,7 +577,7 @@
    "region": null,
    "dek": "The State Bank of Vietnam raised its central exchange rate by 0.04% to a record VND25,717 per U.S. dollar on Thursday, pushing the dollar sharply higher at banks and on the black market.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/17/huy-1797493097-9274-1797493103.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=Dv4iAjg-gN8oevmgwPtu-A"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/huy-1797493097-9274-1797493103.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=Dv4iAjg-gN8oevmgwPtu-A"
   },
   {
    "title": "Dollar gains 0.23% against dong",
@@ -618,7 +588,7 @@
    "region": null,
    "dek": "The U.S. dollar rose 0.23% to VND26,320 against the Vietnamese dong at Vietcombank on Thursday.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/17/u-s-dollar-bills-photo-by-unsp-9492-2119-1797481440.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=XKks-3-7yPnTq6PNxLXSGw"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/u-s-dollar-bills-photo-by-unsp-9492-2119-1797481440.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=XKks-3-7yPnTq6PNxLXSGw"
   },
   {
    "title": "Tet flights sell out early on some routes",
@@ -629,7 +599,7 @@
    "region": null,
    "dek": "Many flights between Ho Chi Minh City and destinations in central and northern Vietnam are sold out on peak travel days before and after Lunar New Year, nearly two months ahead of the festival next February.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/17/233a2051-1797472718-7505-1797472857.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=OygrIwu6o0eq3ONIrE_05g"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/233a2051-1797472718-7505-1797472857.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=OygrIwu6o0eq3ONIrE_05g"
   },
   {
    "title": "Chinese mandarins flood Vietnam, down to record low prices",
@@ -640,7 +610,7 @@
    "region": null,
    "dek": "Chinese mandarins are selling at VND25,000 (US$0.96) per kilogram in Vietnam, a record low price and down 35% from a year ago, amid a supply glut.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/17/quyt-1797478680-4413-1797478686.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=GzJquJQnkc4LNzLrsRk8Kg"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/quyt-1797478680-4413-1797478686.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=GzJquJQnkc4LNzLrsRk8Kg"
   },
   {
    "title": "US President Donald Trump welcomes major Vietnam–US deals",
@@ -651,7 +621,7 @@
    "region": null,
    "dek": "U.S. President Donald Trump met with Vietnam's Party General Secretary and President To Lam and praised Vietnam’s efforts to strengthen bilateral economic and trade ties.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/16/vna-potal-viet-nam-va-hoa-1797-2378-3587-1797427118.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=ZF-a4JgA99vi5SRuLG1NvA"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/vna-potal-viet-nam-va-hoa-1797-2378-3587-1797427118.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=ZF-a4JgA99vi5SRuLG1NvA"
   },
   {
    "title": "Philippine billionaire Manuel Villar's Vista Land avoids default with last-minute bond payment",
@@ -662,7 +632,7 @@
    "region": null,
    "dek": "Philippine billionaire Manuel Villar's property developer Vista Land & Lifescapes has dodged a default by making a last-minute payment on 3.17 billion pesos (US$49.5 million) of bonds.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/16/2010t120000z-g-1797413109-7130-1797413442.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=LWOhXbKIqVcgZVpqMmt-yg"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/2010t120000z-g-1797413109-7130-1797413442.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=LWOhXbKIqVcgZVpqMmt-yg"
   },
   {
    "title": "Dollar falls against dong on black market",
@@ -673,7 +643,7 @@
    "region": null,
    "dek": "The U.S. dollar slipped against the Vietnamese dong on the black market on Wednesday.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/16/ApacketofUSfivedollarbillsisin-6027-5346-1797397575.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=GTad2Yuw8A8c44Eo8pgnbw"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/ApacketofUSfivedollarbillsisin-6027-5346-1797397575.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=GTad2Yuw8A8c44Eo8pgnbw"
   },
   {
    "title": "Malaysian ringgit inches higher against US dollar",
@@ -684,7 +654,7 @@
    "region": null,
    "dek": "The Malaysian ringgit opened higher against the U.S. dollar and major Southeast Asian currencies on Wednesday as the greenback struggled to hold its gains despite continued hawkish signals from U.S. Federal Reserve officials.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/16/afp-hkg10191741-v1-highres-mal-8182-3940-1797394362.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=CKSeVylAOCaE8iADNN9XWw"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/afp-hkg10191741-v1-highres-mal-8182-3940-1797394362.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=CKSeVylAOCaE8iADNN9XWw"
   },
   {
    "title": "Mainland China, Hong Kong lose millionaire households as property slump erodes wealth",
@@ -695,7 +665,7 @@
    "region": null,
    "dek": "The number of millionaire households in mainland China and Hong Kong declined over the past year as a prolonged property market downturn continued to weigh on household wealth, a survey has found.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/15/afp-d6dy467-v3-highres-chinaec-2260-6237-1797327056.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=7vuwZjNhIgf715KsBTwaOg"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/15/afp-d6dy467-v3-highres-chinaec-2260-6237-1797327056.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=7vuwZjNhIgf715KsBTwaOg"
   },
   {
    "title": "Singapore boosts state revenue from global minimum tax",
@@ -706,29 +676,7 @@
    "region": null,
    "dek": "The implementation of the global minimum tax is helping Singapore increase state budget revenue while reducing the tax benefits enjoyed by multinational corporations under its tax incentive policies.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/16/afp-v1-high-1797385750-6743-1797385895.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=zOyX0N99b446Rq29R-otmw"
-  },
-  {
-   "title": "Singapore drops out of top 5 in Global Power City Index",
-   "url": "https://e.vnexpress.net/news/business/economy/singapore-drops-out-of-top-5-in-global-power-city-index-5156421.html",
-   "date": "Wed, 16 Dec 2026 11:02:28 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Singapore slipped from fifth to sixth in the 2026 Global Power City Index as Seoul climbed into the top five for the first time.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/15/jonleong64-city-1797321246-3420-1797321280.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=y7VXeBuAN1-XIv0eJD1uxw"
-  },
-  {
-   "title": "Fruit, vegetable imports from US top $1B for first time",
-   "url": "https://e.vnexpress.net/news/business/economy/fruit-vegetable-imports-from-us-top-1b-for-first-time-5156657.html",
-   "date": "Wed, 16 Dec 2026 10:59:56 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Vietnam’s fruit and vegetable imports from the U.S. have exceeded US$1 billion in value for the first time ever this year.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://i1-english.vnecdn.net/2026/12/16/xuan-dao-1797388167-9513-1797389552.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=B162YXG_LDbQq_sX3X-dnQ"
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/afp-v1-high-1797385750-6743-1797385895.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=zOyX0N99b446Rq29R-otmw"
   }
  ],
  "fed": [
@@ -955,6 +903,17 @@
  ],
  "bigtech": [
   {
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "date": "Fri, 18 Dec 2026 22:13:40 GMT",
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "ok": 1,
+   "region": null,
+   "dek": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+   "site": "CNBC",
+   "img": "https://image.cnbcfm.com/api/v1/image/108555352-1797630502350-108555352-17951019042026-11-19t145814z_563319887_rc21roaktnjs_rtrmadp_0_anthropic-ipo-debut.jpeg?v=1797630527&w=1920&h=1080"
+  },
+  {
    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
    "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
    "date": "Fri, 18 Dec 2026 19:58:58 GMT",
@@ -1142,15 +1101,26 @@
    "img": "https://image.cnbcfm.com/api/v1/image/108550948-1794573022571-gettyimages-2302630052-dji_20261029182210_0600_d_hkadcwbh.jpeg?v=1794573148&w=1920&h=1080"
   },
   {
-   "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-   "date": "Thu, 17 Dec 2026 01:22:57 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "date": "Fri, 18 Dec 2026 23:43:27 +0000",
+   "feed": "https://techcrunch.com/feed/",
    "ok": 1,
    "region": null,
-   "dek": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/106682664-1598633439397-gettyimages-697897004-AFP_PQ15Z.jpeg?v=1756504778&w=1920&h=1080"
+   "dek": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "site": "TechCrunch",
+   "img": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+  },
+  {
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "date": "Fri, 18 Dec 2026 22:19:44 +0000",
+   "feed": "https://techcrunch.com/feed/",
+   "ok": 1,
+   "region": null,
+   "dek": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+   "site": "TechCrunch",
+   "img": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
   },
   {
    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -1195,31 +1165,16 @@
    "dek": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
    "site": "TechCrunch",
    "img": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805"
-  },
-  {
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "date": "Thu, 17 Dec 2026 20:52:29 +0000",
-   "feed": "https://techcrunch.com/feed/",
-   "ok": 1,
-   "region": null,
-   "dek": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-   "site": "TechCrunch",
-   "img": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
-  },
-  {
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "date": "Thu, 17 Dec 2026 19:55:41 +0000",
-   "feed": "https://techcrunch.com/feed/",
-   "ok": 1,
-   "region": null,
-   "dek": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "site": "TechCrunch",
-   "img": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
   }
  ],
  "video": [
+  {
+   "id": "Qzo59AD9Etk",
+   "title": "Market Close: Stocks Rally, UnitedHealth CEO Killer Gets 35 Years, Carnival Bookings Hit Record",
+   "ch": "CNBC Television",
+   "date": "2026-12-18T23:00:38+00:00",
+   "note": "length unknown"
+  },
   {
    "id": "d7o2e-WG3aI",
    "title": "BlackBerry CEO: QNX is on fire thanks to transition to high-performance compute architecture",
@@ -1231,7 +1186,7 @@
    "id": "LRTcvG24iaM",
    "title": "How durable is the rebound rally? The Investment Committee weighs in",
    "ch": "CNBC Television",
-   "date": "2026-12-18T20:51:55+00:00",
+   "date": "2026-12-18T23:11:29+00:00",
    "note": "length unknown"
   },
   {
@@ -1259,125 +1214,141 @@
    "id": "dqvnZj0SdKo",
    "title": "Google launches Gemini Helium AI model that can cut coding costs",
    "ch": "CNBC Television",
-   "date": "2026-12-18T20:02:00+00:00",
+   "date": "2026-12-18T22:59:18+00:00",
    "note": "length unknown"
   },
   {
    "id": "OTWZn03NghA",
    "title": "Howard Lutnick on the Hill & An Elizabeth Holmes Motion - 12/18/26 | Audio Only",
    "ch": "CNBC Television",
-   "date": "2026-12-18T20:58:37+00:00",
+   "date": "2026-12-18T22:04:58+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "-QY4C1Zi0l4",
+   "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:16:50+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "gUXvIsatEe0",
+   "title": "Senate Prepares to Work Through Weekend",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:08:37+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "oh7q4rL2IlA",
+   "title": "Affordability, AI and What’s Next for Sen. Jim Justice",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:23:33+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "Dz24BXW62SE",
+   "title": "Esper Says China Is Getting Access to Advanced US Chips",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:41:52+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "VAWr_WDsgKw",
+   "title": "Hill Says Nvidia Chip Investigation Is Not Over",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:15:46+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "g1sGfyFmWuE",
+   "title": "Wall Street Rally Broadens as Consumer & Energy Stocks Lead",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:16:21+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "usOlngcqoqE",
+   "title": "Gopuff CEO on Partnership With Influencer IShowSpeed",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:27:50+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "tEvaD9mBDgM",
+   "title": "JD Sports CEO on Shopping Trends, Retail Outlook",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:21:16+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "FfsjCVPPrxc",
+   "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxing’",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-18T23:14:24+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "FxZTRd9tFig",
+   "title": "Magnolia Bakery's Recipe for Success",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:46:28+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "ikKTc69GxaU",
+   "title": "US Stocks Extend Gains on AI Optimism",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:49:56+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "MjwxZTTkVcM",
+   "title": "Mangione Sentenced to 35 Years in Prison",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-18T22:38:54+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "tcjYVB5QPcQ",
+   "title": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-19T00:48:16+00:00",
    "note": "length unknown"
   },
   {
    "id": "1NeI4L1by30",
    "title": "What It Takes to Mint Millionaire Entrepreneurs",
    "ch": "Bloomberg Television",
-   "date": "2026-12-18T21:30:36+00:00",
+   "date": "2026-12-18T22:27:37+00:00",
    "note": "length unknown"
   },
   {
    "id": "NOQS4bcpZGE",
    "title": "‘Don’t Get Shaken Out’ When Volatility Hits: Colas",
    "ch": "Bloomberg Television",
-   "date": "2026-12-18T21:09:11+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "UMe7ja2LafI",
-   "title": "‘Cash Maxxers’ Chase Yields As Rates Rise",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T21:27:38+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "XebApFUBM_w",
-   "title": "Have Trust, Don’t Freak Out: Shalett",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T20:54:29+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "C9NOQOidaqQ",
-   "title": "Everything Has Changed in Wealth Management: Shalett",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T21:00:36+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "F1L6M18c_vo",
-   "title": "Lutnick Hearing Exposes Cabinet Rift",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T20:47:34+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "6_EXclNoX54",
-   "title": "Micron Outlook Derails Wall Street Rally",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T21:01:58+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "HVDm03G76s0",
-   "title": "Where Real Estate Investors See Opportunity",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T21:01:43+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "ggvtatL9b2w",
-   "title": "Salesforce’s Million Dollar Defense Bet",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T18:57:45+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "AaqunhfC_DA",
-   "title": "Why BC Partners Walked Away from Liv Golf Deal",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T21:00:46+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "FCtIdF9zLQQ",
-   "title": "AI Rally Accelerates as Chip Stocks Stage Historic Comeback | 12/17/2026",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T18:30:34+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "uQ7dKIzwx2E",
-   "title": "Bloomberg Surveillance 12/18/2026",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T19:40:50+00:00"
-  },
-  {
-   "id": "ICbMJ2Q6CXQ",
-   "title": "Micron Tempers AI Optimism, Novo's New Obesity Shot Gets US Nod",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-18T16:41:06+00:00",
+   "date": "2026-12-18T21:55:37+00:00",
    "note": "length unknown"
   },
   {
    "id": "RfkMwXTVQAY",
-   "title": "Yahoo Finance at the Close (4:00–4:30 p.m. ET)",
+   "title": "Stocks Rally for a Third Day as Micron and Nike Slide",
    "ch": "Yahoo Finance",
-   "date": "2026-12-18T21:34:42+00:00",
+   "date": "2026-12-18T23:38:15+00:00",
    "note": "length unknown"
   },
   {
    "id": "zBSRH-h4AQ8",
    "title": "What Wall Street Is Watching Before the Holidays | Market Hang",
    "ch": "Yahoo Finance",
-   "date": "2026-12-18T20:56:14+00:00",
+   "date": "2026-12-18T23:09:08+00:00",
    "note": "length unknown"
   },
   {
    "id": "knHD7ax4lBE",
    "title": "Why did Micron's stock fall after a good quarter? | The 8:30",
    "ch": "Yahoo Finance",
-   "date": "2026-12-18T20:17:28+00:00"
+   "date": "2026-12-18T20:17:28+00:00",
+   "note": "length unknown"
   },
   {
    "id": "Cgx4-8A6gxc",
@@ -1397,14 +1368,14 @@
    "id": "658zjdcPblM",
    "title": "We finally know why Bitcoin kept falling",
    "ch": "Yahoo Finance",
-   "date": "2026-12-18T20:45:54+00:00",
+   "date": "2026-12-18T23:29:01+00:00",
    "note": "length unknown"
   },
   {
    "id": "_01NWbcOxhU",
    "title": "Who is to blame for Nvidia chips reaching China? | The 8:30",
    "ch": "Yahoo Finance",
-   "date": "2026-12-18T16:30:22+00:00",
+   "date": "2026-12-18T22:49:19+00:00",
    "note": "length unknown"
   },
   {
@@ -1422,17 +1393,24 @@
    "note": "length unknown"
   },
   {
-   "id": "gr8j6JNR5DM",
-   "title": "Apollo's Reed Rayman: There isn't enough money for AI",
-   "ch": "Yahoo Finance",
-   "date": "2026-12-17T21:05:43+00:00",
+   "id": "K_EcmPpjzEs",
+   "title": "Miniature horses and Santa Claus visit children at Athens Hospital",
+   "ch": "Reuters",
+   "date": "2026-12-19T00:27:19+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "CChsouWNcSA",
+   "title": "LIVE: View outside court after Luigi Mangione sentenced to 35 years",
+   "ch": "Reuters",
+   "date": "2026-12-19T00:45:58+00:00",
    "note": "length unknown"
   },
   {
    "id": "enDCbr750OQ",
    "title": "LIVE: Reuters NEXT Newsmaker featuring Franklin Templeton CEO Jenny Johnson",
    "ch": "Reuters",
-   "date": "2026-12-18T21:09:15+00:00",
+   "date": "2026-12-18T22:07:39+00:00",
    "note": "length unknown"
   },
   {
@@ -1453,7 +1431,8 @@
    "id": "15BQ0xi0ic8",
    "title": "LIVE: Outside court ahead of Luigi Mangione sentencing in New York",
    "ch": "Reuters",
-   "date": "2026-12-18T21:40:58+00:00"
+   "date": "2026-12-18T21:51:44+00:00",
+   "note": "length unknown"
   },
   {
    "id": "hOf3Lsp932w",
@@ -1473,7 +1452,7 @@
    "id": "hkDWxvO7iLo",
    "title": "LIVE: Incoming Senate majority leader Schumer lays out plan for Congress",
    "ch": "Reuters",
-   "date": "2026-12-18T21:29:30+00:00",
+   "date": "2026-12-18T22:17:10+00:00",
    "note": "length unknown"
   },
   {
@@ -1484,13 +1463,6 @@
    "note": "length unknown"
   },
   {
-   "id": "CChsouWNcSA",
-   "title": "LIVE: Outside court for Luigi Mangione sentencing",
-   "ch": "Reuters",
-   "date": "2026-12-18T18:07:39+00:00",
-   "note": "length unknown"
-  },
-  {
    "id": "JQ3kajkM538",
    "title": "LIVE: Funeral for chef ‘Jacky’ Liang killed in New York subway attack",
    "ch": "Reuters",
@@ -1498,17 +1470,31 @@
    "note": "length unknown"
   },
   {
-   "id": "yVGqRZlBASo",
-   "title": "The Gangs of Gaza: Palestinian militias working for Israel",
-   "ch": "Reuters",
-   "date": "2026-12-18T18:27:28+00:00",
+   "id": "LH8DZzBRedg",
+   "title": "RACE AGAINST TIME: Microsoft speeds up security upgrade as AI advances faster than expected",
+   "ch": "Fox Business",
+   "date": "2026-12-19T00:10:30+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "6C7NqhVRL3A",
+   "title": "Kudlow: It’s day three of the Santa Claus rally",
+   "ch": "Fox Business",
+   "date": "2026-12-18T23:20:31+00:00",
+   "note": "length unknown"
+  },
+  {
+   "id": "NjlWqKFEQdg",
+   "title": "Commerce Secretary Lutnick’s testimony receives bipartisan scrutiny",
+   "ch": "Fox Business",
+   "date": "2026-12-18T22:12:20+00:00",
    "note": "length unknown"
   },
   {
    "id": "6DpWQ27qFZY",
-   "title": "WATCH LIVE: Presidents Trump, Lee Jae Myung of South Korea participate in a working visit",
+   "title": "Presidents Trump, Lee Jae Myung of South Korea participate in a working visit",
    "ch": "Fox Business",
-   "date": "2026-12-18T21:05:59+00:00",
+   "date": "2026-12-18T23:19:49+00:00",
    "note": "length unknown"
   },
   {
@@ -1529,14 +1515,14 @@
    "id": "OkXihi8e2Xc",
    "title": "BILLION-DOLLAR TWIST: Mamdani celebrates Amazon victory as staggering warning EMERGES",
    "ch": "Fox Business",
-   "date": "2026-12-18T21:38:59+00:00",
+   "date": "2026-12-18T22:37:59+00:00",
    "note": "length unknown"
   },
   {
    "id": "VWN03PKBEg8",
    "title": "'CASCADING EFFECT': CEO drops WARNING following NYC delivery bill",
    "ch": "Fox Business",
-   "date": "2026-12-18T18:48:52+00:00",
+   "date": "2026-12-18T22:48:42+00:00",
    "note": "length unknown"
   },
   {
@@ -1558,27 +1544,6 @@
    "title": "EXPLOSIVE resignation demand ROCKS Lutnick hearing",
    "ch": "Fox Business",
    "date": "2026-12-18T18:43:45+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "0QoWzxD0uLQ",
-   "title": "NYC delivery regulations come with a COST, business owner warns",
-   "ch": "Fox Business",
-   "date": "2026-12-18T20:25:21+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "QDd23B85q2o",
-   "title": "‘Tax the rich is code’ for THIS, GOP rep reveals",
-   "ch": "Fox Business",
-   "date": "2026-12-18T19:00:39+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "0PJ-3u0LPjI",
-   "title": "The RADICAL left is LYING about coal, expert warns",
-   "ch": "Fox Business",
-   "date": "2026-12-18T21:35:15+00:00",
    "note": "length unknown"
   }
  ]
