@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-21",
+ "dateline": "Monday, Dec. 21, 2026",
+ "short": "Dec. 21",
+ "no": "",
+ "today": [
+  {
+   "t": "Senate passes AI chip export control bills",
+   "id": "b1"
+  },
+  {
+   "t": "USTR finds Mexico's policies actionable under 301",
+   "id": "t1"
+  },
+  {
+   "t": "CII: India FTAs could add $162B to exports",
+   "id": "s1"
+  }
+ ],
+ "sections": [
+  {
+   "id": "markets",
+   "name": "Markets",
+   "items": [
+    {
+     "id": "m1",
+     "t": "Dollar edges up 0.23% on Vietnam's black market to VND26,350",
+     "d": "The dollar's black-market rate rose to VND26,350 on Saturday while Vietcombank held at VND26,250, as the dollar eyed a longest weekly winning streak in over three years.",
+     "b": [
+      "The U.S. dollar rose 0.23% against the Vietnamese dong on the black market on Saturday, reaching VND26,350. Vietcombank kept its quoted rate unchanged at VND26,250, leaving the black-market rate VND100, or about 0.4%, above the bank rate.",
+      "Globally, the dollar was set for its longest weekly winning streak in more than three years, Reuters reported. The yen strengthened from a four-month low after the Bank of Japan delivered an expected hike and signaled more tightening, but it was still headed for a fourth straight weekly decline, at about 161.7 per dollar.",
+      "The dollar index stood at 106.29 after falling 0.5% on Thursday, its biggest drop in more than five weeks, partly on profit-taking during the equities rally. For exporters paid in dollars, a firmer dollar generally helps dong-denominated margins."
+     ],
+     "kt": "암시장 달러, 동화 대비 0.23% 올라 2만6350동",
+     "kb": [
+      "미국 달러가 토요일 베트남 암시장에서 동화 대비 0.23% 올라 2만6350동을 기록했습니다. 비엣콤은행은 고시 환율을 2만6250동으로 유지해, 암시장 환율이 은행 환율보다 100동 높았습니다.",
+      "로이터에 따르면 세계적으로 달러는 3년 만에 가장 긴 주간 상승세를 이어갈 전망입니다. 일본은행이 예상대로 금리를 올리고 추가 긴축을 시사하면서 엔화는 4개월 최저치에서 반등했지만, 달러당 161.7엔 안팎에서 4주 연속 하락세를 보이고 있습니다.",
+      "달러 지수는 106.29로, 증시 랠리 속 차익 실현 등으로 목요일 5주 만에 가장 큰 폭인 0.5% 하락한 뒤 올랐습니다. 달러로 대금을 받는 수출업체에는 달러 강세가 동화 기준 마진에 대체로 유리하게 작용합니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 19",
+     "url": "https://e.vnexpress.net/news/business/markets/dollar-strengthens-against-dong-on-black-market-5157878.html",
+     "sym": [
+      "VND=X",
+      "DX-Y.NYB"
+     ]
+    },
+    {
+     "id": "m2",
+     "t": "Vietnam gold slips 0.37% as stronger dollar weighs on bullion",
+     "d": "Saigon Jewelry's gold bar fell to VND135.5 million per tael; spot gold lost over 2% this week as traders see an 85% chance of a January Fed hike.",
+     "b": [
+      "Vietnam's Saigon Jewelry Company gold bar fell 0.37% to VND135.5 million (US$5,202.03) per tael on Saturday, while the gold ring was steady at VND134.5 million per tael. Domestic gold prices have dropped 11.3% so far this year.",
+      "Globally, gold fell more than 1% on Friday and was on track for a second straight weekly decline, as a stronger dollar and higher Treasury yields weighed on the metal. Spot gold was down 1% at $3,657.16 per ounce, and bullion has lost over 2% this week.",
+      "A hawkish Federal Reserve outlook is keeping investors cautious. Traders see an 85% chance of a rate hike in January, according to CME's FedWatch Tool. Blue Line Futures strategist Phillip Streible said gold is waiting for clarity on when the Fed will make its last hike."
+     ],
+     "kt": "베트남 금값 0.37% 하락, 달러 강세가 금 압박",
+     "kb": [
+      "베트남 사이공주얼리의 금괴 가격이 토요일 0.37% 내린 1돈(tael)당 1억3550만 동(5202.03달러)을 기록했습니다. 금반지는 1억3450만 동으로 변동이 없었습니다. 베트남 국내 금값은 올해 들어 11.3% 하락했습니다.",
+      "국제 금값도 금요일 1% 넘게 떨어져 2주 연속 주간 하락세를 보였습니다. 달러 강세와 미국 국채 금리 상승이 금값을 눌렀습니다. 현물 금은 1% 내린 온스당 3657.16달러였고, 이번 주에만 2% 넘게 빠졌습니다.",
+      "연준의 매파적 전망 때문에 투자자들은 신중한 모습입니다. CME 페드워치에 따르면 1월 금리 인상 가능성은 85%입니다. 블루라인 퓨처스의 필립 스트라이블 전략가는 금이 연준의 마지막 인상 시점이 언제인지 분명해지기를 기다리고 있다고 말했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 19",
+     "url": "https://e.vnexpress.net/news/business/markets/gold-prices-slip-0-37-5157877.html"
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "name": "Trade",
+   "items": [
+    {
+     "id": "t1",
+     "t": "USTR finds Mexico's industrial policies actionable under Section 301",
+     "d": "Greer says Mexico's policies on excess capacity burden U.S. commerce; USTR will propose responsive action at a later date.",
+     "b": [
+      "U.S. Trade Representative Jamieson Greer determined under Section 301 of the Trade Act of 1974 that Mexico's acts, policies and practices on structural excess capacity and production in manufacturing sectors are unreasonable, burden U.S. commerce and are actionable.",
+      "USTR released a report on the policies it says sustain excess capacity, including inadequate labor protections, export-focused tax incentives, and non-market economy inputs and investment. Greer said Mexico enjoys the most generous market access to the United States.",
+      "USTR will propose responsive action at a future date. Greer said talks with Mexico on trade and economic security are ongoing, and that U.S. negotiations will keep tackling excess capacity going forward. Exporters competing with Mexican-made goods should watch for the proposed action."
+     ],
+     "kt": "미 무역대표부, 멕시코 제조업 정책 301조 조치 대상 판정",
+     "kb": [
+      "제이미슨 그리어 미 무역대표부(USTR) 대표는 제조업 부문의 구조적 과잉설비와 과잉생산에 관한 멕시코의 행위와 정책이 부당하며 미국 통상에 부담을 준다고 판단하고, 1974년 무역법 301조에 따른 조치 대상이라고 판정했습니다.",
+      "USTR은 과잉설비를 유지시킨다고 보는 정책을 정리한 보고서도 공개했습니다. 미흡한 노동 보호, 수출 중심의 세제 혜택, 비시장경제 국가의 투입재와 투자 등이 포함됩니다. 그리어 대표는 멕시코가 미국 시장에 가장 폭넓게 접근하고 있다고 말했습니다.",
+      "USTR은 추후 대응 조치를 제안할 예정입니다. 그리어 대표는 멕시코와의 무역 및 경제안보 협의가 계속되고 있으며, 과잉설비 문제는 앞으로의 협상에서도 다루겠다고 밝혔습니다. 멕시코산 제품과 경쟁하는 수출업체는 제안될 조치를 지켜볼 필요가 있습니다."
+     ],
+     "src": "USTR",
+     "date": "Dec. 12",
+     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and"
+    },
+    {
+     "id": "t2",
+     "t": "Carriers plan January rate hikes on India–U.S. container routes",
+     "d": "CMA CGM, Hapag-Lloyd and MSC have posted increases of $1,000 to $1,500 per box as Indian export volumes are expected to pick up in Q1.",
+     "b": [
+      "Container freight rates on major Indian trades to the Persian Gulf and western markets are heading for further increases after a brief pause in general rate increases and peak season surcharges, The Loadstar reported. Most hikes are scheduled for January.",
+      "CMA CGM will apply a $1,000-per-container increase from Jan. 1, plus a $5,500-per-box peak season surcharge, on India–U.S. bookings. Hapag-Lloyd announced a $1,400-per-box increase for India–North America on Jan. 1, and MSC will add $1,500 per box to U.S. rates on Jan. 4.",
+      "Carriers are betting on more Indian cargo in January to March, the final quarter of India's fiscal year, and on India's new trade deals with the EU, U.S. and Canada. Indian containerized exports to the Americas were about 1.3 million TEU in the first 11 months of 2026."
+     ],
+     "kt": "인도발 미국행 컨테이너 운임, 1월 인상 예고",
+     "kb": [
+      "선사들이 인도발 컨테이너 운임을 1월에 올릴 계획입니다. 더로드스타에 따르면 한동안 이어지던 일반운임인상(GRI)과 성수기 할증료 인상이 잠시 멈췄다가 다시 시작되는 흐름이며, 대부분 1월 적용입니다.",
+      "CMA CGM은 인도발 미국행 화물에 1월 1일부터 컨테이너당 1000달러의 운임 인상과 박스당 5500달러의 성수기 할증료를 적용합니다. 하팍로이드는 인도발 북미행에 1월 1일부터 박스당 1400달러를 올리고, MSC는 1월 4일부터 미국행 운임을 박스당 1500달러 올립니다.",
+      "선사들은 인도의 회계연도 마지막 분기인 1~3월에 인도 화물이 늘어날 것으로 기대하고 있고, 인도가 EU, 미국, 캐나다와 맺은 무역협정의 효과도 염두에 두고 있습니다. 2026년 1~11월 인도발 미주행 컨테이너 수출은 약 130만 TEU였습니다."
+     ],
+     "src": "The Loadstar",
+     "date": "Dec. 18",
+     "url": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/"
+    },
+    {
+     "id": "t3",
+     "t": "Japan's November export growth slows to 11.5%, missing forecasts",
+     "d": "Shipments to North America rose just 6.8%; chips jumped 47.2% while volumes fell, and the trade deficit widened to 1.21 trillion yen.",
+     "b": [
+      "Japan's exports grew 11.5% in November, the slowest pace since February, missing the 15.1% Reuters poll estimate and down from 20.5% in October. Shipments to North America rose 6.8% versus 24% a month earlier, and those to Western Europe rose 2.5%.",
+      "Chip exports jumped 47.2% on the AI boom. Bank of America's Izumi Devalier said export volumes actually fell, so the growth came from higher prices. Imports surged 27.5%, driven by oil prices tied to the Iran war, and the trade deficit widened to 1.21 trillion yen ($7.48 billion).",
+      "The Bank of Japan was due to decide on Friday, with economists expecting a hike to 1.5%. Japan's manufacturing PMI rose to 54.8 in December, while the Nikkei 225 fell 1.65% after the trade data and the yen held near 161.78 per dollar."
+     ],
+     "kt": "일본 11월 수출 증가율 11.5%로 둔화, 예상 밑돌아",
+     "kb": [
+      "일본의 11월 수출은 전년 대비 11.5% 늘어 2월 이후 가장 느린 증가세를 보였고, 로이터 전망치 15.1%에 못 미쳤습니다. 10월 증가율은 20.5%였습니다. 북미 수출은 6.8% 늘어 전달 24%보다 크게 낮아졌고, 서유럽 수출은 2.5% 늘었습니다.",
+      "AI 호황 속에 반도체 수출은 47.2% 급증했습니다. 뱅크오브아메리카의 이즈미 데발리에 이코노미스트는 수출 물량은 오히려 줄었고 가격 상승 덕에 금액이 늘었다고 설명했습니다. 수입은 27.5% 급증했으며 이란 전쟁에 따른 유가 상승이 주된 원인입니다. 무역적자는 1조2100억 엔(74억8000만 달러)으로 확대됐습니다.",
+      "일본은행은 금요일 정책 결정을 앞두고 있었고, 이코노미스트들은 1.5%로의 인상을 예상했습니다. 12월 제조업 PMI는 54.8로 올랐습니다. 무역 통계 발표 뒤 닛케이225는 1.65% 하락했고 엔화는 달러당 161.78엔 부근을 유지했습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 16",
+     "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+    }
+   ]
+  },
+  {
+   "id": "sourcing",
+   "name": "Sourcing",
+   "items": [
+    {
+     "id": "s1",
+     "t": "CII: India's trade deals could add $162 billion to exports",
+     "d": "India's merchandise exports to the U.S., EU, UK and Canada could reach about $350 billion, with textiles and apparel among the key sectors.",
+     "b": [
+      "India's free trade agreements with the U.S., European Union, UK and Canada could raise merchandise exports to those markets by $162 billion and support nearly 90 million jobs, according to a Confederation of Indian Industry analysis released on Sunday.",
+      "CII said exports to these economies could reach about $350 billion after implementation, as preferential market access narrows the tariff disadvantage India faces against competing suppliers. Textiles and apparel, chemicals, pharmaceuticals, electronics, engineering products, and leather and footwear are the key sectors.",
+      "Together those six sectors could account for nearly 67% of India's merchandise exports to these markets. CII said the deals would encourage manufacturers to produce in India for global markets, especially in labor-intensive sectors. For Vietnam, India is a direct apparel rival for U.S. and EU buyers."
+     ],
+     "kt": "인도산업연맹 \"선진국 FTA로 수출 1620억 달러 늘 수 있어\"",
+     "kb": [
+      "인도산업연맹(CII)이 일요일 공개한 분석에 따르면 인도가 미국, 유럽연합, 영국, 캐나다와 맺은 자유무역협정으로 이들 시장에 대한 상품 수출이 1620억 달러 늘고 약 9000만 개의 일자리를 뒷받침할 수 있습니다.",
+      "CII는 협정이 발효되면 이들 경제권에 대한 수출이 약 3500억 달러에 이를 수 있다고 밝혔습니다. 특혜 시장 접근으로 경쟁국 대비 인도가 안고 있던 관세 불리함이 줄어들기 때문입니다. 섬유·의류, 화학, 의약품, 전자, 엔지니어링, 가죽·신발이 핵심 업종으로 꼽혔습니다.",
+      "이 여섯 업종이 협정 발효 후 이들 시장에 대한 인도 상품 수출의 약 67%를 차지할 수 있습니다. CII는 특히 노동집약 업종에서 제조업체가 세계 시장을 겨냥해 인도에서 생산하도록 유도할 것이라고 설명했습니다. 베트남에는 인도가 미국과 EU 바이어를 놓고 겨루는 직접적인 의류 경쟁국입니다."
+     ],
+     "src": "BusinessLine",
+     "date": "Dec. 20",
+     "url": "https://www.thehindubusinessline.com/economy/indias-ftas-with-developed-economies-could-add-162-billion-to-exports-cii/article71837703.ece",
+     "tag": "Asia"
+    },
+    {
+     "id": "s2",
+     "t": "Bangladesh unions demand rehiring of 2,500 sacked garment workers",
+     "d": "Workers were allegedly fired for joining November's wage protests; the alliance also wants an end to blacklisting and guaranteed union rights.",
+     "b": [
+      "Labour leaders in Bangladesh demanded on Sunday that garment workers terminated for joining the November wage movement be reinstated. The Garments Industry Wage Increase Alliance said 2,500 workers had been terminated or suspended and that the sackings were continuing.",
+      "The alliance alleged that factory managements were pressuring dismissed workers to settle their dues. It urged the government and factory owners to meet a 13-point list that includes legal compensation, withdrawal of \"false and repressive\" police cases, an end to blacklisting and guaranteed trade union rights.",
+      "The Minimum Wage Board announced a new pay scale last month that took effect in December, with workers to be paid under it in January. Board member Babul Akhter called for annual inflation-adjusted revisions instead of every three years to avoid unrest. The leaders submitted their demands to the Labour Ministry."
+     ],
+     "kt": "방글라데시 노조, 해고 의류 노동자 2500명 복직 요구",
+     "kb": [
+      "방글라데시 노동계 지도자들이 일요일 11월 임금 인상 운동에 참여했다는 이유로 해고된 의류 노동자들의 복직을 요구했습니다. 신설 단체인 의류산업 임금인상연대(GIWIA)는 2500명이 해고 또는 정직됐으며 해고가 계속되고 있다고 주장했습니다.",
+      "연대는 공장 경영진이 해고된 노동자들에게 미지급 금액을 정산하도록 압박하고 있다고 주장했습니다. 정부와 공장주에게 법적 보상, '허위이자 억압적인' 경찰 사건 철회, 블랙리스트 중단, 노조 권리 보장 등 13개 요구 사항을 이행하라고 촉구했습니다.",
+      "최저임금위원회는 지난달 새 임금 체계를 발표했고 12월부터 적용됐으며, 노동자들은 1월에 새 임금을 받습니다. 위원회의 노동자 대표 바불 악테르는 불안을 막으려면 3년마다가 아니라 매년 물가를 반영해 조정해야 한다고 주장했습니다. 지도자들은 요구 사항을 노동부에 제출했습니다."
+     ],
+     "src": "The Daily Star",
+     "date": "Dec. 21",
+     "url": "https://www.thedailystar.net/business/economy/news/reinstate-sacked-garment-workers-say-labour-leaders-4365651",
+     "tag": "Asia"
+    },
+    {
+     "id": "s3",
+     "t": "Indian fabric exporter Orbit Exports reports suspected IT intrusion",
+     "d": "The company says its initial assessment shows no material impact on operations; an investigation is underway.",
+     "b": [
+      "Orbit Exports Limited, an Indian textile and apparel exporter, reported suspicious activity involving a possible attempt to gain unauthorized access to its IT infrastructure. In a stock exchange filing dated Dec. 19, it said it detected the activity during internal monitoring and has started an investigation.",
+      "Based on its initial assessment, the company said the incident is unlikely to affect business continuity, with no material impact apparent so far. It will inform the exchanges of any material developments. Orbit, founded in 1983, makes fashion fabrics and home textiles in Surat and Sarigam and exports to the U.S., Latin America, Africa, Europe and the Far East."
+     ],
+     "kt": "인도 원단 수출업체 오르빗 엑스포츠, IT 시스템 침입 시도 의심 공시",
+     "kb": [
+      "인도 섬유·의류 수출업체 오르빗 엑스포츠가 자사 IT 인프라에 대한 무단 접근 시도로 의심되는 수상한 활동을 공시했습니다. 12월 19일자 증권거래소 공시에서 내부 모니터링 중 이를 발견해 조사에 들어갔다고 밝혔습니다.",
+      "회사는 초기 평가상 사업 연속성에는 영향이 없을 것이며 현재까지 영업에 중대한 영향은 보이지 않는다고 밝혔습니다. 중대한 진전이 있으면 거래소에 알리겠다고 했습니다. 1983년 설립된 오르빗은 수라트와 사리가움에서 패션 원단과 홈 텍스타일을 만들어 미국, 중남미, 아프리카, 유럽, 극동에 수출합니다."
+     ],
+     "src": "Apparel Resources",
+     "date": "Dec. 19",
+     "url": "https://apparelresources.com/business-news/manufacturing/orbit-exports-sounds-alarm-over-suspected-it-intrusion/",
+     "tag": "Asia"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "items": [
+    {
+     "id": "v1",
+     "t": "Viet Phoenix Air plans to grow fleet from 7 to 30 aircraft in 2027",
+     "d": "The rebranded Vietravel Airlines will add one jet in January and is pursuing 50 Airbus aircraft, with deliveries from 2029.",
+     "b": [
+      "Viet Phoenix Air, formerly Vietravel Airlines, plans to expand its fleet from seven aircraft to 30 in 2027. The carrier, chaired by Do Vinh Quang, son of banking tycoon Do Quang Hien, adopted its new name earlier this week after joining T&T Group's business ecosystem in late 2024.",
+      "It currently operates seven Airbus A321 and A320 aircraft and expects to add one more in January for peak Lunar New Year travel, which falls in early February. It is also pursuing a purchase of 50 next-generation Airbus aircraft, 20 A220s and 30 from the A321 family, with deliveries from 2029.",
+      "The carrier also plans to reposition its brand and revamp its business model, operations and services, with the transformation expected to be completed in 2027. A company representative said the overhaul is part of a broader rebranding strategy set after T&T Group's entry."
+     ],
+     "kt": "비엣피닉스항공, 2027년 보유 항공기 7대에서 30대로 확대 계획",
+     "kb": [
+      "비엣트래블항공에서 이름을 바꾼 비엣피닉스항공이 2027년 보유 항공기를 7대에서 30대로 늘릴 계획입니다. 은행 재벌 도꽝히엔의 아들 도빈꽝이 회장을 맡고 있으며, 2024년 말 T&T그룹 생태계에 합류한 뒤 이번 주 초 새 이름을 채택했습니다.",
+      "현재 에어버스 A321과 A320 7대를 운영하며, 2월 초 설 연휴 성수기에 맞춰 1월에 1대를 더 들여올 예정입니다. 차세대 에어버스 항공기 50대(A220 20대, A321 계열 30대) 구매도 추진 중이며 인도는 2029년부터 시작될 전망입니다.",
+      "항공사는 브랜드 위상을 재정립하고 사업 모델, 운영, 서비스를 개편할 계획이며, 이 변화는 2027년까지 마무리될 예정입니다. 회사 측은 T&T그룹 편입 이후 마련한 더 큰 브랜드 전략의 일부라고 설명했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 20",
+     "url": "https://e.vnexpress.net/news/business/companies/viet-phoenix-air-targets-30-aircraft-fleet-in-2027-5157903.html"
+    },
+    {
+     "id": "v2",
+     "t": "Malaysia's November exports jump a record 75.4% on tech shipments",
+     "d": "Malaysia, a regional manufacturing rival, posted exports of MYR236.9 billion as electronics shipments more than doubled; the trade surplus hit MYR42 billion.",
+     "b": [
+      "Malaysia's exports posted their fastest-ever growth in November, surging 75.4% from a year earlier to 236.9 billion ringgit ($56.6 billion), according to its trade ministry and statistics department. It was the third straight month that exports exceeded 200 billion ringgit.",
+      "Exports of electrical and electronic products more than doubled, supported by sustained global demand for semiconductors and the accelerating adoption of artificial intelligence and digital technologies. E&E products remained the main driver and accounted for more than half of total exports.",
+      "Malaysia recorded a trade surplus of 42 billion ringgit, up 578.1% from a year earlier and above market expectations. November was the country's 79th consecutive month of trade surplus since May 2020. The figures show how AI hardware demand is lifting Southeast Asian exporters."
+     ],
+     "kt": "말레이시아 11월 수출 75.4% 급증, 역대 최고 증가율",
+     "kb": [
+      "말레이시아의 11월 수출이 전년 대비 75.4% 급증한 2369억 링깃(566억 달러)을 기록해 역대 가장 빠른 증가율을 보였습니다. 투자통상산업부와 통계청에 따르면 3개월 연속 월 수출이 2000억 링깃을 넘었습니다.",
+      "전기·전자 제품 수출이 1년 전보다 두 배 넘게 늘었습니다. 반도체에 대한 세계 수요와 인공지능 도입 확산이 뒷받침했습니다. 전기·전자 제품은 전체 수출의 절반 넘게 차지했습니다.",
+      "무역수지는 420억 링깃 흑자로 1년 전보다 578.1% 늘었고 시장 예상도 웃돌았습니다. 11월은 2020년 5월 이후 79개월 연속 무역 흑자입니다. AI 하드웨어 수요가 동남아 수출국을 끌어올리고 있음을 보여 줍니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 20",
+     "url": "https://e.vnexpress.net/news/business/economy/malaysia-posts-record-export-growth-driven-by-technology-shipments-5158110.html"
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "name": "Fed",
+   "fixed": "Target range 4.00–4.25%. Next meeting Jan. 26–27.",
+   "items": [
+    {
+     "id": "f1",
+     "t": "Fed finalizes rule letting banks use intermediaries on FedNow",
+     "d": "The rule would let participants use correspondent banks for the international leg of cross-border payments; it takes effect 30 days after publication.",
+     "b": [
+      "The Federal Reserve Board on Tuesday, Dec. 1, finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Fed's instant payments infrastructure. The final rule is consistent with the proposal issued in April 2026.",
+      "Before the change, a FedNow transfer could include only two U.S. banks. The added flexibility will support new private-sector uses, such as letting participants transact with correspondent banks to handle the international portion of a cross-border payment.",
+      "The rule becomes effective 30 days after publication in the Federal Register. The change concerns payments infrastructure, not interest rate policy; the Fed's target range stands at 4% to 4.25% after its Dec. 9 decision."
+     ],
+     "kt": "연준, 페드나우 중개기관 이용 허용 최종 규칙 확정",
+     "kb": [
+      "연준 이사회는 12월 1일 화요일 미국 은행과 신용협동조합이 연준의 즉시결제 인프라인 페드나우(FedNow)를 통해 자금을 이체할 때 중개기관을 이용할 수 있도록 하는 규칙을 확정했습니다. 최종 규칙은 2026년 4월 발표된 제안과 같은 내용입니다.",
+      "기존에는 페드나우 이체에 미국 은행 두 곳만 포함될 수 있었습니다. 이번 유연성으로 민간 부문의 새로운 활용이 가능해지며, 예를 들어 참가 기관이 환거래은행과 거래해 국경 간 결제의 해외 구간을 처리할 수 있습니다.",
+      "규칙은 연방관보 게재 30일 뒤 발효됩니다. 이번 조치는 결제 인프라에 관한 것이며 금리 정책과는 무관합니다. 연준의 기준금리 목표 범위는 12월 9일 결정 후 4~4.25%입니다."
+     ],
+     "src": "Federal Reserve",
+     "date": "Dec. 1",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+    }
+   ]
+  },
+  {
+   "id": "bigtech",
+   "name": "Big Tech",
+   "items": [
+    {
+     "id": "b1",
+     "t": "Senate passes AI chip export control bills, sends them to House",
+     "d": "The package, passed by unanimous consent, combines the AI Overwatch, Chip Security and MATCH acts amid the Nvidia scandal.",
+     "b": [
+      "The Senate unanimously passed chip export controls overnight aimed at choking off China's ability to acquire the most advanced U.S. AI compute. The bill, which includes language from the AI Overwatch Act, Chip Security Act and MATCH Act, passed after the annual defense bill it was meant to ride on failed for the first time in over six decades.",
+      "The push comes amid revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy who was an executive at customer Megaspeed. Senators grilled Commerce Secretary Howard Lutnick on Thursday over slow-walked enforcement, and Commerce recently blacklisted Megaspeed.",
+      "The AI Overwatch Act would bar exports of the most powerful AI chips to adversaries including China, Iran, Cuba and North Korea. The MATCH Act targets chipmaking equipment sales. The House could take up the bills as early as next week; Sen. Chuck Schumer urged it to act immediately."
+     ],
+     "kt": "미 상원, AI 칩 수출통제 법안 통과… 하원으로",
+     "kb": [
+      "미국 상원이 밤사이 중국이 최첨단 미국 AI 컴퓨팅 자원을 확보하지 못하도록 막는 칩 수출통제 법안을 만장일치로 통과시켰습니다. 법안에는 AI 감시법, 칩 보안법, MATCH법의 내용이 담겼습니다. 이 법안이 실리기로 했던 연례 국방 법안이 60여 년 만에 처음으로 통과되지 못한 뒤였습니다.",
+      "엔비디아 CEO 젠슨 황이 고객사 메가스피드의 임원이자 중국 스파이로 의심되는 인물과 관계를 가졌다는 사실이 드러난 가운데 나온 조치입니다. 상원 의원들은 목요일 하워드 러트닉 상무장관에게 수출통제 집행을 미룬다고 추궁했고, 상무부는 최근 메가스피드를 블랙리스트에 올렸습니다.",
+      "AI 감시법은 중국, 이란, 쿠바, 북한 등 적대국에 최고 성능 AI 칩 수출을 금지합니다. MATCH법은 반도체 장비 판매를 겨냥합니다. 하원은 이르면 다음 주 법안을 다룰 수 있으며, 척 슈머 민주당 원내대표는 즉시 처리하라고 촉구했습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 20",
+     "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+     "sym": [
+      "NVDA"
+     ],
+     "v": {
+      "id": "39LCzNnrquw",
+      "title": "Senate Passes Chip Security Act to Tighten AI Chip Export Controls"
+     }
+    },
+    {
+     "id": "b2",
+     "t": "Anthropic to block Claude from helping pretrain new AI models",
+     "d": "The company's next Opus model will refuse work on pretraining data, tokenizers, architectures, optimizers and scaling, citing safety risks.",
+     "b": [
+      "Anthropic's Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances. The next Opus model will block work on \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling,\" co-founder Sam McCandlish wrote in a blog post.",
+      "Anthropic said it would not block all AI research; financial models, recommendation systems and fraud prevention tools remain allowed. It argued that algorithmic improvements it calls \"compute multipliers\" are harder to control than AI chips, and could help Chinese companies catch up to top American models.",
+      "The announcement follows Anthropic's record November IPO, and a 12% surge on Friday that pushed its market capitalization above $2 trillion for the first time. The company has also curtailed distillation, in which labs use Claude's answers to build new models."
+     ],
+     "kt": "앤트로픽, 클로드의 신규 AI 모델 사전학습 지원 차단",
+     "kb": [
+      "앤트로픽은 클로드가 AI 연구자들의 새 AI 모델 사전학습을 돕지 않도록 하겠다고 밝혔습니다. 안전하지 않거나 통제할 수 없는 AI 발전을 막기 위한 조치라는 설명입니다. 공동창업자 샘 매캔들리시는 블로그 글에서 차기 오푸스 모델이 LLM 사전학습 데이터, 토크나이저, 모델 구조, 옵티마이저, 스케일링 작업을 차단한다고 밝혔습니다.",
+      "앤트로픽은 모든 AI 연구를 막지는 않으며 금융 모델, 추천 시스템, 사기 방지 도구 작업은 계속 허용된다고 했습니다. 회사는 '컴퓨트 승수'라 부르는 알고리즘 개선이 AI 칩보다 확산을 통제하기 어렵고, 중국 기업이 미국 최고 모델을 따라잡는 데 도움이 될 수 있다고 주장했습니다.",
+      "이번 발표는 11월 사상 최대 규모의 기업공개에 이어, 금요일 주가가 12% 급등해 시가총액이 처음 2조 달러를 넘은 직후에 나왔습니다. 앤트로픽은 다른 연구소가 클로드의 답변으로 새 모델을 만드는 증류도 이미 제한해 왔습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 20",
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "sym": [
+      "ANT"
+     ]
+    },
+    {
+     "id": "b3",
+     "t": "SpaceX scrubs Starship flight 16 over ground-side leak",
+     "d": "The launch attempt was called off Sunday; new tries could come Dec. 21 and 22 as SpaceX aims to catch both stages in one flight.",
+     "b": [
+      "SpaceX aborted an attempt at the 16th test flight of Starship, the largest rocket ever flown, from Starbase, Texas, on Sunday after finding a leak in the rocket's ground-side propellant system. Future attempts could take place on Dec. 21 and 22, according to the company's website.",
+      "If successful, the flight would have been the first to recover both the Starship upper stage and the Super Heavy booster. Thirty-six days ago, on Flight 15, SpaceX caught the upper stage for the first time. The booster was diverted to a splashdown in the Gulf of Mexico, where its flight termination system activated and it exploded.",
+      "Flight 16 aimed to deploy 24 Starlink V3 satellites to increase network capacity and speeds. Starlink now has more than 11,000 satellites, and SpaceX's connectivity segment brought in $5.25 billion in third-quarter revenue, up from $3.10 billion a year earlier."
+     ],
+     "kt": "스페이스X, 지상 설비 누출로 스타십 16차 시험비행 취소",
+     "kb": [
+      "스페이스X는 일요일 텍사스 스타베이스에서 역대 최대 로켓인 스타십의 16차 시험비행을 시도했다가 지상 추진제 설비에서 누출을 발견해 중단했습니다. 회사 웹사이트에 따르면 12월 21일과 22일에 다시 시도할 수 있습니다.",
+      "성공했다면 스타십 상단과 슈퍼헤비 부스터를 한 번의 비행에서 모두 회수하는 첫 사례가 될 뻔했습니다. 36일 전 15차 비행에서 스페이스X는 상단을 처음으로 회수했지만, 부스터는 멕시코만으로 방향을 돌려 착수한 뒤 폭발했습니다.",
+      "16차 비행은 스타링크 V3 위성 24기를 배치하는 것이 목표였습니다. 스타링크 위성은 현재 1만1000기가 넘고, 스페이스X의 연결 부문 3분기 매출은 52억5000만 달러로 1년 전 31억 달러에서 늘었습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 20",
+     "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+     "sym": [
+      "SPCX"
+     ]
+    },
+    {
+     "id": "b4",
+     "t": "JPMorgan gives wealth advisors 25+ AI agents each",
+     "d": "The platform will serve nearly 11,000 advisors who oversee $5.01 trillion in client assets, as banks push AI agents into client work.",
+     "b": [
+      "JPMorgan Chase is rolling out an AI platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents, CNBC reported. The agents help with loan underwriting, portfolio analysis, trust administration and tax strategy, according to Mo Khalifa, head of AI and innovation at J.P. Morgan Private Bank.",
+      "An AI coordinator decides which agents and models to use for each task, from frontier models for complex problems to lighter versions for simple ones. The system was designed to mimic how the bank's best bankers and investors break down problems, and it will nudge advisors with ideas when markets move.",
+      "JPMorgan's private bank and in-branch wealth operations oversaw $5.01 trillion in client assets as of September, up 15% from a year earlier. Some on Wall Street worry that absorbing employee behavior brings firms closer to replacing even client-facing staff."
+     ],
+     "kt": "JP모건, 자산관리 어드바이저에게 AI 에이전트 25개 이상 제공",
+     "kb": [
+      "JP모건체이스가 자산관리 어드바이저 약 1만1000명 각자에게 25개가 넘는 전문 AI 에이전트를 제공하는 AI 플랫폼을 도입합니다. CNBC에 따르면 에이전트는 대출 심사, 포트폴리오 분석, 신탁 관리, 세금 전략 등을 돕습니다. J.P. 모건 프라이빗 뱅크의 AI·혁신 책임자 모 칼리파가 밝혔습니다.",
+      "AI 조정자가 작업마다 어떤 에이전트와 모델을 쓸지 정하며, 복잡한 문제에는 최첨단 모델을, 단순한 문제에는 가벼운 모델을 씁니다. 은행 최고 뱅커와 투자자가 문제를 풀어 가는 방식을 모방하도록 설계됐고, 시장이 움직이면 어드바이저에게 아이디어를 먼저 제안합니다.",
+      "JP모건의 프라이빗 뱅크와 지점 자산관리 부문이 9월 기준 운용한 고객 자산은 5조1000억 달러로 1년 전보다 15% 늘었습니다. 월가 일각에서는 직원의 행동 방식을 학습할수록 고객 응대 직원까지 대체하는 데 가까워진다는 우려가 있습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 17",
+     "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+    }
+   ]
+  }
+ ]
+}
