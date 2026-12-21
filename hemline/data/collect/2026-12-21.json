@@ -220,13 +220,6 @@
    "why": "fail HTTPError"
   },
   {
-   "title": "Kennedy on export control changes: 'This is pancreatic cancer serious'",
-   "url": "https://thehill.com/homenews/senate/6293325-kennedy-nividia-national-security/",
-   "date": "Sun, 20 Dec 2026 17:17:48 +0000",
-   "feed": "https://thehill.com/news/feed/",
-   "why": "fail HTTPError"
-  },
-  {
    "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
    "url": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
    "date": "Fri, 18 Dec 2026 10:41:33 -0500",
@@ -239,6 +232,16 @@
    "date": "Thu, 17 Dec 2026 09:41:41 -0500",
    "feed": "https://www.supplychaindive.com/feeds/news/",
    "why": "fail HTTPError"
+  },
+  {
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Cambodia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "feed": "federalregister.gov",
+   "agency": "Trade Representative, Office of United States",
+   "ok": 1,
+   "dek": "The United States Trade Representative (Trade Representative) has determined that Cambodia's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action includes additional duties on all products of Cambodia, except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
+   "site": "Federal Register"
   }
  ],
  "sourcing": [
@@ -327,6 +330,17 @@
    "img": "https://apparelresources.com/wp-content/uploads/2026/12/India-US-Deal-3-Ways-Textile-Exporters-Stand-to-Gain.jpg"
   },
   {
+   "title": "New US Farm Act revives Texmati ghost, threatens India’s Basmati exports",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/new-us-farm-act-revives-texmati-ghost-threatens-indias-basmati-exports/article71838140.ece",
+   "date": "Sun, 20 Dec 2026 22:05:09 +0530",
+   "feed": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "US FFNS Act 2026 targets Basmati GI, paving US basmati exports, threatening India’s basmati markets and global GI protections.",
+   "site": "BusinessLine",
+   "img": "https://bl-i.thgim.com/public/incoming/hk3nwy/article71838255.ece/alternates/LANDSCAPE_1200/IMG_BASMATI_6_1_L88K13KS.jpg"
+  },
+  {
    "title": "India’s FTAs with developed economies could add $162 billion to exports: CII",
    "url": "https://www.thehindubusinessline.com/economy/indias-ftas-with-developed-economies-could-add-162-billion-to-exports-cii/article71837703.ece",
    "date": "Sun, 20 Dec 2026 14:27:45 +0530",
@@ -358,17 +372,6 @@
    "dek": "Mohandas Pai urges Budget 2027 to prioritize jobs, higher urban minimum wages, and higher investments in Uttar Pradesh and Bihar.",
    "site": "BusinessLine",
    "img": "https://bl-i.thgim.com/public/incoming/jug459/article71834923.ece/alternates/LANDSCAPE_1200/10505_16_1_2026_11_59_2_1_DSC_5504.JPG"
-  },
-  {
-   "title": "India to always retain lower US tariff than competitors; full BTA talks to resume soon",
-   "url": "https://www.thehindubusinessline.com/economy/india-to-always-retain-lower-us-tariff-than-competitors-full-bta-talks-to-resume-soon/article71834026.ece",
-   "date": "Sat, 19 Dec 2026 10:18:45 +0530",
-   "feed": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "India will retain a lower tariff than competitors for US trade, with talks to resume on a full BTA covering services and other sectors.",
-   "site": "BusinessLine",
-   "img": "https://bl-i.thgim.com/public/incoming/x49su7/article71834061.ece/alternates/LANDSCAPE_1200/iStock-1089423548.jpg"
   },
   {
    "title": "'India-EU trade pact may draw fresh investment, boost exports to Europe'",
@@ -459,39 +462,6 @@
    "img": "https://i.dawn.com/large/2025/11/0313260367ba131.webp"
   },
   {
-   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.brecorder.com/news/40454507/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
-   "date": "Sun, 20 Dec 2026 21:45:02 +0500",
-   "feed": "https://www.brecorder.com/feeds/latest-news",
-   "ok": 1,
-   "region": null,
-   "dek": "US senators passed bills to restrict chip exports to China, a move that could spark retaliation and concern among international allies",
-   "site": "Business Recorder",
-   "img": "https://i.brecorder.com/large/2023/08/64ebd1698bfcc.jpg"
-  },
-  {
-   "title": "China taps more copper concentrate from Russia even as total imports fall",
-   "url": "https://www.brecorder.com/news/40454494/china-taps-more-copper-concentrate-from-russia-even-as-total-imports-fall",
-   "date": "Sun, 20 Dec 2026 15:42:26 +0500",
-   "feed": "https://www.brecorder.com/feeds/latest-news",
-   "ok": 1,
-   "region": null,
-   "dek": "- Global copper scarcity is reshaping China's trade, with a surge in cheaper Russian concentrate offsetting a rare overall import decline",
-   "site": "Business Recorder",
-   "img": "https://i.brecorder.com/large/2026/10/051559557897946.webp"
-  },
-  {
-   "title": "China's November soybean imports from Brazil fall amid weak demand",
-   "url": "https://www.brecorder.com/news/40454491/chinas-november-soybean-imports-from-brazil-fall-amid-weak-demand",
-   "date": "Sun, 20 Dec 2026 13:54:48 +0500",
-   "feed": "https://www.brecorder.com/feeds/latest-news",
-   "ok": 1,
-   "region": null,
-   "dek": "China's soybean imports from Brazil dropped, while US imports rose, reflecting changing global trade dynamics.",
-   "site": "Business Recorder",
-   "img": "https://i.brecorder.com/large/2022/03/09100234793fe00.jpg"
-  },
-  {
    "title": "Encora Deal Tests Coforge’s Nearshore Execution",
    "url": "https://nearshoreamericas.com/encora-deal-tests-coforges-nearshore-execution/",
    "date": "Thu, 17 Dec 2026 14:20:48 GMT",
@@ -504,6 +474,28 @@
   }
  ],
  "vietnam": [
+  {
+   "title": "Singapore hawker reportedly loses $770 to fake food influencers",
+   "url": "https://e.vnexpress.net/news/business/companies/singapore-hawker-reportedly-loses-770-to-fake-food-influencers-5156772.html",
+   "date": "Mon, 21 Dec 2026 07:11:31 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "A hawker running Western food stalls in Singapore recently said he lost nearly S$1,000 (US$770) providing meals to people posing as food bloggers and influencers.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/16/last-bite-1797396639-8535-1797396907.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=CukeY38OyCFnoTRNGGsifQ"
+  },
+  {
+   "title": "From oxen herder to automotive glass billionaire: The story of 'Glass King' Cao Dewang",
+   "url": "https://e.vnexpress.net/news/business/billionaires/from-oxen-herder-to-automotive-glass-billionaire-the-story-of-glass-king-cao-dewang-5157166.html",
+   "date": "Mon, 21 Dec 2026 07:09:06 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Quitting school to herd oxen as a teen, Cao Dewang educated himself to escape poverty, eventually taking over a struggling factory and turning it into one of the world's largest automotive glass manufacturers.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/about-banner4-jpeg-1797494010-8497-1797495243.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=0WqI6kpYR48o7sGkXP30LA"
+  },
   {
    "title": "Malaysia posts record export growth driven by technology shipments",
    "url": "https://e.vnexpress.net/news/business/economy/malaysia-posts-record-export-growth-driven-by-technology-shipments-5158110.html",
@@ -745,28 +737,6 @@
    "dek": "Ho Chi Minh City is promoting investment in six large-scale industrial parks spanning over 4,000 hectares, with total capital exceeding VND57 trillion (US$2.18 billion), to expand industrial space and attract new manufacturing investments.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
    "img": "https://vcdn1-english.vnecdn.net/2026/12/17/banner-settop-1797504077.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=77U2K2EsuuD1NMIhiXRD3A"
-  },
-  {
-   "title": "Gasoline prices slip",
-   "url": "https://e.vnexpress.net/news/business/markets/gasoline-prices-slip-5157316.html",
-   "date": "Thu, 17 Dec 2026 18:00:00 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Gasoline and diesel prices fell in Vietnam on Thursday after global fuel prices declined.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/cg2a7346-1797499348-7987-1797499409.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=32081bvlw9zMTwGC5wGlfA"
-  },
-  {
-   "title": "Nam Long awards 76 scholarships worth over $42,000 to university students",
-   "url": "https://e.vnexpress.net/news/business/nam-long-awards-76-scholarships-worth-over-42-000-to-university-students-5157152.html",
-   "date": "Thu, 17 Dec 2026 16:00:00 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Nam Long Group has awarded 76 scholarships worth more than VND1.1 billion (US$42,102) to students from six universities in Ho Chi Minh City through its 17th Swing for Dreams program.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/17/thumbnail-1797481630-5434-1797481713.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=-shu4GulZnIViQg0WNN-Ng"
   }
  ],
  "fed": [
@@ -993,9 +963,9 @@
  ],
  "bigtech": [
   {
-   "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "title": "SpaceX aborts Starship test flight due to fuel leak",
    "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "date": "Sun, 20 Dec 2026 21:30:01 GMT",
+   "date": "Sun, 20 Dec 2026 22:39:30 GMT",
    "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
    "ok": 1,
    "region": null,
@@ -1213,6 +1183,17 @@
    "img": "https://image.cnbcfm.com/api/v1/image/108372781-1791226106524-gettyimages-2217045008-cha_0008-enhanced-nr.jpeg?v=1791226134&w=1920&h=1080"
   },
   {
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "date": "Sun, 20 Dec 2026 21:48:42 +0000",
+   "feed": "https://techcrunch.com/feed/",
+   "ok": 1,
+   "region": null,
+   "dek": "\"If it replaces human creativity, then there's a problem.\"",
+   "site": "TechCrunch",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800"
+  },
+  {
    "title": "US Senate passes new chip export controls",
    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
    "date": "Sun, 20 Dec 2026 21:05:06 +0000",
@@ -1244,17 +1225,6 @@
    "dek": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
    "site": "TechCrunch",
    "img": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
-  },
-  {
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-   "date": "Sat, 19 Dec 2026 20:43:28 +0000",
-   "feed": "https://techcrunch.com/feed/",
-   "ok": 1,
-   "region": null,
-   "dek": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-   "site": "TechCrunch",
-   "img": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
   }
  ],
  "video": [
@@ -1262,281 +1232,225 @@
    "id": "yHOvJPbnCis",
    "title": "GOP Unity Tested After Trump’s Epstein Veto",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T20:07:08+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T23:37:36+00:00"
   },
   {
    "id": "4aQkz_C2Xrc",
    "title": "Bookmarked: News Stories On Our Reading List",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T18:17:42+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T18:17:42+00:00"
   },
   {
    "id": "FaUnR3r_WG8",
    "title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T19:49:11+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T19:49:11+00:00"
   },
   {
    "id": "wsJU_rx_mno",
    "title": "Lutnick ‘Needs to Go,’ Treasury Needs Better Leadership, says Rep. Ivey",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T17:59:57+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T17:59:57+00:00"
   },
   {
    "id": "39LCzNnrquw",
    "title": "Senate Passes Chip Security Act to Tighten AI Chip Export Controls",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T19:06:05+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T23:24:11+00:00"
   },
   {
    "id": "KcbmX31qCz4",
    "title": "US Employers Scale Back Spousal Health Benefits",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T19:25:41+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T19:25:41+00:00"
   },
   {
    "id": "yPU2XfiIhio",
    "title": "What It Takes to Rebuild Black Wall Street",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T17:19:02+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T17:19:02+00:00"
   },
   {
    "id": "8UPhYm2xsdQ",
    "title": "PIMCO Sees Favorable Outlook for Bonds in 2027",
    "ch": "Bloomberg Television",
    "date": "2026-12-20T18:59:45+00:00",
-   "note": "length unknown"
+   "len": "9:30"
   },
   {
    "id": "EGdlh9bypEs",
    "title": "Jeeves of New York on the Luxury Fashion's Durability Problem",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T20:10:30+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T20:10:30+00:00"
   },
   {
    "id": "BDUolT_D_As",
    "title": "Is the AI Boom Facing A Dot-Com Reckoning?",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T16:25:16+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T16:25:16+00:00"
   },
   {
    "id": "e2SmmEuo1No",
    "title": "Vance Struggles to Distinguish Himself From Trump",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T20:47:55+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T20:47:55+00:00"
   },
   {
    "id": "TOO35T-zt1Y",
    "title": "BTW: Headlines You May Have Missed",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T18:15:27+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T18:15:27+00:00"
   },
   {
    "id": "_vtXpjiWt44",
    "title": "Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T16:35:09+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T16:35:09+00:00"
   },
   {
    "id": "Qk6GBoCwlCM",
    "title": "Miami’s Luxury Condo Boom Pricing the Middle Class Out",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T16:18:31+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T16:18:31+00:00"
   },
   {
    "id": "0zN--jnTqN8",
    "title": "What the Global Milk Tea Boom Reveals About China’s Economy",
    "ch": "Bloomberg Television",
-   "date": "2026-12-20T14:22:44+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T14:22:44+00:00"
   },
   {
    "id": "s6bx0hQoE10",
    "title": "The Nvidia Saga Isn't Over",
    "ch": "Yahoo Finance",
-   "date": "2026-12-20T05:04:42+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T05:04:42+00:00"
   },
   {
    "id": "658zjdcPblM",
    "title": "We finally know why Bitcoin kept falling",
    "ch": "Yahoo Finance",
-   "date": "2026-12-19T22:27:41+00:00",
-   "note": "length unknown"
+   "date": "2026-12-19T22:27:41+00:00"
   },
   {
    "id": "88KCQxzUtKU",
    "title": "Some young US conservatives want a harder line on immigration",
    "ch": "Reuters",
-   "date": "2026-12-20T20:24:20+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T20:24:20+00:00"
   },
   {
    "id": "IVMYLs6b3ds",
    "title": "Peruvians bury landslide victims as search goes on",
    "ch": "Reuters",
-   "date": "2026-12-20T21:28:55+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T21:28:55+00:00"
   },
   {
    "id": "VQCkMKFAzdk",
    "title": "Mine executives in custody over deadly India blast",
    "ch": "Reuters",
-   "date": "2026-12-20T17:54:32+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T17:54:32+00:00"
   },
   {
    "id": "wyuoUg62Ml4",
    "title": "WARNING: GRAPHIC CONTENT: Eisenkot condemns violent protests in Tel Aviv",
    "ch": "Reuters",
    "date": "2026-12-20T18:48:37+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "uuDM1MI-Nj8",
-   "title": "WARNING: GRAPHIC CONTENT: Clashes erupt between Bangladesh forces and Hasina supporters",
-   "ch": "Reuters",
-   "date": "2026-12-20T17:29:10+00:00",
-   "note": "length unknown"
+   "len": "1:15"
   },
   {
    "id": "mS-EawMhB20",
    "title": "Israel protests turn violent as Netanyahu calls to topple government | Reuters World News",
    "ch": "Reuters",
-   "date": "2026-12-20T20:39:36+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T20:39:36+00:00"
   },
   {
    "id": "VLiK9vU5jiI",
    "title": "Vance confronts heckler at Turning Point event",
    "ch": "Reuters",
-   "date": "2026-12-20T17:18:10+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T17:18:10+00:00"
   },
   {
    "id": "B7sQ7NmZ0pU",
    "title": "Young people fear AI is taking their jobs",
    "ch": "Reuters",
-   "date": "2026-12-20T06:43:57+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "TDjvB7FZRrw",
-   "title": "Suspected drug trafficking ringleader extradited to US from Costa Rica",
-   "ch": "Reuters",
-   "date": "2026-12-20T14:28:15+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "rZZlxHvSV2U",
-   "title": "WARNING: GRAPHIC CONTENT: Witness video captures fireball in suspected Nigerian gas blast",
-   "ch": "Reuters",
-   "date": "2026-12-20T13:01:22+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T06:43:57+00:00"
   },
   {
    "id": "9ujhkycicVw",
    "title": "How Mexico's tequila belt is leaving behind a trail of waste",
    "ch": "Reuters",
-   "date": "2026-12-20T06:46:26+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T06:46:26+00:00"
   },
   {
    "id": "O-fKK2aVkPk",
    "title": "South Korean 'grandfather' mountaineers mark Christmas",
    "ch": "Reuters",
-   "date": "2026-12-20T06:46:04+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T06:46:04+00:00"
+  },
+  {
+   "id": "oqKlMSxGU0Y",
+   "title": "How Japan’s New Tech Could Change How We Age | WSJ",
+   "ch": "Wall Street Journal",
+   "date": "2026-12-19T21:14:51+00:00"
+  },
+  {
+   "id": "56lH7gkW2H4",
+   "title": "Nasdaq president: We are the home for next-gen firms",
+   "ch": "Fox Business",
+   "date": "2026-12-20T23:21:56+00:00"
   },
   {
    "id": "DpKgnGwlz28",
    "title": "HIDDEN DANGER: AI insider addresses what's LURKING behind our screens",
    "ch": "Fox Business",
-   "date": "2026-12-20T21:09:28+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T21:09:28+00:00"
   },
   {
    "id": "xlvg9LZ_LIw",
    "title": "Heritage Auctions’ Provenzale says ‘everything is exceeding expectations’",
    "ch": "Fox Business",
-   "date": "2026-12-20T20:50:35+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T20:50:35+00:00"
   },
   {
    "id": "JnQ_x_wFa00",
    "title": "'JUST FLEE': This is the 'SILENT KILLER' of economic prosperity, Lou Basenese warns",
    "ch": "Fox Business",
-   "date": "2026-12-20T17:25:19+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T17:25:19+00:00"
   },
   {
    "id": "MRNjvzD-vWw",
    "title": "'RECKLESS': Gen Keane ESCORIATES call for Iran de-escalation | Foreign Policy Highlights",
    "ch": "Fox Business",
-   "date": "2026-12-20T16:17:05+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T16:17:05+00:00"
   },
   {
    "id": "6YfYNd3qCEU",
    "title": "Theologian calls out Talarico over 'AGGRESSIVE' Holy Family comparison",
    "ch": "Fox Business",
-   "date": "2026-12-20T13:08:07+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T13:08:07+00:00"
   },
   {
    "id": "MBe0Mr1ZRQM",
    "title": "HIDDEN DIVIDE: America's housing market is telling two VERY different stories",
    "ch": "Fox Business",
-   "date": "2026-12-20T21:25:34+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T21:25:34+00:00"
   },
   {
    "id": "lhIpqrZ51IM",
    "title": "'TEST AND REJECT': Chief market strategist shares his GAME CHANGERS in the market",
    "ch": "Fox Business",
-   "date": "2026-12-20T05:09:17+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T05:09:17+00:00"
   },
   {
    "id": "81fv5OQ18ik",
    "title": "IonQ's CEO: Quantum isn’t any more dangerous than Agentic AI",
    "ch": "Fox Business",
-   "date": "2026-12-20T03:15:36+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T03:15:36+00:00"
   },
   {
    "id": "a5cAPwBCF6s",
    "title": "FINANCIAL DESTRUCTION: Finance expert sounds off on what is DESTROYING Gen Z men",
    "ch": "Fox Business",
-   "date": "2026-12-20T01:19:18+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "89MSTSd3HbY",
-   "title": "LONE STAR LOSS: Wealthy Texans eye MAJOR move to Florida's billionaire hub",
-   "ch": "Fox Business",
-   "date": "2026-12-19T23:11:21+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "2nyUzls71Eo",
-   "title": "HOUSING NIGHTMARE: Why 2027 may bring DOUBLE WHAMMY to homebuyers",
-   "ch": "Fox Business",
-   "date": "2026-12-19T21:22:23+00:00",
-   "note": "length unknown"
+   "date": "2026-12-20T01:19:18+00:00"
   }
  ]
 }
