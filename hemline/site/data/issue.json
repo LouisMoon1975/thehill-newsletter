@@ -1,20 +1,20 @@
 {
- "date": "2026-12-21",
- "dateline": "Monday, Dec. 21, 2026",
- "short": "Dec. 21",
+ "date": "2026-12-22",
+ "dateline": "Tuesday, Dec. 22, 2026",
+ "short": "Dec. 22",
  "no": "",
  "today": [
   {
-   "t": "Senate passes AI chip export control bills",
+   "t": "House passes AI chip export bills 331-0",
    "id": "b1"
   },
   {
-   "t": "USTR finds Mexico's policies actionable under 301",
+   "t": "Court opens $30B IEEPA refunds to non-litigants",
    "id": "t1"
   },
   {
-   "t": "CII: India FTAs could add $162B to exports",
-   "id": "s1"
+   "t": "Vietnam trade to hit record $1.25 trillion",
+   "id": "v1"
   }
  ],
  "sections": [
@@ -24,45 +24,53 @@
    "items": [
     {
      "id": "m1",
-     "t": "Dollar edges up 0.23% on Vietnam's black market to VND26,350",
-     "d": "The dollar's black-market rate rose to VND26,350 on Saturday while Vietcombank held at VND26,250, as the dollar eyed a longest weekly winning streak in over three years.",
+     "t": "Dollar rises to VND26,300 at Vietcombank as global dollar eases",
+     "d": "Vietcombank sold dollars at VND26,300, up 0.19% over the weekend, while the dollar index slipped 0.2% to 106.27, off 21-month highs.",
      "b": [
-      "The U.S. dollar rose 0.23% against the Vietnamese dong on the black market on Saturday, reaching VND26,350. Vietcombank kept its quoted rate unchanged at VND26,250, leaving the black-market rate VND100, or about 0.4%, above the bank rate.",
-      "Globally, the dollar was set for its longest weekly winning streak in more than three years, Reuters reported. The yen strengthened from a four-month low after the Bank of Japan delivered an expected hike and signaled more tightening, but it was still headed for a fourth straight weekly decline, at about 161.7 per dollar.",
-      "The dollar index stood at 106.29 after falling 0.5% on Thursday, its biggest drop in more than five weeks, partly on profit-taking during the equities rally. For exporters paid in dollars, a firmer dollar generally helps dong-denominated margins."
+      "The U.S. dollar strengthened against the Vietnamese dong on Monday. Vietcombank sold the greenback at VND26,300, up 0.19% over the weekend. At unofficial exchange points, the currency fell 0.45% to around VND26,280.",
+      "Globally, the dollar eased off recent highs in Asian trade as traders awaited inflation data and central bank minutes later in the week, before the Christmas break, Reuters reported. The dollar index was down 0.2% at 106.27, backing away from 21-month highs hit last week. The euro rose 0.2% to $1.0686, and the yen stood at 161.70 per dollar.",
+      "Hawkish comments from Fed officials and firmer inflation data have supported the dollar even as the European Central Bank and Bank of Japan tightened last week. Goldman Sachs analysts said recent macro news had supported the dollar from all sides, driving a significant rally into year-end."
      ],
-     "kt": "암시장 달러, 동화 대비 0.23% 올라 2만6350동",
+     "kt": "베트남 비엣콤은행 달러 매도가 2만6300동으로 상승",
      "kb": [
-      "미국 달러가 토요일 베트남 암시장에서 동화 대비 0.23% 올라 2만6350동을 기록했습니다. 비엣콤은행은 고시 환율을 2만6250동으로 유지해, 암시장 환율이 은행 환율보다 100동 높았습니다.",
-      "로이터에 따르면 세계적으로 달러는 3년 만에 가장 긴 주간 상승세를 이어갈 전망입니다. 일본은행이 예상대로 금리를 올리고 추가 긴축을 시사하면서 엔화는 4개월 최저치에서 반등했지만, 달러당 161.7엔 안팎에서 4주 연속 하락세를 보이고 있습니다.",
-      "달러 지수는 106.29로, 증시 랠리 속 차익 실현 등으로 목요일 5주 만에 가장 큰 폭인 0.5% 하락한 뒤 올랐습니다. 달러로 대금을 받는 수출업체에는 달러 강세가 동화 기준 마진에 대체로 유리하게 작용합니다."
+      "미국 달러가 월요일 베트남 동화 대비 강세를 보였습니다. 비엣콤은행은 달러를 2만6300동에 팔았으며, 주말 사이 0.19% 올랐습니다. 비공식 환전소에서는 0.45% 내린 2만6280동 안팎이었습니다.",
+      "로이터에 따르면 세계적으로는 연휴를 앞두고 물가 지표와 중앙은행 의사록 발표를 기다리는 가운데 달러가 최근 고점에서 물러났습니다. 달러 지수는 0.2% 내린 106.27로, 지난주 기록한 21개월 최고치에서 후퇴했습니다. 유로는 1.0686달러, 엔화는 달러당 161.70엔이었습니다.",
+      "연준 인사들의 매파적 발언과 물가 지표 개선이 달러를 뒷받침했고, 지난주에는 유럽중앙은행과 일본은행도 긴축에 나섰습니다. 골드만삭스는 최근 거시 뉴스가 모든 방면에서 달러를 지지해 연말까지 큰 랠리로 이어졌다고 분석했습니다."
      ],
      "src": "VnExpress International",
-     "date": "Dec. 19",
-     "url": "https://e.vnexpress.net/news/business/markets/dollar-strengthens-against-dong-on-black-market-5157878.html",
+     "date": "Dec. 21",
+     "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5158448.html",
      "sym": [
-      "VND=X",
-      "DX-Y.NYB"
+      "DX-Y.NYB",
+      "VND=X"
      ]
     },
     {
      "id": "m2",
-     "t": "Vietnam gold slips 0.37% as stronger dollar weighs on bullion",
-     "d": "Saigon Jewelry's gold bar fell to VND135.5 million per tael; spot gold lost over 2% this week as traders see an 85% chance of a January Fed hike.",
+     "t": "Anthropic joins the Nasdaq-100, with an initial weight near 2%",
+     "d": "Estimates put Anthropic at 1.6% to 2.4% of the index, so Nasdaq-100 funds such as QQQ will hold it by default. The S&P 500 requires 12 months public.",
      "b": [
-      "Vietnam's Saigon Jewelry Company gold bar fell 0.37% to VND135.5 million (US$5,202.03) per tael on Saturday, while the gold ring was steady at VND134.5 million per tael. Domestic gold prices have dropped 11.3% so far this year.",
-      "Globally, gold fell more than 1% on Friday and was on track for a second straight weekly decline, as a stronger dollar and higher Treasury yields weighed on the metal. Spot gold was down 1% at $3,657.16 per ounce, and bullion has lost over 2% this week.",
-      "A hawkish Federal Reserve outlook is keeping investors cautious. Traders see an 85% chance of a rate hike in January, according to CME's FedWatch Tool. Blue Line Futures strategist Phillip Streible said gold is waiting for clarity on when the Fed will make its last hike."
+      "Anthropic stock joined the Nasdaq-100 index before the market opened on Monday. Investors in mutual funds or ETFs tracking the index now own the stock by default, including the $467 billion Invesco QQQ Trust. Anthropic's Nov. 19 IPO was the biggest on record, topping SpaceX's debut in June.",
+      "Jay Ritter of the University of Florida estimates Anthropic will make up about 1.6% of the index, which would make it the 14th largest holding. JPMorgan's Min Moon estimated about 2.4%. Apple has the largest weight at roughly 8.1%, followed by Nvidia at 5.6% and Microsoft at 5.5%.",
+      "S&P 500 investors will wait longer. S&P Dow Jones requires companies to be public for at least 12 months and to be profitable before inclusion. Index providers such as Nasdaq accelerated their timelines this year to add large IPOs after interest in SpaceX's market debut."
      ],
-     "kt": "베트남 금값 0.37% 하락, 달러 강세가 금 압박",
+     "kt": "앤트로픽, 나스닥100 편입…초기 비중 2% 안팎",
      "kb": [
-      "베트남 사이공주얼리의 금괴 가격이 토요일 0.37% 내린 1돈(tael)당 1억3550만 동(5202.03달러)을 기록했습니다. 금반지는 1억3450만 동으로 변동이 없었습니다. 베트남 국내 금값은 올해 들어 11.3% 하락했습니다.",
-      "국제 금값도 금요일 1% 넘게 떨어져 2주 연속 주간 하락세를 보였습니다. 달러 강세와 미국 국채 금리 상승이 금값을 눌렀습니다. 현물 금은 1% 내린 온스당 3657.16달러였고, 이번 주에만 2% 넘게 빠졌습니다.",
-      "연준의 매파적 전망 때문에 투자자들은 신중한 모습입니다. CME 페드워치에 따르면 1월 금리 인상 가능성은 85%입니다. 블루라인 퓨처스의 필립 스트라이블 전략가는 금이 연준의 마지막 인상 시점이 언제인지 분명해지기를 기다리고 있다고 말했습니다."
+      "앤트로픽 주식이 월요일 장 시작 전 나스닥100 지수에 편입됐습니다. 이 지수를 추종하는 뮤추얼펀드와 ETF 투자자는 자동으로 앤트로픽을 보유하게 되며, 여기에는 4670억 달러 규모의 인베스코 QQQ 트러스트도 포함됩니다. 11월 19일 앤트로픽의 기업공개는 6월 스페이스X 상장을 넘어선 사상 최대 규모였습니다.",
+      "플로리다대 제이 리터 교수는 앤트로픽 비중을 약 1.6%로 추정하며, 이 경우 14번째로 큰 종목이 됩니다. JP모건의 민 문 분석가는 약 2.4%로 추정했습니다. 최대 비중은 애플이 약 8.1%, 엔비디아가 5.6%, 마이크로소프트가 5.5%입니다.",
+      "S&P 500 투자자는 더 기다려야 합니다. S&P 다우존스는 편입 조건으로 상장 후 최소 12개월과 흑자를 요구합니다. 나스닥 같은 지수 제공업체는 스페이스X 상장에 대한 관심에 맞춰 올해 대형 IPO 편입 시점을 앞당겼습니다."
      ],
-     "src": "VnExpress International",
-     "date": "Dec. 19",
-     "url": "https://e.vnexpress.net/news/business/markets/gold-prices-slip-0-37-5157877.html"
+     "src": "CNBC",
+     "date": "Dec. 21",
+     "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+     "v": {
+      "id": "iIIOqlb297E",
+      "title": "Anthropic joins the Nasdaq 100 as CoreWeave is cut, and why Nvidia is rebounding"
+     },
+     "sym": [
+      "ANT",
+      "NVDA"
+     ]
     }
    ]
   },
@@ -72,60 +80,60 @@
    "items": [
     {
      "id": "t1",
-     "t": "USTR finds Mexico's industrial policies actionable under Section 301",
-     "d": "Greer says Mexico's policies on excess capacity burden U.S. commerce; USTR will propose responsive action at a later date.",
+     "t": "Trade court extends IEEPA tariff refunds to importers who never sued",
+     "d": "Judge Eaton's Dec. 18 order could open as much as $30 billion in additional refunds of tariffs the Supreme Court found unlawful.",
      "b": [
-      "U.S. Trade Representative Jamieson Greer determined under Section 301 of the Trade Act of 1974 that Mexico's acts, policies and practices on structural excess capacity and production in manufacturing sectors are unreasonable, burden U.S. commerce and are actionable.",
-      "USTR released a report on the policies it says sustain excess capacity, including inadequate labor protections, export-focused tax incentives, and non-market economy inputs and investment. Greer said Mexico enjoys the most generous market access to the United States.",
-      "USTR will propose responsive action at a future date. Greer said talks with Mexico on trade and economic security are ongoing, and that U.S. negotiations will keep tackling excess capacity going forward. Exporters competing with Mexican-made goods should watch for the proposed action."
+      "Judge Richard Eaton of the U.S. Court of International Trade ruled that importers who paid tariffs the Supreme Court found unlawful can get refunds without filing their own lawsuits. The Dec. 18 order in Freestyle World v. U.S. Customs and Border Protection could clear the way for more than $30 billion in additional refunds.",
+      "Eaton directed Customs to expand Phase 3 of its CAPE refund system to cover class members whose entries were liquidated more than 80 days ago. CBP has 60 days to update the system. Refunds will require affirmation by importers or their filing brokers, and implementation is expected in March.",
+      "The ruling builds on an Oct. 8 decision certifying a class of importers that paid IEEPA duties between Feb. 1, 2025 and Feb. 19, 2026. The Supreme Court ruled 6-3 on Feb. 20 that IEEPA did not authorize the tariffs. Bloomberg reported the Justice Department could soon ask an appeals court to throw out the class action."
      ],
-     "kt": "미 무역대표부, 멕시코 제조업 정책 301조 조치 대상 판정",
+     "kt": "무역법원, IEEPA 관세 환급을 소송 안 한 수입업자에도 확대",
      "kb": [
-      "제이미슨 그리어 미 무역대표부(USTR) 대표는 제조업 부문의 구조적 과잉설비와 과잉생산에 관한 멕시코의 행위와 정책이 부당하며 미국 통상에 부담을 준다고 판단하고, 1974년 무역법 301조에 따른 조치 대상이라고 판정했습니다.",
-      "USTR은 과잉설비를 유지시킨다고 보는 정책을 정리한 보고서도 공개했습니다. 미흡한 노동 보호, 수출 중심의 세제 혜택, 비시장경제 국가의 투입재와 투자 등이 포함됩니다. 그리어 대표는 멕시코가 미국 시장에 가장 폭넓게 접근하고 있다고 말했습니다.",
-      "USTR은 추후 대응 조치를 제안할 예정입니다. 그리어 대표는 멕시코와의 무역 및 경제안보 협의가 계속되고 있으며, 과잉설비 문제는 앞으로의 협상에서도 다루겠다고 밝혔습니다. 멕시코산 제품과 경쟁하는 수출업체는 제안될 조치를 지켜볼 필요가 있습니다."
+      "미국 국제무역법원의 리처드 이튼 판사는 대법원이 위법하다고 판단한 관세를 낸 수입업자가 별도 소송 없이도 환급받을 수 있다고 판결했습니다. 12월 18일 내려진 이 명령으로 추가 환급 규모가 300억 달러를 넘을 수 있습니다.",
+      "이튼 판사는 세관에 환급 시스템 CAPE 3단계를 확대해 통관 확정 후 80일이 넘은 수입 건을 포함하라고 지시했습니다. 세관은 60일 안에 시스템을 갱신해야 합니다. 환급에는 수입업자 또는 통관 대행업체의 확인이 필요하며, 시행은 3월로 예상됩니다.",
+      "이번 판결은 2025년 2월 1일부터 2026년 2월 19일까지 IEEPA 관세를 낸 수입업자를 집단으로 인정한 10월 8일 결정을 토대로 합니다. 대법원은 2월 20일 6대 3으로 IEEPA가 해당 관세를 승인하지 않았다고 판결했습니다. 블룸버그는 법무부가 곧 항소법원에 집단소송 기각을 요청할 수 있다고 전했습니다."
      ],
-     "src": "USTR",
-     "date": "Dec. 12",
-     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and"
+     "src": "FreightWaves",
+     "date": "Dec. 21",
+     "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
     },
     {
      "id": "t2",
-     "t": "Carriers plan January rate hikes on India–U.S. container routes",
-     "d": "CMA CGM, Hapag-Lloyd and MSC have posted increases of $1,000 to $1,500 per box as Indian export volumes are expected to pick up in Q1.",
+     "t": "U.S. and Colombia reach framework for a reciprocal trade agreement",
+     "d": "The deal would open Colombia's market of more than 50 million consumers to U.S. goods; the two sides plan to finalize the text in the coming weeks.",
      "b": [
-      "Container freight rates on major Indian trades to the Persian Gulf and western markets are heading for further increases after a brief pause in general rate increases and peak season surcharges, The Loadstar reported. Most hikes are scheduled for January.",
-      "CMA CGM will apply a $1,000-per-container increase from Jan. 1, plus a $5,500-per-box peak season surcharge, on India–U.S. bookings. Hapag-Lloyd announced a $1,400-per-box increase for India–North America on Jan. 1, and MSC will add $1,500 per box to U.S. rates on Jan. 4.",
-      "Carriers are betting on more Indian cargo in January to March, the final quarter of India's fiscal year, and on India's new trade deals with the EU, U.S. and Canada. Indian containerized exports to the Americas were about 1.3 million TEU in the first 11 months of 2026."
+      "President Donald Trump announced a trade deal that gives U.S. exporters greater access to Colombia's market of more than 50 million consumers, according to a USTR fact sheet. The administration said the agreement will eliminate long-standing trade barriers facing American exporters.",
+      "In the coming weeks, the two countries will finalize the Agreement on Reciprocal Trade and prepare it for signature. The fact sheet gives no tariff rates or product lists, so the effect on apparel trade is not yet clear.",
+      "The framework adds to a series of reciprocal trade deals the administration has announced. Garment makers in Vietnam should watch whether such deals shift U.S. tariff treatment among competing supplier countries once the final texts are published."
      ],
-     "kt": "인도발 미국행 컨테이너 운임, 1월 인상 예고",
+     "kt": "미국·콜롬비아, 상호 무역협정 틀 합의",
      "kb": [
-      "선사들이 인도발 컨테이너 운임을 1월에 올릴 계획입니다. 더로드스타에 따르면 한동안 이어지던 일반운임인상(GRI)과 성수기 할증료 인상이 잠시 멈췄다가 다시 시작되는 흐름이며, 대부분 1월 적용입니다.",
-      "CMA CGM은 인도발 미국행 화물에 1월 1일부터 컨테이너당 1000달러의 운임 인상과 박스당 5500달러의 성수기 할증료를 적용합니다. 하팍로이드는 인도발 북미행에 1월 1일부터 박스당 1400달러를 올리고, MSC는 1월 4일부터 미국행 운임을 박스당 1500달러 올립니다.",
-      "선사들은 인도의 회계연도 마지막 분기인 1~3월에 인도 화물이 늘어날 것으로 기대하고 있고, 인도가 EU, 미국, 캐나다와 맺은 무역협정의 효과도 염두에 두고 있습니다. 2026년 1~11월 인도발 미주행 컨테이너 수출은 약 130만 TEU였습니다."
+      "도널드 트럼프 대통령은 미국 수출업체가 5000만 명이 넘는 콜롬비아 시장에 더 쉽게 접근할 수 있는 무역 합의를 발표했다고 미국무역대표부(USTR) 설명자료가 밝혔습니다. 행정부는 이번 합의로 미국 수출업체가 오랫동안 겪어온 무역 장벽이 사라진다고 설명했습니다.",
+      "양국은 앞으로 몇 주 안에 상호무역협정 문안을 확정하고 서명을 준비할 예정입니다. 설명자료에는 관세율이나 품목 목록이 없어 의류 교역에 미칠 영향은 아직 분명하지 않습니다.",
+      "이번 틀 합의는 행정부가 발표해 온 상호 무역협정 흐름에 더해진 것입니다. 베트남 봉제업체는 최종 문안이 공개된 뒤 이런 합의가 경쟁 공급국 간 미국 관세 대우를 바꾸는지 지켜볼 필요가 있습니다."
      ],
-     "src": "The Loadstar",
-     "date": "Dec. 18",
-     "url": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/"
+     "src": "USTR",
+     "date": "Dec. 16",
+     "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
     },
     {
      "id": "t3",
-     "t": "Japan's November export growth slows to 11.5%, missing forecasts",
-     "d": "Shipments to North America rose just 6.8%; chips jumped 47.2% while volumes fell, and the trade deficit widened to 1.21 trillion yen.",
+     "t": "U.S. container imports hit 2.41 million TEUs in November, up 10.3%",
+     "d": "Descartes data show China-origin volume fell 18.5% from October but stayed 12.9% above a year earlier; 2026 imports are up 2.9% so far.",
      "b": [
-      "Japan's exports grew 11.5% in November, the slowest pace since February, missing the 15.1% Reuters poll estimate and down from 20.5% in October. Shipments to North America rose 6.8% versus 24% a month earlier, and those to Western Europe rose 2.5%.",
-      "Chip exports jumped 47.2% on the AI boom. Bank of America's Izumi Devalier said export volumes actually fell, so the growth came from higher prices. Imports surged 27.5%, driven by oil prices tied to the Iran war, and the trade deficit widened to 1.21 trillion yen ($7.48 billion).",
-      "The Bank of Japan was due to decide on Friday, with economists expecting a hike to 1.5%. Japan's manufacturing PMI rose to 54.8 in December, while the Nikkei 225 fell 1.65% after the trade data and the yen held near 161.78 per dollar."
+      "U.S. container imports totaled 2,407,104 TEUs in November, the second-highest November on record, according to Descartes Systems Group's December report. Imports from China fell 18.5% from October to 804,843 TEUs, ending four straight monthly gains, but were still 12.9% above a year earlier.",
+      "Through the first 11 months of 2026, imports reached 26,613,299 TEUs, up 2.9% from the same period of 2025. Nine of the top 10 West, East and Gulf Coast ports saw lower volumes than in October, and transit delays eased at seven of them. Seattle was the exception, with delays up 2.3 days to 9.9 days.",
+      "Descartes listed three shipping risks for 2027: security concerns in the Middle East, changes to Suez Canal routings and renewed draft restrictions at the Panama Canal. FreightWaves described November's drop as a normal seasonal decline from an October record."
      ],
-     "kt": "일본 11월 수출 증가율 11.5%로 둔화, 예상 밑돌아",
+     "kt": "미국 11월 컨테이너 수입 241만 TEU, 전년 대비 10.3% 증가",
      "kb": [
-      "일본의 11월 수출은 전년 대비 11.5% 늘어 2월 이후 가장 느린 증가세를 보였고, 로이터 전망치 15.1%에 못 미쳤습니다. 10월 증가율은 20.5%였습니다. 북미 수출은 6.8% 늘어 전달 24%보다 크게 낮아졌고, 서유럽 수출은 2.5% 늘었습니다.",
-      "AI 호황 속에 반도체 수출은 47.2% 급증했습니다. 뱅크오브아메리카의 이즈미 데발리에 이코노미스트는 수출 물량은 오히려 줄었고 가격 상승 덕에 금액이 늘었다고 설명했습니다. 수입은 27.5% 급증했으며 이란 전쟁에 따른 유가 상승이 주된 원인입니다. 무역적자는 1조2100억 엔(74억8000만 달러)으로 확대됐습니다.",
-      "일본은행은 금요일 정책 결정을 앞두고 있었고, 이코노미스트들은 1.5%로의 인상을 예상했습니다. 12월 제조업 PMI는 54.8로 올랐습니다. 무역 통계 발표 뒤 닛케이225는 1.65% 하락했고 엔화는 달러당 161.78엔 부근을 유지했습니다."
+      "디카르테스 시스템스 그룹의 12월 보고서에 따르면 미국 11월 컨테이너 수입은 240만7104TEU로 역대 11월 중 두 번째로 많았습니다. 중국발 물량은 10월보다 18.5% 줄어든 80만4843TEU로 4개월 연속 증가세가 끝났지만, 1년 전보다는 12.9% 많았습니다.",
+      "올해 1~11월 누적 수입은 2661만3299TEU로 지난해 같은 기간보다 2.9% 늘었습니다. 서안, 동안, 걸프 연안 상위 10개 항만 가운데 9곳의 물량이 전월보다 줄었고, 7곳에서는 운송 지연이 완화됐습니다. 시애틀만 지연이 2.3일 늘어 9.9일이 됐습니다.",
+      "디카르테스는 2027년 해운 위험으로 중동 안보 우려, 수에즈 운하 경로 변화, 파나마 운하 흘수 제한 재개를 꼽았습니다. 프레이트웨이브스는 11월 감소가 10월 기록적 물량에 따른 정상적인 계절적 하락이라고 설명했습니다."
      ],
-     "src": "CNBC",
-     "date": "Dec. 16",
-     "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+     "src": "FreightWaves",
+     "date": "Dec. 17",
+     "url": "https://www.freightwaves.com/news/us-container-imports-reached-2-41-million-teus-in-november-up-10-3-year-over-year"
     }
    ]
   },
@@ -135,61 +143,63 @@
    "items": [
     {
      "id": "s1",
-     "t": "CII: India's trade deals could add $162 billion to exports",
-     "d": "India's merchandise exports to the U.S., EU, UK and Canada could reach about $350 billion, with textiles and apparel among the key sectors.",
+     "t": "ITMF: global textile sector stays in contraction on weak demand",
+     "d": "The ITMF survey's business-situation balance was -25 points; order intake was positive only in South and Southeast Asia, and capacity use held at 71%.",
      "b": [
-      "India's free trade agreements with the U.S., European Union, UK and Canada could raise merchandise exports to those markets by $162 billion and support nearly 90 million jobs, according to a Confederation of Indian Industry analysis released on Sunday.",
-      "CII said exports to these economies could reach about $350 billion after implementation, as preferential market access narrows the tariff disadvantage India faces against competing suppliers. Textiles and apparel, chemicals, pharmaceuticals, electronics, engineering products, and leather and footwear are the key sectors.",
-      "Together those six sectors could account for nearly 67% of India's merchandise exports to these markets. CII said the deals would encourage manufacturers to produce in India for global markets, especially in labor-intensive sectors. For Vietnam, India is a direct apparel rival for U.S. and EU buyers."
+      "The 41st ITMF Global Textile Industry Survey recorded a global business-situation balance of -25 percentage points, broadly unchanged from September. No region reported positive current conditions, though South Asia and Southeast Asia came closest to balance. East Asia and the Americas were weakest.",
+      "Order intake stayed weak worldwide and was positive only in South Asia and Southeast Asia. The global order backlog shortened to about two months, and capacity utilisation was unchanged at 71%, below pre-late-2022 levels. Almost two-thirds of respondents named weak demand as their main concern.",
+      "Companies are responding to higher U.S. tariffs by investing in automation, seeking markets outside the U.S. and sometimes absorbing the costs. Fewer firms said they could share tariff costs with U.S. buyers than at the start of the year. Expectations for the next six months remained positive across regions."
      ],
-     "kt": "인도산업연맹 \"선진국 FTA로 수출 1620억 달러 늘 수 있어\"",
+     "kt": "ITMF, 세계 섬유업황 수요 부진 속 위축 지속",
      "kb": [
-      "인도산업연맹(CII)이 일요일 공개한 분석에 따르면 인도가 미국, 유럽연합, 영국, 캐나다와 맺은 자유무역협정으로 이들 시장에 대한 상품 수출이 1620억 달러 늘고 약 9000만 개의 일자리를 뒷받침할 수 있습니다.",
-      "CII는 협정이 발효되면 이들 경제권에 대한 수출이 약 3500억 달러에 이를 수 있다고 밝혔습니다. 특혜 시장 접근으로 경쟁국 대비 인도가 안고 있던 관세 불리함이 줄어들기 때문입니다. 섬유·의류, 화학, 의약품, 전자, 엔지니어링, 가죽·신발이 핵심 업종으로 꼽혔습니다.",
-      "이 여섯 업종이 협정 발효 후 이들 시장에 대한 인도 상품 수출의 약 67%를 차지할 수 있습니다. CII는 특히 노동집약 업종에서 제조업체가 세계 시장을 겨냥해 인도에서 생산하도록 유도할 것이라고 설명했습니다. 베트남에는 인도가 미국과 EU 바이어를 놓고 겨루는 직접적인 의류 경쟁국입니다."
+      "ITMF의 제41차 글로벌 섬유산업 조사에서 세계 경기 판단 지수는 마이너스 25포인트로 9월과 큰 차이가 없었습니다. 현재 상황이 긍정적이라고 답한 지역은 없었고, 남아시아와 동남아시아가 균형에 가장 가까웠습니다. 동아시아와 미주가 가장 약했습니다.",
+      "주문은 전 세계적으로 부진했으며 남아시아와 동남아시아에서만 증가했습니다. 전 세계 수주 잔량은 약 두 달 분으로 줄었고, 가동률은 71%로 2022년 말 이전보다 낮은 수준을 유지했습니다. 응답자의 거의 3분의 2가 약한 수요를 주요 우려로 꼽았습니다.",
+      "기업들은 미국의 높은 관세에 자동화 투자, 미국 외 시장 모색, 일부 비용 자체 부담으로 대응하고 있습니다. 관세 비용을 미국 바이어와 나눌 수 있다고 답한 기업은 연초보다 줄었습니다. 향후 6개월 전망은 모든 지역에서 긍정적이었습니다."
      ],
-     "src": "BusinessLine",
-     "date": "Dec. 20",
-     "url": "https://www.thehindubusinessline.com/economy/indias-ftas-with-developed-economies-could-add-162-billion-to-exports-cii/article71837703.ece",
+     "src": "Just Style",
+     "date": "Dec. 18",
+     "url": "https://www.just-style.com/news/itmf-textile-industry-demand/",
      "tag": "Asia"
     },
     {
      "id": "s2",
-     "t": "Bangladesh unions demand rehiring of 2,500 sacked garment workers",
-     "d": "Workers were allegedly fired for joining November's wage protests; the alliance also wants an end to blacklisting and guaranteed union rights.",
+     "t": "Bangladesh urges green shift to stay competitive after LDC exit",
+     "d": "Commerce Secretary Sharf Uddin Ahmed Choudhury said buyers increasingly weigh emissions, traceability and safety, not just price and quality.",
      "b": [
-      "Labour leaders in Bangladesh demanded on Sunday that garment workers terminated for joining the November wage movement be reinstated. The Garments Industry Wage Increase Alliance said 2,500 workers had been terminated or suspended and that the sackings were continuing.",
-      "The alliance alleged that factory managements were pressuring dismissed workers to settle their dues. It urged the government and factory owners to meet a 13-point list that includes legal compensation, withdrawal of \"false and repressive\" police cases, an end to blacklisting and guaranteed trade union rights.",
-      "The Minimum Wage Board announced a new pay scale last month that took effect in December, with workers to be paid under it in January. Board member Babul Akhter called for annual inflation-adjusted revisions instead of every three years to avoid unrest. The leaders submitted their demands to the Labour Ministry."
+      "Bangladesh's commerce secretary, Sharf Uddin Ahmed Choudhury, called for greener production, better energy efficiency and more renewable energy to keep the garment and textile sectors competitive after the country's graduation from least developed country status. He spoke at a seminar in Dhaka on Monday.",
+      "He urged industry to use the additional three-year period tied to graduation to prepare. Buyers, he said, increasingly look beyond price and quality to lower carbon emissions, traceability of raw materials and safe working conditions. Bangladesh has one of the world's highest numbers of green factories, but meeting new compliance rules is getting harder.",
+      "A full switch to renewables would be difficult because solar output is intermittent, storage is expensive and infrastructure is limited, he said. He called for a practical energy mix and said the ministry would help remove policy barriers, while urging international buyers to share responsibility for cleaner production."
      ],
-     "kt": "방글라데시 노조, 해고 의류 노동자 2500명 복직 요구",
+     "kt": "방글라데시 상무차관, LDC 졸업 후 경쟁력 위해 친환경 전환 촉구",
      "kb": [
-      "방글라데시 노동계 지도자들이 일요일 11월 임금 인상 운동에 참여했다는 이유로 해고된 의류 노동자들의 복직을 요구했습니다. 신설 단체인 의류산업 임금인상연대(GIWIA)는 2500명이 해고 또는 정직됐으며 해고가 계속되고 있다고 주장했습니다.",
-      "연대는 공장 경영진이 해고된 노동자들에게 미지급 금액을 정산하도록 압박하고 있다고 주장했습니다. 정부와 공장주에게 법적 보상, '허위이자 억압적인' 경찰 사건 철회, 블랙리스트 중단, 노조 권리 보장 등 13개 요구 사항을 이행하라고 촉구했습니다.",
-      "최저임금위원회는 지난달 새 임금 체계를 발표했고 12월부터 적용됐으며, 노동자들은 1월에 새 임금을 받습니다. 위원회의 노동자 대표 바불 악테르는 불안을 막으려면 3년마다가 아니라 매년 물가를 반영해 조정해야 한다고 주장했습니다. 지도자들은 요구 사항을 노동부에 제출했습니다."
+      "방글라데시 상무차관 샤르프 우딘 아흐메드 초우더리는 최빈국 졸업 이후에도 봉제·섬유 산업이 경쟁력을 유지하려면 친환경 생산, 에너지 효율 개선, 재생에너지 확대가 필요하다고 말했습니다. 그는 월요일 다카에서 열린 세미나에서 발언했습니다.",
+      "그는 졸업과 연계된 3년의 추가 유예 기간을 준비에 활용하라고 촉구했습니다. 바이어는 가격과 품질을 넘어 탄소 배출 감축, 원자재 추적성, 안전한 근로 환경을 점점 더 중시한다고 했습니다. 방글라데시는 친환경 공장 수가 세계 최상위권이지만 새 규정 준수는 갈수록 어려워지고 있습니다.",
+      "그는 태양광 발전이 간헐적이고 저장 비용이 비싸며 인프라가 부족해 재생에너지로 완전히 전환하기는 어렵다고 말했습니다. 현실적인 에너지 혼합 체계가 필요하다며, 상무부가 정책 장벽 해소를 돕겠다고 밝히고 해외 바이어도 청정 생산에 책임을 나눠야 한다고 촉구했습니다."
      ],
      "src": "The Daily Star",
-     "date": "Dec. 21",
-     "url": "https://www.thedailystar.net/business/economy/news/reinstate-sacked-garment-workers-say-labour-leaders-4365651",
+     "date": "Dec. 22",
+     "url": "https://www.thedailystar.net/business/economy/news/green-shift-key-post-ldc-rmg-textile-competitiveness-4366506",
      "tag": "Asia"
     },
     {
      "id": "s3",
-     "t": "Indian fabric exporter Orbit Exports reports suspected IT intrusion",
-     "d": "The company says its initial assessment shows no material impact on operations; an investigation is underway.",
+     "t": "Guatemala sets procedure to block imports made with forced labor",
+     "d": "The Economy Ministry's rule takes effect Dec. 22; goods will be held in customs while it decides whether to ban them. A first list named 279 firms.",
      "b": [
-      "Orbit Exports Limited, an Indian textile and apparel exporter, reported suspicious activity involving a possible attempt to gain unauthorized access to its IT infrastructure. In a stock exchange filing dated Dec. 19, it said it detected the activity during internal monitoring and has started an investigation.",
-      "Based on its initial assessment, the company said the incident is unlikely to affect business continuity, with no material impact apparent so far. It will inform the exchanges of any material developments. Orbit, founded in 1983, makes fashion fabrics and home textiles in Surat and Sarigam and exports to the U.S., Latin America, Africa, Europe and the Far East."
+      "Guatemala's Economy Ministry published a procedure in the official gazette on Dec. 21 to verify whether foreign suppliers are linked to forced labor. It takes effect Dec. 22. Goods will remain under customs control while the ministry decides whether to ban their import.",
+      "The rule implements ministerial agreement 377-2026, issued jointly with the Labor Ministry in July and in force since Aug. 17. The Labor Ministry maintains the list of companies subject to the ban. Its first list, released Nov. 13, included 279 companies.",
+      "The steps follow a USTR report finding that 60 economies, including Guatemala, had not adopted or enforced measures banning imports of forced-labor goods. For Central American apparel makers, tighter supply-chain checks may affect imported fabric and inputs."
      ],
-     "kt": "인도 원단 수출업체 오르빗 엑스포츠, IT 시스템 침입 시도 의심 공시",
+     "kt": "과테말라, 강제노동 생산품 수입 차단 절차 마련",
      "kb": [
-      "인도 섬유·의류 수출업체 오르빗 엑스포츠가 자사 IT 인프라에 대한 무단 접근 시도로 의심되는 수상한 활동을 공시했습니다. 12월 19일자 증권거래소 공시에서 내부 모니터링 중 이를 발견해 조사에 들어갔다고 밝혔습니다.",
-      "회사는 초기 평가상 사업 연속성에는 영향이 없을 것이며 현재까지 영업에 중대한 영향은 보이지 않는다고 밝혔습니다. 중대한 진전이 있으면 거래소에 알리겠다고 했습니다. 1983년 설립된 오르빗은 수라트와 사리가움에서 패션 원단과 홈 텍스타일을 만들어 미국, 중남미, 아프리카, 유럽, 극동에 수출합니다."
+      "과테말라 경제부는 12월 21일 관보에 해외 공급업체가 강제노동과 연관됐는지 확인하는 절차를 공고했고, 이는 12월 22일 발효됩니다. 수입 금지 여부가 결정될 때까지 해당 물품은 세관 통제 아래 놓입니다.",
+      "이 절차는 7월 경제부와 노동부가 공동 발표해 8월 17일부터 시행 중인 장관 합의 377-2026을 이행하기 위한 것입니다. 금지 대상 기업 목록은 노동부가 관리하며, 11월 13일 공개된 첫 목록에는 279개 기업이 포함됐습니다.",
+      "이번 조치는 미국무역대표부가 과테말라를 포함한 60개 경제권이 강제노동 생산품 수입 금지 조치를 도입하거나 이행하지 않았다고 판단한 보고서에 따른 것입니다. 중미 봉제업체에는 공급망 점검 강화가 수입 원단과 부자재에 영향을 줄 수 있습니다."
      ],
-     "src": "Apparel Resources",
-     "date": "Dec. 19",
-     "url": "https://apparelresources.com/business-news/manufacturing/orbit-exports-sounds-alarm-over-suspected-it-intrusion/",
-     "tag": "Asia"
+     "src": "Prensa Libre",
+     "date": "Dec. 21",
+     "url": "https://www.prensalibre.com/economia/guatemala-establece-procedimiento-para-impedir-importaciones-de-bienes-producidos-con-trabajo-forzoso/",
+     "tag": "Americas"
     }
    ]
   },
@@ -199,41 +209,60 @@
    "items": [
     {
      "id": "v1",
-     "t": "Viet Phoenix Air plans to grow fleet from 7 to 30 aircraft in 2027",
-     "d": "The rebranded Vietravel Airlines will add one jet in January and is pursuing 50 Airbus aircraft, with deliveries from 2029.",
+     "t": "Vietnam trade set for record $1.25 trillion in 2026",
+     "d": "Exports are estimated at $623-625 billion, up 31.3%, led by electronics; textile and garment exports are forecast at $40 billion, up just 1%.",
      "b": [
-      "Viet Phoenix Air, formerly Vietravel Airlines, plans to expand its fleet from seven aircraft to 30 in 2027. The carrier, chaired by Do Vinh Quang, son of banking tycoon Do Quang Hien, adopted its new name earlier this week after joining T&T Group's business ecosystem in late 2024.",
-      "It currently operates seven Airbus A321 and A320 aircraft and expects to add one more in January for peak Lunar New Year travel, which falls in early February. It is also pursuing a purchase of 50 next-generation Airbus aircraft, 20 A220s and 30 from the A321 family, with deliveries from 2029.",
-      "The carrier also plans to reposition its brand and revamp its business model, operations and services, with the transformation expected to be completed in 2027. A company representative said the overhaul is part of a broader rebranding strategy set after T&T Group's entry."
+      "Vietnam's import-export turnover is estimated to reach a record $1.25 trillion in 2026, with a trade deficit of about $7 billion, according to the Ministry of Industry and Trade. Exports are expected at $623-625 billion, up 31.3% and far above the 15-16% target.",
+      "Growth was concentrated in technology and foreign-invested firms. Computers, electronics and components are projected at $204.4 billion, up 89.7%. Textile and garment exports are forecast at $40 billion, up 1%, and footwear at $24.5 billion, up 1.2%, so labor-intensive industries expanded far more slowly.",
+      "Imports are estimated at about $631 billion, up 38.7%, partly on demand for AI and data center equipment. For 2027 the ministry targets export growth of 15% to $717.6 billion and import growth of 12% to about $706.7 billion."
      ],
-     "kt": "비엣피닉스항공, 2027년 보유 항공기 7대에서 30대로 확대 계획",
+     "kt": "베트남 2026년 교역액 사상 최대 1조2500억 달러 전망",
      "kb": [
-      "비엣트래블항공에서 이름을 바꾼 비엣피닉스항공이 2027년 보유 항공기를 7대에서 30대로 늘릴 계획입니다. 은행 재벌 도꽝히엔의 아들 도빈꽝이 회장을 맡고 있으며, 2024년 말 T&T그룹 생태계에 합류한 뒤 이번 주 초 새 이름을 채택했습니다.",
-      "현재 에어버스 A321과 A320 7대를 운영하며, 2월 초 설 연휴 성수기에 맞춰 1월에 1대를 더 들여올 예정입니다. 차세대 에어버스 항공기 50대(A220 20대, A321 계열 30대) 구매도 추진 중이며 인도는 2029년부터 시작될 전망입니다.",
-      "항공사는 브랜드 위상을 재정립하고 사업 모델, 운영, 서비스를 개편할 계획이며, 이 변화는 2027년까지 마무리될 예정입니다. 회사 측은 T&T그룹 편입 이후 마련한 더 큰 브랜드 전략의 일부라고 설명했습니다."
+      "베트남 산업통상부는 2026년 수출입 총액이 사상 최대인 1조2500억 달러에 이르고 무역적자는 약 70억 달러가 될 것으로 추정했습니다. 수출은 6230억~6250억 달러로 31.3% 늘어 목표인 15~16%를 크게 웃돌 전망입니다.",
+      "성장은 기술 제품과 외국인 투자 기업에 집중됐습니다. 컴퓨터·전자제품·부품은 2044억 달러로 89.7% 늘 것으로 보입니다. 섬유·의류 수출은 400억 달러로 1% 늘고 신발은 245억 달러로 1.2% 느는 데 그쳐, 노동집약 업종의 성장은 훨씬 더뎠습니다.",
+      "수입은 약 6310억 달러로 38.7% 늘 것으로 추정되며, AI와 데이터센터 장비 수요가 일부 원인입니다. 부처는 2027년 수출을 15% 늘려 7176억 달러, 수입을 12% 늘려 약 7067억 달러로 만든다는 목표를 세웠습니다."
      ],
      "src": "VnExpress International",
-     "date": "Dec. 20",
-     "url": "https://e.vnexpress.net/news/business/companies/viet-phoenix-air-targets-30-aircraft-fleet-in-2027-5157903.html"
+     "date": "Dec. 21",
+     "url": "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html"
     },
     {
      "id": "v2",
-     "t": "Malaysia's November exports jump a record 75.4% on tech shipments",
-     "d": "Malaysia, a regional manufacturing rival, posted exports of MYR236.9 billion as electronics shipments more than doubled; the trade surplus hit MYR42 billion.",
+     "t": "HCMC draws record $22 billion in foreign investment in 2026",
+     "d": "The inflow was led by the $4.93 billion Can Gio transshipment port and several large data center projects.",
      "b": [
-      "Malaysia's exports posted their fastest-ever growth in November, surging 75.4% from a year earlier to 236.9 billion ringgit ($56.6 billion), according to its trade ministry and statistics department. It was the third straight month that exports exceeded 200 billion ringgit.",
-      "Exports of electrical and electronic products more than doubled, supported by sustained global demand for semiconductors and the accelerating adoption of artificial intelligence and digital technologies. E&E products remained the main driver and accounted for more than half of total exports.",
-      "Malaysia recorded a trade surplus of 42 billion ringgit, up 578.1% from a year earlier and above market expectations. November was the country's 79th consecutive month of trade surplus since May 2020. The figures show how AI hardware demand is lifting Southeast Asian exporters."
+      "Foreign direct investment was a major bright spot for Ho Chi Minh City's economy in 2026, with record inflows of about $22 billion. Registered capital shifted toward infrastructure and technology projects.",
+      "One of the largest was the Can Gio International Transshipment Port, with nearly $4.93 billion in registered capital. Once operational, it could add VND34-40 trillion ($1.3-1.53 billion) a year to the state budget, create tens of thousands of jobs and lower logistics costs for importers and exporters.",
+      "The city also drew big data center investments, including a nearly $2 billion AI complex in Tan Phu Trung Industrial Park and the more than $480 million Starmason project in Saigon Hi-Tech Park, where construction began Dec. 3. Cheaper logistics could help exporters over time."
      ],
-     "kt": "말레이시아 11월 수출 75.4% 급증, 역대 최고 증가율",
+     "kt": "호찌민시, 올해 외국인 직접투자 사상 최대 220억 달러 유치",
      "kb": [
-      "말레이시아의 11월 수출이 전년 대비 75.4% 급증한 2369억 링깃(566억 달러)을 기록해 역대 가장 빠른 증가율을 보였습니다. 투자통상산업부와 통계청에 따르면 3개월 연속 월 수출이 2000억 링깃을 넘었습니다.",
-      "전기·전자 제품 수출이 1년 전보다 두 배 넘게 늘었습니다. 반도체에 대한 세계 수요와 인공지능 도입 확산이 뒷받침했습니다. 전기·전자 제품은 전체 수출의 절반 넘게 차지했습니다.",
-      "무역수지는 420억 링깃 흑자로 1년 전보다 578.1% 늘었고 시장 예상도 웃돌았습니다. 11월은 2020년 5월 이후 79개월 연속 무역 흑자입니다. AI 하드웨어 수요가 동남아 수출국을 끌어올리고 있음을 보여 줍니다."
+      "외국인 직접투자는 2026년 호찌민시 경제의 큰 호재였으며, 유입액은 약 220억 달러로 사상 최대를 기록했습니다. 등록 자본은 인프라와 기술 프로젝트 쪽으로 옮겨갔습니다.",
+      "가장 큰 사업 중 하나는 등록 자본 약 49억3000만 달러의 껀저 국제 환적항입니다. 가동되면 연간 34조~40조 동(13억~15억3000만 달러)의 국가 재정 수입을 더하고 수만 개의 일자리를 만들며 수출입업체의 물류비를 낮출 수 있습니다.",
+      "시는 데이터센터 투자도 크게 유치했습니다. 떤푸쭝 산업단지의 약 20억 달러 규모 AI 복합단지와 사이공 하이테크 파크의 4억8000만 달러 이상 스타메이슨 사업이 대표적이며, 후자는 12월 3일 착공했습니다. 물류비 절감은 장기적으로 수출업체에 도움이 될 수 있습니다."
      ],
      "src": "VnExpress International",
-     "date": "Dec. 20",
-     "url": "https://e.vnexpress.net/news/business/economy/malaysia-posts-record-export-growth-driven-by-technology-shipments-5158110.html"
+     "date": "Dec. 19",
+     "url": "https://e.vnexpress.net/news/business/hcmc-attracts-record-22b-in-foreign-investment-5157738.html"
+    },
+    {
+     "id": "v3",
+     "t": "Vietnam's labor productivity doubled since 2010, but pay lagged",
+     "d": "Real earnings per worker rose 74% between 2010 and 2024, so earnings fell from 67.8% to 57.8% of productivity.",
+     "b": [
+      "Vietnam's labor productivity more than doubled between 2010 and 2024, from VND50.2 million to nearly VND103 million per worker, according to a National Statistics Office and ILO report. Average real earnings rose from VND34.1 million to VND59.3 million, a 74% increase.",
+      "The ratio of earnings to productivity fell from 67.8% in 2010 to 56.8% in 2023, then edged up to 57.8% in 2024. In construction, productivity rose 57.3% while earnings barely moved, dropping the ratio from 72.9% to 49.5%. Mining was the only industry where pay grew faster than output.",
+      "Capital investment accounted for more than 47% of productivity growth, while labor contributed 23%. The contribution of labor quality fell from 30% in 2015 to 4.2% in 2024. Researchers said Vietnam needs to keep investing in education and skills; wage pressure matters for labor-intensive garment makers."
+     ],
+     "kt": "베트남 노동생산성 2010년 이후 두 배, 임금은 뒤처져",
+     "kb": [
+      "통계청과 국제노동기구(ILO) 보고서에 따르면 베트남의 노동생산성은 2010~2024년 근로자 1인당 502만 동에서 약 1030만 동으로 두 배 넘게 늘었습니다. 평균 실질 임금은 341만 동에서 593만 동으로 74% 늘었습니다.",
+      "임금 대 생산성 비율은 2010년 67.8%에서 2023년 56.8%로 떨어졌다가 2024년 57.8%로 소폭 올랐습니다. 건설업은 생산성이 57.3% 오른 반면 임금은 거의 오르지 않아 비율이 72.9%에서 49.5%로 낮아졌습니다. 임금이 생산성보다 빨리 오른 업종은 광업뿐이었습니다.",
+      "생산성 증가의 47% 이상은 자본 투자에서, 노동은 23%에서 나왔습니다. 노동의 질 기여도는 2015년 30%에서 2024년 4.2%로 떨어졌습니다. 연구진은 교육과 기술 투자를 계속해야 한다고 말했으며, 임금 압력은 노동집약적인 봉제업체에도 중요한 문제입니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 18",
+     "url": "https://e.vnexpress.net/news/business/economy/vietnam-labor-productivity-doubles-but-earnings-lag-behind-5157296.html"
     }
    ]
   },
@@ -244,22 +273,22 @@
    "items": [
     {
      "id": "f1",
-     "t": "Fed finalizes rule letting banks use intermediaries on FedNow",
-     "d": "The rule would let participants use correspondent banks for the international leg of cross-border payments; it takes effect 30 days after publication.",
+     "t": "Fed holds big-bank capital surcharge at 2026 levels through 2027",
+     "d": "The additional capital requirement for the largest banks stays at 2026 levels until a revised rule takes effect Jan. 1, 2028.",
      "b": [
-      "The Federal Reserve Board on Tuesday, Dec. 1, finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Fed's instant payments infrastructure. The final rule is consistent with the proposal issued in April 2026.",
-      "Before the change, a FedNow transfer could include only two U.S. banks. The added flexibility will support new private-sector uses, such as letting participants transact with correspondent banks to handle the international portion of a cross-border payment.",
-      "The rule becomes effective 30 days after publication in the Federal Register. The change concerns payments infrastructure, not interest rate policy; the Fed's target range stands at 4% to 4.25% after its Dec. 9 decision."
+      "The Federal Reserve Board announced Monday that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through Dec. 31, 2027. The requirement stays in place until the Fed's final rule revising it takes effect.",
+      "The changes to the requirement were finalized earlier this month and will become effective on Jan. 1, 2028. The Fed said holding the current levels in the interim will prevent unnecessary volatility in capital requirements.",
+      "The action concerns bank regulation, not interest rate policy. The Fed's target range stands at 4% to 4.25% after its Dec. 9 decision, and the next meeting is Jan. 26-27."
      ],
-     "kt": "연준, 페드나우 중개기관 이용 허용 최종 규칙 확정",
+     "kt": "연준, 대형은행 추가 자본요건 2027년까지 2026년 수준 유지",
      "kb": [
-      "연준 이사회는 12월 1일 화요일 미국 은행과 신용협동조합이 연준의 즉시결제 인프라인 페드나우(FedNow)를 통해 자금을 이체할 때 중개기관을 이용할 수 있도록 하는 규칙을 확정했습니다. 최종 규칙은 2026년 4월 발표된 제안과 같은 내용입니다.",
-      "기존에는 페드나우 이체에 미국 은행 두 곳만 포함될 수 있었습니다. 이번 유연성으로 민간 부문의 새로운 활용이 가능해지며, 예를 들어 참가 기관이 환거래은행과 거래해 국경 간 결제의 해외 구간을 처리할 수 있습니다.",
-      "규칙은 연방관보 게재 30일 뒤 발효됩니다. 이번 조치는 결제 인프라에 관한 것이며 금리 정책과는 무관합니다. 연준의 기준금리 목표 범위는 12월 9일 결정 후 4~4.25%입니다."
+      "연준 이사회는 월요일 최대 규모의 복합 대형은행에 적용하는 추가 자본요건을 2027년 12월 31일까지 2026년 수준으로 유지한다고 발표했습니다. 이 요건은 이를 개정하는 최종 규칙이 시행될 때까지 유지됩니다.",
+      "요건 변경은 이달 초 확정됐으며 2028년 1월 1일부터 효력이 생깁니다. 연준은 그 사이 현재 수준을 유지해 자본요건의 불필요한 변동을 막겠다고 밝혔습니다.",
+      "이번 조치는 은행 규제에 관한 것이며 금리 정책과는 무관합니다. 연준의 목표 금리 범위는 12월 9일 결정 이후 4~4.25%이고, 다음 회의는 1월 26~27일입니다."
      ],
      "src": "Federal Reserve",
-     "date": "Dec. 1",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+     "date": "Dec. 21",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
     }
    ]
   },
@@ -269,92 +298,95 @@
    "items": [
     {
      "id": "b1",
-     "t": "Senate passes AI chip export control bills, sends them to House",
-     "d": "The package, passed by unanimous consent, combines the AI Overwatch, Chip Security and MATCH acts amid the Nvidia scandal.",
+     "t": "House passes AI chip export control bills 331-0, sending them to Trump",
+     "d": "The package cleared the House on its last day of session after the Senate advanced it unanimously Sunday, amid fallout from the Nvidia scandal.",
      "b": [
-      "The Senate unanimously passed chip export controls overnight aimed at choking off China's ability to acquire the most advanced U.S. AI compute. The bill, which includes language from the AI Overwatch Act, Chip Security Act and MATCH Act, passed after the annual defense bill it was meant to ride on failed for the first time in over six decades.",
-      "The push comes amid revelations that Nvidia CEO Jensen Huang had an affair with a suspected Chinese spy who was an executive at customer Megaspeed. Senators grilled Commerce Secretary Howard Lutnick on Thursday over slow-walked enforcement, and Commerce recently blacklisted Megaspeed.",
-      "The AI Overwatch Act would bar exports of the most powerful AI chips to adversaries including China, Iran, Cuba and North Korea. The MATCH Act targets chipmaking equipment sales. The House could take up the bills as early as next week; Sen. Chuck Schumer urged it to act immediately."
+      "The House voted 331-0 on Monday to send a package of export control bills aimed at limiting China's access to advanced AI chips to President Trump. The Senate advanced it unanimously on Sunday. The effort gained momentum after the scandal involving Nvidia CEO Jensen Huang.",
+      "The package combines the AI Overwatch Act, the MATCH Act and the Chip Security Act, first included in the defense bill. The Overwatch Act would codify bans on exporting top AI chips to adversaries including China, and let Congress review and block specific licenses. The MATCH Act would block chipmaking equipment sales to companies in adversary countries.",
+      "The Chip Security Act would require security mechanisms able to detect illegal diversion of chips. Sen. Elizabeth Warren said Congress showed it can work together, though much more work remains to ensure AI does not put economic and national security at risk."
      ],
-     "kt": "미 상원, AI 칩 수출통제 법안 통과… 하원으로",
+     "kt": "하원, AI 칩 수출통제 법안 331대 0 통과…트럼프에 송부",
      "kb": [
-      "미국 상원이 밤사이 중국이 최첨단 미국 AI 컴퓨팅 자원을 확보하지 못하도록 막는 칩 수출통제 법안을 만장일치로 통과시켰습니다. 법안에는 AI 감시법, 칩 보안법, MATCH법의 내용이 담겼습니다. 이 법안이 실리기로 했던 연례 국방 법안이 60여 년 만에 처음으로 통과되지 못한 뒤였습니다.",
-      "엔비디아 CEO 젠슨 황이 고객사 메가스피드의 임원이자 중국 스파이로 의심되는 인물과 관계를 가졌다는 사실이 드러난 가운데 나온 조치입니다. 상원 의원들은 목요일 하워드 러트닉 상무장관에게 수출통제 집행을 미룬다고 추궁했고, 상무부는 최근 메가스피드를 블랙리스트에 올렸습니다.",
-      "AI 감시법은 중국, 이란, 쿠바, 북한 등 적대국에 최고 성능 AI 칩 수출을 금지합니다. MATCH법은 반도체 장비 판매를 겨냥합니다. 하원은 이르면 다음 주 법안을 다룰 수 있으며, 척 슈머 민주당 원내대표는 즉시 처리하라고 촉구했습니다."
+      "하원은 월요일 중국의 첨단 AI 칩 접근을 제한하는 수출통제 법안 패키지를 331대 0으로 가결해 트럼프 대통령에게 보냈습니다. 상원은 일요일 만장일치로 이를 처리했습니다. 엔비디아 젠슨 황 CEO 스캔들 이후 이 논의에 힘이 실렸습니다.",
+      "패키지는 처음 국방수권법에 담겼던 AI 감독법, MATCH법, 칩 보안법을 묶은 것입니다. AI 감독법은 중국 등 적국에 최상위 AI 칩을 수출하지 못하게 한 조치를 법제화하고 의회가 개별 수출 허가를 검토·차단할 권한을 줍니다. MATCH법은 적국 소재 기업에 반도체 제조장비 판매를 막습니다.",
+      "칩 보안법은 불법 우회 반출을 탐지할 보안 장치를 요구합니다. 엘리자베스 워런 상원의원은 의회가 협력할 수 있음을 보여줬다면서도, AI가 경제·국가 안보를 위협하지 않도록 할 일이 훨씬 많다고 말했습니다."
      ],
      "src": "CNBC",
-     "date": "Dec. 20",
-     "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+     "date": "Dec. 21",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "v": {
+      "id": "mwvzHNMn8Ak",
+      "title": "House Expects to Pass Chip Export Control Bill"
+     },
      "sym": [
       "NVDA"
-     ],
-     "v": {
-      "id": "39LCzNnrquw",
-      "title": "Senate Passes Chip Security Act to Tighten AI Chip Export Controls"
-     }
+     ]
     },
     {
      "id": "b2",
-     "t": "Anthropic to block Claude from helping pretrain new AI models",
-     "d": "The company's next Opus model will refuse work on pretraining data, tokenizers, architectures, optimizers and scaling, citing safety risks.",
+     "t": "Anthropic and OpenAI launch new models as the safety debate grows",
+     "d": "Anthropic released Claude Opus 5.6 and Sonnet 5.6; OpenAI introduced GPT-6.2 Cyber and opened GPT-Ada to select users.",
      "b": [
-      "Anthropic's Claude will not help AI researchers pretrain new AI models, a move the company said would help prevent unsafe or uncontrollable advances. The next Opus model will block work on \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling,\" co-founder Sam McCandlish wrote in a blog post.",
-      "Anthropic said it would not block all AI research; financial models, recommendation systems and fraud prevention tools remain allowed. It argued that algorithmic improvements it calls \"compute multipliers\" are harder to control than AI chips, and could help Chinese companies catch up to top American models.",
-      "The announcement follows Anthropic's record November IPO, and a 12% surge on Friday that pushed its market capitalization above $2 trillion for the first time. The company has also curtailed distillation, in which labs use Claude's answers to build new models."
+      "Anthropic and OpenAI both announced new AI models on Monday. Anthropic unveiled Claude Opus 5.6, which it said excels at coding, healthcare and legal work, and Claude Sonnet 5.6, the new default for free users and better at repetitive work such as checking spreadsheets and inboxes.",
+      "OpenAI introduced GPT-6.2 Cyber, which it called the best model for finding exploits and patching bugs, rolling out through its approval-based Daybreak Red program. It also made GPT-Ada available to select companies and researchers through a new program called Voyager.",
+      "The releases come as Anthropic faces backlash over safeguards announced Friday. Co-founder Sam McCandlish said its next model would block requests for help with pretraining, which he expected to be unpopular. Elon Musk and Hugging Face CEO Clément Delangue criticized the decision."
      ],
-     "kt": "앤트로픽, 클로드의 신규 AI 모델 사전학습 지원 차단",
+     "kt": "앤트로픽·오픈AI 신규 모델 공개, 안전성 논쟁 확산",
      "kb": [
-      "앤트로픽은 클로드가 AI 연구자들의 새 AI 모델 사전학습을 돕지 않도록 하겠다고 밝혔습니다. 안전하지 않거나 통제할 수 없는 AI 발전을 막기 위한 조치라는 설명입니다. 공동창업자 샘 매캔들리시는 블로그 글에서 차기 오푸스 모델이 LLM 사전학습 데이터, 토크나이저, 모델 구조, 옵티마이저, 스케일링 작업을 차단한다고 밝혔습니다.",
-      "앤트로픽은 모든 AI 연구를 막지는 않으며 금융 모델, 추천 시스템, 사기 방지 도구 작업은 계속 허용된다고 했습니다. 회사는 '컴퓨트 승수'라 부르는 알고리즘 개선이 AI 칩보다 확산을 통제하기 어렵고, 중국 기업이 미국 최고 모델을 따라잡는 데 도움이 될 수 있다고 주장했습니다.",
-      "이번 발표는 11월 사상 최대 규모의 기업공개에 이어, 금요일 주가가 12% 급등해 시가총액이 처음 2조 달러를 넘은 직후에 나왔습니다. 앤트로픽은 다른 연구소가 클로드의 답변으로 새 모델을 만드는 증류도 이미 제한해 왔습니다."
+      "앤트로픽과 오픈AI는 월요일 각각 새 AI 모델을 발표했습니다. 앤트로픽은 코딩, 의료, 법률 업무에 강하다는 클로드 오퍼스 5.6과, 무료 사용자의 새 기본 모델이며 스프레드시트와 이메일 확인 같은 반복 작업에 나은 소넷 5.6을 공개했습니다.",
+      "오픈AI는 취약점 탐지와 보안 패치에 최고라고 설명한 GPT-6.2 사이버를 승인제 프로그램 데이브레이크 레드로 내놓았습니다. 또 새 프로그램 보이저를 통해 GPT-에이다를 일부 기업과 연구자에게 제공했습니다.",
+      "이번 발표는 앤트로픽이 금요일 발표한 안전장치에 대한 반발 속에 나왔습니다. 공동 창업자 샘 맥캔들리시는 다음 모델이 사전학습 지원 요청을 차단할 것이라며 인기가 없을 것으로 예상했습니다. 일론 머스크와 허깅페이스의 클레망 들랑그 CEO는 이 결정을 비판했습니다."
      ],
      "src": "CNBC",
-     "date": "Dec. 20",
-     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "date": "Dec. 21",
+     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
      "sym": [
       "ANT"
      ]
     },
     {
      "id": "b3",
-     "t": "SpaceX scrubs Starship flight 16 over ground-side leak",
-     "d": "The launch attempt was called off Sunday; new tries could come Dec. 21 and 22 as SpaceX aims to catch both stages in one flight.",
+     "t": "Amazon ends its AI-agent ban with a shopping deal with Instinct",
+     "d": "Instinct will surface Amazon product recommendations from Alexa for Shopping, the first such partnership with an outside AI platform.",
      "b": [
-      "SpaceX aborted an attempt at the 16th test flight of Starship, the largest rocket ever flown, from Starbase, Texas, on Sunday after finding a leak in the rocket's ground-side propellant system. Future attempts could take place on Dec. 21 and 22, according to the company's website.",
-      "If successful, the flight would have been the first to recover both the Starship upper stage and the Super Heavy booster. Thirty-six days ago, on Flight 15, SpaceX caught the upper stage for the first time. The booster was diverted to a splashdown in the Gulf of Mexico, where its flight termination system activated and it exploded.",
-      "Flight 16 aimed to deploy 24 Starlink V3 satellites to increase network capacity and speeds. Starlink now has more than 11,000 satellites, and SpaceX's connectivity segment brought in $5.25 billion in third-quarter revenue, up from $3.10 billion a year earlier."
+      "Amazon announced an AI shopping partnership with startup Instinct, a reversal for a company that has blocked dozens of external AI agents, including ChatGPT and Meta's Muse, from its site. Instinct will immediately show recommendations from Amazon's Alexa AI in its app and text-based agent.",
+      "Users who look for a product on Amazon will see recommendations in the chat window, potentially including Amazon ads. The integration does not let Instinct's agent buy on a shopper's behalf; it sends users to Amazon's site or app to complete the purchase.",
+      "Amazon has been wary because outside agents give it less control and could threaten its advertising business. CEO Andy Jassy has cited incorrect pricing and delivery details, but said Amazon was open to partnering for the right exchange of value. Retailers such as Walmart, Best Buy and Sephora allow agents to varying degrees."
      ],
-     "kt": "스페이스X, 지상 설비 누출로 스타십 16차 시험비행 취소",
+     "kt": "아마존, 외부 AI 에이전트 차단 풀고 인스팅트와 쇼핑 제휴",
      "kb": [
-      "스페이스X는 일요일 텍사스 스타베이스에서 역대 최대 로켓인 스타십의 16차 시험비행을 시도했다가 지상 추진제 설비에서 누출을 발견해 중단했습니다. 회사 웹사이트에 따르면 12월 21일과 22일에 다시 시도할 수 있습니다.",
-      "성공했다면 스타십 상단과 슈퍼헤비 부스터를 한 번의 비행에서 모두 회수하는 첫 사례가 될 뻔했습니다. 36일 전 15차 비행에서 스페이스X는 상단을 처음으로 회수했지만, 부스터는 멕시코만으로 방향을 돌려 착수한 뒤 폭발했습니다.",
-      "16차 비행은 스타링크 V3 위성 24기를 배치하는 것이 목표였습니다. 스타링크 위성은 현재 1만1000기가 넘고, 스페이스X의 연결 부문 3분기 매출은 52억5000만 달러로 1년 전 31억 달러에서 늘었습니다."
+      "아마존은 스타트업 인스팅트와 AI 쇼핑 제휴를 발표했습니다. 챗GPT와 메타의 뮤즈 등 수십 개 외부 AI 에이전트를 사이트에서 막아온 아마존으로서는 방침 전환입니다. 인스팅트는 앱과 문자 기반 에이전트에서 아마존 알렉사 AI의 추천을 즉시 보여줍니다.",
+      "사용자가 아마존 상품을 찾으면 채팅 창에 추천이 표시되며 아마존 광고가 포함될 수 있습니다. 인스팅트 에이전트가 구매를 대신하지는 못하고, 사용자를 아마존 사이트나 앱으로 보내 결제하게 합니다.",
+      "아마존은 외부 에이전트가 거래 통제력을 낮추고 광고 사업을 위협할 수 있어 경계해 왔습니다. 앤디 재시 CEO는 잘못된 가격과 배송 정보를 문제로 꼽았지만, 적절한 가치 교환이 있으면 제휴할 수 있다고 말했습니다. 월마트, 베스트바이, 세포라 같은 소매업체는 정도는 다르지만 에이전트를 허용합니다."
      ],
      "src": "CNBC",
-     "date": "Dec. 20",
-     "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+     "date": "Dec. 21",
+     "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
      "sym": [
-      "SPCX"
+      "AMZN"
      ]
     },
     {
      "id": "b4",
-     "t": "JPMorgan gives wealth advisors 25+ AI agents each",
-     "d": "The platform will serve nearly 11,000 advisors who oversee $5.01 trillion in client assets, as banks push AI agents into client work.",
+     "t": "Nvidia's Huang tells staff he will work to regain their trust",
+     "d": "In a holiday email, Huang said \"I let you down\"; Nvidia shares remain down more than 40% from their October record.",
      "b": [
-      "JPMorgan Chase is rolling out an AI platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents, CNBC reported. The agents help with loan underwriting, portfolio analysis, trust administration and tax strategy, according to Mo Khalifa, head of AI and innovation at J.P. Morgan Private Bank.",
-      "An AI coordinator decides which agents and models to use for each task, from frontier models for complex problems to lighter versions for simple ones. The system was designed to mimic how the bank's best bankers and investors break down problems, and it will nudge advisors with ideas when markets move.",
-      "JPMorgan's private bank and in-branch wealth operations oversaw $5.01 trillion in client assets as of September, up 15% from a year earlier. Some on Wall Street worry that absorbing employee behavior brings firms closer to replacing even client-facing staff."
+      "Nvidia CEO Jensen Huang told employees in a holiday email seen by CNBC that he would \"work tirelessly\" to earn back their trust. He wrote that the past several weeks were difficult for staff and humbling for him, and said he deeply regretted his personal failings.",
+      "The letter comes nearly a month after Huang was reinstated following reports of extramarital affairs, including one with a direct report and another with an alleged Chinese spy. He expressed similar regret to Congress this month. He also cited new board oversight and new compliance, security and intelligence leadership.",
+      "Nvidia shares are down more than 40% since reaching a record in October, though they regained some losses last week with an 11% rally. The stock closed Monday at $141.44, up 0.16%."
      ],
-     "kt": "JP모건, 자산관리 어드바이저에게 AI 에이전트 25개 이상 제공",
+     "kt": "엔비디아 젠슨 황, 직원들에게 신뢰 회복 약속",
      "kb": [
-      "JP모건체이스가 자산관리 어드바이저 약 1만1000명 각자에게 25개가 넘는 전문 AI 에이전트를 제공하는 AI 플랫폼을 도입합니다. CNBC에 따르면 에이전트는 대출 심사, 포트폴리오 분석, 신탁 관리, 세금 전략 등을 돕습니다. J.P. 모건 프라이빗 뱅크의 AI·혁신 책임자 모 칼리파가 밝혔습니다.",
-      "AI 조정자가 작업마다 어떤 에이전트와 모델을 쓸지 정하며, 복잡한 문제에는 최첨단 모델을, 단순한 문제에는 가벼운 모델을 씁니다. 은행 최고 뱅커와 투자자가 문제를 풀어 가는 방식을 모방하도록 설계됐고, 시장이 움직이면 어드바이저에게 아이디어를 먼저 제안합니다.",
-      "JP모건의 프라이빗 뱅크와 지점 자산관리 부문이 9월 기준 운용한 고객 자산은 5조1000억 달러로 1년 전보다 15% 늘었습니다. 월가 일각에서는 직원의 행동 방식을 학습할수록 고객 응대 직원까지 대체하는 데 가까워진다는 우려가 있습니다."
+      "엔비디아의 젠슨 황 CEO는 CNBC가 입수한 연말 이메일에서 직원들의 신뢰를 되찾기 위해 쉬지 않고 일하겠다고 밝혔습니다. 그는 지난 몇 주가 직원들에게는 힘든 시간이었고 자신에게는 겸허해지는 시간이었다며, 개인적 잘못을 깊이 후회한다고 썼습니다.",
+      "이 편지는 직속 부하 및 중국 스파이로 의심되는 인물과의 관계를 포함한 혼외 관계 보도 이후 황 CEO가 복귀한 지 한 달 가까이 지나 나왔습니다. 그는 이달 의회에서도 비슷한 후회를 밝혔습니다. 또 새 이사회 감독과 컴플라이언스·보안·정보 부문 신임 리더십을 언급했습니다.",
+      "엔비디아 주가는 10월 사상 최고가 이후 40% 넘게 떨어졌지만 지난주 11% 반등해 일부를 회복했습니다. 월요일 종가는 141.44달러로 0.16% 올랐습니다."
      ],
      "src": "CNBC",
-     "date": "Dec. 17",
-     "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+     "date": "Dec. 21",
+     "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+     "sym": [
+      "NVDA"
+     ]
     }
    ]
   }
