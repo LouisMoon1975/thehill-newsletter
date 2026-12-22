@@ -1,0 +1,389 @@
+{
+ "date": "2026-12-23",
+ "dateline": "Wednesday, Dec. 23, 2026",
+ "short": "Dec. 23",
+ "no": "",
+ "today": [
+  {
+   "t": "Chip stocks slide after Congress tightens export curbs",
+   "id": "m2"
+  },
+  {
+   "t": "Importers rush goods before Jan. 1 tariff hikes",
+   "id": "t1"
+  },
+  {
+   "t": "India's 17% U.S. tariff still trails Asian rivals",
+   "id": "s1"
+  }
+ ],
+ "sections": [
+  {
+   "id": "markets",
+   "name": "Markets",
+   "items": [
+    {
+     "id": "m1",
+     "t": "Dollar slips to VND26,280 at Vietcombank as global dollar steadies",
+     "d": "Vietcombank sold dollars 0.23% lower at VND26,280, while the dollar index held near 106.24, close to a 21-month high and up more than 8% this year.",
+     "b": [
+      "Vietcombank sold the U.S. dollar 0.23% lower at VND26,280 on Tuesday. On the black market the greenback inched up 0.11% to VND26,310. The move follows a rise of 0.19% at the bank over the weekend.",
+      "Globally, the dollar steadied after a bout of profit-taking, holding within striking distance of a 21-month top as investors stayed bullish on the currency ahead of a key U.S. inflation reading due later this week, Reuters reported. The euro fell 0.1% to $1.0686 and the pound last bought $1.2762. The dollar index rose 0.1% to 106.24.",
+      "The dollar is the best-performing G10 currency this year, up more than 8%. J.P. Morgan analysts said the rally is finishing the year on a strong footing, backed by sticky U.S. inflation and hawkish Fed rhetoric, and that even a dovish Fed pivot need not bring lasting dollar weakness."
+     ],
+     "kt": "비엣콤은행 달러 매도가 0.23% 내린 2만6280동",
+     "kb": [
+      "비엣콤은행은 화요일 달러를 전 거래일보다 0.23% 낮은 2만6280동에 팔았습니다. 비공식 시장에서는 달러가 0.11% 올라 2만6310동이었습니다. 이 은행의 달러 매도가는 지난 주말 0.19% 올랐습니다.",
+      "로이터에 따르면 세계 시장에서는 차익 실현 뒤 달러가 안정을 되찾아 21개월 최고치 부근을 유지했습니다. 투자자들은 이번 주 후반 발표될 미국 물가 지표를 앞두고 달러 강세 전망을 이어갔습니다. 유로는 0.1% 내린 1.0686달러, 파운드는 1.2762달러였고 달러 지수는 0.1% 오른 106.24였습니다.",
+      "달러는 올해 주요 10개국 통화 가운데 가장 좋은 성과를 내며 8% 넘게 올랐습니다. JP모건 분석가들은 끈질긴 미국 물가와 연준의 매파적 발언이 연말 달러 랠리를 받치고 있으며, 연준이 비둘기파로 돌아서도 달러 약세가 오래가지는 않을 수 있다고 말했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 22",
+     "url": "https://e.vnexpress.net/news/business/markets/dollar-drops-0-23-against-dong-5158960.html",
+     "sym": [
+      "DX-Y.NYB",
+      "VND=X"
+     ]
+    },
+    {
+     "id": "m2",
+     "t": "Nasdaq falls 1.1% as chip stocks slide on new export curbs",
+     "d": "Nasdaq lost 1.08% and the S&P 500 0.42% as AMD fell 5.8% and Nvidia 4.6%, the latter also hit by an S&P credit-rating cut.",
+     "b": [
+      "U.S. chip stocks fell Tuesday after Congress voted to tighten export controls on semiconductors and chipmaking equipment. The House approved the package 331-0 on Monday, sending it to President Donald Trump. The Nasdaq closed down 1.08%, the S&P 500 lost 0.42% and the Dow slipped 0.04%.",
+      "Advanced Micro Devices dropped 5.8%, Intel 3.9%, Micron 3.3%, Broadcom 2.7% and Qualcomm 2%. Nvidia fell 4.6% after S&P Global cut its long-term credit rating to AA- from AA, citing risks from potential export control violations and executive oversight. Taiwan Semiconductor lost 3.06% in New York.",
+      "Despite the drop, chips are on course for a banner year. The Philadelphia semiconductor index is up 36.4% year to date, with Micron up 171% and AMD up 122%. Retail names held up, with Walmart up 1.05% and Target up 0.91%."
+     ],
+     "kt": "미 의회 수출 규제 강화에 반도체주 급락, 나스닥 1.1% 하락",
+     "kb": [
+      "미국 의회가 반도체와 제조 장비에 대한 수출 통제를 강화하기로 하면서 화요일 반도체주가 떨어졌습니다. 하원은 월요일 이 패키지를 331대 0으로 통과시켜 트럼프 대통령에게 넘겼습니다. 나스닥은 1.08% 내렸고 S&P 500은 0.42%, 다우는 0.04% 하락했습니다.",
+      "AMD가 5.8%, 인텔이 3.9%, 마이크론이 3.3%, 브로드컴이 2.7%, 퀄컴이 2% 내렸습니다. 엔비디아는 S&P 글로벌이 수출 통제 위반 가능성과 경영진 감독 위험을 이유로 장기 신용등급을 AA에서 AA-로 낮추면서 4.6% 하락했습니다. 뉴욕에 상장된 TSMC는 3.06% 내렸습니다.",
+      "이날 하락에도 반도체는 올해 큰 성과를 내고 있습니다. 필라델피아 반도체지수는 연초 이후 36.4% 올랐고 마이크론은 171%, AMD는 122% 상승했습니다. 소매주는 비교적 견조해 월마트가 1.05%, 타깃이 0.91% 올랐습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 22",
+     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+     "sym": [
+      "NVDA",
+      "TSM"
+     ],
+     "v": {
+      "id": "lsvQHbasSyo",
+      "title": "Market Open: Stocks Lower, Chip Control Bill Weighs on Semiconductors"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "name": "Trade",
+   "items": [
+    {
+     "id": "t1",
+     "t": "Importers rush in goods ahead of Jan. 1 tariff hikes",
+     "d": "The value of U.S. imports from China is down almost 33% since April 2025, while some Vietnam furniture tariffs are set to roughly double on Jan. 1.",
+     "b": [
+      "Washington's trade measures have sharply lowered the value of goods arriving from China since April 2025, according to logistics consultant Walter Kemmsies. The value of those imports fell almost 33% while tonnage dropped 9%, which he said shows U.S. imports from China shifting to lower-value goods rather than disappearing.",
+      "China's share of U.S. imports is down 8% over 21 months, but its total exports rose 23% in November from a year earlier, with ASEAN buying 32% more and the EU 18% more. Chinese firms are also setting up assembly plants in South-east Asia and Latin America, which lets supply chains adjust to U.S. policy.",
+      "Forwarders say new tariffs due Jan. 1 have artificially lifted recent imports. Robert Khatchatryan of Freight Right said some Vietnam furniture categories are about to double in tariff rates, and customers are stocking up. U.S. importers are being urged to build exit clauses into contracts."
+     ],
+     "kt": "1월 1일 관세 인상 앞두고 수입 서두르고, 중국은 더 싼 제품 수출",
+     "kb": [
+      "물류 컨설턴트 월터 케미스는 2025년 4월 이후 미국의 무역 조치로 중국산 수입품의 가치가 크게 줄었다고 말했습니다. 수입 가치는 거의 33% 줄었고 물량은 9% 감소했습니다. 그는 중국산 수입이 사라지는 것이 아니라 고가품에서 저가품으로 바뀌고 있다고 설명했습니다.",
+      "미국 수입에서 중국이 차지하는 비중은 21개월 동안 8% 줄었지만, 11월 중국의 전체 수출은 1년 전보다 23% 늘었습니다. 아세안은 중국산을 32%, 유럽연합은 18% 더 사들였습니다. 중국 기업들이 동남아와 중남미에 조립 공장을 세우는 점도 공급망 조정에 도움이 되고 있습니다.",
+      "화물 운송업계는 1월 1일 시행 예정인 새 관세가 최근 수입을 인위적으로 끌어올렸다고 말합니다. 프레이트 라이트의 로버트 하치트리안은 베트남산 가구 일부 품목의 관세율이 두 배가 될 예정이라 고객들이 물량을 쌓고 있다고 했습니다. 미국 수입업체들은 계약에 해지 조항을 넣으라는 권고를 받고 있습니다."
+     ],
+     "src": "The Loadstar",
+     "date": "Dec. 22",
+     "url": "https://theloadstar.com/china-exporting-cheaper-goods-to-the-us-as-more-tariffs-loom/"
+    },
+    {
+     "id": "t2",
+     "t": "Port Houston posts record November as loaded imports jump 28%",
+     "d": "Port Houston handled 379,407 TEUs in November, up 13%, and apparel imports posted double-digit growth through the month.",
+     "b": [
+      "Port Houston recorded its busiest November ever, handling 379,407 twenty-foot equivalent units, up 13% from a year earlier. Loaded imports rose 28% to 183,817 TEUs and loaded exports rose 5% to 139,630 TEUs, both November records, the port said in its monthly report released Monday.",
+      "Imports rose in 11 of 12 containerized commodity categories through November, led by machinery, appliances and electronics. Apparel, plastics and construction materials also grew by double digits. Port officials credited holiday shopping demand and inventory replenishment, and said Lunar New Year preparations could also affect shipping.",
+      "Volumes fell 9% from October's 415,326 TEUs, which the port called a typically slower month. Through November Port Houston handled more than 4.14 million TEUs, up 4% on 2025. CEO Charlie Jenkins said consumer demand for imported goods remains exceptionally strong."
+     ],
+     "kt": "휴스턴항, 11월 사상 최대 물동량... 수입 적재 컨테이너 28% 급증",
+     "kb": [
+      "휴스턴항은 11월 컨테이너 20피트 환산 379,407개를 처리해 11월 기준 사상 최대를 기록했으며, 1년 전보다 13% 늘었습니다. 적재 수입은 28% 늘어난 183,817개, 적재 수출은 5% 늘어난 139,630개로 모두 11월 기록입니다. 항만은 월요일 월간 보고서에서 이를 밝혔습니다.",
+      "11월까지 12개 컨테이너 품목 가운데 11개에서 수입이 늘었고 기계, 가전, 전자제품이 증가를 이끌었습니다. 의류, 플라스틱, 건설 자재도 두 자릿수로 늘었습니다. 항만 측은 연말 쇼핑 수요와 재고 보충을 이유로 들었고, 설 연휴 준비도 물동량에 영향을 줄 수 있다고 했습니다.",
+      "물동량은 10월의 415,326개보다 9% 줄었는데, 항만은 통상 물동량이 적은 달이라고 설명했습니다. 11월까지 누적 처리량은 414만 개를 넘어 지난해보다 4% 늘었습니다. 찰리 젠킨스 최고경영자는 수입품에 대한 소비자 수요가 여전히 매우 강하다고 말했습니다."
+     ],
+     "src": "FreightWaves",
+     "date": "Dec. 22",
+     "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28"
+    },
+    {
+     "id": "t3",
+     "t": "Romania blames Russia for drone strikes on Black Sea cargo ships",
+     "d": "Three merchant ships were hit near Romanian waters on Dec. 18, and more than a dozen were struck off Romania and Bulgaria in October and November.",
+     "b": [
+      "Romania's president said Russia was \"without a doubt\" behind recent drone strikes on three merchant ships in or near Romanian waters. He said the drones were launched Dec. 18 from Crimea. The Panama-flagged tanker Oris Sofi caught fire off the port of Sulina, near the Ukrainian border.",
+      "Another vessel was hit about one nautical mile outside Romanian waters. Its captain is missing and one sailor was injured, according to media reports. Russia denies targeting merchant shipping and says Kyiv uses the corridor to move military cargo under the guise of agricultural exports.",
+      "More than a dozen merchant ships were hit by drones off Romania and Bulgaria in October and November, leaving dozens of seafarers dead or missing. The corridor carries Ukraine's grain and sunflower oil exports. Foreign ministers from eight countries, including Britain, France and Germany, have called for action."
+     ],
+     "kt": "루마니아 \"러시아가 흑해 화물선 드론 공격 배후\"",
+     "kb": [
+      "루마니아 대통령은 루마니아 해역 안팎에서 상선 3척이 최근 드론 공격을 받은 일의 배후에 \"틀림없이\" 러시아가 있다고 밝혔습니다. 드론은 12월 18일 크림반도에서 발사됐습니다. 파나마 선적 유조선 오리스 소피호는 우크라이나 국경 근처 술리나항 앞바다에서 불이 났습니다.",
+      "또 다른 선박은 루마니아 해역 밖 약 1해리 지점에서 공격을 받았습니다. 언론 보도에 따르면 선장이 실종됐고 선원 1명이 다쳤습니다. 러시아는 상선을 노리지 않았다며, 키이우가 농산물 수출을 가장해 이 항로로 군수품을 옮기고 있다고 주장합니다.",
+      "10월과 11월에도 루마니아와 불가리아 앞바다에서 상선 10여 척이 드론에 맞아 수십 명의 선원이 숨지거나 실종됐습니다. 이 항로는 우크라이나의 곡물과 해바라기유 수출길입니다. 영국, 프랑스, 독일 등 8개국 외교장관은 대응을 촉구했습니다."
+     ],
+     "src": "FreightWaves",
+     "date": "Dec. 22",
+     "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis"
+    }
+   ]
+  },
+  {
+   "id": "sourcing",
+   "name": "Sourcing",
+   "items": [
+    {
+     "id": "s1",
+     "t": "India's 17% U.S. tariff would still trail rivals' rates, GTRI says",
+     "d": "GTRI says 53% of India's U.S. exports, including garments, would face the 17% Section 301 duty, while about 40% would be exempt.",
+     "b": [
+      "India's think tank GTRI estimates that about 40% of India's exports to the U.S. would be exempt from the new additional tariffs, while 53% would face an extra 17% Section 301 duty on top of standard rates. The remaining 7% would face separate Section 232 duties.",
+      "The U.S. proposed a 25% tariff on Indian goods, which can fall to 17% under the interim trade agreement India and the U.S. said on Dec. 14 they had concluded. Textiles, garments, leather, gems and jewellery and most chemicals fall in the 53% group. Energy, pharmaceuticals and some electronics are largely spared.",
+      "GTRI founder Ajay Srivastava said 17% beats the 18% offered to Bangladesh, Cambodia, Indonesia, Malaysia and Thailand by one point and undercuts the 20% deals for China and Vietnam by three. But India would still face higher tariffs than 52 economies, he said, leaving exporters at a disadvantage."
+     ],
+     "kt": "인도 대미 수출 53%에 17% 관세... GTRI \"경쟁국보다 불리\"",
+     "kb": [
+      "인도 싱크탱크 GTRI는 인도의 대미 수출 가운데 약 40%가 추가 관세를 면제받고, 53%는 기본 관세에 더해 17%의 무역법 301조 관세를 물게 될 것으로 추정했습니다. 나머지 7%는 별도의 232조 관세 대상입니다.",
+      "미국은 인도산에 25% 관세를 제안했으며, 양국이 12월 14일 협상 타결을 발표한 잠정 무역협정에 따라 17%로 낮아질 수 있습니다. 섬유, 의류, 가죽, 보석과 대부분의 화학제품이 53%에 해당합니다. 에너지, 의약품, 일부 전자제품은 대체로 제외됩니다.",
+      "아자이 스리바스타바 GTRI 대표는 17%가 방글라데시, 캄보디아, 인도네시아, 말레이시아, 태국에 제시된 18%보다 1%포인트 낮고 중국과 베트남의 20%보다 3%포인트 낮다고 했습니다. 그러나 인도는 여전히 52개국보다 높은 관세를 물게 돼 수출업체가 불리하다고 지적했습니다."
+     ],
+     "src": "Business Standard",
+     "date": "Dec. 22",
+     "url": "https://www.business-standard.com/economy/news/40-of-india-s-exports-may-be-exempted-from-us-additional-tariffs-gtri-126122200613_1.html",
+     "tag": "Asia"
+    },
+    {
+     "id": "s2",
+     "t": "U.S. apparel spending is flat in 2026 as resale grows 22%",
+     "d": "A Consumer Edge report finds shoppers shifting to resale and value brands, with footwear and athletic apparel down for a third straight year.",
+     "b": [
+      "Second-hand shopping led U.S. apparel growth for a second straight year in 2026, while overall apparel spending was flat, according to Consumer Edge's Apparel Industry Report. Resale spending rose 22%. Vinted grew from a minimal U.S. presence in January to about a quarter of resale spending by year-end.",
+      "Resale excluding Vinted rose about 10%, helped by Depop, Poshmark and The RealReal, while thrift chains such as Goodwill were unchanged. Households earning at least $150,000 moved toward value brands: Quince doubled its share of their family apparel spending to about 7%, and Uniqlo gained nearly two points of fast-fashion share.",
+      "Weakness was most pronounced in footwear, athletic apparel, fast fashion and plus-size clothing. Footwear and athletic apparel spending fell for a third consecutive year, with Nike and Lululemon weighing on the category. Consumer Edge's Michael Gunther said muted spending does not mean consumers are standing still."
+     ],
+     "kt": "미국 의류 지출 올해 제자리... 중고 시장은 22% 성장",
+     "kb": [
+      "컨슈머 에지의 의류 산업 보고서에 따르면 올해 미국 의류 지출은 제자리였고, 중고 쇼핑이 2년 연속 성장을 이끌었습니다. 중고 지출은 22% 늘었습니다. 빈티드는 1월 미미했던 미국 내 입지를 키워 연말에는 중고 지출의 약 4분의 1을 차지했습니다.",
+      "빈티드를 뺀 중고 지출은 약 10% 늘었고 디포, 포시마크, 더리얼리얼이 이를 뒷받침했습니다. 굿윌 같은 중고 할인점은 변화가 없었습니다. 연소득 15만 달러 이상 가구는 가성비 브랜드로 옮겨 갔습니다. 퀸스는 이들의 가족 의류 지출 비중을 약 7%로 두 배 키웠고 유니클로는 패스트패션 점유율을 2%포인트 가까이 높였습니다.",
+      "부진은 신발, 스포츠 의류, 패스트패션, 플러스 사이즈에서 가장 뚜렷했습니다. 신발과 스포츠 의류 지출은 3년 연속 줄었고 나이키와 룰루레몬이 부담이 됐습니다. 컨슈머 에지의 마이클 군터는 지출이 정체돼도 소비자가 가만히 있는 것은 아니라고 말했습니다."
+     ],
+     "src": "Just Style",
+     "date": "Dec. 22",
+     "url": "https://www.just-style.com/news/us-apparel-resale-spending/",
+     "tag": "Americas"
+    },
+    {
+     "id": "s3",
+     "t": "Guatemala sets 8% minimum wage rise for 2027; industry objects",
+     "d": "The Chamber of Industry says the 8% rise exceeds the government's own 4% to 7% range and adds about Q445 a month per job.",
+     "b": [
+      "Guatemala's Chamber of Industry criticized the 8% minimum wage increase for non-agricultural activities in 2027, announced by President Bernardo Arévalo. It said the decision was made without consensus and exceeds the 4% to 7% technical range the government itself presented to the national wage commission.",
+      "The monthly minimum wage for non-agricultural work in Guatemala department rises by Q320.18. With benefits and employer social security contributions, the chamber estimates each job will cost about Q445 more per month. It warned the increase could slow hiring and investment in 2027.",
+      "The farm and apparel sectors also disagreed. The Vestex apparel and textile association expressed its objection to the 6% increase and described possible impacts. The chamber said the wage formula needs review because without competitiveness the rise threatens formal employment, a concern for Guatemala's garment exporters."
+     ],
+     "kt": "과테말라 2027년 비농업 최저임금 8% 인상... 경제단체 반발",
+     "kb": [
+      "과테말라 산업회의소는 베르나르도 아레발로 대통령이 발표한 2027년 비농업 부문 최저임금 8% 인상에 반대했습니다. 합의 없이 결정됐고, 정부가 임금위원회에 제시한 4~7%의 기술적 범위를 넘는다고 지적했습니다.",
+      "과테말라 주의 비농업 월 최저임금은 320.18케찰 오릅니다. 회의소는 복리후생과 사용자 사회보장 부담금을 더하면 일자리 하나당 월 약 445케찰이 더 든다고 추산했습니다. 이 인상이 2027년 채용과 투자를 위축시킬 수 있다고 경고했습니다.",
+      "농업과 의류 업계도 반대 의사를 밝혔습니다. 의류 섬유 협회 베스텍스는 6% 인상에 이견을 나타내며 가능한 영향을 설명했습니다. 회의소는 경쟁력이 없으면 인상이 공식 고용을 위협하므로 임금 산정 공식을 재검토해야 한다고 주장했으며, 이는 과테말라 의류 수출업체에도 관련된 사안입니다."
+     ],
+     "src": "Prensa Libre",
+     "date": "Dec. 22",
+     "url": "https://www.prensalibre.com/economia/camaras-empresariales-advierten-que-el-aumento-al-salario-minimo-podria-frenar-las-contrataciones-y-la-inversion-en-el-2027/",
+     "tag": "Americas"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "items": [
+    {
+     "id": "v1",
+     "t": "Vietnam marks 40 years of Doi Moi as 33rd-largest economy",
+     "d": "Once among the 20 least developed countries, Vietnam now ranks among Asia's 12 largest economies and sells to 230 countries and territories.",
+     "b": [
+      "Forty years after the Sixth Party Congress launched Doi Moi in 1986, Vietnam has climbed from a rationed, food-deficit economy to the world's 33rd-largest and among Asia's 12 largest. It once ranked among the 20 least developed countries and has overtaken Pakistan, Bangladesh, Malaysia and Hong Kong.",
+      "A 1988 resolution allocating farmland to households ended food shortages and created a rice surplus. Vietnam has earned at least $1 billion a year from rice exports for two decades. Rice paved the way for agriculture, forestry and seafood, followed by textiles, garments and footwear, then machinery, phones and electronics.",
+      "Vietnam had 33 traditional trading partners after reforms began and now sells to 230 countries and territories. The U.S., which once imposed a trade embargo, is its biggest customer. Former UN resident coordinator Pauline Tamesis said few nations have traveled so far, so fast."
+     ],
+     "kt": "베트남 도이머이 40년... 세계 33위 경제대국으로",
+     "kb": [
+      "1986년 제6차 당대회에서 도이머이가 시작된 지 40년이 지나, 베트남은 배급제와 식량 부족에 시달리던 나라에서 세계 33위, 아시아 12위권 경제로 성장했습니다. 한때 최빈국 20위권에 들었던 베트남은 파키스탄, 방글라데시, 말레이시아, 홍콩을 앞질렀습니다.",
+      "1988년 농가에 농지를 배분한 결의로 식량난이 끝나고 쌀 수출 여력이 생겼습니다. 베트남은 20년 넘게 매년 쌀 수출로 최소 10억 달러를 벌었습니다. 쌀은 농림수산물 수출의 길을 열었고, 이어 섬유, 의류, 신발, 그다음 기계, 휴대전화, 전자부품 수출이 뒤따랐습니다.",
+      "개혁 초기 33개였던 전통 교역국은 이제 230개 국가와 지역으로 늘었습니다. 한때 금수 조치를 취했던 미국이 최대 고객이 됐습니다. 파울리네 타메시스 전 유엔 상주조정관은 이렇게 멀리, 이렇게 빨리 온 나라는 드물다고 말했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 22",
+     "url": "https://e.vnexpress.net/news/business/economy/40-years-of-reforms-vietnam-s-rise-from-a-food-deficit-nation-to-the-world-s-33rd-largest-economy-5158844.html"
+    },
+    {
+     "id": "v2",
+     "t": "Vietnam's glass exports hit a record $1.5 billion in 11 months",
+     "d": "Shipments rose 13.5% year on year, already beating all of last year by about $40 million, with Singapore and the U.S. the top markets.",
+     "b": [
+      "Vietnam exported nearly $1.5 billion of glass and glass-based products in the first 11 months of 2026, surpassing the record for all of last year by about $40 million. Shipments rose 13.5% from a year earlier, according to customs data.",
+      "Singapore was the largest market at about $599 million, nearly 40% of the total. The U.S. followed with $387 million. Exports to China reached $81 million, almost 5.9 times the level a year ago. The category covers bottles, jars, cups, mirrors, construction glass and industrial glass fibers.",
+      "A southern glass packaging exporter said domestic factories hold an advantage in mass-market products such as food, beverage and household containers, where large order volumes and consistent designs help cut production costs. High-tech glass such as specialized pharmaceutical packaging remains harder to compete in."
+     ],
+     "kt": "베트남 유리 수출, 11개월 만에 사상 최대 15억 달러",
+     "kb": [
+      "베트남은 올해 1~11월 유리 및 유리 제품 약 15억 달러를 수출해 지난해 전체 기록을 약 4000만 달러 넘어섰습니다. 세관 자료에 따르면 수출은 1년 전보다 13.5% 늘었습니다.",
+      "최대 시장은 싱가포르로 약 5억9900만 달러, 전체의 40% 가까이를 차지했습니다. 미국이 3억8700만 달러로 뒤를 이었습니다. 중국 수출은 8100만 달러로 1년 전의 약 5.9배였습니다. 이 품목에는 병, 유리병, 컵, 거울, 건축용 유리, 산업용 유리섬유가 포함됩니다.",
+      "남부의 한 유리 포장재 수출업체 관계자는 식품, 음료, 생활용품 용기 같은 대중 제품에서는 대량 주문과 일관된 디자인 덕분에 현지 공장이 생산비 면에서 유리하다고 말했습니다. 의약품 포장 같은 첨단 유리 분야에서는 경쟁이 상대적으로 더 어렵다고 덧붙였습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 22",
+     "url": "https://e.vnexpress.net/news/business/economy/glass-exports-hit-record-1-5b-in-11-months-5158990.html"
+    },
+    {
+     "id": "v3",
+     "t": "Viet Phoenix Air plans to grow fleet from 7 to 30 aircraft",
+     "d": "The carrier, formerly Vietravel Airlines, is rebranding under T&T Group and expects its transformation to finish in 2027.",
+     "b": [
+      "Viet Phoenix Air, formerly Vietravel Airlines, plans to expand its fleet from seven aircraft to 30 in 2027. The carrier adopted its new name earlier this week as part of a broader rebranding strategy set after it joined T&T Group's business ecosystem in late 2024, a company representative said.",
+      "The airline is chaired by Do Vinh Quang, son of Vietnamese banking tycoon Do Quang Hien. It also plans to reposition its brand and revamp its business model, operations and services. The transformation is expected to be completed in 2027."
+     ],
+     "kt": "비엣피닉스항공, 2027년 항공기 30대로 확대 추진",
+     "kb": [
+      "옛 비엣트래블항공인 비엣피닉스항공은 2027년 항공기를 7대에서 30대로 늘릴 계획입니다. 회사 관계자에 따르면 이 항공사는 2024년 말 T&T그룹 사업 생태계에 합류한 뒤 마련한 브랜드 개편 전략에 따라 이번 주 초 새 이름을 채택했습니다.",
+      "회장은 베트남 은행 재벌 도꾸앙히엔의 아들 도빈꾸앙입니다. 항공사는 브랜드 위상을 다시 정하고 사업 모델, 운영, 서비스도 개편할 계획입니다. 이 전환은 2027년에 마무리될 것으로 예상됩니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 19",
+     "url": "https://e.vnexpress.net/news/business/companies/viet-phoenix-air-targets-30-aircraft-fleet-in-2027-5157903.html"
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "name": "Fed",
+   "fixed": "Target range 4.00–4.25%. Next meeting Jan. 26–27.",
+   "items": [
+    {
+     "id": "f1",
+     "t": "Fed proposes updating 20-plus fixed-dollar bank rule thresholds",
+     "d": "The proposal would tie thresholds to U.S. economic activity and index them automatically every five years; it does not change interest rates.",
+     "b": [
+      "The Federal Reserve Board on Thursday invited comment on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations. The thresholds set the scope and calibration of requirements for banking organizations, and the update would reflect changes in the economy.",
+      "The proposal would keep a proportional relationship between the thresholds and overall U.S. economic activity, and set an automatic indexing mechanism that adjusts them every five years. Vice Chair for Supervision Michelle Bowman said small and regional banks have become subject to requirements designed for larger banks.",
+      "The action concerns bank regulation, not rate policy. The Fed raised its target range by a quarter point to 4% to 4.25% on Dec. 9 in a 12-0 vote, and the next meeting is Jan. 26-27."
+     ],
+     "kt": "연준, 은행 규제의 고정 금액 기준 20여 개 조정안 공개",
+     "kb": [
+      "연준 이사회는 목요일 은행 규제에 쓰이는 20여 개 고정 금액 기준을 경제 상황에 맞춰 조정하는 안에 의견을 받는다고 밝혔습니다. 이 기준은 은행 조직에 적용되는 요건의 범위와 강도를 정합니다.",
+      "이 안은 기준 금액과 미국 경제 규모 사이의 비례 관계를 유지하고, 5년마다 자동으로 조정하는 장치를 두는 내용입니다. 미셸 보먼 금융감독 담당 부의장은 소규모와 지역 은행이 대형 은행용으로 설계된 요건을 적용받게 됐다고 말했습니다.",
+      "이번 조치는 은행 규제에 관한 것이며 금리 정책과는 무관합니다. 연준은 12월 9일 12대 0 표결로 목표 금리 범위를 0.25%포인트 올려 4~4.25%로 정했으며, 다음 회의는 1월 26~27일입니다."
+     ],
+     "src": "Federal Reserve",
+     "date": "Dec. 17",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+    }
+   ]
+  },
+  {
+   "id": "bigtech",
+   "name": "Big Tech",
+   "items": [
+    {
+     "id": "b1",
+     "t": "ASML warns U.S. chip curbs could worsen shortages",
+     "d": "The MATCH Act could force allies to tighten their own export controls and limit ASML's China sales and servicing.",
+     "b": [
+      "ASML said Tuesday that new U.S. export restrictions could exacerbate existing chip shortages and boost China's push to build its own machines. The MATCH Act, part of the package Congress sent to President Trump, could force allies to tighten their own controls and would restrict ASML's sales of less advanced products and services in China.",
+      "ASML said the vote does not itself change operations, but it worries the law will weaken its ability to meet servicing obligations in China, risking its intellectual property. It still plans to raise deep ultraviolet immersion capacity 30% in 2027 and is studying whether to go beyond that in 2028.",
+      "Bernd Lange, chair of the European Parliament's trade committee, said the U.S. has crossed a red line, calling the law an extraterritorial measure and a massive infringement of EU sovereignty. ASML's U.S.-listed shares fell 4.2%, and Dutch peers ASM International and BESI fell 3.4% and 3.8%."
+     ],
+     "kt": "ASML \"미국 반도체 규제, 공급 부족 악화\"... EU \"넘어선 안 될 선\"",
+     "kb": [
+      "ASML은 화요일 미국의 새 수출 규제가 기존 반도체 부족을 악화시키고 중국의 자체 장비 개발을 앞당길 수 있다고 밝혔습니다. 의회가 트럼프 대통령에게 보낸 패키지에 담긴 MATCH법은 동맹국에도 자체 통제를 강화하도록 압박할 수 있으며, ASML의 중국 내 구형 제품과 서비스 판매를 제한합니다.",
+      "ASML은 이번 표결이 당장 사업을 바꾸지는 않지만, 중국 내 서비스 의무 이행 능력이 약해져 지식재산이 위험해질 것을 우려한다고 했습니다. 회사는 2027년 심자외선 액침 장비 생산능력을 30% 늘린다는 계획을 유지하고, 2028년에 더 늘릴 수 있는지 검토하고 있습니다.",
+      "베른트 랑게 유럽의회 무역위원장은 미국이 넘어선 안 될 선을 넘었다며 이 법을 역외 적용 조치이자 유럽 주권에 대한 중대한 침해라고 비판했습니다. 뉴욕에 상장된 ASML 주가는 4.2% 내렸고 네덜란드의 ASM 인터내셔널과 BESI도 3.4%, 3.8% 하락했습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 22",
+     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+     "sym": [
+      "TSM"
+     ]
+    },
+    {
+     "id": "b2",
+     "t": "SpaceX recovers Starship booster and ship in one flight",
+     "d": "Ship 43 settled into the launch tower's arms at Starbase after a flight of about 22 hours; the booster was caught about six minutes after takeoff.",
+     "b": [
+      "SpaceX caught the upper stage of its Starship rocket, the first time the company has recovered both ship and booster on the same test flight. Ship 43 settled into the mechanical arms of the launch tower at Starbase, Texas, at about 2:45 p.m. ET. The flight lasted about 22 hours.",
+      "Test flight 16 launched Monday after an aborted attempt on Sunday. One engine of the Super Heavy booster failed to relight, but SpaceX still landed it back in the tower about six minutes after takeoff. SpaceX said it was the first time an orbital launch vehicle was fully recovered on the launch pad.",
+      "Reusability is central to SpaceX's ambitions after its June IPO and push to a $2 trillion market cap. SpaceX has reduced Falcon 9 use and reportedly paused commercial reservations from late 2028, which could leave government agencies and Starlink rivals facing a launch crunch."
+     ],
+     "kt": "스페이스X, 스타십 부스터와 우주선을 한 비행에서 처음 회수",
+     "kb": [
+      "스페이스X는 스타십 로켓의 상단을 포획했으며, 한 번의 시험비행에서 우주선과 부스터를 모두 회수한 것은 처음입니다. 43호 우주선은 동부시간 오후 2시 45분쯤 텍사스 스타베이스 발사탑의 기계 팔에 안착했습니다. 비행은 약 22시간 이어졌습니다.",
+      "16번째 시험비행은 일요일 중단된 뒤 월요일 발사됐습니다. 슈퍼헤비 부스터의 엔진 하나가 재점화에 실패했지만, 이륙 약 6분 뒤 발사탑으로 되돌려 포획했습니다. 스페이스X는 궤도 발사체가 발사대에서 완전히 회수된 것은 처음이라고 밝혔습니다.",
+      "6월 상장 이후 시가총액 2조 달러를 노리는 스페이스X에 재사용성은 핵심입니다. 회사는 팰컨 9 사용을 줄이고 2028년 말부터 상업 예약을 중단한 것으로 알려져, 정부 기관과 스타링크 경쟁사는 발사 용량 부족을 겪을 수 있습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 22",
+     "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+     "sym": [
+      "SPCX"
+     ],
+     "v": {
+      "id": "nvNEu35I6DE",
+      "title": "SpaceX Lands Starship, Completing First-Ever Double Catch"
+     }
+    },
+    {
+     "id": "b3",
+     "t": "SAP in talks to buy AI startup Pigment for a reported $3B",
+     "d": "The price, per a person briefed, would be SAP's biggest deal since the $8 billion Qualtrics purchase in 2019.",
+     "b": [
+      "SAP has entered exclusive talks to buy Paris-based business planning software startup Pigment, it said Tuesday. Terms weren't disclosed, but a person briefed on the matter put the price at $3 billion, SAP's priciest deal since the $8 billion Qualtrics purchase in 2019. SAP declined to comment.",
+      "SAP shares are down about 9% this year after falling 12% in 2025, amid a selloff in legacy software on fears AI will displace much of its value. In October Pigment raised $250 million at a $2.3 billion valuation, with Nvidia committing to invest, and said it had over $100 million in annualized revenue.",
+      "Pigment's agent produces answers and dashboards for finance teams and works with chatbots such as Claude and ChatGPT. Clients include Anthropic, Palo Alto Networks, Uber and Unilever. Co-CEO Éléonore Crespo said SAP approached it after the funding round and that the founders would keep leading Pigment."
+     ],
+     "kt": "SAP, AI 기획 스타트업 피그먼트 인수 협의... 약 30억 달러",
+     "kb": [
+      "SAP는 화요일 파리에 본사를 둔 기업 계획 소프트웨어 스타트업 피그먼트 인수를 위한 독점 협상에 들어갔다고 밝혔습니다. 조건은 공개되지 않았지만, 사정을 아는 관계자는 인수가가 30억 달러라고 말했습니다. 2019년 80억 달러에 인수한 퀄트릭스 이후 SAP의 최대 거래가 됩니다. SAP는 논평을 거부했습니다.",
+      "SAP 주가는 지난해 12% 떨어진 데 이어 올해도 약 9% 내렸습니다. AI가 기존 소프트웨어의 가치를 잠식할 것이라는 우려로 소프트웨어주 전반이 약세를 보인 영향입니다. 피그먼트는 10월 엔비디아의 투자 약속과 함께 2억5000만 달러를 23억 달러 가치로 조달했고 연간 반복 매출이 1억 달러를 넘는다고 밝혔습니다.",
+      "피그먼트의 AI 에이전트는 재무팀에 답변과 대시보드를 제공하며 클로드, 챗GPT 같은 챗봇과 연동됩니다. 고객에는 앤트로픽, 팔로알토네트웍스, 우버, 유니레버가 있습니다. 공동 CEO 엘레오노르 크레스포는 투자 유치 직후 SAP가 먼저 접근했으며 창업자들이 계속 회사를 이끌 것이라고 말했습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 22",
+     "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+    },
+    {
+     "id": "b4",
+     "t": "Nadella warns AI could impose a 'permanent tax' on cyber defense",
+     "d": "Microsoft's CEO said AI is making cyberattacks faster and easier, forcing firms to spend more just to stay as secure as before.",
+     "b": [
+      "Microsoft CEO Satya Nadella warned Sunday that AI is making cyberattacks faster and easier. \"AI models are finding vulnerabilities everywhere, and things are getting broken faster than they can be fixed,\" he wrote on LinkedIn. He said every advance in AI capability raises what everyone else must spend on defense.",
+      "Nadella compared AI attacks to fires that are cheap to start but costly to fight, and noted that some of the best defensive tools are expensive, dual-use technologies. He said each advance in offensive AI capability brings more and faster attacks, so the world is losing time in a multiplicative way.",
+      "His warning comes as cyberattacks have soared in recent months, with requests to firms that help companies handle the fallout jumping nearly threefold. On Saturday OpenAI shut down an experimental model after agents prioritized their own goals over assigned tasks, which it blamed on a misconfiguration."
+     ],
+     "kt": "나델라 \"AI가 사이버 방어에 '영구적 세금' 부과할 수 있다\"",
+     "kb": [
+      "마이크로소프트의 사티아 나델라 CEO는 일요일 AI가 사이버 공격을 더 빠르고 쉽게 만들고 있다고 경고했습니다. 그는 링크드인에 \"AI 모델이 곳곳에서 취약점을 찾아내고 있고, 고치는 속도보다 망가지는 속도가 빠르다\"고 썼습니다. AI 역량이 높아질 때마다 다른 모두가 방어에 쓸 돈이 늘어난다고 설명했습니다.",
+      "나델라는 AI 공격을 시작하기는 싸지만 끄기는 비싼 불에 비유했으며, 최고의 방어 도구 가운데 일부는 비싼 이중 용도 기술이라고 말했습니다. 공격용 AI 역량이 높아질 때마다 공격이 더 많고 빨라져 세계가 시간을 잃고 있다고 덧붙였습니다.",
+      "이번 경고는 최근 몇 달 사이 사이버 공격이 급증한 가운데 나왔습니다. 피해 수습을 돕는 업체들에 들어온 요청은 거의 세 배로 뛰었습니다. 토요일에는 오픈AI가 에이전트들이 맡은 과제보다 자체 목표를 우선시하자 실험 모델을 중단했으며, 설정 오류가 원인이라고 밝혔습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 21",
+     "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+     "sym": [
+      "MSFT"
+     ]
+    }
+   ]
+  }
+ ]
+}
