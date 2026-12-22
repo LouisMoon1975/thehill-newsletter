@@ -1,0 +1,203 @@
+{
+ "_note": "Story tags for the reading log. Topics at most 30, names at most 60 (recommended 2026-12-22). Only the user changes this list; the writing routine only reads it.",
+ "topics": {
+  "tariffs": {
+   "en": "Tariffs",
+   "ko": "관세"
+  },
+  "trade-deals": {
+   "en": "Trade deals",
+   "ko": "무역협정"
+  },
+  "origin-rules": {
+   "en": "Rules of origin, transshipment",
+   "ko": "원산지 규정·우회 수출"
+  },
+  "export-controls": {
+   "en": "Export controls, sanctions",
+   "ko": "수출 통제·제재"
+  },
+  "relocation": {
+   "en": "Production shifts",
+   "ko": "생산기지 이전"
+  },
+  "fiber-fabric": {
+   "en": "Cotton, yarn, fabric",
+   "ko": "원면·원사·원단"
+  },
+  "logistics": {
+   "en": "Shipping, freight, ports",
+   "ko": "물류·운임·항만"
+  },
+  "factory-labor": {
+   "en": "Factory labour, wages",
+   "ko": "공장 노동·임금"
+  },
+  "labor-disputes": {
+   "en": "Labour disputes, strikes",
+   "ko": "노동 분쟁·파업"
+  },
+  "brand-results": {
+   "en": "Brand and retail results",
+   "ko": "브랜드·리테일 실적"
+  },
+  "consumer-demand": {
+   "en": "Consumer demand",
+   "ko": "소비·수요"
+  },
+  "inventory-orders": {
+   "en": "Inventory, orders",
+   "ko": "재고·발주"
+  },
+  "forced-labor-dd": {
+   "en": "Forced labour, due-diligence rules",
+   "ko": "강제노동·실사 규제"
+  },
+  "environment": {
+   "en": "Environment, carbon rules",
+   "ko": "환경·탄소 규제"
+  },
+  "rates-fed": {
+   "en": "Interest rates, the Fed",
+   "ko": "금리·연준"
+  },
+  "currency": {
+   "en": "Currencies",
+   "ko": "환율"
+  },
+  "stocks": {
+   "en": "Stock market",
+   "ko": "주식시장"
+  },
+  "commodities": {
+   "en": "Commodities, oil",
+   "ko": "원자재·유가"
+  },
+  "ai-chips": {
+   "en": "AI, chips",
+   "ko": "AI·반도체"
+  },
+  "automation": {
+   "en": "Automation, digital production",
+   "ko": "자동화·디지털 생산"
+  }
+ },
+ "names": {
+  "trump": {
+   "en": "Donald Trump",
+   "ko": "트럼프"
+  },
+  "lutnick": {
+   "en": "Howard Lutnick",
+   "ko": "러트닉"
+  },
+  "greer": {
+   "en": "Jamieson Greer",
+   "ko": "그리어"
+  },
+  "powell": {
+   "en": "Jerome Powell",
+   "ko": "파월"
+  },
+  "bessent": {
+   "en": "Scott Bessent",
+   "ko": "베선트"
+  },
+  "vietnam": {
+   "en": "Vietnam",
+   "ko": "베트남"
+  },
+  "china": {
+   "en": "China",
+   "ko": "중국"
+  },
+  "bangladesh": {
+   "en": "Bangladesh",
+   "ko": "방글라데시"
+  },
+  "cambodia": {
+   "en": "Cambodia",
+   "ko": "캄보디아"
+  },
+  "india": {
+   "en": "India",
+   "ko": "인도"
+  },
+  "indonesia": {
+   "en": "Indonesia",
+   "ko": "인도네시아"
+  },
+  "pakistan": {
+   "en": "Pakistan",
+   "ko": "파키스탄"
+  },
+  "sri-lanka": {
+   "en": "Sri Lanka",
+   "ko": "스리랑카"
+  },
+  "mexico": {
+   "en": "Mexico",
+   "ko": "멕시코"
+  },
+  "central-america": {
+   "en": "Central America",
+   "ko": "중미"
+  },
+  "colombia": {
+   "en": "Colombia",
+   "ko": "콜롬비아"
+  },
+  "us": {
+   "en": "United States",
+   "ko": "미국"
+  },
+  "eu": {
+   "en": "European Union",
+   "ko": "EU"
+  },
+  "japan": {
+   "en": "Japan",
+   "ko": "일본"
+  },
+  "korea": {
+   "en": "South Korea",
+   "ko": "한국"
+  },
+  "wto": {
+   "en": "WTO",
+   "ko": "WTO"
+  },
+  "walmart": {
+   "en": "Walmart",
+   "ko": "월마트"
+  },
+  "target": {
+   "en": "Target",
+   "ko": "타깃"
+  },
+  "amazon": {
+   "en": "Amazon",
+   "ko": "아마존"
+  },
+  "nike": {
+   "en": "Nike",
+   "ko": "나이키"
+  },
+  "gap": {
+   "en": "Gap Inc.",
+   "ko": "갭"
+  },
+  "shein-temu": {
+   "en": "Shein, Temu",
+   "ko": "쉬인·테무"
+  },
+  "nvidia": {
+   "en": "Nvidia",
+   "ko": "엔비디아"
+  },
+  "apple": {
+   "en": "Apple",
+   "ko": "애플"
+  }
+ }
+}

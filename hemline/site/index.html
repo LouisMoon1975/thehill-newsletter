@@ -284,7 +284,15 @@ document.querySelectorAll('.cx2').forEach(b=>{b.innerHTML=X;b.onclick=()=>back()
 /* articles */
 function artHTML(it){const k=lang==='ko';return `<div class="row"><span class="lab">${esc(it.sec)}<i class="mt"> &middot; ${esc(it.src)}, ${esc(it.date)}</i></span><span class="lg"><button data-l="en" aria-pressed="${!k}">EN</button><button data-l="ko" aria-pressed="${k}">KO</button></span></div><h2 lang="${lang}">${esc(k?it.kt:it.t)}</h2>${(k?it.kb:it.b).map(p=>`<p lang="${lang}">${esc(p)}</p>`).join('')}<div class="src">${esc(it.src)}, ${esc(it.date)}<br><a href="${link(it.url)}" target="_blank" rel="noopener">${k?'원문 보기':'Read the original'}</a></div>`}
 function paint(el,it){el.classList.toggle('ko',lang==='ko');el.innerHTML=artHTML(it);el.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.hhLang=lang}catch(e){}paint(el,it)})}
-function openArt(it){const el=$('as'),i=el.querySelector('.in');layer(Object.assign(()=>{el.classList.remove('on');scrim()},{card:1}));paint(i,it);i.scrollTop=0;el.classList.add('on');sel(it.id);scrim()}
+function openArt(it){const el=$('as'),i=el.querySelector('.in');layer(Object.assign(()=>{el.classList.remove('on');scrim();RD.end()},{card:1}));paint(i,it);i.scrollTop=0;el.classList.add('on');sel(it.id);scrim();RD.start(it,i)}
+/* Reading log, kept only on this device (nothing is sent anywhere): per story its topic/name tags (g), seconds open, read to the end, video. ?reads shows the totals. */
+const RD={o:null,
+  start(it,el,v){RD.end();RD.o={it,el,v,t:Date.now(),s:0}},
+  save(){const o=RD.o;if(!o)return;o.s+=(Date.now()-o.t)/1000;o.t=Date.now();const el=o.el,e=el&&el.offsetParent!==null&&el.scrollTop+el.clientHeight>=el.scrollHeight-40;
+    let L={};try{L=JSON.parse(localStorage.hhRead||'{}')}catch(x){}const k=(IS?.date||'')+'/'+o.it.id,r=L[k]||{d:IS?.date||'',g:o.it.g||[],s:0,e:0,v:0};
+    r.s=Math.min(600,Math.round(r.s+o.s));o.s=0;if(e&&r.s>=8)r.e=1;if(o.v)r.v=1;L[k]=r;const K=Object.keys(L);K.slice(0,Math.max(0,K.length-400)).forEach(x=>delete L[x]);try{localStorage.hhRead=JSON.stringify(L)}catch(x){}},
+  end(){RD.save();RD.o=null}};
+document.addEventListener('visibilitychange',()=>{if(!RD.o)return;if(document.hidden)RD.save();else RD.o.t=Date.now()});
 const sel=id=>document.querySelectorAll('.it').forEach(b=>b.classList.toggle('sel',b.dataset.i===id));
 let ww=null;function fit(){const w=innerWidth>=1200?3:innerWidth>=700?2:0;if(w===ww)return;const first=ww===null;ww=w;
   const go=()=>{document.documentElement.classList.toggle('wide',w>0);document.documentElement.classList.toggle('wide3',w===3);if(w===3&&$('dr').classList.contains('on'))back();scrim();document.querySelector('.it.sel')?.scrollIntoView({block:'nearest'});SPY()};
@@ -297,11 +305,11 @@ const V={state:null,it:null,yt:null,
   set(s){V.state=s;const p=$('pl');p.classList.toggle('sheetv',s==='sheet');p.classList.toggle('mini2',s==='mini');p.classList.remove('tall');document.body.classList.toggle('vid',s==='sheet');V.place()},
   place(){const a=!WIDE()&&document.querySelector('.sheet.on');$('pl').style.bottom=V.state==='mini'&&a?(Math.min(a.offsetHeight,innerHeight*.69)+8)+'px':''},
   mini(){V.set('mini')},
-  stop(){V.set(null);V.yt?.destroy?.();V.yt=null;$('fr').innerHTML='';V.it=null},
+  stop(){if(RD.o?.v)RD.end();V.set(null);V.yt?.destroy?.();V.yt=null;$('fr').innerHTML='';V.it=null},
   close(){if(V.state==='sheet'){V.kill=true;back()}else V.stop()},
   expand(){if(V.state!=='mini')return;V.set('sheet');stack.push(V.back);history.pushState({n:stack.length},'')},
   open(it){
-    const same=V.it===it;V.it=it;sel(it.id);paint($('pi'),it);$('pb').dataset.t=it.v.title;
+    const same=V.it===it;V.it=it;sel(it.id);paint($('pi'),it);if(!same||!RD.o)RD.start(it,$('pi'),1);$('pb').dataset.t=it.v.title;
     if(V.state!=='sheet'){V.set('sheet');if(WIDE()&&stack.at(-1)?.card){stack.pop()();stack.push(V.back)}else{stack.push(V.back);history.pushState({n:stack.length},'')}}
     if(same&&V.yt)return;
     if(V.yt?.loadVideoById){V.yt.loadVideoById(it.v.id);return}
@@ -465,5 +473,12 @@ $('cal').onclick=openArchive;
 const get=f=>fetch(f,{signal:AbortSignal.timeout(8000)}).then(r=>{if(!r.ok)throw Error(r.status);return r.json()});
 const load=f=>get(f).catch(()=>new Promise(r=>setTimeout(r,1500)).then(()=>get(f)));
 fit();load('data/issue.json').then(d=>{TODAY=d;build(d)}).catch(()=>{$('main').innerHTML='<div class="today"><p>Today\'s issue could not be loaded. Pull down to refresh.</p></div>'});
+if(Q.has('reads'))get('data/tags.json').then(T=>{let L={};try{L=JSON.parse(localStorage.hhRead||'{}')}catch(x){}const R=Object.values(L),A={};
+  R.forEach(r=>r.g.forEach(g=>{const a=A[g]||(A[g]={n:0,s:0,e:0});a.n++;a.s+=r.s;a.e+=r.e}));const lab=g=>(T.topics[g]||T.names[g]||{ko:g+' (?)'}).ko;
+  const row=g=>`<tr><td>${esc(lab(g))}</td><td>${A[g].n}</td><td>${(A[g].s/60).toFixed(1)}</td><td>${A[g].e}</td></tr>`,tb=G=>G.filter(g=>A[g]).sort((a,b)=>A[b].s-A[a].s).map(row).join('')||'<tr><td colspan="4">-</td></tr>';
+  const d=document.createElement('div');d.style.cssText='position:fixed;inset:0;z-index:99;background:#fff;overflow:auto;padding:18px 20px;font:14px/1.5 Archivo';
+  const h='<tr><th align="left">꼬리표</th><th>연 기사</th><th>분</th><th>끝까지</th></tr>';
+  d.innerHTML=`<b>이 기기의 읽은 기록</b> (기사 ${R.length}개, ${R.filter(r=>!r.g.length).length}개는 꼬리표 없음)<br><a href="./">닫기</a><h3>주제</h3><table cellpadding="4">${h+tb(Object.keys(T.topics).concat(Object.keys(A).filter(g=>!T.topics[g]&&!T.names[g])))}</table><h3>고유명사</h3><table cellpadding="4">${h+tb(Object.keys(T.names))}</table>`;
+  document.body.append(d)});
 load('data/prices.json').then(buildDrawer).catch(()=>{$('hd').hidden=true});
 </script></body></html>
