@@ -143,3 +143,14 @@ One block per day: section kept/total and why links were dropped.
 - bigtech kept 24 of 24 | dropped: []
 - video kept 55 of 60 | dropped: ['0s', '0s', '0s', '0s', '0s']
 - prices: FAILED: []
+
+## 2026-12-23
+- trade kept 21 of 24 | dropped: ['short 617', 'short 582', 'fail HTTPError']
+- FEED FAIL https://economynext.com/feed/ not well-formed (invalid token): line 1, column 119
+- FEED FAIL https://www.dawn.com/feeds/business HTTP Error 403: Forbidden
+- sourcing kept 19 of 25 | dropped: ['fail HTTPError', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError']
+- vietnam kept 24 of 24 | dropped: []
+- fed kept 20 of 20 | dropped: []
+- bigtech kept 24 of 24 | dropped: []
+- video kept 65 of 65 | dropped: []
+- prices: FAILED: []
