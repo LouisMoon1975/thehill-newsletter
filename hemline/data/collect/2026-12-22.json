@@ -213,20 +213,16 @@
    "img": "https://theloadstar.com/wp-content/uploads/1f2c05916183a09c797551eb6beb6d0d-680x0-c-default.jpeg"
   },
   {
-   "title": "Ocean freight rates ex-India set to rise as export volumes grow",
-   "url": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/",
-   "date": "Fri, 18 Dec 2026 15:00:13 +0000",
-   "feed": "https://theloadstar.com/feed/",
-   "ok": 1,
-   "region": null,
-   "dek": "Container rates on major Indian trades connecting to the Persian Gulf and western markets appear to be heading into further upward swings.",
-   "site": "The Loadstar",
-   "img": "https://theloadstar.com/wp-content/uploads/0c6c18d03f5e76153e2e30ed1e12c9bd-680x0-c-default.jpg"
+   "title": "Live updates: House unanimously passes export controls on chips; Trump touts bipartisan accounts for kids",
+   "url": "https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/",
+   "date": "Mon, 21 Dec 2026 21:59:48 +0000",
+   "feed": "https://thehill.com/news/feed/",
+   "why": "fail HTTPError"
   },
   {
-   "title": "Facing heat over Nvidia, Lutnick releases video denying human-caused climate change",
-   "url": "https://thehill.com/policy/energy-environment/6295456-nvidia-lutnick-climate-change-united-nations/",
-   "date": "Mon, 21 Dec 2026 20:03:04 +0000",
+   "title": "House passes chip export bills, sending to Trump’s desk",
+   "url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/",
+   "date": "Mon, 21 Dec 2026 21:53:47 +0000",
    "feed": "https://thehill.com/news/feed/",
    "why": "fail HTTPError"
   },
@@ -445,6 +441,17 @@
    "img": "https://i.dawn.com/large/2026/10/0807482694fecc1.webp"
   },
   {
+   "title": "Textile exports rise 7.21pc YoY in first five months of FY27",
+   "url": "https://www.dawn.com/news/2052026",
+   "date": "Fri, 18 Dec 2026 08:15:24 +0500",
+   "feed": "https://www.dawn.com/feeds/business",
+   "ok": 1,
+   "region": null,
+   "dek": "Readymade garments were among the few categories that registered growth over the preceding month.",
+   "site": "Dawn",
+   "img": "https://i.dawn.com/large/2023/06/14084502c3bf0ba.jpg"
+  },
+  {
    "title": "Pertamina'sï¿½technology could boost oil output, cut imports: economist",
    "url": "https://en.antaranews.com/news/450938/pertaminastechnology-could-boost-oil-output-cut-imports-economist",
    "date": "Mon, 21 Dec 2026 17:12:09 +0700",
@@ -465,6 +472,17 @@
    "dek": "Back-to-back deals puts a heavier set of expectations on the shoulders of Coforge. As a result, success will largely hinge on scale and capability in the Nearshore.",
    "site": "Nearshore Americas",
    "img": "https://nearshoreamericas.com/content/images/2026/12/Untitled-Design--1--1.png"
+  },
+  {
+   "title": "Bernardo Arévalo anuncia aumento del salario mínimo de entre 6% y 8% para el 2027",
+   "url": "https://www.prensalibre.com/guatemala/politica/bernardo-arevalo-anuncia-aumento-del-salario-minimo-de-entre-6-y-8-para-el-2027-breaking/",
+   "date": "Tue, 22 Dec 2026 02:10:58 +0000",
+   "feed": "https://www.prensalibre.com/feed/",
+   "ok": 1,
+   "region": "Americas",
+   "dek": "Bernardo Arévalo anuncia un aumento del salario mínimo para el 2027 del 8% para actividades no agrícolas y del 6% para las agrícolas, de exportación y maquila.",
+   "site": "Prensa Libre",
+   "img": "https://www.prensalibre.com/wp-content/uploads/2026/12/Bernardo-Arevalo.jpg"
   },
   {
    "title": "Guatemala establece procedimiento para impedir importaciones de bienes producidos con trabajo forzoso",
@@ -981,24 +999,24 @@
   {
    "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
    "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-   "date": "Mon, 21 Dec 2026 20:57:21 GMT",
+   "date": "Mon, 21 Dec 2026 22:51:35 GMT",
    "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
    "ok": 1,
    "region": null,
    "dek": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
    "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108575751-1797886253790-Altman_Amodei.jpg?v=1797886372&w=1920&h=1080"
+   "img": "https://image.cnbcfm.com/api/v1/image/108575751-1797886253790-Altman_Amodei.jpg?v=1797890308&w=1920&h=1080"
   },
   {
    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "date": "Mon, 21 Dec 2026 21:37:21 GMT",
+   "date": "Mon, 21 Dec 2026 22:08:11 GMT",
    "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
    "ok": 1,
    "region": null,
    "dek": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
    "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108565138-1796431305033-gettyimages-2307762725-1r1_9943_f2afgusk.jpeg?v=1796431357&w=1920&h=1080"
+   "img": "https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797890874&w=1920&h=1080"
   },
   {
    "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
@@ -1025,7 +1043,7 @@
   {
    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
    "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "date": "Mon, 21 Dec 2026 15:53:48 GMT",
+   "date": "Tue, 22 Dec 2026 00:32:05 GMT",
    "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
    "ok": 1,
    "region": null,
@@ -1221,23 +1239,53 @@
    "img": "https://image.cnbcfm.com/api/v1/image/108573413-1797525214387-gettyimages-2310378862-ah702252_jecsmfu4.jpeg?v=1797525262&w=1920&h=1080"
   },
   {
-   "title": "How managers can coach their teams as AI changes the job",
-   "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-   "date": "Fri, 18 Dec 2026 12:36:59 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "date": "Mon, 21 Dec 2026 21:55:48 +0000",
+   "feed": "https://techcrunch.com/feed/",
    "ok": 1,
    "region": null,
-   "dek": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108285456-1774970532579-Senior_business_leader_mentoring_a_Gen_Z_colleague-2254921240-Getty.jpg?v=1774970568&w=1920&h=1080"
+   "dek": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "site": "TechCrunch",
+   "img": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800"
   }
  ],
  "video": [
   {
+   "id": "A3FKOgKoMqA",
+   "title": "Most market participants weren't fooled by the negative Oracle rhetoric, says Jim Cramer",
+   "ch": "CNBC Television",
+   "date": "2026-12-22T01:58:34+00:00"
+  },
+  {
+   "id": "qMDv5GD3jNw",
+   "title": "Cramer on ANET & CSCO, Solar Energy, and Off the Charts with Jessica Inskip 12/21/26 - Audio Only",
+   "ch": "CNBC Television",
+   "date": "2026-12-22T02:22:06+00:00"
+  },
+  {
+   "id": "ZBPKRuKahkw",
+   "title": "Nike terminates partnership with Kevin Durant, effective immediately",
+   "ch": "CNBC Television",
+   "date": "2026-12-21T23:43:23+00:00"
+  },
+  {
+   "id": "DMUTS9mBijc",
+   "title": "IMAX CEO Richard Gelfond talks record-breaking blockbuster weekend",
+   "ch": "CNBC Television",
+   "date": "2026-12-21T23:23:01+00:00"
+  },
+  {
+   "id": "jmj5K7QPhic",
+   "title": "Market Close: Stocks Higher, New AI Models Announced Amid Safety Debate, Cyber Security Rally",
+   "ch": "CNBC Television",
+   "date": "2026-12-21T22:35:52+00:00"
+  },
+  {
    "id": "yATajmbIM9c",
    "title": "President Trump speaks on Trump Accounts — 12/21/2026",
    "ch": "CNBC Television",
-   "date": "2026-12-21T21:04:48+00:00"
+   "date": "2026-12-22T01:36:33+00:00"
   },
   {
    "id": "Ln4CbRBzmZY",
@@ -1249,19 +1297,19 @@
    "id": "0ghk48RgHMc",
    "title": "Squawk Pod: Gary Vee, an AI “daughter,” & auctioning dinosaurs - 12/21/26 | Audio Only",
    "ch": "CNBC Television",
-   "date": "2026-12-21T20:34:33+00:00"
+   "date": "2026-12-21T23:25:33+00:00"
   },
   {
    "id": "7InZdpCB5C0",
    "title": "OpenAI expands access to experimental AI after rogue agent incident",
    "ch": "CNBC Television",
-   "date": "2026-12-21T20:20:01+00:00"
+   "date": "2026-12-21T21:46:39+00:00"
   },
   {
    "id": "AWsUs0MiWl4",
    "title": "The Investment Committee debates whether the market rebound is on stable ground",
    "ch": "CNBC Television",
-   "date": "2026-12-21T20:37:16+00:00"
+   "date": "2026-12-21T21:48:13+00:00"
   },
   {
    "id": "NaItICOp9yA",
@@ -1279,7 +1327,7 @@
    "id": "NOWjCmSYabk",
    "title": "NTT CEO Doug Adams on data centers: Demand is 'extraordinarily strong'",
    "ch": "CNBC Television",
-   "date": "2026-12-21T19:54:56+00:00"
+   "date": "2026-12-21T22:39:42+00:00"
   },
   {
    "id": "c6juXw8Gbrc",
@@ -1294,46 +1342,34 @@
    "date": "2026-12-21T19:34:07+00:00"
   },
   {
-   "id": "xyX3NUGHqSM",
-   "title": "Market Open: Stocks Modestly Higher, Anthropic Joins Nasdaq 100, Nadella’s AI Warning",
-   "ch": "CNBC Television",
-   "date": "2026-12-21T17:59:14+00:00"
+   "id": "h1wh2cFwoFk",
+   "title": "Congress Passes Bills to Curb China's Access to AI Chips",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-21T23:50:15+00:00"
   },
   {
-   "id": "14dFBZMTT7I",
-   "title": "Morning Call Sheet: Market rally, AI export controls and 2027 outlook",
-   "ch": "CNBC Television",
-   "date": "2026-12-21T18:22:33+00:00"
+   "id": "sP-3hB_e_fA",
+   "title": "Best of Bloomberg Women, Money & Power 2026",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-22T00:52:18+00:00"
   },
   {
-   "id": "mhwtRCNM4pA",
-   "title": "We've got the Santa Claus rally going on right now, says Ed Yardeni",
-   "ch": "CNBC Television",
-   "date": "2026-12-21T20:14:08+00:00"
-  },
-  {
-   "id": "N-wwUD-SVH4",
-   "title": "Hope the Fed will be more 'deliberate' in its rate hike decision, says Wharton's Jeremy Siegel",
-   "ch": "CNBC Television",
-   "date": "2026-12-21T20:01:59+00:00"
-  },
-  {
-   "id": "n1Pu8CkbcvU",
-   "title": "Expect 15% earnings growth in 2027, says Hightower's Stephanie Link",
-   "ch": "CNBC Television",
-   "date": "2026-12-21T15:43:12+00:00"
+   "id": "2ijgFRyghKs",
+   "title": "First Half of SpaceX Double Catch Is Complete",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-21T22:19:17+00:00"
   },
   {
    "id": "bx9IqZOOUH4",
    "title": "AI Buildout Under Democratic Congress",
    "ch": "Bloomberg Television",
-   "date": "2026-12-21T21:33:38+00:00"
+   "date": "2026-12-22T01:26:01+00:00"
   },
   {
    "id": "mwvzHNMn8Ak",
    "title": "House Expects to Pass Chip Export Control Bill",
    "ch": "Bloomberg Television",
-   "date": "2026-12-21T20:52:40+00:00"
+   "date": "2026-12-21T22:20:38+00:00"
   },
   {
    "id": "VKUHrlnj910",
@@ -1345,7 +1381,7 @@
    "id": "UvSpOphF99Q",
    "title": "One Times Square Gets Ready for NYE After $550 Million Revamp",
    "ch": "Bloomberg Television",
-   "date": "2026-12-21T21:33:46+00:00"
+   "date": "2026-12-21T22:30:18+00:00"
   },
   {
    "id": "R7dLLgZ3UtY",
@@ -1372,16 +1408,10 @@
    "date": "2026-12-21T19:18:43+00:00"
   },
   {
-   "id": "HVFD1YsOKGc",
-   "title": "Citi Targets S&P 500 at 8,300",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-21T19:34:25+00:00"
-  },
-  {
    "id": "7_o75_XbWGc",
-   "title": "Yahoo Finance at the Close (4:00–4:30 p.m. ET)",
+   "title": "Stocks Climb to Start the Holiday Week as Starship Lifts Off | Yahoo Finance at the Close",
    "ch": "Yahoo Finance",
-   "date": "2026-12-21T11:21:17+00:00"
+   "date": "2026-12-22T01:14:20+00:00"
   },
   {
    "id": "uzkStktcVyM",
@@ -1393,13 +1423,13 @@
    "id": "OhJoqJVFB-o",
    "title": "Could Boomers Trigger Index Fund Outflows? | Market Hang",
    "ch": "Yahoo Finance",
-   "date": "2026-12-21T19:37:48+00:00"
+   "date": "2026-12-22T02:36:05+00:00"
   },
   {
    "id": "TaFt2wWcTpA",
    "title": "Bitcoin is about to do something it has never done",
    "ch": "Yahoo Finance",
-   "date": "2026-12-21T20:27:54+00:00"
+   "date": "2026-12-21T22:04:18+00:00"
   },
   {
    "id": "pwTFYHhKMSc",
@@ -1411,31 +1441,37 @@
    "id": "gErnuByYkyc",
    "title": "Dan Niles: The AI bubble and why I'm skipping Nvidia",
    "ch": "Yahoo Finance",
-   "date": "2026-12-21T20:38:56+00:00"
+   "date": "2026-12-22T01:01:06+00:00"
   },
   {
    "id": "iIIOqlb297E",
    "title": "Anthropic joins the Nasdaq 100 as CoreWeave is cut, and why Nvidia is rebounding | Sozzi Unleashed",
    "ch": "Yahoo Finance",
-   "date": "2026-12-21T20:57:41+00:00"
+   "date": "2026-12-21T22:18:14+00:00"
   },
   {
    "id": "eWlOC7QSd8o",
    "title": "Santa rally watch, Nvidia and the AI safety debate | The 8:30",
    "ch": "Yahoo Finance",
-   "date": "2026-12-21T15:15:39+00:00"
-  },
-  {
-   "id": "JKpwh_oWNpg",
-   "title": "Should resale ticket prices be capped? | The 8:30",
-   "ch": "Yahoo Finance",
-   "date": "2026-12-21T18:21:13+00:00"
+   "date": "2026-12-22T00:13:17+00:00"
   },
   {
    "id": "7GixCmSp0j0",
    "title": "LIVE: Protesters rally against ICE at San Francisco airport",
    "ch": "Reuters",
-   "date": "2026-12-21T21:25:09+00:00"
+   "date": "2026-12-22T01:07:07+00:00"
+  },
+  {
+   "id": "VOcSG_lPy94",
+   "title": "OpenAI's rogue AI experiment, Gaza UN shelter strike, UK abuse case | Reuters World News",
+   "ch": "Reuters",
+   "date": "2026-12-22T01:20:04+00:00"
+  },
+  {
+   "id": "ayM8YAqq9GE",
+   "title": "A year that saw the rise of AI-powered hacking, with more to come",
+   "ch": "Reuters",
+   "date": "2026-12-22T01:05:15+00:00"
   },
   {
    "id": "SuQRGbSFDbQ",
@@ -1459,7 +1495,7 @@
    "id": "vRfeewilxtc",
    "title": "LIVE: Jake Paul, Cedric Doumbe hold open workouts in Dubai",
    "ch": "Reuters",
-   "date": "2026-12-21T19:33:30+00:00"
+   "date": "2026-12-22T01:08:38+00:00"
   },
   {
    "id": "_01JXHLjTio",
@@ -1471,44 +1507,49 @@
    "id": "gXMWy0Yv2To",
    "title": "LIVE: NASA holds fireside chat with agency leadership",
    "ch": "Reuters",
-   "date": "2026-12-21T19:05:41+00:00"
+   "date": "2026-12-22T00:31:33+00:00"
   },
   {
    "id": "1EypJo6Kd-0",
    "title": "'Traumatic' role sees 'Werwulf' star Taylor-Johnson not speak to family",
    "ch": "Reuters",
-   "date": "2026-12-21T20:31:03+00:00",
-   "len": "1:10"
-  },
-  {
-   "id": "jYYc3gGVsvY",
-   "title": "How the EU engaged with east Libya on migration despite rights concerns",
-   "ch": "Reuters",
-   "date": "2026-12-21T17:25:42+00:00"
-  },
-  {
-   "id": "XqZJRmOaHLs",
-   "title": "LIVE: Man sentenced over drugging and advertising wife for sex online",
-   "ch": "Reuters",
-   "date": "2026-12-21T19:48:47+00:00"
-  },
-  {
-   "id": "jNAc2nRLf4w",
-   "title": "Sectors Up Close: 'Every single business' needs to spend on cybersecurity",
-   "ch": "Reuters",
-   "date": "2026-12-21T18:17:47+00:00"
-  },
-  {
-   "id": "Y9tIkwtdlOo",
-   "title": "Kharkiv residents feel hunted as they are terrorized by Russian drones",
-   "ch": "Reuters",
-   "date": "2026-12-21T16:11:04+00:00"
+   "date": "2026-12-21T20:31:03+00:00"
   },
   {
    "id": "oqKlMSxGU0Y",
    "title": "How Japan’s New Tech Could Change How We Age | WSJ",
    "ch": "Wall Street Journal",
    "date": "2026-12-21T17:16:25+00:00"
+  },
+  {
+   "id": "-2nzHwvMcRA",
+   "title": "'A REALLY BIG MOMENT IN HISTORY’: The fall of two governments could come soon",
+   "ch": "Fox Business",
+   "date": "2026-12-22T02:42:56+00:00"
+  },
+  {
+   "id": "LBjQNaZWdks",
+   "title": "Former FAA chief flags WEAK SPOTS ahead of holiday travel rush",
+   "ch": "Fox Business",
+   "date": "2026-12-22T01:45:30+00:00"
+  },
+  {
+   "id": "OVsuU4ixSyA",
+   "title": "We have to watch this area VERY CAREFULLY: GOP senator",
+   "ch": "Fox Business",
+   "date": "2026-12-22T00:49:37+00:00"
+  },
+  {
+   "id": "4F61mrLmc7Y",
+   "title": "‘It won’t all be pretty’: Investment strategist flags market risks for 2027",
+   "ch": "Fox Business",
+   "date": "2026-12-21T23:46:27+00:00"
+  },
+  {
+   "id": "F8IIF7P2nXs",
+   "title": "House voting on AI chip export controls",
+   "ch": "Fox Business",
+   "date": "2026-12-22T01:25:40+00:00"
   },
   {
    "id": "QMuLPXRDOdg",
@@ -1520,61 +1561,25 @@
    "id": "x4je6ugTnsE",
    "title": "Trump makes announcement on Trump Accounts for children",
    "ch": "Fox Business",
-   "date": "2026-12-21T20:59:58+00:00"
+   "date": "2026-12-22T00:06:20+00:00"
   },
   {
    "id": "ltEBDxR711Y",
    "title": "ECONOMIC STRANGULATION: It's SO HARD to be patient in foreign policy, KT McFarland says",
    "ch": "Fox Business",
-   "date": "2026-12-21T20:45:55+00:00"
+   "date": "2026-12-22T00:36:34+00:00"
   },
   {
    "id": "Og7J0bH8Qzg",
    "title": "'FUTURE OF HUMANITY': Whistleblower warns of AI CHERNOBYL",
    "ch": "Fox Business",
-   "date": "2026-12-21T21:20:07+00:00"
+   "date": "2026-12-21T22:14:27+00:00"
   },
   {
    "id": "LrxEPDxpCNo",
    "title": "JD Vance TURNS the tables on hecklers with one FIERY challenge",
    "ch": "Fox Business",
    "date": "2026-12-21T18:40:41+00:00"
-  },
-  {
-   "id": "Eb-Pz4bpP0U",
-   "title": "HOLIDAY TRAVEL CHAOS? Millions of travelers threatened by weather",
-   "ch": "Fox Business",
-   "date": "2026-12-21T17:45:36+00:00"
-  },
-  {
-   "id": "nSxG8biwsZ8",
-   "title": "'REALLY, REALLY BAD': What could happen if Republicans get THIS wrong",
-   "ch": "Fox Business",
-   "date": "2026-12-21T21:21:13+00:00"
-  },
-  {
-   "id": "gPHAtlCBtjk",
-   "title": "TRILLION-DOLLAR STAKES: Holiday spending faces MAJOR test",
-   "ch": "Fox Business",
-   "date": "2026-12-21T18:34:51+00:00"
-  },
-  {
-   "id": "w8wNIeQtnac",
-   "title": "NBA eyes MAJOR sports market (with BIG crime problem) for expansion",
-   "ch": "Fox Business",
-   "date": "2026-12-21T19:52:25+00:00"
-  },
-  {
-   "id": "Id87wHRcdGQ",
-   "title": "LEGAL SHOWDOWN: NYC's gas ban faces potential DEVASTATING legal challenge",
-   "ch": "Fox Business",
-   "date": "2026-12-21T18:16:33+00:00"
-  },
-  {
-   "id": "QBZr443ttJs",
-   "title": "DEADLY EXPLOSION: US suspects Russia's GRU behind MAJOR BLAST",
-   "ch": "Fox Business",
-   "date": "2026-12-21T17:39:37+00:00"
   }
  ]
 }
