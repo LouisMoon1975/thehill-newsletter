@@ -406,46 +406,48 @@
    "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-06/26/thumb/fitandfill/1200X628/1782492581-916.jpg"
   },
   {
-   "title": "Chip stocks fall on US bill to tighten China exports",
-   "url": "https://www.brecorder.com/news/40454826/chip-stocks-fall-on-us-bill-to-tighten-china-exports",
-   "date": "Tue, 22 Dec 2026 20:03:57 +0500",
-   "feed": "https://www.brecorder.com/feeds/latest-news",
-   "why": "fail HTTPError"
-  },
-  {
-   "title": "Pakistan assembles 24.64m mobile phones in 11 months, nearly six times imports",
-   "url": "https://www.brecorder.com/news/40454803/pakistan-assembles-2464m-mobile-phones-in-11-months-nearly-six-times-imports",
-   "date": "Tue, 22 Dec 2026 14:51:17 +0500",
-   "feed": "https://www.brecorder.com/feeds/latest-news",
-   "why": "fail HTTPError"
-  },
-  {
    "title": "Prabowo pledges to help farmers raise productivity, cut imports",
    "url": "https://en.antaranews.com/news/451133/prabowo-pledges-to-help-farmers-raise-productivity-cut-imports",
    "date": "Wed, 23 Dec 2026 00:07:43 +0700",
    "feed": "https://en.antaranews.com/rss/news.xml",
-   "why": "fail HTTPError"
+   "ok": 1,
+   "region": null,
+   "dek": "President Prabowo Subianto has reaffirmed the government&#39;s commitment to support farmers in improving productivity to ensure the country can meet its own ...",
+   "site": "Antara News",
+   "img": "https://cdn.antaranews.com/cache/1200x800/2026/12/22/IMG_4845.jpeg"
   },
   {
    "title": "Indonesia-US trade deal offers export growth opportunities: Kadin",
    "url": "https://en.antaranews.com/news/451094/indonesia-us-trade-deal-offers-export-growth-opportunities-kadin",
    "date": "Tue, 22 Dec 2026 20:47:39 +0700",
    "feed": "https://en.antaranews.com/rss/news.xml",
-   "why": "fail HTTPError"
+   "ok": 1,
+   "region": null,
+   "dek": "The Indonesian Chamber of Commerce and Industry (Kadin) views the Reciprocal Trade Agreement (RTA) with the United States as a key opportunity to expand ...",
+   "site": "Antara News",
+   "img": "https://cdn.antaranews.com/cache/1200x800/2026/11/20/1000228881.jpg"
   },
   {
    "title": "Indonesia's Danantara unit to vet coal, palm oil exports from 2027",
    "url": "https://en.antaranews.com/news/451085/indonesias-danantara-unit-to-vet-coal-palm-oil-exports-from-2027",
    "date": "Tue, 22 Dec 2026 19:31:10 +0700",
    "feed": "https://en.antaranews.com/rss/news.xml",
-   "why": "fail HTTPError"
+   "ok": 1,
+   "region": null,
+   "dek": "Indonesia will require exporters of coal, crude palm oil (CPO), and ferroalloys to undergo pre-shipment document validation by PT Danantara Sumberdaya ...",
+   "site": "Antara News",
+   "img": "https://cdn.antaranews.com/cache/1200x800/2026/12/22/IMG_C26974014C9D-1.jpeg"
   },
   {
    "title": "Trade Ministry introduces new rules for coal, CPO, ferroalloy exports",
    "url": "https://en.antaranews.com/news/451037/trade-ministry-introduces-new-rules-for-coal-cpo-ferroalloy-exports",
    "date": "Tue, 22 Dec 2026 13:43:03 +0700",
    "feed": "https://en.antaranews.com/rss/news.xml",
-   "why": "fail HTTPError"
+   "ok": 1,
+   "region": null,
+   "dek": "Trade Minister Budi Santoso announced adjustments to export regulations for three strategic natural resource commodities: coal, crude palm oil (CPO), and ...",
+   "site": "Antara News",
+   "img": "https://cdn.antaranews.com/cache/1200x800/2026/12/22/IMG_6026.jpeg"
   },
   {
    "title": "Encora Deal Tests Coforge’s Nearshore Execution",
@@ -457,6 +459,28 @@
    "dek": "Back-to-back deals puts a heavier set of expectations on the shoulders of Coforge. As a result, success will largely hinge on scale and capability in the Nearshore.",
    "site": "Nearshore Americas",
    "img": "https://nearshoreamericas.com/content/images/2026/12/Untitled-Design--1--1.png"
+  },
+  {
+   "title": "Sector laboral ve positivo el incremento de 8% al salario mínimo, pero señala que persiste la discriminación por actividad y región",
+   "url": "https://www.prensalibre.com/economia/sector-laboral-ve-positivo-el-incremento-de-8-al-salario-minimo-pero-senala-que-persiste-la-discriminacion-por-actividad-y-region/",
+   "date": "Tue, 22 Dec 2026 23:40:21 +0000",
+   "feed": "https://www.prensalibre.com/feed/",
+   "ok": 1,
+   "region": "Americas",
+   "dek": "Representante del sector laboral en la Comisión Nacional del Salario cuestionó que las actividades agrícolas y de exportación y maquila reciban un incremento de solo 6% para el 2027, y considera qu…",
+   "site": "Prensa Libre",
+   "img": "https://www.prensalibre.com/wp-content/uploads/2026/12/Salario-minimo-2027-persona-trabajando-en-agricultura-HPL.jpg"
+  },
+  {
+   "title": "Cuánto será salario mínimo 2027 en Guatemala tras anunciarse el aumento",
+   "url": "https://www.prensalibre.com/economia/cuanto-sera-salario-minimo-2027-en-guatemala-tras-anunciarse-el-aumento/",
+   "date": "Tue, 22 Dec 2026 18:57:49 +0000",
+   "feed": "https://www.prensalibre.com/feed/",
+   "ok": 1,
+   "region": "Americas",
+   "dek": "Los montos varían según la actividad económica y el departamento donde se ubica el centro de trabajo. Conozca cómo se distribuyen las seis categorías y cuánto deberá pagarse en cada una.",
+   "site": "Prensa Libre",
+   "img": "https://www.prensalibre.com/wp-content/uploads/2026/12/shutterstock_2164995105.jpg"
   },
   {
    "title": "Cámaras empresariales advierten que el aumento al salario mínimo podría frenar las contrataciones y la inversión en el 2027",
@@ -479,31 +503,42 @@
    "dek": "Carlos Arias, presidente del Cacif, cuestiona la magnitud de los incrementos decretados por el Ejecutivo en un escenario marcado por los elevados costos logísticos, los aranceles y los riesgos asoc…",
    "site": "Prensa Libre",
    "img": "https://www.prensalibre.com/wp-content/uploads/2026/12/Salario-minimo-en-Guatemala-billetes-de-quetzal-de-diferentes-denominaciones.jpg"
-  },
-  {
-   "title": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
-   "url": "https://www.prensalibre.com/internacional/bbc-news-mundo-internacional/escandalo-de-nvidia-el-congreso-de-ee-uu-aprueba-restricciones-a-la-exportacion-de-chips-de-ia-y-china-amenaza-con-represalias/",
-   "date": "Tue, 22 Dec 2026 13:04:47 +0000",
-   "feed": "https://www.prensalibre.com/feed/",
-   "ok": 1,
-   "region": "Americas",
-   "dek": "El Ministerio de Comercio chino acusó a EE.UU. de utilizar la seguridad nacional como excusa para reprimir el desarrollo tecnológico de China.",
-   "site": "Prensa Libre",
-   "img": "https://www.prensalibre.com/wp-content/uploads/2026/12/808067f0-fe00-11f1-83aa-1be806eb3ef7_526ef3.jpg"
-  },
-  {
-   "title": "Exportaciones de Guatemala crecieron en el 2026, pero perderían dinamismo en el 2027, según análisis de Agexport que detalla los factores",
-   "url": "https://www.prensalibre.com/economia/exportaciones-de-guatemala-crecieron-en-el-2026-pero-perderian-dinamismo-en-el-2027-segun-analisis-de-agexport-que-detalla-los-factores/",
-   "date": "Tue, 22 Dec 2026 10:11:00 +0000",
-   "feed": "https://www.prensalibre.com/feed/",
-   "ok": 1,
-   "region": "Americas",
-   "dek": "La persistencia del fenómeno de El Niño, los aranceles de Estados Unidos y los elevados costos logísticos figuran entre las principales preocupaciones del sector exportador con efectos en el 2026 y…",
-   "site": "Prensa Libre",
-   "img": "https://www.prensalibre.com/wp-content/uploads/2026/12/Contenedores-14-contenedores-en-puerto-SS.jpg"
   }
  ],
  "vietnam": [
+  {
+   "title": "Malaysian tycoon Syed Mokhtar Albukhary reportedly buys Kuala Lumpur office tower",
+   "url": "https://e.vnexpress.net/news/business/property/malaysian-tycoon-syed-mokhtar-albukhary-reportedly-buys-kuala-lumpur-office-tower-5158833.html",
+   "date": "Wed, 23 Dec 2026 07:20:35 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Malaysian billionaire Syed Mokhtar Albukhary is said to have acquired the Menara Worldwide office tower in Kuala Lumpur.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/22/dscx678-jpeg-1797913248-9967-1797913328.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=suBuxaMnnZGFX3wnM15rTg"
+  },
+  {
+   "title": "Nearly 1 in 5 AI-adopting firms in Singapore cut hiring in Q3",
+   "url": "https://e.vnexpress.net/news/business/economy/nearly-1-in-5-ai-adopting-firms-in-singapore-cut-hiring-in-q3-5158972.html",
+   "date": "Wed, 23 Dec 2026 06:28:41 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Almost a fifth of companies that have adopted artificial intelligence (AI) in Singapore scaled back on hiring in the third quarter of this year, a survey has found.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/22/1nu174116687612601741166894175-1338-5410-1797929958.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=0jWR0-6yYP2J20TiOHNyUg"
+  },
+  {
+   "title": "Retailer Marks & Spencer to shut 40-year-old Singapore outlet",
+   "url": "https://e.vnexpress.net/news/business/companies/retailer-marks-spencer-to-shut-40-year-old-singapore-outlet-5158727.html",
+   "date": "Wed, 23 Dec 2026 06:17:53 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "British retailer Marks & Spencer is set to close its outlet at Singapore’s Raffles City mall this month after 40 years in operation.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/22/481049946-n-1797906613-3618-1797906675.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=dk2AMZ7lDVXgCAVmlJV53Q"
+  },
   {
    "title": "Glass exports hit record $1.5B in 11 months",
    "url": "https://e.vnexpress.net/news/business/economy/glass-exports-hit-record-1-5b-in-11-months-5158990.html",
@@ -734,39 +769,6 @@
    "dek": "Malaysian banks and financial institutions have introduced a temporary RM10,000 (US$2,390) limit per transaction on selected digital payments in response to growing cybersecurity threats targeting the financial sector.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
    "img": "https://vcdn1-english.vnecdn.net/2026/12/20/kcmsia0102-1797729222-1410-1797729369.png?w=680&h=0&q=100&dpr=1&fit=crop&s=-rxyJ1czTYzxNZBgxErgHw"
-  },
-  {
-   "title": "International design principles shape Phu My Hung's Triton Crown",
-   "url": "https://e.vnexpress.net/news/business/international-design-principles-shape-phu-my-hung-s-triton-crown-5156818.html",
-   "date": "Sun, 20 Dec 2026 09:00:00 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Triton Crown, a luxury development with four street frontages in Phu My Hung's central business district (CBD), applies international approaches to open-space planning, balancing public access with residents' privacy while meeting EDGE green building standards.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/settop20-1797690771-6466-1797690914.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=VlT09v4MRXiAXQ7B4tWWFA"
-  },
-  {
-   "title": "China’s biggest automaker BYD sues Jaguar Land Rover in UK to defend right to sell Ti7 SUV",
-   "url": "https://e.vnexpress.net/news/business/companies/china-s-biggest-automaker-byd-sues-jaguar-land-rover-in-uk-to-defend-right-to-sell-ti7-suv-5157869.html",
-   "date": "Sun, 20 Dec 2026 08:12:00 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "BYD, China's largest automaker, has sued Jaguar Land Rover (JLR) in the U.K. over an intellectual property dispute that prompted a ban on sales of its premium new energy SUV in Europe.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/fangchengbao-ti7-1797650835-8373-1797650877.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=BYMEpfThpYK2oskZPml1XQ"
-  },
-  {
-   "title": "Viet Phoenix Air targets 30-aircraft fleet in 2027",
-   "url": "https://e.vnexpress.net/news/business/companies/viet-phoenix-air-targets-30-aircraft-fleet-in-2027-5157903.html",
-   "date": "Sun, 20 Dec 2026 07:38:08 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Viet Phoenix Air, formerly Vietravel Airlines, plans to expand its fleet from seven aircraft to 30 in 2027.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/19/nha-sa-ng-la-p-chu-ti-ch-die-u-8535-4739-1797655160.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=IoBfFgFlKyJXZ5xxcXGVtQ"
   }
  ],
  "fed": [
@@ -992,6 +994,28 @@
   }
  ],
  "bigtech": [
+  {
+   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+   "date": "Wed, 23 Dec 2026 00:08:53 GMT",
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "ok": 1,
+   "region": null,
+   "dek": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+   "site": "CNBC",
+   "img": "https://image.cnbcfm.com/api/v1/image/108358532-1788457222211-gettyimages-2291772878-Bitcoin.jpeg?v=1788457238&w=1920&h=1080"
+  },
+  {
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "date": "Tue, 22 Dec 2026 22:38:03 GMT",
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "ok": 1,
+   "region": null,
+   "dek": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "site": "CNBC",
+   "img": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080"
+  },
   {
    "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
    "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
@@ -1233,31 +1257,27 @@
    "dek": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
    "site": "CNBC",
    "img": "https://image.cnbcfm.com/api/v1/image/108554718-1795040392660-gettyimages-2305774089-gra02766_apnydara.jpeg?v=1797620571&w=1920&h=1080"
-  },
-  {
-   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-   "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-   "date": "Fri, 18 Dec 2026 19:25:48 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-   "ok": 1,
-   "region": null,
-   "dek": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108334882-1784051710150-gettyimages-2284079364-zipline_drones1.jpeg?v=1784051729&w=1920&h=1080"
-  },
-  {
-   "title": "Google launches Gemini Helium AI model that can cut coding costs",
-   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "date": "Fri, 18 Dec 2026 19:20:57 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-   "ok": 1,
-   "region": null,
-   "dek": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080"
   }
  ],
  "video": [
+  {
+   "id": "iIwLZctPcvs",
+   "title": "Jim Cramer shares his top stocks to gift this holiday season",
+   "ch": "CNBC Television",
+   "date": "2026-12-23T01:30:45+00:00"
+  },
+  {
+   "id": "CDilUMK7FO8",
+   "title": "Mad Money: Stocks to Gift Young Investors & Cramer’s Exclusive with Paychex 12/22/26 - Audio Only",
+   "ch": "CNBC Television",
+   "date": "2026-12-23T01:33:44+00:00"
+  },
+  {
+   "id": "rMNT4ydx9yc",
+   "title": "Media and biotech are top AI-adjacent plays, says ASA's Ralph Davidson",
+   "ch": "CNBC Television",
+   "date": "2026-12-23T00:33:28+00:00"
+  },
   {
    "id": "ECuNbU_jGZY",
    "title": "AI is moving faster on the attack than we're responding on the defense: Former Principal Deputy DNI",
@@ -1280,7 +1300,7 @@
    "id": "eB670Ng2kAo",
    "title": "Squawk Pod: Director of National Intelligence Jay Clayton & AI chip exports - 12/22/26 | Audio Only",
    "ch": "CNBC Television",
-   "date": "2026-12-22T21:05:27+00:00"
+   "date": "2026-12-22T22:42:29+00:00"
   },
   {
    "id": "wxBjaYJwgkg",
@@ -1331,52 +1351,40 @@
    "date": "2026-12-22T07:38:30+00:00"
   },
   {
-   "id": "qMDv5GD3jNw",
-   "title": "Cramer on ANET & CSCO, Solar Energy, and Off the Charts with Jessica Inskip 12/21/26 - Audio Only",
-   "ch": "CNBC Television",
-   "date": "2026-12-22T07:42:26+00:00"
-  },
-  {
-   "id": "ZBPKRuKahkw",
-   "title": "Nike terminates partnership with Kevin Durant, effective immediately",
-   "ch": "CNBC Television",
-   "date": "2026-12-22T09:24:44+00:00"
-  },
-  {
-   "id": "DMUTS9mBijc",
-   "title": "IMAX CEO Richard Gelfond talks record-breaking blockbuster weekend",
-   "ch": "CNBC Television",
-   "date": "2026-12-22T09:05:30+00:00"
+   "id": "1IwBEsqagGg",
+   "title": "The Hidden Trap Inside Britain’s Apartment Market",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-22T22:15:48+00:00"
   },
   {
    "id": "sgveBL7KQfo",
    "title": "Nike May Cut Ties With NBA Star LeBron James",
    "ch": "Bloomberg Television",
-   "date": "2026-12-22T21:27:18+00:00"
+   "date": "2026-12-22T23:51:48+00:00"
   },
   {
    "id": "FBYNVmCL0GI",
    "title": "US Chip Export Curbs Sour Market Mood",
    "ch": "Bloomberg Television",
-   "date": "2026-12-22T21:31:01+00:00"
+   "date": "2026-12-23T01:30:04+00:00"
   },
   {
    "id": "9MsKNntad7o",
    "title": "Trump, Eisenkot Set for Mar-a-Lago Talks Tonight",
    "ch": "Bloomberg Television",
-   "date": "2026-12-22T21:15:01+00:00"
+   "date": "2026-12-22T23:06:44+00:00"
   },
   {
    "id": "nvNEu35I6DE",
    "title": "SpaceX Lands Starship, Completing First-Ever Double Catch",
    "ch": "Bloomberg Television",
-   "date": "2026-12-22T21:08:40+00:00"
+   "date": "2026-12-23T00:21:15+00:00"
   },
   {
    "id": "rUB9uGSxBLI",
    "title": "“Connectivity Is Fundamental” to AI: Former Sen. Gardner",
    "ch": "Bloomberg Television",
-   "date": "2026-12-22T21:34:10+00:00"
+   "date": "2026-12-22T23:57:48+00:00"
   },
   {
    "id": "KPfZdZ-4muE",
@@ -1388,13 +1396,13 @@
    "id": "zoiAdjVtmu8",
    "title": "Miller Expects Successful Eisenkot-Trump Meeting",
    "ch": "Bloomberg Television",
-   "date": "2026-12-22T21:29:58+00:00"
+   "date": "2026-12-22T22:06:13+00:00"
   },
   {
    "id": "2-X-9q8Q96A",
    "title": "Trump Says Red Cross Headquarters Will Become White House Annex",
    "ch": "Bloomberg Television",
-   "date": "2026-12-22T20:05:40+00:00"
+   "date": "2026-12-23T01:28:55+00:00"
   },
   {
    "id": "CG-ZqfHid0w",
@@ -1418,13 +1426,13 @@
    "id": "NxBVnx7vEl8",
    "title": "BofA's Moynihan on Spending, AI, Fed Policy, Regulation",
    "ch": "Bloomberg Television",
-   "date": "2026-12-22T20:37:34+00:00"
+   "date": "2026-12-22T22:23:12+00:00"
   },
   {
    "id": "Zon5PQwR-k8",
    "title": "Why Gold Could Rebound in 2027",
    "ch": "Bloomberg Television",
-   "date": "2026-12-22T21:20:57+00:00"
+   "date": "2026-12-22T23:01:56+00:00"
   },
   {
    "id": "CJWX4oaC_pQ",
@@ -1433,16 +1441,22 @@
    "date": "2026-12-22T19:32:20+00:00"
   },
   {
-   "id": "9q7991Df-Jw",
-   "title": "Mahajan of Edward Jones Sees No Recession on the Horizon",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-22T18:48:42+00:00"
+   "id": "ojlIHJSQYvw",
+   "title": "Ross Buhrdorf on Mark Cuban, AI, and paying his staff to start side hustles",
+   "ch": "Yahoo Finance",
+   "date": "2026-12-23T00:00:14+00:00"
+  },
+  {
+   "id": "BEqDcIS72Xs",
+   "title": "Anthropic fell on its Nasdaq-100 debut. Why? | The 8:30",
+   "ch": "Yahoo Finance",
+   "date": "2026-12-22T23:20:27+00:00"
   },
   {
    "id": "Xwc3IjD2Srw",
-   "title": "Yahoo Finance at the Close (4:00–4:30 p.m. ET)",
+   "title": "Nasdaq Falls as Chip Stocks Slide on New Export Rules | Yahoo Finance at the Close",
    "ch": "Yahoo Finance",
-   "date": "2026-12-22T06:46:09+00:00"
+   "date": "2026-12-23T00:05:30+00:00"
   },
   {
    "id": "BEWUsCVGQaM",
@@ -1454,13 +1468,13 @@
    "id": "1sD6d7r4lu0",
    "title": "Mohamed El-Erian: Where to put your money before 2027",
    "ch": "Yahoo Finance",
-   "date": "2026-12-22T20:06:42+00:00"
+   "date": "2026-12-23T00:48:28+00:00"
   },
   {
    "id": "brc97HFmSw8",
    "title": "What Washington's Chip Crackdown Means for AI Stocks | Market Hang",
    "ch": "Yahoo Finance",
-   "date": "2026-12-22T20:14:33+00:00"
+   "date": "2026-12-22T22:25:36+00:00"
   },
   {
    "id": "FUpnNHV72QE",
@@ -1472,43 +1486,31 @@
    "id": "3fJywaF0pXM",
    "title": "Nasdaq's record $264 billion year for new listings, and why Alphabet is rallying | Sozzi Unleashed",
    "ch": "Yahoo Finance",
-   "date": "2026-12-22T19:12:04+00:00"
+   "date": "2026-12-23T00:48:40+00:00"
   },
   {
    "id": "z-nrweCTOn0",
-   "title": "Nobody is stepping in to buy Bitcoin",
+   "title": "Bitcoin is about to have a very strange Christmas",
    "ch": "Yahoo Finance",
-   "date": "2026-12-22T20:54:31+00:00"
+   "date": "2026-12-23T00:19:29+00:00"
   },
   {
-   "id": "0JXliEyVZtM",
-   "title": "Chip curbs, Anthropic’s slide and Nike’s Durant split",
-   "ch": "Yahoo Finance",
-   "date": "2026-12-22T21:02:20+00:00"
+   "id": "l83cmSCxwFU",
+   "title": "Trump greets Israel's Eisenkot before first face-to-face talks",
+   "ch": "Reuters",
+   "date": "2026-12-23T01:34:16+00:00"
   },
   {
-   "id": "7_o75_XbWGc",
-   "title": "Stocks Climb to Start the Holiday Week as Starship Lifts Off | Yahoo Finance at the Close",
-   "ch": "Yahoo Finance",
-   "date": "2026-12-22T10:45:41+00:00"
-  },
-  {
-   "id": "uzkStktcVyM",
-   "title": "Stacy London wants you to sell what you don't wear",
-   "ch": "Yahoo Finance",
-   "date": "2026-12-21T20:19:50+00:00"
-  },
-  {
-   "id": "OhJoqJVFB-o",
-   "title": "Could Boomers Trigger Index Fund Outflows? | Market Hang",
-   "ch": "Yahoo Finance",
-   "date": "2026-12-22T04:02:50+00:00"
+   "id": "e74yuQncS4A",
+   "title": "Trump says foundation to buy Red Cross building for $25 million",
+   "ch": "Reuters",
+   "date": "2026-12-22T22:40:53+00:00"
   },
   {
    "id": "tncU9YOSchM",
    "title": "Iran vows retaliation for Iraq strike, Ukraine missile debut, Maradona doctors | Reuters World News",
    "ch": "Reuters",
-   "date": "2026-12-22T21:29:20+00:00"
+   "date": "2026-12-22T22:57:28+00:00"
   },
   {
    "id": "njy2q2ZDyL8",
@@ -1526,7 +1528,7 @@
    "id": "I46lLkXXd2k",
    "title": "LIVE: Argentine courthouse ahead of Maradona death case verdict",
    "ch": "Reuters",
-   "date": "2026-12-22T19:29:19+00:00"
+   "date": "2026-12-23T01:23:40+00:00"
   },
   {
    "id": "nuIslmJtxpA",
@@ -1565,46 +1567,52 @@
    "date": "2026-12-22T15:40:28+00:00"
   },
   {
-   "id": "dDYzFCpywO8",
-   "title": "LIVE: Macron welcomed by Lebanon's President Aoun",
-   "ch": "Reuters",
-   "date": "2026-12-22T14:05:03+00:00"
-  },
-  {
    "id": "c0gE0DNfrsI",
    "title": "How JetBlue’s $3.8B Bet on Spirit Airlines Backfired | WSJ What Went Wrong",
    "ch": "Wall Street Journal",
    "date": "2026-12-22T21:07:10+00:00"
   },
   {
-   "id": "oqKlMSxGU0Y",
-   "title": "How Japan’s New Tech Could Change How We Age | WSJ",
-   "ch": "Wall Street Journal",
-   "date": "2026-12-21T17:16:25+00:00"
+   "id": "8BbPS9zHeec",
+   "title": "DOJ CRACKS DOWN on alleged nationwide gang crime network",
+   "ch": "Fox Business",
+   "date": "2026-12-23T01:04:46+00:00"
+  },
+  {
+   "id": "fznnTD4jkU0",
+   "title": "DEEPENING CRISIS: America’s housing market faces another difficult year",
+   "ch": "Fox Business",
+   "date": "2026-12-22T23:56:01+00:00"
+  },
+  {
+   "id": "RzvVuJwnRP4",
+   "title": "‘VERY SLIPPERY SLOPE’: Strategist warns against excessive AI regulation",
+   "ch": "Fox Business",
+   "date": "2026-12-22T23:07:17+00:00"
   },
   {
    "id": "CJeKmfVL2V0",
    "title": "'HOSPICE CARE': US pressure taking toll as Iran's crisis DEEPENS",
    "ch": "Fox Business",
-   "date": "2026-12-22T21:18:33+00:00"
+   "date": "2026-12-23T00:16:00+00:00"
   },
   {
    "id": "8rz4XJezRn8",
    "title": "'WE DON'T TRUST YOU': Congress' STUNNING vote sends BRUTAL message",
    "ch": "Fox Business",
-   "date": "2026-12-22T20:11:26+00:00"
+   "date": "2026-12-23T00:45:55+00:00"
   },
   {
    "id": "RYQVnR6zlrc",
    "title": "General drops EXPLOSIVE warning about what could happen in Cuba",
    "ch": "Fox Business",
-   "date": "2026-12-22T19:31:29+00:00"
+   "date": "2026-12-22T21:45:38+00:00"
   },
   {
    "id": "7lbIPm3_Sd0",
    "title": "'IN THE DARK': Iran shuts down again as energy crisis takes toll",
    "ch": "Fox Business",
-   "date": "2026-12-22T20:42:56+00:00"
+   "date": "2026-12-22T22:09:18+00:00"
   },
   {
    "id": "VccFqNfPRXo",
@@ -1617,36 +1625,6 @@
    "title": "'HUGE, HUGE CONCERN': GOP rep drops ALARMING warning about China's research",
    "ch": "Fox Business",
    "date": "2026-12-22T20:29:10+00:00"
-  },
-  {
-   "id": "Y0sHqGX9qtQ",
-   "title": "'CLONE THE BOSS': CEO plans to REPLACE himself with AI by 2028",
-   "ch": "Fox Business",
-   "date": "2026-12-22T16:27:26+00:00"
-  },
-  {
-   "id": "hDqYNXV19q0",
-   "title": "ON THE BRINK: Trump makes STRIKING claim about Iran's position",
-   "ch": "Fox Business",
-   "date": "2026-12-22T14:14:15+00:00"
-  },
-  {
-   "id": "PWSkvyjhCfY",
-   "title": "MAMDANI MUTINY: Socialists turn on Zohran amid crime explosion",
-   "ch": "Fox Business",
-   "date": "2026-12-22T13:25:03+00:00"
-  },
-  {
-   "id": "GvHyiH0L1vM",
-   "title": "‘THIS IS REAL MONEY’: GOP lawmaker addresses millions of unclaimed Trump Accounts",
-   "ch": "Fox Business",
-   "date": "2026-12-22T11:22:25+00:00"
-  },
-  {
-   "id": "CYSanhgg5xM",
-   "title": "‘BIG DEAL’: Economist says new bill could extend life expectancy by three years",
-   "ch": "Fox Business",
-   "date": "2026-12-22T10:06:16+00:00"
   }
  ]
 }
