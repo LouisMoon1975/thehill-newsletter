@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-24",
+ "dateline": "Thursday, Dec. 24, 2026",
+ "short": "Dec. 24",
+ "no": "",
+ "today": [
+  {
+   "t": "U.S., China extend trade truce six months",
+   "id": "t1"
+  },
+  {
+   "t": "Trump warns chip export bill risks trade war",
+   "id": "b1"
+  },
+  {
+   "t": "Court opens $30B in more IEEPA tariff refunds",
+   "id": "t2"
+  }
+ ],
+ "sections": [
+  {
+   "id": "markets",
+   "name": "Markets",
+   "items": [
+    {
+     "id": "m1",
+     "t": "Dollar slips to VND26,230 at Vietcombank near a 21-month global high",
+     "d": "Vietcombank sold dollars 0.15% lower at VND26,230, while the dollar index sat near 106.11, up about 8% this year, ahead of a U.S. inflation reading.",
+     "b": [
+      "The U.S. dollar weakened against the Vietnamese dong on Wednesday. Vietcombank sold the greenback at VND26,230, down 0.15% from Tuesday. At unofficial exchange points the currency jumped 0.38% to around VND26,410.",
+      "Globally, the dollar hovered near a 21-month high in holiday-thinned trading as investors awaited U.S. inflation data that may offer the final signal this year on Federal Reserve policy, Reuters reported. The dollar index was little changed at 106.11, the euro flat at $1.0698, and the dollar fell 0.1% to 161.61 yen.",
+      "The dollar index is up 8% this year and nearly 4.6% since October, making the dollar the second best-performing G10 currency in 2026 behind the Norwegian crown. Expectations of higher rates, capital inflows into AI trades and solid U.S. growth have lifted it."
+     ],
+     "kt": "비엣콤은행 달러 매도가 0.15% 내린 2만6230동, 세계 달러는 21개월 고점 부근",
+     "kb": [
+      "달러는 수요일 베트남 동 대비 약세를 보였습니다. 비엣콤은행은 달러를 전날보다 0.15% 낮은 2만6230동에 팔았습니다. 비공식 환전소에서는 0.38% 올라 2만6410동 안팎이었습니다.",
+      "로이터에 따르면 세계 시장에서는 연휴로 거래가 한산한 가운데 달러가 21개월 최고치 부근에 머물렀습니다. 투자자들은 올해 마지막 연준 정책 신호가 될 수 있는 미국 물가 지표를 기다리고 있습니다. 달러 지수는 106.11로 거의 변동이 없었고 유로는 1.0698달러, 엔화는 161.61엔이었습니다.",
+      "달러 지수는 올해 8%, 10월 이후 약 4.6% 올라 노르웨이 크로네에 이어 주요 10개국 통화 가운데 두 번째로 좋은 성과를 냈습니다. 금리 상승 기대, AI 관련 자금 유입, 견조한 미국 성장 전망이 달러를 떠받쳤습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 23",
+     "url": "https://e.vnexpress.net/news/business/markets/dollar-dips-against-dong-5159273.html",
+     "sym": [
+      "DX-Y.NYB",
+      "VND=X"
+     ]
+    },
+    {
+     "id": "m2",
+     "t": "Bitcoin jumps 8% to $48,411 after Anthropic quantum research",
+     "d": "Bitcoin rose 8% on Tuesday evening after Anthropic research suggested quantum computing is not an immediate threat to its encryption.",
+     "b": [
+      "Bitcoin surged 8% to $48,411.44 on Tuesday evening, according to Coin Metrics, after Anthropic published research showing quantum computing does not pose an immediate threat to the encryption protecting the network. Bitcoin holders Strategy and Strive rose 4% and 5% in extended trading.",
+      "The coin has stayed below $50,000 for weeks on fears that advances in AI and quantum computing could eventually let hackers reach wallets. It fell sharply in early December after intelligence agencies warned of AI advances that could undermine current cryptography.",
+      "Bitcoin developers published four designs for post-quantum signatures between Dec. 7 and Dec. 19, and influential Bitcoin Core developers are expected to put forward a formal road map in January."
+     ],
+     "kt": "앤트로픽 양자컴퓨터 연구에 비트코인 8% 급등, 4만8411달러",
+     "kb": [
+      "비트코인은 화요일 저녁 8% 올라 4만8411.44달러가 됐습니다. 코인메트릭스 기준입니다. 앤트로픽이 양자컴퓨터가 비트코인 네트워크를 보호하는 암호에 당장 위협이 되지 않는다는 연구를 내놓은 뒤였습니다. 시간외 거래에서 보유 기업 스트래티지와 스트라이브는 각각 4%, 5% 올랐습니다.",
+      "비트코인은 AI와 양자컴퓨터 발전이 결국 지갑 해킹을 가능하게 할 수 있다는 우려로 몇 주째 5만달러 아래에 머물렀습니다. 12월 초에는 정보기관이 AI가 현재 암호를 무력화할 수 있다고 경고하면서 급락했습니다.",
+      "비트코인 개발자들은 12월 7일부터 19일까지 양자 내성 서명 방식 네 가지를 공개했습니다. 주요 비트코인 코어 개발자들은 1월에 공식 로드맵을 제안할 예정입니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 22",
+     "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+     "v": {
+      "id": "mrc5zJ52z_Q",
+      "title": "Bitcoin just got the answer it needed"
+     }
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "name": "Trade",
+   "items": [
+    {
+     "id": "t1",
+     "t": "U.S. and China extend trade truce six months to July 10",
+     "d": "Bessent and Greer extended the truce, due to expire Jan. 10, as Trump weighs a bill tightening AI chip export controls that Beijing has threatened to retaliate against.",
+     "b": [
+      "The U.S. and China agreed Wednesday to extend their trade truce by six months, through July 10, instead of Jan. 10. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said the step \"avoids unnecessary disruption to the economy.\" It is the second extension since September.",
+      "The truce was struck in October 2025: Washington eased trade restrictions, and Beijing relaxed curbs on critical minerals and pledged to buy more U.S. farm goods. It followed a trade war that pushed U.S. tariffs on Chinese goods as high as 145%.",
+      "Trump has not said whether he will sign the chip export bill, and China's Commerce Ministry has threatened retaliation. The extension follows Trump and Xi's fourth in-person meeting this year, at last week's G20 in Florida."
+     ],
+     "kt": "미중, 무역휴전 6개월 연장해 7월 10일까지",
+     "kb": [
+      "미국과 중국은 수요일 무역휴전을 1월 10일에서 7월 10일까지 6개월 연장하기로 했습니다. 스콧 베선트 재무장관과 제이미슨 그리어 무역대표부 대표는 이번 조치가 경제에 불필요한 혼란을 피하게 해 준다고 밝혔습니다. 9월 이후 두 번째 연장입니다.",
+      "휴전은 2025년 10월 맺어졌습니다. 미국은 무역 제한을 완화했고 중국은 핵심 광물 수출 규제를 풀고 미국 농산물을 더 사기로 했습니다. 이전 무역전쟁 때 미국의 대중 관세는 최고 145%까지 올랐습니다.",
+      "트럼프 대통령은 반도체 수출통제법에 서명할지 밝히지 않았고, 중국 상무부는 보복을 경고했습니다. 이번 연장은 지난주 플로리다 G20 정상회의에서 트럼프 대통령과 시진핑 주석이 올해 네 번째로 직접 만난 뒤 나왔습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 23",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+    },
+    {
+     "id": "t2",
+     "t": "Trade court opens door to $30 billion more IEEPA tariff refunds",
+     "d": "Judge Eaton ruled importers who never sued can still get refunds of tariffs the Supreme Court found unlawful; CBP has 60 days to update its refund system.",
+     "b": [
+      "Judge Richard Eaton of the U.S. Court of International Trade ruled Dec. 18 that importers who paid tariffs the Supreme Court found unlawful can get refunds without filing their own lawsuits. The order could clear the way for more than $30 billion in additional refunds.",
+      "Eaton directed Customs and Border Protection to expand Phase 3 of its CAPE refund system to class members whose entries were liquidated more than 80 days ago. CBP has 60 days to update the system. Importers or their brokers must affirm claims, and implementation is expected in March.",
+      "The government agreed to give access while it weighs an appeal. Bloomberg reported the Justice Department could soon ask an appeals court to throw out the class action. The Supreme Court ruled 6-3 on Feb. 20 that IEEPA did not authorize the 2025 tariffs."
+     ],
+     "kt": "무역법원, IEEPA 관세 환급 300억 달러 추가 길 열어",
+     "kb": [
+      "미국 국제무역법원의 리처드 이튼 판사는 12월 18일, 대법원이 위법 판결한 관세를 낸 수입업자가 별도 소송 없이도 환급받을 수 있다고 판결했습니다. 이 명령으로 300억 달러가 넘는 추가 환급이 가능해질 수 있습니다.",
+      "이튼 판사는 세관국경보호국에 환급 시스템 CAPE의 3단계를 확대해, 통관 확정 후 80일이 넘은 집단소송 대상 수입업자도 포함하라고 지시했습니다. 세관은 60일 안에 시스템을 고쳐야 하며 수입업자나 중개인의 확인이 필요하고 시행은 3월로 예상됩니다.",
+      "정부는 항소 여부를 검토하는 동안 시스템 접근을 허용하기로 했습니다. 블룸버그는 법무부가 곧 항소법원에 집단소송 기각을 요청할 수 있다고 전했습니다. 대법원은 2월 20일 6대 3으로 IEEPA가 2025년 관세를 허용하지 않는다고 판결했습니다."
+     ],
+     "src": "FreightWaves",
+     "date": "Dec. 21",
+     "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion"
+    },
+    {
+     "id": "t3",
+     "t": "Asia-U.S. container rates rise 3% as tariff fears spur frontloading",
+     "d": "Freightos data show West Coast rates up 3% to $6,811 per container and East Coast up 3% to $8,616, with more increases announced for January.",
+     "b": [
+      "Container rates rose on all four major trans-Pacific export lanes, Freightos said, as pre-Lunar New Year demand, tariff worries and port congestion lifted prices. Asia-U.S. West Coast rates rose 3% to $6,811 per forty-foot container and East Coast rates rose 3% to $8,616.",
+      "Shippers may be frontloading ahead of possible tariff increases in February tied to the recently released Section 301 report on Chinese export dumping. Most observers expect the Jan. 10 truce to be extended, though China has threatened to retaliate over the new U.S. chip curbs.",
+      "Some carriers have announced increases of $1,000 per container or more for the new year, and Freightos expects congestion to worsen over the Lunar New Year period. Asia-Mediterranean rates are up 70% since early November, to $7,311."
+     ],
+     "kt": "관세 우려에 미주행 컨테이너 운임 3% 상승",
+     "kb": [
+      "프레이토스는 춘제 전 수요, 관세 우려, 항만 혼잡이 겹치며 태평양 횡단 4개 주요 노선 운임이 모두 올랐다고 밝혔습니다. 아시아발 미국 서안 운임은 40피트 컨테이너당 3% 오른 6811달러, 동안은 3% 오른 8616달러입니다.",
+      "최근 공개된 중국산 덤핑 관련 무역법 301조 보고서를 근거로 2월 관세 인상이 있을 수 있다는 전망에 화주들이 물량을 앞당기고 있을 수 있습니다. 대다수는 1월 10일 휴전이 연장될 것으로 봤지만, 중국은 미국의 새 반도체 규제에 보복을 경고했습니다.",
+      "일부 선사는 새해 컨테이너당 1000달러 이상 인상을 예고했고, 프레이토스는 춘제 기간 혼잡이 더 심해질 것으로 봤습니다. 아시아발 지중해 운임은 11월 초보다 70% 올라 7311달러입니다."
+     ],
+     "src": "FreightWaves",
+     "date": "Dec. 23",
+     "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811"
+    }
+   ]
+  },
+  {
+   "id": "sourcing",
+   "name": "Sourcing",
+   "items": [
+    {
+     "id": "s1",
+     "t": "Pakistan could lose $2.8 billion a year in EU exports without GSP+",
+     "d": "FPCCI says standard GSP would raise EU tariffs on Pakistani goods from 1.3% to 8.5%; textiles and clothing make up 95% of projected losses.",
+     "b": [
+      "Pakistan could lose about $2.8 billion a year in EU exports if its GSP+ status is replaced by the standard GSP, the Federation of Pakistan Chambers of Commerce and Industry warned. The EU's new GSP rules apply from Jan. 1, 2027, and Pakistan must reapply by Dec. 31, 2028 and comply with 32 conventions, up from 27.",
+      "About 85% of Pakistan's $9 billion in 2025 EU exports entered duty-free. Under standard GSP the average tariff would rise from 1.3% to 8.5%, and most clothing and home textiles would face about 9.6%. Textiles and clothing account for 95% of projected losses.",
+      "FPCCI noted that the EU and India signed a free trade agreement on Dec. 16, and Bangladesh already has duty-free access. It estimated EU producers would pick up 41% of Pakistan's lost sales, with China, Bangladesh and Turkiye each taking 13%."
+     ],
+     "kt": "파키스탄, GSP+ 잃으면 EU 수출 연 28억 달러 손실 우려",
+     "kb": [
+      "파키스탄상공회의소연합회는 파키스탄이 GSP+ 지위를 잃고 일반 GSP로 바뀌면 EU 수출에서 연 약 28억 달러를 잃을 수 있다고 경고했습니다. EU의 새 GSP 규정은 2027년 1월 1일부터 적용되며, 파키스탄은 2028년 12월 31일까지 다시 신청해야 하고 준수해야 할 협약은 27개에서 32개로 늘어납니다.",
+      "2025년 파키스탄의 EU 수출 90억 달러 가운데 85%가 무관세였습니다. 일반 GSP에서는 평균 관세가 1.3%에서 8.5%로 오르고, 의류와 홈텍스타일 대부분은 약 9.6%를 내게 됩니다. 예상 손실의 95%는 섬유와 의류입니다.",
+      "연합회는 EU와 인도가 12월 16일 자유무역협정을 맺었고 방글라데시는 이미 무관세라고 지적했습니다. 잃은 판매의 41%는 EU 역내 생산자가, 중국, 방글라데시, 튀르키예가 각각 13%를 가져갈 것으로 추정했습니다."
+     ],
+     "src": "Dawn",
+     "date": "Dec. 23",
+     "url": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci",
+     "tag": "Asia"
+    },
+    {
+     "id": "s2",
+     "t": "India's home textile makers to double capex on export hopes",
+     "d": "Crisil Ratings expects spending of Rs 6,500-7,000 crore over two fiscal years, adding 12-15% capacity as U.S., EU and UK deals improve export prospects.",
+     "b": [
+      "India's home textile manufacturers are expected to more than double capital spending to Rs 6,500-7,000 crore over this and the next fiscal year, Crisil Ratings said. The investment would raise capacity by 12-15% compared with the previous two fiscal years.",
+      "Exports account for 70-75% of industry revenue. The U.S. takes nearly 60% of India's home textile exports, and the EU and UK together take another 13-15%. Crisil said the interim India-U.S. trade agreement and free trade agreements with the EU and UK should support more orders.",
+      "It expects volume growth of 7-8% and revenue growth of 10-11% next fiscal year, after 15-16% revenue growth this year. Over time, higher EU and UK sales should reduce reliance on the U.S., which will remain the key market for cotton-based goods."
+     ],
+     "kt": "인도 홈텍스타일 업계, 수출 기대에 설비투자 두 배로",
+     "kb": [
+      "크리실 레이팅스는 인도 홈텍스타일 제조업체의 설비투자가 올해와 내년 회계연도 동안 6500억~7000억 루피로 두 배 넘게 늘 것으로 내다봤습니다. 이 투자로 생산능력은 직전 두 회계연도보다 12~15% 늘어납니다.",
+      "수출은 업계 매출의 70~75%를 차지합니다. 미국이 인도 홈텍스타일 수출의 약 60%를 사고, EU와 영국이 13~15%를 더합니다. 크리실은 미국과의 잠정 무역협정, EU 및 영국과의 자유무역협정이 주문 증가를 뒷받침할 것으로 봤습니다.",
+      "내년 회계연도에는 물량이 7~8%, 매출이 10~11% 늘고, 올해 매출 증가율은 15~16%로 예상했습니다. 장기적으로는 EU와 영국 판매가 늘어 미국 의존도가 낮아지겠지만, 면 제품에서는 미국이 계속 핵심 시장일 것으로 봤습니다."
+     ],
+     "src": "BusinessLine",
+     "date": "Dec. 23",
+     "url": "https://www.thehindubusinessline.com/economy/indias-home-textile-industry-to-double-capex-to-7000-crore-amid-export-optimism/article71848456.ece",
+     "tag": "Asia"
+    },
+    {
+     "id": "s3",
+     "t": "Bangladesh: 38 more garment factories earn RSC safety recognition",
+     "d": "The RMG Sustainability Council has now recognized 788 of the 1,913 factories it covers, about two in five, for completing initial safety repairs.",
+     "b": [
+      "Thirty-eight garment factories received formal recognition from the RMG Sustainability Council, a factory safety monitoring body, for meeting minimum life-safety standards. The Letter of Recognition means a factory has finished all remedial work from its initial inspections, covering structural, fire and electrical safety.",
+      "With the new additions, 788 factories have received the letter, about two in five of the 1,913 the RSC covers. The council said this makes Bangladesh one of the safest sourcing countries for the global fashion market. It had carried out more than 31,000 inspections as of October.",
+      "The RSC was formed in 2020 with equal representation from the local industry, global brands and trade unions, taking over from the Bangladesh Accord created after the Rana Plaza collapse. Its chief safety officer said factories must keep up compliance."
+     ],
+     "kt": "방글라데시 의류공장 38곳 추가로 RSC 안전 인정서 받아",
+     "kb": [
+      "의류공장 안전 감시 기구인 RMG 지속가능성위원회는 최소 생명안전 기준을 충족한 공장 38곳에 공식 인정서를 줬습니다. 인정서는 첫 점검에서 지적된 구조, 화재, 전기 안전 보수를 모두 마쳤다는 뜻입니다.",
+      "이번에 더해 인정서를 받은 공장은 788곳으로, 위원회가 관리하는 1913곳의 5분의 2 정도입니다. 위원회는 방글라데시가 세계 패션 시장에서 가장 안전한 조달국 중 하나가 됐다고 밝혔습니다. 10월까지 3만1000건이 넘는 안전 점검을 했습니다.",
+      "위원회는 2020년 현지 업계, 글로벌 브랜드, 노조가 같은 수로 참여해 만들었으며, 라나플라자 붕괴 뒤 생긴 방글라데시 어코드의 기능을 넘겨받았습니다. 최고안전책임자는 공장들이 계속 준수해야 한다고 말했습니다."
+     ],
+     "src": "The Daily Star",
+     "date": "Dec. 24",
+     "url": "https://www.thedailystar.net/business/economy/news/38-more-garment-factories-get-rsc-safety-recognition-4368241",
+     "tag": "Asia"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "items": [
+    {
+     "id": "v1",
+     "t": "Vietnam trade to hit record $1.25T; garments flat at $40B",
+     "d": "Exports are estimated at $623-625 billion, up 31.3%, led by electronics, while textile and garment exports are forecast at $40 billion, up only 1%.",
+     "b": [
+      "Vietnam's import-export turnover is estimated to reach a record $1.25 trillion in 2026, with a $7 billion trade deficit, according to the Ministry of Industry and Trade. Exports are put at $623-625 billion, up 31.3%, far above the 15-16% target.",
+      "Growth is concentrated in technology and the foreign-invested sector. Computers, electronics and components are projected at $204.4 billion, up 89.7%. By contrast, textile and garment exports are forecast at $40 billion, up 1%, and footwear at $24.5 billion, up 1.2%.",
+      "Imports are estimated at about $631 billion, up 38.7%, partly on AI and data center equipment demand. For 2027 the ministry targets export growth of 15% to $717.6 billion and import growth of 12% to about $706.7 billion."
+     ],
+     "kt": "베트남 올해 무역 1조2500억 달러 사상 최고, 의류 수출은 400억 달러로 정체",
+     "kb": [
+      "베트남 산업통상부는 올해 수출입 총액이 사상 최고인 1조2500억 달러에 이르고 무역적자는 70억 달러가 될 것으로 추정했습니다. 수출은 6230억~6250억 달러로 31.3% 늘어 목표 15~16%를 크게 웃돕니다.",
+      "성장은 기술 분야와 외국인투자 기업에 몰렸습니다. 컴퓨터, 전자제품, 부품은 2044억 달러로 89.7% 늘 전망입니다. 반면 섬유와 의류 수출은 400억 달러로 1% 증가에 그치고, 신발은 245억 달러로 1.2% 늘 것으로 봤습니다.",
+      "수입은 약 6310억 달러로 38.7% 늘 것으로 추정되며, AI와 데이터센터 장비 수요가 한 원인입니다. 산업통상부는 2027년 수출을 15% 늘어난 7176억 달러, 수입을 12% 늘어난 약 7067억 달러로 잡았습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 21",
+     "url": "https://e.vnexpress.net/news/business/economy/vietnam-trade-projected-to-hit-record-1-25-trillion-this-year-5158537.html"
+    },
+    {
+     "id": "v2",
+     "t": "Chinese consumer brands target Vietnam's cities ahead of Tet",
+     "d": "China was Vietnam's second-largest source of new FDI in 2025 at $3.64 billion, and more of its consumer brands now compete for Vietnamese shoppers.",
+     "b": [
+      "Chinese companies are expanding in Vietnam, and China ranked as the second-largest source of newly registered foreign direct investment in 2025 at $3.64 billion, according to the National Statistics Office. More Chinese consumer brands now compete directly for Vietnamese shoppers, such as hotpot chain Haidilao and convenience chain Ohmee.",
+      "Urban workers earned an average of VND10.9 million a month in the third quarter, against VND8 million for rural workers. About 39.4 million people, or 38.6% of the population, lived in urban areas in 2025, which makes cities the natural starting point ahead of the Tet shopping season.",
+      "A Q&Me survey of 202 consumers in Hanoi and Ho Chi Minh City found 23% of those in their 20s viewed Chinese products positively, versus 5% of those in their 40s and 15% overall."
+     ],
+     "kt": "중국 소비재 브랜드, 설 앞두고 베트남 도시 공략",
+     "kb": [
+      "중국 기업들이 베트남에서 확장하고 있습니다. 국가통계청에 따르면 중국은 2025년 신규 등록 외국인직접투자 36억4000만 달러로 두 번째로 큰 투자국이었습니다. 훠궈 체인 하이디라오와 편의점 오미 같은 중국 소비재 브랜드가 베트남 소비자를 직접 겨냥하고 있습니다.",
+      "3분기 도시 노동자의 월평균 소득은 1090만 동으로 농촌 노동자의 800만 동보다 높았습니다. 2025년 도시 인구는 약 3940만 명으로 전체의 38.6%였습니다. 브랜드들은 설 쇼핑 시즌을 앞두고 도시에서 인지도를 쌓으려 하고 있습니다.",
+      "큐앤미가 하노이와 호찌민 소비자 202명을 조사한 결과 20대의 23%가 중국 제품을 긍정적으로 봤고 40대는 5%, 전체는 15%였습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 23",
+     "url": "https://e.vnexpress.net/news/business/chinese-brands-target-urban-consumers-as-they-expand-in-vietnam-5158984.html"
+    },
+    {
+     "id": "v3",
+     "t": "Aeon opens sixth Vietnam super supermarket in Ho Chi Minh City",
+     "d": "Aeon Thao Dien opened Dec. 19 across 1,626 square meters, the first in Vietnam to combine a Tsuruha drugstore and a Tiny Molly children's play area.",
+     "b": [
+      "Aeon Vietnam opened its sixth super supermarket in the country on Dec. 19 at 36 Thao Dien Street in An Khanh Ward, Ho Chi Minh City. It brings grocery shopping, healthcare and beauty retail, and children's entertainment under one roof.",
+      "It is the first Aeon super supermarket in Vietnam to include both a Tsuruha Drugstore and the Tiny Molly Fantasy play area. The store sits in the An Phu Building near An Phu Metro Station and spans 1,626 square meters over two floors.",
+      "Thao Dien has a mix of Vietnamese and expatriate residents with demand for imported goods, fresh food and convenient shopping. Aeon says the store combines Japanese retail concepts with products tailored to local habits."
+     ],
+     "kt": "이온 베트남, 호찌민에 여섯 번째 슈퍼 슈퍼마켓 개장",
+     "kb": [
+      "이온 베트남은 12월 19일 호찌민 안카인 동 타오디엔 거리 36번지에 베트남 여섯 번째 슈퍼 슈퍼마켓을 열었습니다. 식료품, 건강과 미용, 어린이 놀이 공간을 한곳에 모았습니다.",
+      "츠루하 드럭스토어와 타이니 몰리 판타지 놀이 공간을 함께 갖춘 것은 베트남 이온 슈퍼 슈퍼마켓 가운데 처음입니다. 안푸 빌딩에 있고 안푸 지하철역과 가까우며 2개 층, 1626제곱미터 규모입니다.",
+      "타오디엔에는 베트남인과 외국인 주민이 섞여 살며 수입품, 신선식품, 편리한 쇼핑 수요가 있습니다. 이온은 일본식 소매 개념에 현지 소비 습관에 맞춘 상품을 결합했다고 설명했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 21",
+     "url": "https://e.vnexpress.net/news/business/aeon-vietnam-opens-new-supermarket-in-hcm-s-thao-dien-neighborhood-5158482.html"
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "name": "Fed",
+   "fixed": "Target range 4.00–4.25%. Next meeting Jan. 26–27.",
+   "items": [
+    {
+     "id": "f1",
+     "t": "Fed holds big banks' extra capital requirement through 2027",
+     "d": "The Board said the requirement will stay at 2026 levels until Dec. 31, 2027, because the revised rule only takes effect on Jan. 1, 2028.",
+     "b": [
+      "The Federal Reserve Board announced Monday that the additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through Dec. 31, 2027, until its final rule revising the requirement takes effect.",
+      "Changes to the requirement were finalized earlier this month but become effective on Jan. 1, 2028. The Board said the action will prevent unnecessary volatility in capital requirements."
+     ],
+     "kt": "연준, 대형 은행 추가 자본 요건을 2027년 말까지 2026년 수준으로 유지",
+     "kb": [
+      "연준 이사회는 월요일 가장 크고 복잡한 은행들에 적용하는 추가 자본 요건을 개정 최종 규정이 시행될 때까지, 즉 2027년 12월 31일까지 2026년 수준으로 유지한다고 밝혔습니다.",
+      "이 요건의 변경은 이달 초 확정됐지만 시행은 2028년 1월 1일부터입니다. 연준은 이번 조치가 자본 요건의 불필요한 변동을 막을 것이라고 설명했습니다."
+     ],
+     "src": "Federal Reserve",
+     "date": "Dec. 21",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    }
+   ]
+  },
+  {
+   "id": "bigtech",
+   "name": "Big Tech",
+   "items": [
+    {
+     "id": "b1",
+     "t": "Trump warns AI chip export bill could spark a \"large-scale trade war\"",
+     "d": "Trump, who has not said whether he will sign the bill, told the WSJ it could hit chip stocks; China is reportedly weighing rare earth export curbs in response.",
+     "b": [
+      "President Donald Trump warned that legislation restricting AI chip exports to China could spark a \"large-scale trade war,\" the Wall Street Journal reported. He said the bill, which he can sign or veto, could hit the chip sector and stocks. \"The chip market is crashing!\" he texted after the interview.",
+      "The House passed the bill 331-0 on Monday after unanimous Senate approval. It limits the administration's power to approve advanced chip sales to China and presses allies to restrict chipmaking equipment exports. Trump said \"We'll see\" when asked if he would sign.",
+      "Reuters reported China is weighing new rare earth export restrictions, including a ban. China's Commerce Ministry vowed countermeasures, and the European Commission said it \"regrets\" the rules. Congress has left for the year, so an override would be hard."
+     ],
+     "kt": "트럼프, AI 반도체 수출통제법이 \"대규모 무역전쟁\" 부를 수 있다고 경고",
+     "kb": [
+      "월스트리트저널에 따르면 트럼프 대통령은 중국에 대한 AI 반도체 수출을 제한하는 법안이 \"대규모 무역전쟁\"을 부를 수 있다고 경고했습니다. 서명이나 거부권 행사를 선택할 수 있는 이 법안이 반도체 업종과 주가에 타격을 줄 수 있다고 말했고, 인터뷰 뒤 문자로 \"반도체 시장이 무너지고 있다\"고 적었습니다.",
+      "하원은 월요일 이 법안을 331대 0으로 통과시켰고 상원도 만장일치로 승인했습니다. 법안은 중국에 대한 첨단 반도체 판매를 승인할 행정부 권한을 제한하고, 동맹국에 장비 수출 제한을 요구합니다. 트럼프 대통령은 서명 여부를 묻자 \"두고 보겠다\"고 답했습니다.",
+      "로이터는 중국이 희토류 수출 금지를 포함한 새 제한을 검토 중이라고 전했습니다. 중국 상무부는 대응 조치를 예고했고 유럽연합 집행위원회는 규정 채택이 유감이라고 밝혔습니다. 의회가 올해 회기를 마치고 떠나 거부권을 뒤집기는 어렵습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 23",
+     "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+     "v": {
+      "id": "XvbetVhnQjA",
+      "title": "Trump's Options on the Curbing Chips to China Bill"
+     }
+    },
+    {
+     "id": "b2",
+     "t": "Nvidia has invested at least $70 billion in 2026, mostly in AI firms",
+     "d": "Nvidia joined 148 funding rounds this year, up from 97 in 2025, and bought $58 billion of equity securities in nine months of its fiscal 2027.",
+     "b": [
+      "Nvidia has invested at least $70 billion in 2026, mainly in companies involved in the AI boom, CNBC reported. It was in 148 funding rounds this year, up from 97 in 2025, according to Dealroom. Its commitments have earned it the nickname \"central bank of AI.\"",
+      "In the first nine months of fiscal 2027 it bought $58 billion of equity securities, against just under $5 billion a year earlier. It backed OpenAI's $122 billion round, Anthropic's $30 billion Series G, a separate $10 billion Anthropic stake in November, and xAI's $20 billion Series E.",
+      "Analyst Nick Patience said most of the money returns to Nvidia as orders. Volatility in the AI trade could make it pull back in 2027, and it faces SEC, Justice and Commerce investigations over export compliance and disclosures."
+     ],
+     "kt": "엔비디아, 올해 최소 700억 달러 투자…대부분 AI 기업",
+     "kb": [
+      "CNBC에 따르면 엔비디아는 올해 주로 AI 붐에 관련된 기업에 최소 700억 달러를 투자했습니다. 딜룸에 따르면 올해 148건의 투자 라운드에 참여해 지난해 97건보다 늘었습니다. 막대한 약정 때문에 \"AI의 중앙은행\"이라는 별명이 붙었습니다.",
+      "2027 회계연도 첫 9개월 동안 지분증권 매입액은 580억 달러로, 전년 같은 기간 50억 달러 안팎에서 크게 늘었습니다. 오픈AI의 1220억 달러 라운드, 앤트로픽의 300억 달러 시리즈G, 11월 앤트로픽 100억 달러 추가 투자, xAI의 200억 달러 시리즈E에 참여했습니다.",
+      "퓨처럼그룹의 닉 페이션스는 투자금 대부분이 주문으로 엔비디아에 돌아온다고 말했습니다. AI 거래의 변동성이 커지면 내년에는 투자를 줄일 수 있고, 엔비디아는 수출 준수와 공시 문제로 SEC, 법무부, 상무부 조사를 받고 있습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 23",
+     "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+     "sym": [
+      "NVDA"
+     ]
+    },
+    {
+     "id": "b3",
+     "t": "Amazon opens its shopping bot to Instinct AI app, a first",
+     "d": "Amazon ended its ban on external AI shopping agents with a partnership with startup Instinct, though purchases still happen on Amazon's own site or app.",
+     "b": [
+      "Amazon on Monday announced an AI shopping partnership with startup Instinct, reversing its stance of blocking external AI agents. Instinct will surface shopping recommendations from Amazon's Alexa AI in its app and text agent. It is the first such deal Amazon has formed with an outside AI platform.",
+      "Since last year Amazon has blocked dozens of external agents, including ChatGPT and Meta's Muse, and it sued Perplexity last November. Under the deal, users click through to Amazon to buy, where results may include ads; Instinct's agent cannot buy on a shopper's behalf.",
+      "Walmart, Best Buy and Sephora have embraced AI agents to varying degrees. CEO Andy Jassy had cited incorrect pricing and delivery details from outside agents but said Amazon was open to partnering for the \"right exchange of value.\""
+     ],
+     "kt": "아마존, 스타트업 인스팅트와 AI 쇼핑 제휴…외부 에이전트 금지 해제",
+     "kb": [
+      "아마존은 월요일 스타트업 인스팅트와 AI 쇼핑 제휴를 발표했습니다. 외부 AI 에이전트를 막아 온 기존 입장을 뒤집은 것입니다. 인스팅트는 앱과 문자 기반 에이전트에서 아마존 알렉사 AI의 쇼핑 추천을 보여 줍니다. 아마존이 외부 AI 플랫폼과 맺은 첫 쇼핑 제휴입니다.",
+      "아마존은 지난해부터 챗GPT와 메타 뮤즈 등 수십 개 외부 에이전트의 접근을 막았고 지난해 11월 퍼플렉시티를 고소했습니다. 이번 제휴에서는 이용자가 아마존으로 이동해 구매하며 결과에 광고가 포함될 수 있습니다. 인스팅트 에이전트가 대신 구매하지는 못합니다.",
+      "월마트, 베스트바이, 세포라는 AI 에이전트를 저마다 다른 수준으로 받아들였습니다. 앤디 재시 CEO는 외부 에이전트의 가격과 배송 정보 오류를 문제로 꼽았지만 \"적절한 가치 교환\"이 있으면 제휴할 수 있다고 말했습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 21",
+     "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+     "sym": [
+      "AMZN"
+     ]
+    }
+   ]
+  }
+ ]
+}
