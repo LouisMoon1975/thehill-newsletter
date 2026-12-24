@@ -184,3 +184,12 @@ One block per day: section kept/total and why links were dropped.
 - bigtech kept 24 of 24 | dropped: []
 - video kept 59 of 60 | dropped: ['0s']
 - prices: FAILED: []
+
+## 2026-12-25
+- trade kept 17 of 24 | dropped: ['short 617', 'short 582', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError']
+- sourcing kept 26 of 27 | dropped: ['paywall']
+- vietnam kept 24 of 24 | dropped: []
+- fed kept 20 of 20 | dropped: []
+- bigtech kept 24 of 24 | dropped: []
+- video kept 59 of 59 | dropped: []
+- prices: FAILED: []
