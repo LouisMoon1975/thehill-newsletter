@@ -158,9 +158,16 @@
    "img": "https://www.freightwaves.com/wp-content/uploads/2026/12/21/Borderlands_Flezport_Tariffs-2048x1152-1.jpg"
   },
   {
-   "title": "Trump says he will sign export control bill despite reservations",
-   "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
-   "date": "Thu, 24 Dec 2026 18:27:49 +0000",
+   "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+   "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
+   "date": "Fri, 25 Dec 2026 00:38:42 +0000",
+   "feed": "https://thehill.com/news/feed/",
+   "why": "fail HTTPError"
+  },
+  {
+   "title": "Trump says he'll sign chip export bill, but 'details' are up to him",
+   "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+   "date": "Thu, 24 Dec 2026 23:41:23 +0000",
    "feed": "https://thehill.com/news/feed/",
    "why": "fail HTTPError"
   },
@@ -220,16 +227,6 @@
    "agency": "Trade Representative, Office of United States",
    "ok": 1,
    "dek": "The United States Trade Representative (Trade Representative) has determined that China's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action include additional duties on all products of China except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
-   "site": "Federal Register"
-  },
-  {
-   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-   "date": "2026-12-03",
-   "feed": "federalregister.gov",
-   "agency": "Trade Representative, Office of United States",
-   "ok": 1,
-   "dek": "The United States Trade Representative (Trade Representative) has determined that Bangladesh's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action includes additional duties on all products of Bangladesh except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
    "site": "Federal Register"
   }
  ],
@@ -396,17 +393,6 @@
    "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/thumb/fitandfill/1200X628/1797961421-8675.jpg"
   },
   {
-   "title": "Sri Lanka manufacturing growth slows in November amid apparel contraction",
-   "url": "https://economynext.com/sri-lanka-manufacturing-growth-slows-in-november-amid-apparel-contraction-293668/",
-   "date": "Thu, 24 Dec 2026 06:30:15 +0000",
-   "feed": "https://economynext.com/feed/",
-   "ok": 1,
-   "region": null,
-   "dek": "Sri Lanka",
-   "site": "EconomyNext",
-   "img": "https://economynext.com/wp-content/uploads/2026/12/pmi.png"
-  },
-  {
    "title": "Pakistan risks losing $2.8bn in EU exports without GSP+: FPCCI",
    "url": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci",
    "date": "Wed, 23 Dec 2026 09:03:50 +0500",
@@ -429,26 +415,15 @@
    "img": "https://i.dawn.com/large/2026/01/27075607ef7c33b.webp"
   },
   {
-   "title": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday",
-   "url": "https://www.brecorder.com/news/40455177/asia-rice-indian-rice-export-prices-steady-trading-slows-ahead-of-holiday",
-   "date": "Thu, 24 Dec 2026 16:48:34 +0500",
+   "title": "Proposed two-part tariff for industrial consumers: APTMA urges govt to rationalise MDI-based fixed charges",
+   "url": "https://www.brecorder.com/news/40455240/proposed-two-part-tariff-for-industrial-consumers-aptma-urges-govt-to-rationalise-mdi-based-fixed-charges",
+   "date": "Fri, 25 Dec 2026 05:12:47 +0500",
    "feed": "https://www.brecorder.com/feeds/latest-news",
    "ok": 1,
    "region": null,
-   "dek": "- India’s 5% broken parboiled variety was quoted at $408-$414 per ton",
+   "dek": "ISLAMABAD: The All Pakistan Textile Mills Association (APTMA) has urged the government to rationalise maximum demand...",
    "site": "Business Recorder",
-   "img": "https://i.brecorder.com/large/2026/07/09183237c2f1172.webp"
-  },
-  {
-   "title": "Govt offers investors seven-year tariff, market returns in DISCO privatisation push",
-   "url": "https://www.brecorder.com/news/40455171/govt-offers-investors-seven-year-tariff-market-returns-in-disco-privatisation-push",
-   "date": "Thu, 24 Dec 2026 16:46:01 +0500",
-   "feed": "https://www.brecorder.com/feeds/latest-news",
-   "ok": 1,
-   "region": null,
-   "dek": "Appropriate benefit-sharing mechanisms are envisaged to ensure that efficiency gains translate into tangible benefits for electricity consumers",
-   "site": "Business Recorder",
-   "img": "https://i.brecorder.com/large/2026/12/2416020373cd131.webp"
+   "img": "https://i.brecorder.com/large/2024/10/6711accb2e61e.jpg"
   },
   {
    "title": "Indonesia says it is ready to meet EU deforestation rules for exports",
@@ -529,6 +504,39 @@
   }
  ],
  "vietnam": [
+  {
+   "title": "China publicly names property tycoon's wife over offshore trust income tax",
+   "url": "https://e.vnexpress.net/news/business/billionaires/china-publicly-names-property-tycoon-s-wife-over-offshore-trust-income-tax-5159635.html",
+   "date": "Fri, 25 Dec 2026 07:08:50 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Pan Zhang Xin, wife of Chinese property tycoon Pan Shiyi, has been named in a public notice urging her to declare and pay individual income tax on earnings from her offshore trusts.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/25/afp-v1-highres-momaspartyinthe-3639-2931-1798157330.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=ujp3Fxt0Xai3YuYM4dbLlQ"
+  },
+  {
+   "title": "Billionaire Tran Dinh Long teams up with auto tycoon Tran Ba Duong to launch power company",
+   "url": "https://e.vnexpress.net/news/business/companies/billionaire-tran-dinh-long-teams-up-with-auto-tycoon-tran-ba-duong-to-launch-power-company-5159770.html",
+   "date": "Fri, 25 Dec 2026 07:01:09 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Vietnamese billionaire Tran Dinh Long and automotive tycoon Tran Ba Duong have invested in a newly established thermal power company with a charter capital of VND200 billion (US$7.7 million).",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/24/2tp-1798098518-2704-1798098656.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=xmPw3mF5jIyS3CljjubVkg"
+  },
+  {
+   "title": "Family of Thailand's 'coffee king' loses lawsuit claiming $2.9B damages from Nestlé",
+   "url": "https://e.vnexpress.net/news/business/companies/family-of-thailand-s-coffee-king-loses-lawsuit-claiming-2-9b-damages-from-nestle-5159286.html",
+   "date": "Fri, 25 Dec 2026 06:54:50 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "A lawsuit by Thailand's \"coffee king\" Prayudh Mahagitsiri and his family claiming 100 billion baht (US$2.93 billion) in damages from Nestlé over a joint venture's end has been dismissed.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/23/thitkchactn7-1798016816-2526-1798017242.png?w=680&h=0&q=100&dpr=1&fit=crop&s=orqs9ZtAkl21uGTNwoeKbg"
+  },
   {
    "title": "Vietnam eases travel restrictions on tax debtors",
    "url": "https://e.vnexpress.net/news/business/economy/vietnam-eases-travel-restrictions-on-tax-debtors-5159812.html",
@@ -759,39 +767,6 @@
    "dek": "Vietcombank sold the U.S. dollar 0.23% lower at VND26,280 on Tuesday.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
    "img": "https://vcdn1-english.vnecdn.net/2026/12/22/876876-u-s-dollar-banknotes-ar-7061-8900-1797928205.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=DQA4iRZg8-cvxJNQWd9lKQ"
-  },
-  {
-   "title": "Nam Long hands over homes at few projects ahead of year-end",
-   "url": "https://e.vnexpress.net/news/business/nam-long-hands-over-homes-at-few-projects-ahead-of-year-end-5158781.html",
-   "date": "Tue, 22 Dec 2026 15:00:00 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Nam Long is handing over homes at Mizuki Park, Waterpoint, Izumi City and An Zen Residences while expanding housing supply and offering financial incentives to buyers.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/22/Image-495799987-ExtractWord-0-6230-3856-1797923040.png?w=680&h=0&q=100&dpr=1&fit=crop&s=aX-OoZq5UZmdNlUj-tfyiw"
-  },
-  {
-   "title": "40 years of reforms: Vietnam’s rise from a food-deficit nation to the world’s 33rd-largest economy",
-   "url": "https://e.vnexpress.net/news/business/economy/40-years-of-reforms-vietnam-s-rise-from-a-food-deficit-nation-to-the-world-s-33rd-largest-economy-5158844.html",
-   "date": "Tue, 22 Dec 2026 14:51:16 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "In the mid-1980s, the world knew Vietnam as a country that had endured war with resilience but faced shortages on every front.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/22/40namvuonxasettop1797906071629-2421-2456-1797917134.png?w=680&h=0&q=100&dpr=1&fit=crop&s=sivmFjLhJ4QvlDqSXUBstQ"
-  },
-  {
-   "title": "Gold prices dip 0.74%",
-   "url": "https://e.vnexpress.net/news/business/markets/gold-prices-dip-0-74-5158916.html",
-   "date": "Tue, 22 Dec 2026 14:41:03 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Vietnam’s Saigon Jewelry Company gold bar price fell 0.74% to VND134.5 million (US$5,152.28) per tael on Tuesday.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/22/a-mua-vang-1797924969-2782-1797924977.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=oKjpB_ok8Rfe5iiLMFF44w"
   }
  ],
  "fed": [
@@ -1017,6 +992,17 @@
   }
  ],
  "bigtech": [
+  {
+   "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+   "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+   "date": "Fri, 25 Dec 2026 01:00:01 GMT",
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "ok": 1,
+   "region": null,
+   "dek": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+   "site": "CNBC",
+   "img": "https://image.cnbcfm.com/api/v1/image/107273684-1689778222281-young-black-man-in-a-job-interview-2023-04-03-22-51-46-utc.jpg?v=1690293615&w=1920&h=1080"
+  },
   {
    "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
    "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
@@ -1260,26 +1246,15 @@
    "img": "https://image.cnbcfm.com/api/v1/image/108575751-1797886253790-Altman_Amodei.jpg?v=1797890308&w=1920&h=1080"
   },
   {
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "date": "Tue, 22 Dec 2026 17:04:39 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "date": "Thu, 24 Dec 2026 22:32:42 +0000",
+   "feed": "https://techcrunch.com/feed/",
    "ok": 1,
    "region": null,
-   "dek": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108550584-1794519112118-gettyimages-2297269641-TRUMP_TECH_AI.jpeg?v=1797963270&w=1920&h=1080"
-  },
-  {
-   "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-   "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-   "date": "Tue, 22 Dec 2026 12:36:52 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-   "ok": 1,
-   "region": null,
-   "dek": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108576056-1797942957198-108576056-1797942819222-gettyimages-2310191912-NUP_212636_00029JPG.jpg?v=1797942975&w=1920&h=1080"
+   "dek": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "site": "TechCrunch",
+   "img": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860"
   }
  ],
  "video": [
@@ -1293,7 +1268,7 @@
    "id": "MjfxvXNzsLc",
    "title": "Pres. Trump reportedly plans to sign sweeping exports bill despite reservations",
    "ch": "CNBC Television",
-   "date": "2026-12-24T19:42:04+00:00"
+   "date": "2026-12-24T21:53:09+00:00"
   },
   {
    "id": "rwxsStPrFGo",
@@ -1377,13 +1352,13 @@
    "id": "_uxkXe05C20",
    "title": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
    "ch": "Bloomberg Television",
-   "date": "2026-12-24T21:01:04+00:00"
+   "date": "2026-12-25T00:38:48+00:00"
   },
   {
    "id": "gv04_aSCzGs",
    "title": "Stocks edge higher following US-China trade truce extension",
    "ch": "Bloomberg Television",
-   "date": "2026-12-24T17:45:36+00:00"
+   "date": "2026-12-24T22:00:53+00:00"
   },
   {
    "id": "9rR1K_RAeKA",
@@ -1407,13 +1382,13 @@
    "id": "ZviSpbsUqqc",
    "title": "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon",
    "ch": "Bloomberg Television",
-   "date": "2026-12-24T21:28:58+00:00"
+   "date": "2026-12-24T22:22:53+00:00"
   },
   {
    "id": "cemXFWre8NQ",
    "title": "US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026",
    "ch": "Bloomberg Television",
-   "date": "2026-12-24T21:03:08+00:00"
+   "date": "2026-12-24T23:16:31+00:00"
   },
   {
    "id": "ensApyovRRc",
@@ -1437,13 +1412,19 @@
    "id": "3784m32vyvk",
    "title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
    "ch": "Bloomberg Television",
-   "date": "2026-12-24T21:28:57+00:00"
+   "date": "2026-12-24T21:32:28+00:00"
   },
   {
    "id": "4MzYvCuDUUQ",
    "title": "US and China Play Truce or Dare With Chips and Rare Earths",
    "ch": "Bloomberg Television",
-   "date": "2026-12-24T17:04:23+00:00"
+   "date": "2026-12-24T22:09:16+00:00"
+  },
+  {
+   "id": "yki9mVN9xSs",
+   "title": "SK Hynix Commits $10 Billion to AI Fund as Questions Grow Over 2028",
+   "ch": "Yahoo Finance",
+   "date": "2026-12-24T21:46:39+00:00"
   },
   {
    "id": "WIj96kJ0TUc",
@@ -1461,13 +1442,13 @@
    "id": "pccDsR82Ta0",
    "title": "Stocks Rally Into Christmas as Dow Tops 50,000 and Nvidia Rebounds",
    "ch": "Yahoo Finance",
-   "date": "2026-12-24T20:51:53+00:00"
+   "date": "2026-12-25T00:03:58+00:00"
   },
   {
    "id": "ug9wBNxTMe8",
    "title": "Former CFTC Chair Chris Giancarlo Says Financial Privacy Is Disappearing | Sozzi Unleashed",
    "ch": "Yahoo Finance",
-   "date": "2026-12-24T20:59:03+00:00"
+   "date": "2026-12-24T22:40:14+00:00"
   },
   {
    "id": "8y4iN0CFrHg",
@@ -1479,7 +1460,7 @@
    "id": "OMmmCr6GZZM",
    "title": "Rare Earth Stocks Are Trading on Headlines, Not Fundamentals | The 8:30",
    "ch": "Yahoo Finance",
-   "date": "2026-12-24T20:57:31+00:00"
+   "date": "2026-12-24T23:11:48+00:00"
   },
   {
    "id": "QDxL5b0__sg",
@@ -1494,34 +1475,52 @@
    "date": "2026-12-24T05:41:23+00:00"
   },
   {
-   "id": "QVwvHW9H6Ew",
-   "title": "LIVE: Pope Leo celebrates Christmas Eve Mass",
+   "id": "EmjOQFSdy9Y",
+   "title": "Trump says Marco Rubio has been speaking with Cuba 'a lot'",
    "ch": "Reuters",
-   "date": "2026-12-24T20:43:44+00:00"
+   "date": "2026-12-25T00:42:06+00:00"
   },
   {
    "id": "U8Oi2G3UxYE",
    "title": "LIVE: Midnight mass at Bethlehem's Nativity Church",
    "ch": "Reuters",
-   "date": "2026-12-24T20:38:34+00:00"
+   "date": "2026-12-25T01:17:14+00:00"
+  },
+  {
+   "id": "LjW0WJYkAOw",
+   "title": "Trump says he will sign chip-export bill into law",
+   "ch": "Reuters",
+   "date": "2026-12-25T00:09:49+00:00"
+  },
+  {
+   "id": "QVwvHW9H6Ew",
+   "title": "LIVE: Pope Leo celebrates Christmas Eve Mass",
+   "ch": "Reuters",
+   "date": "2026-12-25T00:37:02+00:00"
+  },
+  {
+   "id": "qMCACSGyOME",
+   "title": "Tripoli International Airport reopens after 12 years",
+   "ch": "Reuters",
+   "date": "2026-12-24T23:59:13+00:00"
   },
   {
    "id": "XPxJBwSUrDk",
    "title": "LIVE: Nativity Church and Manger Square in Bethlehem",
    "ch": "Reuters",
-   "date": "2026-12-24T20:58:26+00:00"
+   "date": "2026-12-24T23:08:12+00:00"
   },
   {
    "id": "9VIyaZ5YOm0",
    "title": "LIVE: Astronauts spacewalk to fix ISS cooling system",
    "ch": "Reuters",
-   "date": "2026-12-24T20:55:09+00:00"
+   "date": "2026-12-25T01:30:55+00:00"
   },
   {
    "id": "S1PHvB991sI",
    "title": "LIVE: Surfing Santas hit the beach on Christmas Eve",
    "ch": "Reuters",
-   "date": "2026-12-24T21:21:53+00:00"
+   "date": "2026-12-24T22:38:22+00:00"
   },
   {
    "id": "zRDY690KLoA",
@@ -1533,43 +1532,49 @@
    "id": "c33DfaTxBv4",
    "title": "LIVE: Christmas Eve mass in Gaza",
    "ch": "Reuters",
-   "date": "2026-12-24T21:24:33+00:00"
+   "date": "2026-12-24T22:38:34+00:00"
   },
   {
    "id": "uknY4n7Z3ds",
    "title": "LIVE: Astronauts spacewalk to fix ISS cooling system",
    "ch": "Reuters",
-   "date": "2026-12-24T20:32:14+00:00"
+   "date": "2026-12-25T01:11:59+00:00"
   },
   {
    "id": "bYSHAAjl0_c",
    "title": "LIVE: Ceremony for Libya's Tripoli International Airport reopening after 12 years",
    "ch": "Reuters",
-   "date": "2026-12-24T19:47:51+00:00"
+   "date": "2026-12-24T23:56:32+00:00"
   },
   {
    "id": "P4FsqdmC_50",
    "title": "LIVE: US stock markets close early for the Christmas holiday",
    "ch": "Reuters",
-   "date": "2026-12-24T19:18:41+00:00"
-  },
-  {
-   "id": "JeyssZ4nYhA",
-   "title": "Kyiv metro rings with carols as Ukrainians hope truce holds",
-   "ch": "Reuters",
-   "date": "2026-12-24T19:07:19+00:00"
-  },
-  {
-   "id": "SwcsQvdONYs",
-   "title": "LIVE: Latin Patriarch of Jerusalem arrives in Bethlehem's Manger Square",
-   "ch": "Reuters",
-   "date": "2026-12-24T21:22:23+00:00"
+   "date": "2026-12-24T22:38:46+00:00"
   },
   {
    "id": "FDueQHp7oCU",
    "title": "This Could Be the World’s First Commercial Psychedelic Drug | WSJ",
    "ch": "Wall Street Journal",
    "date": "2026-12-23T23:08:17+00:00"
+  },
+  {
+   "id": "fOVFHyeBNIY",
+   "title": "ECONOMIC WARNING: Restaurant CEO says socialist agenda could ACCELERATE automation",
+   "ch": "Fox Business",
+   "date": "2026-12-25T00:54:40+00:00"
+  },
+  {
+   "id": "ihED7Bm_xQs",
+   "title": "Newsom inspired by Pope Francis to DITCH capital punishment",
+   "ch": "Fox Business",
+   "date": "2026-12-24T23:20:31+00:00"
+  },
+  {
+   "id": "Ro5PzADKM_M",
+   "title": "Trump admin will 'PREVAIL' in Somali refugee ultimatum, ex-ICE chief says",
+   "ch": "Fox Business",
+   "date": "2026-12-25T01:31:00+00:00"
   },
   {
    "id": "LOADx_GU8No",
@@ -1581,7 +1586,7 @@
    "id": "zxxsBdAfL6I",
    "title": "'UTTER FAILURE': Newsom gets HAMMERED over California's $100 BILLION rail fail",
    "ch": "Fox Business",
-   "date": "2026-12-24T18:42:06+00:00"
+   "date": "2026-12-24T23:47:14+00:00"
   },
   {
    "id": "-gOdR831X4E",
@@ -1593,7 +1598,7 @@
    "id": "7V2iMyt-Mjo",
    "title": "'HELL OF AN ADMISSION': Musk's SpaceX confirms DELIBERATE military satellite restrictions",
    "ch": "Fox Business",
-   "date": "2026-12-24T20:38:56+00:00"
+   "date": "2026-12-24T23:40:57+00:00"
   },
   {
    "id": "dDpOOchjigw",
@@ -1606,36 +1611,6 @@
    "title": "‘THEY HAVE NOTHING’: Trump describes Iran’s military and economic struggles",
    "ch": "Fox Business",
    "date": "2026-12-24T13:17:41+00:00"
-  },
-  {
-   "id": "7DdrDSsMK1Q",
-   "title": "SpaceX’s rocket victory stands in contrast to California’s high-speed rail woes",
-   "ch": "Fox Business",
-   "date": "2026-12-24T11:55:15+00:00"
-  },
-  {
-   "id": "rxGHFWejlrY",
-   "title": "One MILLION Trump accounts claimed in one day: Brad Gerstner",
-   "ch": "Fox Business",
-   "date": "2026-12-24T10:44:10+00:00"
-  },
-  {
-   "id": "mMcgQX66aIU",
-   "title": "'RIDICULOUS IDEA': GOP lawmaker rejects Dems' bill to limit ICE operations at airports",
-   "ch": "Fox Business",
-   "date": "2026-12-24T09:30:08+00:00"
-  },
-  {
-   "id": "2cnRWICigak",
-   "title": "'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks",
-   "ch": "Fox Business",
-   "date": "2026-12-24T08:35:46+00:00"
-  },
-  {
-   "id": "G9eh2mr27o8",
-   "title": "'JUST GETTING STARTED': Basenese remains BULLISH on economic boom ahead",
-   "ch": "Fox Business",
-   "date": "2026-12-24T07:30:29+00:00"
   }
  ]
 }
