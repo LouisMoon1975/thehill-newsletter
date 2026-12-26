@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-27",
+ "dateline": "Sunday, Dec. 27, 2026",
+ "short": "Dec. 27",
+ "no": "",
+ "cand": [
+  {
+   "name": "Joseph Barloon",
+   "id": "joseph-barloon"
+  }
+ ],
+ "more": [
+  {
+   "id": "x1",
+   "t": "Senator urges retailers to keep tariff refunds out of executive pay",
+   "d": "A senator called on retailers not to let refunds of tariffs paid flow into executive pay packages.",
+   "kt": "상원의원, 소매업체에 관세 환급금을 임원 보수에 쓰지 말라 촉구",
+   "kd": "한 상원의원이 소매업체들에 환급받은 관세가 임원 보수로 흘러가지 않도록 해야 한다고 촉구했습니다.",
+   "src": "Supply Chain Dive",
+   "date": "Dec. 22",
+   "url": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
+   "g": [
+    "tariffs",
+    "consumer-demand"
+   ]
+  },
+  {
+   "id": "x2",
+   "t": "VTM to take 80% of new JV with Germany's EuroTextiles",
+   "d": "Madurai-based VTM's board approved Shyamala Textiles, a JV with 5 crore rupees of planned paid-up capital.",
+   "kt": "VTM, 독일 유로텍스타일스와 합작사 지분 80% 확보",
+   "kd": "마두라이 소재 VTM 이사회가 합작사 샤말라 텍스타일스 설립을 승인했습니다. 납입자본금은 5크로르 루피로 계획됐습니다.",
+   "src": "Apparel Resources",
+   "date": "Dec. 21",
+   "url": "https://apparelresources.com/business-news/manufacturing/textile-manufacturer-vtm-to-hold-80-stake-in-new-jv-with-germanys-eurotextiles/",
+   "g": [
+    "relocation",
+    "india"
+   ]
+  },
+  {
+   "id": "x3",
+   "t": "Indonesia sets zero palm oil export levy for EU quotas in 2027",
+   "d": "The levy is Rp0 per tonne on 1.9M tons of crude palm oil and 140,000 tons of kernel oil under the Indonesia-EU CEPA.",
+   "kt": "인도네시아, 2027년 EU 팜유 쿼터 수출부과금 0루피아",
+   "kd": "인도네시아-EU CEPA에 따라 팜유 190만 톤과 팜핵유 14만 톤의 수출부과금이 톤당 0루피아로 정해졌습니다.",
+   "src": "Antara",
+   "date": "Dec. 26",
+   "url": "https://en.antaranews.com/news/451490/indonesia-approves-zero-export-levy-for-palm-oil-shipments-to-eu",
+   "g": [
+    "trade-deals",
+    "indonesia"
+   ]
+  },
+  {
+   "id": "x4",
+   "t": "AI speeds up cyberattacks, but the tactics stay familiar",
+   "d": "Check Point counted 1,123 ransomware attacks in November, a record and up 54% from a year earlier.",
+   "kt": "AI가 사이버 공격을 가속하지만 수법은 익숙",
+   "kd": "체크포인트는 11월 랜섬웨어 공격을 1123건으로 집계했습니다. 사상 최다이며 1년 전보다 54% 늘었습니다.",
+   "src": "CNBC",
+   "date": "Dec. 25",
+   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "g": [
+    "ai-chips"
+   ]
+  },
+  {
+   "id": "x5",
+   "t": "OpenAI 'wedding' report shows risks of humanizing AI, experts say",
+   "d": "Experts said treating software as responsible can divert attention from the people and firms that design it.",
+   "kt": "오픈AI '결혼식' 보고서, AI 의인화의 위험 보여줘",
+   "kd": "전문가들은 소프트웨어에 책임을 묻는 시각이 이를 설계하고 운영하는 사람과 기업에서 관심을 돌릴 수 있다고 말했습니다.",
+   "src": "CNBC",
+   "date": "Dec. 23",
+   "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+   "g": [
+    "ai-chips"
+   ]
+  }
+ ],
+ "today": [
+  {
+   "t": "U.S. proclaims adjustment of anthracite coal imports",
+   "id": "t1"
+  },
+  {
+   "t": "India's EU trade pact opens doors but tests exporters",
+   "id": "s1"
+  },
+  {
+   "t": "Kospi plunges 43% from June record as AI boom turns",
+   "id": "b1"
+  }
+ ],
+ "sections": [
+  {
+   "id": "markets",
+   "name": "Markets",
+   "items": [
+    {
+     "id": "m1",
+     "t": "Dollar edges up to VND26,320 on black market as index slips",
+     "d": "The dollar gained 0.11% at unofficial exchange points while the dollar index fell 0.28% to 106.05 in thin holiday trading.",
+     "b": [
+      "The U.S. dollar rose against the Vietnamese dong on the black market on Saturday, gaining 0.11% to around VND26,320 at unofficial exchange points. At Vietcombank, the currency was firm at VND26,100, VnExpress reported.",
+      "Globally, the dollar index fell 0.28% to 106.05 in thin holiday trading on Thursday, Reuters reported. The index is headed for a 7.9% gain this year, supported by expectations of tighter U.S. monetary policy, investment in artificial intelligence and resilient economic growth.",
+      "Analysts at Scotiabank said the broader themes remain unchanged, with market participants still watching AI-related sentiment, geopolitical developments and central bank responses to shifting inflation risks."
+     ],
+     "kt": "달러, 동 대비 암시장서 2만6320동으로 소폭 상승",
+     "kb": [
+      "토요일 미국 달러는 베트남 동 대비 암시장에서 0.11% 올라 비공식 환전소 기준 2만6320동 안팎이 됐습니다. 비엣콤은행에서는 2만6100동으로 보합세였다고 VnExpress가 전했습니다.",
+      "세계적으로는 목요일 한산한 연휴 장에서 달러지수가 0.28% 내린 106.05를 기록했다고 로이터가 전했습니다. 달러지수는 미국의 통화 긴축 기대, AI 투자, 견조한 경제 성장에 힘입어 올해 7.9% 오를 전망입니다.",
+      "스코샤은행 애널리스트들은 AI 관련 심리, 지정학적 상황, 인플레이션 위험 변화에 대한 중앙은행의 대응을 주시하는 큰 흐름은 달라지지 않았다고 분석했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 26",
+     "url": "https://e.vnexpress.net/news/business/markets/dollar-gains-over-dong-on-black-market-5160491.html",
+     "g": [
+      "currency",
+      "rates-fed",
+      "vietnam"
+     ],
+     "sym": [
+      "VND=X",
+      "DX-Y.NYB"
+     ]
+    },
+    {
+     "id": "m2",
+     "t": "Vietnam's RON95 gasoline rises 3.27% to VND18,630 per liter",
+     "d": "Fuel prices climbed with global crude, and the Finance Ministry proposes bringing back 10% VAT on petroleum products from the start of 2027.",
+     "b": [
+      "Vietnam's gasoline prices rose on Thursday following higher global fuel prices driven by geopolitical tensions. The popular RON95 gained 3.27% to VND18,630 (US$0.72) per liter, VnExpress reported.",
+      "Over the past seven days, average RON95 prices rose 3.9% to nearly $100 per barrel and diesel rose 1.6% to nearly $123 per barrel. The ministries cited Middle East tensions, Gulf shipping disruptions, rising U.S. crude inventories, a stronger dollar and the Russia-Ukraine conflict.",
+      "After nine months of waiving value-added tax, the Ministry of Finance proposes reinstating the 10% levy on petroleum products from early 2027. The environmental protection tax would stay at zero through the first quarter, and the 0% special consumption tax on gasoline would also remain."
+     ],
+     "kt": "베트남 RON95 휘발유, 리터당 1만8630동으로 3.27% 상승",
+     "kb": [
+      "목요일 베트남 휘발유 가격이 지정학적 긴장에 따른 국제 유가 상승으로 올랐습니다. 대표 제품인 RON95는 3.27% 오른 리터당 1만8630동(약 0.72달러)이라고 VnExpress가 전했습니다.",
+      "최근 7일간 RON95 평균 가격은 3.9% 올라 배럴당 100달러에 가까워졌고 경유는 1.6% 올라 123달러에 육박했습니다. 정부 부처는 중동 긴장, 걸프 해상 운송 차질, 미국 원유 재고 증가, 달러 강세, 러시아·우크라이나 분쟁을 원인으로 들었습니다.",
+      "재무부는 9개월간 면제한 부가가치세 10%를 2027년 초부터 석유제품에 다시 부과하자고 제안했습니다. 환경보호세는 1분기까지 0%로 유지하고, 휘발유 특별소비세 0%도 1분기까지 이어질 전망입니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 24",
+     "url": "https://e.vnexpress.net/news/business/markets/vietnam-s-gasoline-prices-rise-5159822.html",
+     "g": [
+      "commodities",
+      "vietnam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "name": "Trade",
+   "items": [
+    {
+     "id": "t1",
+     "t": "Trump proclaims adjustment of U.S. anthracite coal imports",
+     "d": "A Dec. 21 proclamation follows a Commerce section 232 probe that recommended a 100% duty on anthracite coal, with a 15% cap for some partners.",
+     "b": [
+      "President Trump issued a proclamation on Dec. 21 adjusting imports of anthracite coal into the United States. It says imports threaten to impair national security because anthracite is used in electric arc furnace steelmaking, the most common form of U.S. steel production.",
+      "The action rests on a Commerce Department report under section 232 of the Trade Expansion Act. Commerce found imports have surged since 2024 and cut the U.S. trade surplus in anthracite by 43%, even though U.S. producers can meet domestic demand.",
+      "Commerce recommended a 100% ad valorem duty, with a 15% limit on imports from Japan, South Korea, Taiwan, Switzerland, Liechtenstein and other partners. Coal is far from apparel, but it shows section 232 remains an active tariff tool."
+     ],
+     "kt": "트럼프, 무연탄 수입 조정 포고문 발표",
+     "kb": [
+      "트럼프 대통령은 12월 21일 미국의 무연탄 수입을 조정하는 포고문을 내놨습니다. 무연탄이 미국 철강의 가장 일반적인 생산 방식인 전기로 제강에 쓰이기 때문에 수입이 국가 안보를 해칠 수 있다는 판단입니다.",
+      "이번 조치는 무역확장법 232조에 따른 상무부 보고서에 근거합니다. 상무부는 2024년 이후 수입이 급증해 무연탄 무역 흑자가 43% 줄었다고 밝혔으며, 미국 생산업체가 내수를 충당할 능력은 충분하다고 평가했습니다.",
+      "상무부는 100% 종가세를 권고하되 일본, 한국, 대만, 스위스, 리히텐슈타인 등 일부 상대국에는 15%로 상한을 두라고 건의했습니다. 석탄은 의류와 거리가 멀지만 232조가 여전히 현역 관세 수단임을 보여줍니다."
+     ],
+     "src": "The White House",
+     "date": "Dec. 21",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+     "g": [
+      "tariffs",
+      "trump"
+     ]
+    },
+    {
+     "id": "t2",
+     "t": "U.S. tells WTO review it wants a more member-driven trade system",
+     "d": "At its trade policy review in Geneva, Washington said it seeks reciprocity and blamed non-market policies for distorting the system.",
+     "b": [
+      "Deputy U.S. Trade Representative Joseph Barloon, the U.S. ambassador to the WTO, opened the U.S. trade policy review in Geneva on Dec. 16. He said Washington wants to improve global trade by combating imbalances and seeking reciprocity.",
+      "\"The trading system has been fundamentally changed—and continues to change—because of pervasive non-market policies and practices,\" Barloon said. He argued that doing nothing would let non-market economies distort the system further.",
+      "USTR framed the message as a call for more member-driven reform that secures lasting benefits for American workers. For Vietnamese exporters, it signals that U.S. tariff policy will keep being justified in the language of rebalancing and reciprocity."
+     ],
+     "kt": "미국, WTO 무역정책검토서 회원국 주도 개혁 촉구",
+     "kb": [
+      "조지프 발루 미국 USTR 부대표 겸 WTO 대사는 12월 16일 제네바에서 미국 무역정책검토의 문을 열었습니다. 그는 미국이 불균형에 맞서고 상호주의를 추구하며 세계 무역을 개선하려 한다고 말했습니다.",
+      "발루 대사는 비시장적 정책과 관행이 널리 퍼지면서 무역 체제가 근본적으로 바뀌었고 지금도 바뀌고 있다고 말했습니다. 아무 조치도 하지 않으면 비시장 경제가 체제를 더 왜곡하게 된다는 주장입니다.",
+      "USTR은 이를 미국 노동자에게 지속적인 이익을 주는 회원국 주도 개혁 요구로 설명했습니다. 베트남 수출업체에게는 미국 관세 정책이 앞으로도 재균형과 상호주의의 논리로 정당화될 것이라는 신호입니다."
+     ],
+     "src": "USTR",
+     "date": "Dec. 16",
+     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure",
+     "g": [
+      "trade-deals",
+      "wto",
+      "us"
+     ]
+    },
+    {
+     "id": "t3",
+     "t": "U.S. and 11 partners press WTO members on transparency gaps",
+     "d": "A joint report to the WTO General Council says many members miss notification duties, tilting the field against exporters.",
+     "b": [
+      "The United States led a group of WTO members on Dec. 14 in calling for greater transparency, presenting a report to the WTO General Council. The report, informed by private-sector input, identifies gaps that must be closed so exporters and governments can make better decisions.",
+      "Deputy USTR Joseph Barloon said too many members have failed to meet notification and transparency obligations, tilting the playing field against American exporters.",
+      "Argentina, Australia, Canada, Costa Rica, the EU, Japan, Malaysia, Mexico, New Zealand, Singapore and the UK joined the report. They said they intend to pursue concrete transparency improvements through committee work and ongoing reform talks."
+     ],
+     "kt": "미국 등 12개국, WTO에 투명성 개선 촉구",
+     "kb": [
+      "미국은 12월 14일 WTO 회원국 그룹을 이끌고 WTO 일반이사회에 투명성 강화를 촉구하는 보고서를 제출했습니다. 민간 부문 의견을 반영한 이 보고서는 수출업체와 각국 정부가 더 나은 결정을 내리려면 메워야 할 공백을 짚었습니다.",
+      "조지프 발루 USTR 부대표는 너무 많은 회원국이 통보 및 투명성 의무를 지키지 않아 미국 수출업체에 불리한 경기장이 됐다고 말했습니다.",
+      "아르헨티나, 호주, 캐나다, 코스타리카, EU, 일본, 말레이시아, 멕시코, 뉴질랜드, 싱가포르, 영국이 보고서에 참여했습니다. 이들은 위원회 활동과 개혁 논의를 통해 구체적인 투명성 개선을 추진할 뜻을 밝혔습니다."
+     ],
+     "src": "USTR",
+     "date": "Dec. 14",
+     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-leads-group-trading-partners-calling-greater-transparency-world-trade-organization",
+     "g": [
+      "trade-deals",
+      "wto",
+      "us"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sourcing",
+   "name": "Sourcing",
+   "items": [
+    {
+     "id": "s1",
+     "t": "India's EU trade pact opens doors but strict standards pose a test",
+     "d": "TPCI says the Dec. 16 India-EU FTA brings tariff gains, yet exporters must meet residue, traceability and chemical rules to benefit.",
+     "b": [
+      "India's free trade agreement with the European Union, signed on Dec. 16, offers Indian exporters tariff concessions and easier trade procedures. The Trade Promotion Council of India said gains will depend on exporters meeting the EU's stringent regulatory requirements.",
+      "The saved text focuses on food: zero-duty quotas and phased tariff cuts for grapes, coffee and processed vegetables, and rules-of-origin quotas for shrimp. TPCI chairman Mohit Singla said \"the real test of this agreement lies in execution and regulatory readiness.\"",
+      "The pact does not relax EU rules such as the deforestation regulation, the carbon border mechanism, packaging rules and REACH chemical norms. Those apply independently of the FTA, a reminder for apparel suppliers as well."
+     ],
+     "kt": "인도, EU 무역협정으로 시장 열렸지만 엄격한 기준이 관건",
+     "kb": [
+      "12월 16일 서명된 인도와 EU의 자유무역협정은 인도 수출업체에 관세 인하와 간소한 무역 절차를 제공합니다. 인도무역진흥위원회는 실제 이익은 EU의 엄격한 규제 요건을 맞추는 능력에 달렸다고 밝혔습니다.",
+      "기사는 주로 식품을 다룹니다. 포도, 커피, 가공 채소는 무관세 쿼터와 단계적 관세 철폐가 적용되고 새우에는 원산지 규정 쿼터가 주어집니다. 모힛 싱글라 위원장은 협정의 진짜 시험대는 이행과 규제 대응 준비라고 말했습니다.",
+      "협정은 삼림 벌채 규정, 탄소국경조정, 포장 규정, REACH 화학물질 규정 같은 EU 규제를 완화하지 않습니다. 이 규정은 FTA와 별개로 적용되므로 의류 공급업체에도 참고가 됩니다."
+     ],
+     "src": "BusinessLine",
+     "date": "Dec. 26",
+     "url": "https://www.thehindubusinessline.com/economy/eu-trade-pact-opens-doors-for-indian-exporters-but-tough-standards-pose-challenge/article71858902.ece",
+     "g": [
+      "trade-deals",
+      "environment",
+      "india",
+      "eu"
+     ],
+     "tag": "Asia"
+    },
+    {
+     "id": "s2",
+     "t": "Tirupur's Garment Mantra starts white-label manufacturing for brands",
+     "d": "The listed maker says it won first orders from multiple apparel brands and has begun dispatching garments under the new line.",
+     "b": [
+      "Tirupur-based Garment Mantra Lifestyle has begun white-label garment manufacturing as a new business line and secured its first orders from multiple apparel brands. It has also started dispatching garments against those orders.",
+      "Under the model, the company makes garments to client designs and specifications, and the brands sell them under their own names. It did not disclose the clients because of confidentiality obligations. The line will run alongside its own-product, wholesale and export operations.",
+      "The company said the move uses existing manufacturing and merchandising capacity, improves factory utilisation and widens its customer base without major extra investment. Chairman Prem Aggarwal called the first orders \"an encouraging start.\""
+     ],
+     "kt": "티루푸르 가먼트 만트라, 브랜드용 화이트라벨 생산 시작",
+     "kb": [
+      "인도 티루푸르 소재 가먼트 만트라 라이프스타일이 새 사업으로 화이트라벨 의류 생산을 시작하고 여러 의류 브랜드의 첫 주문을 확보했습니다. 해당 주문에 대한 출하도 이미 시작했습니다.",
+      "이 모델에서는 회사가 고객 브랜드의 디자인과 사양대로 옷을 만들고 브랜드가 자사 이름으로 판매합니다. 회사는 비밀 유지 의무 때문에 고객사를 밝히지 않았습니다. 이 사업은 기존 자체 제품, 도매, 수출 사업과 병행됩니다.",
+      "회사는 기존 생산·머천다이징 역량을 활용해 공장 가동률을 높이고 고객 기반을 넓히며 큰 추가 투자는 필요 없다고 밝혔습니다. 프렘 아가르왈 회장은 첫 주문이 고무적인 출발이라고 말했습니다."
+     ],
+     "src": "Apparel Resources",
+     "date": "Dec. 22",
+     "url": "https://apparelresources.com/business-news/manufacturing/garment-mantra-lifestyle-enters-white-label-manufacturing-bags-orders-multiple-brands/",
+     "g": [
+      "inventory-orders",
+      "india"
+     ],
+     "tag": "Asia"
+    },
+    {
+     "id": "s3",
+     "t": "Sanathan Textiles starts 80 MTPD yarn output at Punjab plant",
+     "d": "Phase 2 will lift capacity from 700 to 900 MTPD, with Phase 1 running above 95% utilisation, the company said.",
+     "b": [
+      "Indian yarn maker Sanathan Textiles has begun commercial production of 80 metric tonnes per day under Phase 2 (Part A) of its Punjab expansion. Phase 1, at 700 MTPD, is running at over 95% utilisation.",
+      "The remaining 120 MTPD of Phase 2 will be commissioned in stages over coming quarters. Once complete, the expansion adds 200 MTPD and lifts total capacity to 900 MTPD, with potential additional revenue of Rs 1,000 crore.",
+      "The company makes polyester filament, cotton and technical yarns and exports to about 27 countries. It said the expansion has already raised its share with existing customers and added new ones in North India's textile market."
+     ],
+     "kt": "사나탄 텍스타일, 펀자브 공장서 일 80톤 생산 개시",
+     "kb": [
+      "인도 원사업체 사나탄 텍스타일은 펀자브 공장 증설 2단계(A) 가운데 일 80톤 규모의 상업 생산을 시작했습니다. 하루 700톤 규모의 1단계 설비는 가동률이 95%를 넘습니다.",
+      "2단계의 나머지 일 120톤은 앞으로 몇 분기에 걸쳐 단계적으로 가동됩니다. 완공되면 200톤이 늘어 총 능력이 일 900톤이 되고, 추가 매출 잠재력은 1000크로르 루피입니다.",
+      "이 회사는 폴리에스터 필라멘트, 면, 산업용 원사를 만들며 약 27개국에 수출합니다. 증설 덕분에 기존 고객 내 점유율이 오르고 북인도 섬유 시장에서 신규 고객도 확보했다고 밝혔습니다."
+     ],
+     "src": "Apparel Resources",
+     "date": "Dec. 23",
+     "url": "https://apparelresources.com/business-news/manufacturing/sanathan-textiles-starts-80-mtpd-production-at-punjab-facility/",
+     "g": [
+      "fiber-fabric",
+      "india"
+     ],
+     "tag": "Asia"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "items": [
+    {
+     "id": "v1",
+     "t": "Tycoons Long and Duong back new Nghe An thermal power company",
+     "d": "Hoa Phat's Tran Dinh Long and Thaco's Tran Ba Duong each hold 5% of Tan Mai, a VND200B company set up to generate and distribute power.",
+     "b": [
+      "Billionaire Tran Dinh Long and automotive tycoon Tran Ba Duong have invested in Tan Mai Thermal Power Plant JSC, a newly established company in Nghe An province with charter capital of VND200 billion (US$7.7 million), VnExpress reported.",
+      "It is registered for electricity generation, power distribution and real estate. Song Hong Future Group holds 85%. Duong, chairman of Thaco, and Long, chairman of Hoa Phat, each hold 5%, as does Dai Quang Minh chairman Tran Dang Khoa, who also chairs the company.",
+      "Long has been expanding in energy. Earlier this year he and Khoa each contributed VND200 billion to Song Hau Offshore Wind Power, in which Hoa Phat holds around 30%."
+     ],
+     "kt": "쩐딘롱·쩐바즈엉, 응에안에 화력발전 신설사 설립",
+     "kb": [
+      "억만장자 쩐딘롱과 자동차 재벌 쩐바즈엉이 중부 응에안성에 새로 설립된 떤마이 화력발전(주)에 투자했습니다. 자본금은 2000억 동(약 770만 달러)이라고 VnExpress가 전했습니다.",
+      "이 회사는 발전, 전력 유통, 부동산업으로 등록됐습니다. 송홍 퓨처 그룹이 85%를 갖고, 타코 회장 즈엉과 호아팟 회장 롱, 다이꽝민 회장 쩐당코아가 각각 5%를 보유합니다. 코아 회장이 이 회사 회장도 맡고 있습니다.",
+      "롱 회장은 에너지 투자를 넓히고 있습니다. 올해 초에는 코아 회장과 함께 호아팟이 약 30%를 가진 송하우 해상풍력에 각각 2000억 동을 출자했습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 25",
+     "url": "https://e.vnexpress.net/news/business/companies/billionaire-tran-dinh-long-teams-up-with-auto-tycoon-tran-ba-duong-to-launch-power-company-5159770.html",
+     "g": [
+      "commodities",
+      "vietnam"
+     ]
+    },
+    {
+     "id": "v2",
+     "t": "Vietnamese rice exporter lists five halal checks for importers",
+     "d": "Buyers should verify certified entity, facilities, product scope, validity dates and packaging before ordering, Vu Phong Phu says.",
+     "b": [
+      "Importers sourcing halal rice from Vietnam should check certification details, production facilities, product coverage, validity dates and packaging requirements before ordering, especially for Southeast Asian and Middle Eastern markets, rice exporter Vu Phong Phu told VnExpress.",
+      "A halal logo on a supplier's website says little about scope, so buyers should read the supporting documents to see which products and facilities are covered and whether the certificate is recognized at the destination.",
+      "If the contracting party is a trading company rather than the mill, buyers should ask for documents explaining the relationship and the conditions for using the certificate. Early checks can prevent paperwork problems and shipping delays on large and private-label orders."
+     ],
+     "kt": "베트남 쌀 수출업체가 제시한 할랄 확인 5가지",
+     "kb": [
+      "베트남산 할랄 쌀을 들여오는 수입업체는 특히 동남아와 중동 시장용이라면 주문 전에 인증 세부사항, 생산시설, 제품 범위, 유효기간, 포장 요건을 확인해야 한다고 쌀 수출업체 부퐁푸가 VnExpress에 말했습니다.",
+      "공급업체 웹사이트의 할랄 로고만으로는 인증 범위를 알기 어렵습니다. 어떤 제품과 시설이 포함되는지, 목적지 시장에서 인정되는지를 증빙 서류로 확인해야 합니다.",
+      "계약 상대가 도정 공장이 아닌 무역회사라면 두 곳의 관계와 인증서 사용 조건을 설명하는 서류를 요청해야 합니다. 대량 주문이나 자체 브랜드 주문에서는 초기에 확인하면 서류 문제와 선적 지연을 막을 수 있습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 25",
+     "url": "https://e.vnexpress.net/news/business/five-checks-for-importers-sourcing-halal-rice-from-vietnam-5160124.html",
+     "g": [
+      "commodities",
+      "vietnam"
+     ]
+    },
+    {
+     "id": "v3",
+     "t": "Focus Media's Vietnam elevator ad network passes 19,000 screens",
+     "d": "The Chinese group says its network in four cities reached over 22 million people a month, up from about 15,000 screens a year earlier.",
+     "b": [
+      "Focus Media has expanded its elevator advertising network in Vietnam to more than 19,000 screens, investing in display technology, remote content management and interactive advertising. A year earlier the network had around 15,000 screens.",
+      "By October 2026 the network covered apartment buildings, office towers and malls in Hanoi, Ho Chi Minh City, Da Nang and Hai Phong. The company's data put monthly reach at over 22 million people and 463.6 million impressions.",
+      "The expansion comes nearly three years after the Chinese advertising group announced its Vietnam investment strategy, combining local expertise with experience running large elevator networks in China."
+     ],
+     "kt": "포커스미디어, 베트남 엘리베이터 광고망 1만9000대 돌파",
+     "kb": [
+      "중국 광고그룹 포커스미디어가 베트남 엘리베이터 광고 네트워크를 1만9000대 넘는 화면으로 확대했습니다. 디스플레이 기술, 원격 콘텐츠 관리, 인터랙티브 광고에 투자했고 1년 전에는 약 1만5000대였습니다.",
+      "올해 10월 기준 네트워크는 하노이, 호찌민, 다낭, 하이퐁의 아파트, 오피스 빌딩, 쇼핑몰을 포괄합니다. 회사 자료로는 월 도달 인원이 2200만 명이 넘고 노출은 4억6360만 회였습니다.",
+      "이번 확장은 이 중국 광고그룹이 베트남 투자 전략을 발표한 지 3년 가까이 지난 시점에 나왔습니다. 현지 전문성과 중국에서의 대형 엘리베이터 광고망 운영 경험을 결합한다는 전략입니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 25",
+     "url": "https://e.vnexpress.net/news/business/focus-media-expands-vietnam-elevator-ad-network-to-over-19-000-screens-5159861.html",
+     "g": [
+      "consumer-demand",
+      "china",
+      "vietnam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "name": "Fed",
+   "items": [
+    {
+     "id": "f1",
+     "t": "Fed sets 2027 payment-services fees, check fees to rise",
+     "d": "Fees take effect Jan. 1; the Fed expects to recover 101.5% of costs and sees a 1.4% average price rise for mature services.",
+     "b": [
+      "The Federal Reserve Board announced pricing, effective Jan. 1, 2027, for payment services the Reserve Banks provide to banks and credit unions, including check clearing, ACH, instant payments and wholesale settlement services.",
+      "By law the Fed must set fees to recover its costs over the long run. It expects to recover 101.5% of actual and imputed expenses in 2027, with price changes producing an estimated 1.4% average increase for established, mature services.",
+      "The Reserve Banks also announced changes to check services, citing declining volumes. These include optimizing processing windows during low-volume periods and raising the fees banks and credit unions pay to process checks."
+     ],
+     "kt": "연준, 2027년 지급결제 서비스 요금 발표 수표 수수료 인상",
+     "kb": [
+      "연준 이사회는 준비은행이 은행과 신용협동조합에 제공하는 수표 결제, ACH, 즉시 결제, 대형 결제·청산 서비스의 2027년 1월 1일 시행 요금을 발표했습니다.",
+      "법에 따라 연준은 장기적으로 비용을 회수하도록 요금을 정해야 합니다. 연준은 2027년에 실제 및 귀속 비용의 101.5%를 회수할 것으로 보며, 기존 성숙 서비스의 평균 가격은 약 1.4% 오를 전망입니다.",
+      "준비은행은 수표 처리량이 줄고 있다며 수표 서비스 변경도 발표했습니다. 처리량이 적은 시간대의 처리 창구를 조정하고 은행과 신협이 내는 수표 처리 수수료를 올리는 내용이 포함됩니다."
+     ],
+     "src": "Federal Reserve",
+     "date": "Nov. 12",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+     "g": [
+      "rates-fed"
+     ]
+    }
+   ],
+   "fixed": "Target range 4.00–4.25%. Next meeting Jan. 26–27."
+  },
+  {
+   "id": "bigtech",
+   "name": "Big Tech",
+   "items": [
+    {
+     "id": "b1",
+     "t": "Kospi plunges 43% from June record as AI boom turns volatile",
+     "d": "South Korea's index closed at 5,173.41 on Dec. 22 versus a 9,114.55 peak, though it is still nearly 23% above its end-2025 level.",
+     "b": [
+      "The AI boom drove swings in South Korea's stock market in 2026, CNBC reported. The Kospi started the year at 4,214.17, crossed 5,000 on Jan. 22 and hit a record close of 9,114.55 on June 22.",
+      "The rally rested on two companies, Samsung Electronics and SK Hynix, both Nvidia memory suppliers. They weighed on the index as investors worried about the pace of AI spending, a problem worsened by a high-profile Nvidia scandal.",
+      "The Kospi closed at 5,173.41 on Dec. 22, about 43% below its June peak and nearly 23% above where it ended 2025. AI also shaped pay disputes at chipmakers, including a May strike threat at Samsung."
+     ],
+     "kt": "코스피, 6월 고점 대비 43% 하락 AI 열기 변동성 키워",
+     "kb": [
+      "올해 AI 열풍은 한국 증시를 크게 흔들었다고 CNBC가 전했습니다. 코스피는 연초 4214.17에서 출발해 1월 22일 5000을 넘었고 6월 22일 종가 기준 사상 최고치인 9114.55를 기록했습니다.",
+      "상승장은 엔비디아에 메모리를 공급하는 삼성전자와 SK하이닉스 두 종목에 기댔습니다. 투자자들이 AI 투자 속도를 우려하고 엔비디아 관련 논란까지 겹치며 두 종목이 지수를 끌어내렸습니다.",
+      "코스피는 12월 22일 5173.41로 마감해 6월 고점보다 약 43% 낮고 2025년 말보다는 약 23% 높습니다. AI는 5월 삼성전자 노조의 파업 예고 등 반도체 업계 임금 갈등에도 영향을 줬습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 24",
+     "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+     "g": [
+      "stocks",
+      "ai-chips",
+      "korea"
+     ]
+    },
+    {
+     "id": "b2",
+     "t": "India proposes limits on social media and AI chatbots for minors",
+     "d": "Its child-rights watchdog wants autoplay and infinite scroll off by default for under-18s; public comments are due Jan. 20, 2027.",
+     "b": [
+      "India's National Commission for Protection of Child Rights has proposed that social media, gaming and AI platforms change how services work for users under 18. It set a public review deadline of Jan. 20, 2027.",
+      "Autoplay and infinite scroll would be off by default on children's accounts. Platforms serving under-13s would need verified parental consent, with different defaults for ages 13 to 15 and 16 to 17, and AI chatbots and companions switched off for the younger group.",
+      "Experts told CNBC the rules add a compliance burden for U.S. tech firms in one of their biggest markets, though age-based limits will be harder to implement than Australia's outright ban. Meta, OpenAI and Anthropic did not comment."
+     ],
+     "kt": "인도, 미성년자 대상 소셜미디어·AI 챗봇 제한안 제시",
+     "kb": [
+      "인도 아동권리보호위원회는 소셜미디어, 게임, AI 플랫폼이 18세 미만 이용자를 위해 서비스 방식을 바꿔야 한다는 안을 제시했습니다. 공개 의견 수렴은 2027년 1월 20일까지입니다.",
+      "아동 계정에서는 자동 재생과 무한 스크롤이 기본으로 꺼집니다. 13세 미만 대상 플랫폼은 검증된 부모 동의가 필요하고, 13~15세와 16~17세는 기본 설정이 다르며, 어린 연령대에는 AI 챗봇과 컴패니언이 꺼집니다.",
+      "전문가들은 미국 기술기업에 큰 시장에서 규제 준수 부담이 늘어난다고 CNBC에 말했습니다. 다만 호주의 전면 금지와 달리 연령별 제한은 시행이 더 어렵다고 했습니다. 메타, 오픈AI, 앤스로픽은 논평하지 않았습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 23",
+     "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+     "g": [
+      "ai-chips",
+      "india"
+     ]
+    },
+    {
+     "id": "b3",
+     "t": "North Korean crypto hackers used AI tools in 'nearly every stage'",
+     "d": "WSJ data tied to the FBI's 'FaceStealer' operation shows over 1,400 victims and more than $400M in stolen crypto, TechCrunch reports.",
+     "b": [
+      "North Korean hackers had compromised the computers of at least five Binance workers before a $6.3 billion hack made the exchange pause withdrawals this fall, according to a Wall Street Journal report cited by TechCrunch.",
+      "The WSJ reviewed server data tied to an operation the FBI calls FaceStealer. It reportedly covers more than 1,400 victims, and the FBI says the operation has stolen over $400 million in crypto.",
+      "The data reportedly shows hackers using AI tools from U.S. companies, including Gemini, Claude, ChatGPT and Grok, at nearly every stage. They also relied on social engineering, such as tricking a crypto founder into a video meeting."
+     ],
+     "kt": "북한 가상자산 해킹, AI 도구를 거의 모든 단계에 활용",
+     "kb": [
+      "북한 해커들이 올가을 63억 달러 규모 해킹으로 바이낸스가 출금을 중단하기 전부터 직원 최소 5명의 컴퓨터를 장악했다고 월스트리트저널 보도를 인용해 테크크런치가 전했습니다.",
+      "WSJ는 FBI가 페이스스틸러라고 부르는 북한 작전과 연결된 서버 자료를 검토했습니다. 피해자는 1400명이 넘는 것으로 알려졌고, FBI는 이 작전으로 4억 달러 넘는 가상자산이 도난당했다고 밝혔습니다.",
+      "자료에는 해커들이 제미나이, 클로드, 챗GPT, 그록 같은 미국 기업의 AI 도구를 거의 모든 단계에서 썼다고 나옵니다. 가상자산 창업자를 화상회의로 속인 것처럼 사회공학 기법도 함께 썼습니다."
+     ],
+     "src": "TechCrunch",
+     "date": "Dec. 26",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "g": [
+      "ai-chips"
+     ]
+    }
+   ]
+  }
+ ]
+}
