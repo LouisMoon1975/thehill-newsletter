@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12월 28일 The Hill Briefing</title>
+<meta property="og:type" content="article">
+<meta property="og:title" content="12월 28일 The Hill Briefing">
+<meta property="og:description" content="백악관, 반도체 수출법안 경고 · AOC, 쿠바 군사개입 반대 경고 · 美 공군, 이란전서 대중 취약점 발견">
+<meta property="og:url" content="https://louismoon1975.github.io/thehill-newsletter/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="12월 28일 The Hill Briefing">
+<meta name="twitter:description" content="백악관, 반도체 수출법안 경고 · AOC, 쿠바 군사개입 반대 경고 · 美 공군, 이란전서 대중 취약점 발견">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@900&family=Nanum+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; margin: 0; background: linear-gradient(180deg, #f5f8fc 0%, #eef2f9 40%, #e3e9f5 100%); color: #1a1a1a; }
+
+  .topbar { position: relative; background: #0e2148; padding: 14px 16px; }
+  .topbar-bg-clip { position: absolute; inset: 0; overflow: hidden; z-index: 0; }
+  .topbar-bgimg { position: absolute; top: 0; height: 100%; object-fit: cover; opacity: 0.18; filter: grayscale(10%); transform: scale(1.7); }
+  .topbar-bgimg:nth-child(1) { left: 2%; width: 18%; transform-origin: 30% center; }
+  .topbar-bgimg:nth-child(2) { left: 41%; width: 18%; transform-origin: 50% 30%; }
+  .topbar-bgimg:nth-child(3) { left: 80%; width: 18%; transform-origin: 50% center; }
+  .topbar-inner { position: relative; z-index: 1; max-width: 1600px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .topbar-left h1 { font-size: 22px; margin: 0 0 4px; color: #fff; }
+  .topbar-left .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; letter-spacing: -0.01em; }
+  .topbar-left .briefing { font-family: 'Ebrima', -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-size: 0.85em; }
+  .topbar-left p { margin: 0; font-size: 14px; color: rgba(255,255,255,0.85); }
+  .topbar-right { text-align: right; font-size: 13px; color: rgba(255,255,255,0.9); line-height: 1.6; }
+  .topbar-right a { color: #fff; text-decoration: underline; }
+  .topbar-right-group { display: flex; align-items: center; gap: 12px; }
+  .share-wrap { position: relative; flex-shrink: 0; }
+  .share-btn { flex-shrink: 0; width: 52px; height: 52px; padding: 4px; box-sizing: border-box; border: none; border-radius: 8px; overflow: hidden; cursor: pointer; background: #9ca3af; }
+  .share-btn img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; display: block; }
+  .share-menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; background: #fff; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); padding: 6px; min-width: 160px; }
+  .share-menu button { display: flex; align-items: center; gap: 10px; width: 100%; border: none; background: none; padding: 9px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; color: #1a1a1a; text-align: left; }
+  .share-menu button:hover { background: #f4f6fb; }
+  .share-menu .dot { width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: #fff; }
+  .share-menu .dot.telegram { background: #29a9eb; }
+  .share-menu .dot.zalo { background: #0068ff; }
+  .share-menu .dot.copy { background: #6b7280; }
+  .share-menu .dot.native { background: #1d4ed8; }
+  @media (min-width: 641px) {
+    .topbar-left h1 { font-size: 25.3px; }
+    .share-btn { width: 60px; height: 60px; }
+  }
+
+  .content { max-width: 1600px; margin: 0 auto; padding: 24px 16px 60px; }
+  @media (min-width: 900px) {
+    .content { max-width: 100%; padding: 16px 12px 24px; }
+  }
+
+  .item { position: relative; display: flex; flex-direction: column; height: 100%; background: #fff; border-radius: 6px; padding: 16px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .title-card { flex-shrink: 0; width: 100%; height: 64px; box-sizing: border-box; background: #f4f6fb; border-radius: 6px; padding: 10px 12px; margin-bottom: 22px; display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
+  .item h2 {
+    font-size: 13.5px; margin: 0; line-height: 1.3;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .tag { display: block; font-size: 11px; font-weight: 700; color: #1d4ed8; margin-bottom: 4px; }
+  .summary {
+    flex: 1 1 auto; font-family: 'Ebrima', 'Nanum Gothic', -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-size: 14px; color: #333; line-height: 1.5; margin: 0 0 10px;
+  }
+  .source-card { flex-shrink: 0; display: flex; align-items: center; gap: 10px; background: #f4f6fb; border-radius: 6px; padding: 8px; width: 100%; height: 84px; box-sizing: border-box; overflow: hidden; text-decoration: none; color: inherit; cursor: pointer; }
+  .source-text { flex: 1; min-width: 0; }
+  .en-title {
+    font-size: 12px; color: #555; font-weight: 700; margin: 0 0 4px;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .thumb { width: 66px; height: 66px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+  .link { font-size: 13px; color: #1d4ed8; text-decoration: none; font-weight: 500; }
+  @media (min-width: 641px) {
+    .summary { font-size: 13px; }
+  }
+  @media (min-width: 900px) {
+    .card-row {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      grid-template-rows: repeat(2, auto);
+      gap: 10px;
+    }
+    .card-row .item {
+      height: 367px; margin-bottom: 0; padding: 10px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card-row .item:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 10px 21px rgba(0,0,0,0.16);
+      z-index: 2;
+    }
+    .card-row .summary {
+      font-size: 12.5px; line-height: 1.4; margin-bottom: 6px;
+      display: -webkit-box; -webkit-line-clamp: 11; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .card-row .title-card { height: 56px; margin-bottom: 16px; }
+    .card-row .source-card { height: 60px; padding: 6px; gap: 6px; }
+    .card-row .thumb { width: 44px; height: 44px; }
+    .card-row .en-title { font-size: 11px; -webkit-line-clamp: 2; }
+    .card-row .link { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-bg-clip">
+      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/White_House.jpg" alt="">
+      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/United_States_Capitol_west_front_edit2.jpg" alt="">
+      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Wall_Street_sign.jpg" alt="">
+    </div>
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <h1><span class="brand">The Hill.com</span> <span class="briefing">Briefing</span></h1>
+        <p>2026년 12월 28일 · thehill.com 요약</p>
+      </div>
+      <div class="topbar-right-group">
+        <div class="topbar-right">
+          <p>매일 아침 자동 업데이트 됩니다</p>
+          <a href="archive/">지난 브리핑 보기</a>
+        </div>
+        <div class="share-wrap">
+          <button id="share-btn" class="share-btn" type="button" aria-label="이 페이지 공유하기" title="공유하기">
+            <img id="share-btn-img" src="https://louismoon1975.github.io/thehill-newsletter/assets/share.gif" alt="공유">
+          </button>
+          <div id="share-menu" class="share-menu" hidden>
+            <button type="button" data-action="telegram"><span class="dot telegram">T</span>Telegram</button>
+            <button type="button" data-action="zalo"><span class="dot zalo">Z</span>Zalo</button>
+            <button type="button" data-action="copy"><span class="dot copy">🔗</span>링크 복사</button>
+            <button type="button" data-action="native"><span class="dot native">…</span>다른 방법으로 공유</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var btn = document.getElementById('share-btn');
+      var img = document.getElementById('share-btn-img');
+      var gifSrc = 'https://louismoon1975.github.io/thehill-newsletter/assets/share.gif';
+      var staticSrc = null;
+
+      var loader = new Image();
+      loader.crossOrigin = 'anonymous';
+      loader.onload = function () {
+        try {
+          var canvas = document.createElement('canvas');
+          canvas.width = loader.naturalWidth;
+          canvas.height = loader.naturalHeight;
+          canvas.getContext('2d').drawImage(loader, 0, 0);
+          staticSrc = canvas.toDataURL();
+          img.src = staticSrc;
+        } catch (e) {}
+      };
+      loader.src = gifSrc;
+
+      btn.addEventListener('mouseenter', function () { img.src = gifSrc; });
+      btn.addEventListener('mouseleave', function () { if (staticSrc) img.src = staticSrc; });
+
+      var menu = document.getElementById('share-menu');
+
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var isMobile = window.matchMedia('(max-width: 640px)').matches;
+        if (isMobile) {
+          var shareUrl = location.href;
+          if (navigator.share) {
+            navigator.share({ title: document.title, url: shareUrl }).catch(function () {});
+          } else if (navigator.clipboard) {
+            navigator.clipboard.writeText(shareUrl).then(function () {
+              btn.title = '링크 복사됨!';
+              setTimeout(function () { btn.title = '공유하기'; }, 1500);
+            });
+          }
+          return;
+        }
+        menu.hidden = !menu.hidden;
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!menu.hidden && !menu.contains(e.target) && e.target !== btn) {
+          menu.hidden = true;
+        }
+      });
+
+      menu.addEventListener('click', function (e) {
+        var actionBtn = e.target.closest('button[data-action]');
+        if (!actionBtn) return;
+        var shareUrl = location.href;
+        var action = actionBtn.getAttribute('data-action');
+
+        if (action === 'telegram') {
+          window.open('https://t.me/share/url?url=' + encodeURIComponent(shareUrl) + '&text=' + encodeURIComponent(document.title), '_blank');
+        } else if (action === 'zalo') {
+          window.open('https://zalo.me/share?u=' + encodeURIComponent(shareUrl), '_blank');
+        } else if (action === 'copy') {
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(shareUrl).then(function () {
+              actionBtn.lastChild.textContent = '복사됨!';
+              setTimeout(function () { actionBtn.lastChild.textContent = '링크 복사'; }, 1500);
+            });
+          }
+        } else if (action === 'native') {
+          if (navigator.share) {
+            navigator.share({ title: document.title, url: shareUrl }).catch(function () {});
+          }
+        }
+        menu.hidden = true;
+      });
+    })();
+  </script>
+  <div class="content">
+    <div class="card-row">
+    
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">수출규제</span>
+          <h2>백악관, 반도체 수출법안 경고</h2>
+        </div>
+        <p class="summary">백악관이 최근 의회를 통과한 반도체 수출 통제 법안에 대해 일부 공화당 의원들에게 우려를 전달한 것으로 보도됐다. 백악관은 이 법안이 중국의 대만 공격을 촉발할 수 있다고 경고한 것으로 알려졌다. 보도에 따르면 백악관 측 메시지에는 트럼프 대통령이 재임 중인 한 중국의 대만 공격 가능성을 고려하지 않을 것이라는 취지의 발언이 포함됐다. 이는 미중 반도체 패권 경쟁이 군사적 긴장으로 번질 수 있다는 우려를 보여준다. 해당 법안은 중국에 대한 첨단 반도체 기술 유출을 막기 위한 초당적 조치로 추진돼 왔다. 백악관의 이례적 경고는 의회 내 대중 강경파와 행정부 간 긴장을 드러낸다. 향후 법안 처리 과정에서 추가 마찰이 예상된다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1adfdba0cc57.95262656-e1798400852496.jpeg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">White House warns chip export bill could trigger Chinese attack on Taiwan: Report</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">트럼프</span>
+          <h2>AOC, 쿠바 군사개입 반대 경고</h2>
+        </div>
+        <p class="summary">알렉산드리아 오카시오-코르테스 하원의원이 쿠바의 공산정권에 대한 미국의 군사개입에 반대 입장을 밝혔다. 그는 쿠바와의 분쟁이 &#39;더 큰 고통&#39;만 초래할 것이라고 경고했다. 오카시오-코르테스는 트럼프 대통령이 쿠바에 대한 군사적 위협 수위를 높이고 있는 데 대해 우려를 표명했다. 그는 이란전쟁을 예로 들며 쿠바와의 전쟁 역시 불법적이고 부당할 것이라고 주장했다. 이번 발언은 미국이 쿠바에 대한 군사적 압박을 강화하는 가운데 나왔다. 민주당 내에서도 행정부의 군사행동 가능성에 대한 비판 목소리가 커지고 있다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/12/Photo_Split-45.png?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Ocasio-Cortez warns military intervention in Cuba would result in &#39;more suffering&#39;</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">중국</span>
+          <h2>美 공군, 이란전서 대중 취약점 발견</h2>
+        </div>
+        <p class="summary">뉴욕타임스 보도에 따르면 미 공군의 비밀 연구에서 이란과의 전쟁이 중국을 상대로 한 미군의 군사적 취약점을 드러낸 것으로 나타났다. 공군이 의뢰한 이 연구는 이란전 초기 단계에서 계획, 표적 선정, 통신 등에서 결함이 발견됐다고 밝혔다. 이는 미중 간 잠재적 군사충돌 시 대비태세에 대한 우려를 키우고 있다. 보고서는 비공개로 작성됐으나 일부 내용이 언론에 유출된 것으로 알려졌다. 전문가들은 이번 연구 결과가 미군의 작전 체계 개선 필요성을 보여준다고 평가한다. 국방부는 아직 공식 입장을 내놓지 않았다.</p>
+        <a class="source-card" href="https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/12/AP22232607647690-e1797260130132.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">트럼프</span>
+          <h2>민주당, 트럼프 전방위 조사 채비</h2>
+        </div>
+        <p class="summary">민주당이 트럼프 대통령의 2기 행정부를 전방위로 조사할 채비를 갖추고 있다. 조사 대상은 그의 사업 거래, 자신을 기리는 기념물 건립 계획, 엡스타인 파일 관련 사안 등 광범위하다. 소수당인 민주당은 그동안 여러 차례 자료 제출 요구서를 보냈지만 대부분 응답을 받지 못한 상태다. 민주당 의원들은 내년 의회 권한 확대를 계기로 조사에 속도를 낼 계획이다. 공화당 측은 이를 정치 공세로 규정하며 반발하고 있다. 조사 결과에 따라 2028년 대선 정국에도 영향을 미칠 것으로 예상된다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26350794972606-e1798136262510.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Democrats lay groundwork for investigating Trump from every angle</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">트럼프</span>
+          <h2>트럼프, 대소말리아 송금 금지 추진</h2>
+        </div>
+        <p class="summary">트럼프 대통령이 소말리아로의 자금 송금을 금지하는 방안을 추진하겠다고 발표했다. 그는 소말리아 커뮤니티의 복지 사기 의혹을 근거로 들었다. 트럼프는 바이든 행정부와 민주당이 수십만 명의 소말리아인을 &#39;사기범&#39;으로 받아들여 복지 자금을 수십억 달러 가로챘다고 주장했다. 이번 발표는 이민 정책과 복지 제도에 대한 행정부의 강경 기조를 재확인한 것으로 풀이된다. 구체적인 시행 방안이나 시기는 아직 공개되지 않았다. 소말리아계 미국인 단체들의 반발이 예상된다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831704032-e1798221292674.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">트럼프</span>
+          <h2>클로버샤 &quot;트럼프와 협력하며 맞서야&quot;</h2>
+        </div>
+        <p class="summary">에이미 클로버샤 상원의원이 미네소타 주지사직을 맡으면 트럼프 대통령에 맞서는 동시에 협력도 해야 한다는 입장을 밝혔다. 그는 CNN 인터뷰에서 &#39;두 가지를 다 해야 한다&#39;며 워싱턴에서 쌓은 경험을 언급했다. 클로버샤는 필요할 때는 단호히 맞서야 한다고 강조했다. 이번 발언은 그가 상원을 떠나 주지사로 전환하는 가운데 나왔다. 민주당 내에서는 트럼프 행정부와의 관계 설정을 둘러싼 다양한 전략이 논의되고 있다. 그의 행보는 향후 주 정부와 연방정부 간 관계의 시금석이 될 전망이다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/06/klobucharamy_062326nk01_w.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Klobuchar on working with Trump while defending Minnesota: &#39;You&#39;ve got to do both things&#39;</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">중간선거</span>
+          <h2>휘트머 &quot;여성 주지사 당선, 시대 변화&quot;</h2>
+        </div>
+        <p class="summary">그레첸 휘트머 미시간 주지사가 이번 중간선거에서 역대 최다 여성 주지사가 당선된 것을 두고 미국이 여성 행정 수반을 받아들일 준비가 됐다는 신호라고 평가했다. 그는 과거에는 여성의 행정 리더십에 대한 의구심이 있었지만 이번 선거 결과가 이를 불식시켰다고 말했다. 휘트머는 임기를 마치고 퇴임을 앞두고 있다. 이번 중간선거에서는 여러 주에서 여성 후보들이 주지사에 당선되는 성과를 거뒀다. 전문가들은 이를 2028년 대선을 앞둔 정치 지형 변화의 신호로 해석하고 있다. 민주당 내 여성 정치인들의 입지도 더욱 강화될 전망이다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/state-watch/6303001-whitmer-historic-female-governors/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/09/6a99fdfbe0f181.88581944-e1798390638727.jpeg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Whitmer: Election of Democratic women governors shows US is ready for female executives</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          <span class="tag">중국</span>
+          <h2>中, 우주서 美 공격 가능해졌다</h2>
+        </div>
+        <p class="summary">중국이 최근 우주 요격 시험에 성공하면서 미국을 우주에서 공격할 수 있는 능력을 갖추게 됐다는 분석이 제기됐다. 전문가들은 향후 전쟁이 발발할 경우 첫 교전이 우주에서 벌어질 가능성이 크다고 경고한다. 중국의 우주 군사력 강화는 미국의 위성 및 통신망에 심각한 위협이 될 수 있다. 이번 분석은 중국의 반위성 무기 개발 동향을 근거로 한다. 미국 국방 당국도 중국의 우주 전력 증강에 대한 대응책 마련에 나선 상태다. 양국 간 우주 군비경쟁이 가속화될 것이라는 우려가 커지고 있다.</p>
+        <a class="source-card" href="https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26132644123769.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">China can now attack the US from space</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          
+          <h2>슈미트 &quot;대쿠바 경제제재 유지할 듯&quot;</h2>
+        </div>
+        <p class="summary">에릭 슈미트 상원의원이 쿠바에 대한 미국의 강경 경제제재가 당분간 유지될 가능성이 크다고 밝혔다. 그는 쿠바에서의 군사력 증강이 잠재적 분쟁으로 이어질 수 있다는 우려 속에서 이같이 말했다. 슈미트는 서반구 정세에 대한 미국의 이해관계가 크다면서도 경제적 압박이 우선될 것이라는 취지로 발언했다. 이번 발언은 미국이 쿠바에 대한 군사적 압박 수위를 높이는 가운데 나왔다. 플로리다 등지로의 공군 전력 이동 정황도 포착된 바 있다. 쿠바 정세를 둘러싼 긴장은 당분간 계속될 전망이다.</p>
+        <a class="source-card" href="https://thehill.com/homenews/senate/6303159-eric-schmitt-us-economic-sanctions-cuba/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/09/Closer-Schmitt_092926_AP_Manuel-Balce-Ceneta.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Schmitt says US likely to stick with economic sanctions on Cuba</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="item">
+        <div class="title-card">
+          
+          <h2>백악관 볼룸, 실용적 활용해야</h2>
+        </div>
+        <p class="summary">백악관 스테이트 볼룸 건설이 계속되는 가운데, 이 대형 신축 시설을 다목적 공간으로 활용해야 한다는 제안이 나왔다. 복원된 이스트윙 사무실, 외교 행사장, 현대화된 프레스센터 등을 포함하자는 주장이다. 지지자들은 막대한 예산이 투입된 시설이 단순 행사장에 그쳐서는 안 된다고 강조한다. 이번 논의는 백악관 시설 확장을 둘러싼 논란 속에서 제기됐다. 비판론자들은 공사 비용과 투명성 문제를 지적해왔다. 최종 활용 방안은 아직 확정되지 않은 상태다.</p>
+        <a class="source-card" href="https://thehill.com/opinion/white-house/6302102-white-house-ballroom-purpose/" target="_blank" rel="noopener">
+          <img class="thumb" src="https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26352741147158.jpg?w=900" alt="" loading="lazy">
+          <div class="source-text">
+            <p class="en-title">Make the White House Ballroom work for a living</p>
+            <span class="link">원문 기사 보기 →</span>
+          </div>
+        </a>
+      </article>
+    </div>
+  </div>
+</body>
+</html>
