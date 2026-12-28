@@ -1,115 +1,122 @@
 {
- "date": "2026-12-28",
- "dateline": "Monday, Dec. 28, 2026",
- "short": "Dec. 28",
+ "date": "2026-12-29",
+ "dateline": "Tuesday, Dec. 29, 2026",
+ "short": "Dec. 29",
  "no": "",
- "cand": [
-  {
-   "name": "Ken Salazar",
-   "id": "ken-salazar"
-  },
-  {
-   "name": "Rick Heitzmann",
-   "id": "rick-heitzmann"
-  }
- ],
+ "cand": [],
  "more": [
   {
    "id": "x1",
-   "t": "Senator urges retailers to keep tariff refunds out of executive pay",
-   "d": "A senator called on retailers not to let refunds of tariffs paid flow into executive pay packages.",
-   "kt": "상원의원, 소매업체에 관세 환급금을 임원 보수에 쓰지 말라 촉구",
-   "kd": "한 상원의원이 소매업체들에 환급받은 관세가 임원 보수로 흘러가지 않도록 해야 한다고 촉구했습니다.",
-   "src": "Supply Chain Dive",
+   "t": "Port Houston sets November record as loaded imports jump 28%",
+   "d": "Port Houston handled 379,407 TEUs in November, up 13%, with loaded imports up 28% to 183,817 TEUs.",
+   "kt": "휴스턴항, 11월 물동량 사상 최고…수입 컨테이너 28% 증가",
+   "kd": "휴스턴항은 11월 37만9407TEU를 처리해 13% 늘었고, 적재 수입 컨테이너는 28% 늘어난 18만3817TEU였습니다.",
+   "src": "FreightWaves",
    "date": "Dec. 22",
-   "url": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
+   "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28",
    "g": [
-    "tariffs",
+    "logistics",
     "consumer-demand"
    ]
   },
   {
    "id": "x2",
-   "t": "VTM to take 80% of new JV with Germany's EuroTextiles",
-   "d": "Madurai-based VTM's board approved Shyamala Textiles, a JV with 5 crore rupees of planned paid-up capital.",
-   "kt": "VTM, 독일 유로텍스타일스와 합작사 지분 80% 확보",
-   "kd": "마두라이 소재 VTM 이사회가 합작사 샤말라 텍스타일스 설립을 승인했습니다. 납입자본금은 5크로르 루피로 계획됐습니다.",
-   "src": "Apparel Resources",
-   "date": "Dec. 21",
-   "url": "https://apparelresources.com/business-news/manufacturing/textile-manufacturer-vtm-to-hold-80-stake-in-new-jv-with-germanys-eurotextiles/",
+   "t": "India's exporters brace as EU deforestation rules start Dec. 30",
+   "d": "The rules put an estimated $2.9 billion of Indian exports, mainly coffee, rubber and wood products, under pressure to prove supply chains are deforestation-free.",
+   "kt": "인도 수출업체, 12월 30일 EU 산림벌채 규정 시행에 대비",
+   "kd": "이 규정으로 주로 커피, 고무, 목재 제품인 인도 수출품 약 29억 달러가 공급망의 산림벌채 무관 입증 압박을 받습니다.",
+   "src": "BusinessLine",
+   "date": "Dec. 28",
+   "url": "https://www.thehindubusinessline.com/economy/indias-commodity-exporters-brace-for-eus-deforestation-rules/article71865846.ece",
    "g": [
-    "relocation",
+    "environment",
     "india"
    ]
   },
   {
    "id": "x3",
-   "t": "OpenAI 'wedding' report shows risks of humanizing AI, experts say",
-   "d": "Experts said treating software as responsible can divert attention from the people and firms that design it.",
-   "kt": "오픈AI '결혼식' 보고서, AI 의인화의 위험 보여줘",
-   "kd": "전문가들은 소프트웨어에 책임을 묻는 시각이 이를 설계하고 운영하는 사람과 기업에서 관심을 돌릴 수 있다고 말했습니다.",
+   "t": "17 of 23 Indian textile IPOs trade below listing price",
+   "d": "Textile IPOs raised nearly Rs 2,000 crore in 2026; only six of 23 analysed were in the green, led by Shreedhar Spinners, up 260%.",
+   "kt": "인도 섬유 기업공개 23곳 중 17곳 상장가 밑",
+   "kd": "2026년 섬유 기업공개로 약 2000크로르 루피가 조달됐으나 분석 대상 23곳 중 6곳만 올랐고, 슈리다르 스피너스가 260% 올라 가장 높았습니다.",
+   "src": "Apparel Resources",
+   "date": "Dec. 28",
+   "url": "https://apparelresources.com/business-news/manufacturing/23-textile-ipos-2026-17-trading-red/",
+   "g": [
+    "stocks",
+    "fiber-fabric",
+    "india"
+   ]
+  },
+  {
+   "id": "x4",
+   "t": "Trump leaves open whether he will sign AI chip export bill",
+   "d": "Asked if he would sign the bill, Trump said 'we'll see'; the House passed it 331-0 after a unanimous Senate vote.",
+   "kt": "트럼프, AI 반도체 수출통제법 서명 여부 밝히지 않아",
+   "kd": "서명 여부를 묻자 트럼프 대통령은 '지켜보자'고 답했습니다. 법안은 상원 만장일치에 이어 하원에서 331대 0으로 통과됐습니다.",
    "src": "CNBC",
-   "date": "Dec. 23",
-   "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+   "date": "Dec. 22",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "g": [
+    "export-controls",
+    "ai-chips",
+    "trump"
+   ]
+  },
+  {
+   "id": "x5",
+   "t": "OpenAI and Anthropic end 2026 with a flurry of model releases",
+   "d": "Anthropic unveiled Opus 5.6 and Sonnet 5.6 while OpenAI introduced GPT-6.2 Cyber, a model for finding and patching security holes.",
+   "kt": "오픈AI·앤트로픽, 2026년 말 모델 출시 잇따라",
+   "kd": "앤트로픽은 오퍼스 5.6과 소넷 5.6을, 오픈AI는 GPT-6.2 사이버를 공개하며 연말까지 출시를 이어갔습니다.",
+   "src": "CNBC",
+   "date": "Dec. 22",
+   "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
    "g": [
     "ai-chips"
    ]
   },
   {
-   "id": "x4",
-   "t": "Textile PLI round 4 draws only two applications",
-   "d": "Both are MSMEs; 170 firms picked in rounds one to three had invested Rs 8,117.64 crore as of March 31, 2026.",
-   "kt": "섬유 PLI 4차 접수, 신청 2건에 그쳐",
-   "kd": "두 곳 모두 중소기업입니다. 1~3차에 선정된 170개 사는 2026년 3월 31일까지 8117.64크로르 루피를 투자했습니다.",
-   "src": "Apparel Resources",
-   "date": "Dec. 24",
-   "url": "https://apparelresources.com/business-news/manufacturing/textile-plis-state-scorecard-whos-ahead-whos-lagging/",
-   "g": [
-    "relocation",
-    "india"
-   ]
-  },
-  {
-   "id": "x5",
-   "t": "India's April-November exports rise 15.3% to $645B",
-   "d": "Merchandise exports grew 20.47% to $350.85B and services 9.6% to $294.21B; the government expects momentum to continue in FY27.",
-   "kt": "인도 4~11월 수출 15.3% 늘어 6450억 달러",
-   "kd": "상품 수출은 20.47% 늘어 3508억5000만 달러, 서비스 수출은 9.6% 늘어 2942억1000만 달러였습니다. 정부는 FY27 남은 기간에도 증가세가 이어질 것으로 봅니다.",
-   "src": "BusinessLine",
-   "date": "Dec. 27",
-   "url": "https://www.thehindubusinessline.com/economy/indias-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt/article71861750.ece",
-   "g": [
-    "trade-deals",
-    "india"
-   ]
-  },
-  {
    "id": "x6",
-   "t": "India's FTAs could lift exports $6.6B by FY31, gains hinge on costs",
-   "d": "Deals with the EU, US and Canada could lift exports in key sectors by $6.6 billion by FY31, depending on costs, scale and compliance.",
-   "kt": "인도 FTA, FY31까지 수출 66억 달러 늘릴 수 있으나 비용이 관건",
-   "kd": "EU, 미국, 캐나다와의 협정으로 핵심 분야 수출이 FY31까지 66억 달러 늘 수 있지만, 성과는 비용, 규모, 규정 준수에 달려 있습니다.",
-   "src": "Business Standard",
-   "date": "Dec. 24",
-   "url": "https://www.business-standard.com/economy/news/competitiveness-not-tariffs-alone-to-drive-gains-from-india-s-ftas-126122401202_1.html",
+   "t": "Vietnam pauses exit bans for some tax debtors until mid-2028",
+   "d": "Tax authorities will stop imposing exit bans on taxpayers who no longer operate at their registered addresses until June 30, 2028.",
+   "kt": "베트남, 일부 체납자 출국금지 2028년 중반까지 유예",
+   "kd": "세무당국은 등록 주소에서 영업하지 않는 납세자에 대한 출국금지를 2028년 6월 30일까지 부과하지 않습니다.",
+   "src": "VnExpress International",
+   "date": "Dec. 26",
+   "url": "https://e.vnexpress.net/news/business/economy/vietnam-pauses-travel-restrictions-for-certain-tax-debtors-until-mid-2028-5160487.html",
    "g": [
-    "trade-deals",
-    "india"
+    "consumer-demand",
+    "vietnam"
+   ]
+  },
+  {
+   "id": "x7",
+   "t": "Vietnam's billionaires grow $12.6B richer in 2026",
+   "d": "Six billionaires hold $51.8 billion, up from five with $39.2 billion; Vingroup shares are up 39.6% this year.",
+   "kt": "베트남 억만장자 재산 올해 126억 달러 증가",
+   "kd": "억만장자 6명의 재산은 518억 달러로, 지난해 말 5명 392억 달러에서 늘었습니다. 빈그룹 주가는 올해 39.6% 올랐습니다.",
+   "src": "VnExpress International",
+   "date": "Dec. 25",
+   "url": "https://e.vnexpress.net/news/business/billionaires/vietnamese-billionaires-grow-12-6b-richer-in-2026-5160052.html",
+   "g": [
+    "stocks",
+    "vietnam"
    ]
   }
  ],
  "today": [
   {
-   "t": "USTR eyes Section 301 duties on Cambodia, India, China",
+   "t": "U.S. and China extend trade truce to July 10",
    "id": "t1"
   },
   {
-   "t": "India's textile ministry plans wider exporter base",
-   "id": "s1"
+   "t": "Container rates rise 3% on tariff, demand fears",
+   "id": "t3"
   },
   {
-   "t": "Google adds Gemini guardrails on cryptography",
-   "id": "b1"
+   "t": "ASML to lobby against U.S. chip export bill",
+   "id": "b2"
   }
  ],
  "sections": [
@@ -119,56 +126,62 @@
    "items": [
     {
      "id": "m1",
-     "t": "Wall Street rises in Christmas Eve trading, Dow up 0.86%",
-     "d": "The S&P 500 gained 0.71% to 7,430.93 and the Nasdaq rose 0.63% on Dec. 24; CNBC's Investing Club said the rally lifted its holdings.",
+     "t": "U.S. stocks slip as chip export worries weigh on Monday",
+     "d": "The S&P 500 fell 0.16% to 7,418.97, the Nasdaq 0.38% and the Dow 0.11% on Dec. 28, with CNBC's Investing Club calling it a 'double-whammy' for stocks.",
      "b": [
-      "U.S. stocks rose in the shortened Christmas Eve session. The S&P 500 gained 0.71% to 7,430.93, the Nasdaq Composite rose 0.63% to 25,187.15 and the Dow Jones Industrial Average added 0.86% to 50,539.15, according to market data through Dec. 24.",
-      "CNBC's Investing Club said the rally lifted the stocks in its portfolio and that it was not worried about a setback for Meta's glasses. Meta shares rose 0.91% to $736.89 on the day, while Microsoft gained 1.4% and Alphabet 1.21%.",
-      "Thursday's close is the latest U.S. trading data available for this issue. Retail names were mixed, with Walmart up 1.1% and Kohl's down 3.17%, a reminder that apparel buyers' stocks do not always move with the broader market."
+      "U.S. stocks ended lower on Monday. The S&P 500 slipped 0.16% to 7,418.97, the Nasdaq Composite lost 0.38% to 25,090.63 and the Dow Jones Industrial Average eased 0.11% to 50,481.92, according to the latest market data for Dec. 28.",
+      "CNBC's Investing Club headlined its afternoon update 'Stocks are hit with a double-whammy.' CNBC's market coverage said chip stocks were pressured by export curbs and that defense shares gained after the U.S. strike on Cuba.",
+      "Big tech was mostly lower, with Meta down 1.06%, Alphabet down 0.94% and Tesla down 1.95%. Retail names were firmer: Target rose 2.67%, Kohl's 2.91% and Abercrombie 3.57%, while Walmart slipped 0.3%."
      ],
-     "kt": "크리스마스 이브 월가 상승, 다우 0.86% 올라",
+     "kt": "미국 증시, 반도체 수출 우려에 월요일 하락",
      "kb": [
-      "미국 증시는 단축 거래된 크리스마스 이브 장에서 올랐습니다. S&P 500은 0.71% 오른 7430.93, 나스닥 종합지수는 0.63% 오른 2만5187.15, 다우존스 산업평균지수는 0.86% 오른 5만539.15로 12월 24일 장을 마쳤습니다.",
-      "CNBC 투자 클럽은 이번 상승이 포트폴리오 종목들을 끌어올렸으며 메타 안경의 부진은 걱정하지 않는다고 밝혔습니다. 이날 메타 주가는 0.91% 오른 736.89달러였고 마이크로소프트는 1.4%, 알파벳은 1.21% 올랐습니다.",
-      "목요일 종가가 이번 호에서 확인되는 가장 최근의 미국 거래 자료입니다. 소매주는 엇갈려 월마트는 1.1% 오르고 콜스는 3.17% 내렸습니다. 의류 바이어 기업의 주가가 항상 시장 전체와 같이 움직이는 것은 아니라는 점을 보여줍니다."
+      "미국 증시는 월요일 하락 마감했습니다. S&P 500은 0.16% 내린 7418.97, 나스닥 종합지수는 0.38% 내린 2만5090.63, 다우존스 산업평균지수는 0.11% 내린 5만481.92로 12월 28일 장을 마쳤습니다.",
+      "CNBC 투자 클럽은 오후 시황 제목을 '증시가 이중 악재를 맞았다'로 달았습니다. CNBC 시황 보도는 수출 규제로 반도체주가 눌렸고 미국의 쿠바 공격 이후 방산주가 올랐다고 전했습니다.",
+      "대형 기술주는 대체로 내려 메타가 1.06%, 알파벳이 0.94%, 테슬라가 1.95% 하락했습니다. 소매주는 강세여서 타깃이 2.67%, 콜스가 2.91%, 애버크롬비가 3.57% 올랐고 월마트는 0.3% 내렸습니다."
      ],
      "src": "CNBC",
-     "date": "Dec. 24",
-     "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+     "date": "Dec. 28",
+     "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
      "g": [
       "stocks",
-      "consumer-demand"
+      "ai-chips"
      ],
      "sym": [
       "^GSPC",
       "^IXIC",
       "^DJI",
-      "META"
-     ]
+      "TGT",
+      "KSS"
+     ],
+     "v": {
+      "id": "blIPchLPAmA",
+      "title": "Market Midday: Stocks Lower, Defense Stocks Gain on Cuba Strike, Chip Export Controls"
+     }
     },
     {
      "id": "m2",
-     "t": "Santa rally hopes meet chip export worries, CNBC club says",
-     "d": "Wall Street hopes for a year-end rally, but CNBC's Investing Club says it is looking for opportunities outside tech as chip export concerns weigh.",
+     "t": "Dollar slips against the dong; dollar index up nearly 8% in 2026",
+     "d": "Vietcombank sold dollars at VND26,070, down 0.11%; the dollar index held at 106.13 and is heading for its best year since 2022.",
      "b": [
-      "Wall Street is hoping for a year-end Santa Claus rally, but CNBC's Investing Club said concerns about chip export controls are colliding with that hope. The club said it continues to look for opportunities outside of technology as it positions its portfolio.",
-      "Chip shares came under pressure after the House passed a bill tightening AI export controls, CNBC reported earlier. Nvidia closed at $141.83 on Dec. 24, up 0.72%, while Taiwan Semiconductor fell 0.5% to $348.11."
+      "The U.S. dollar weakened against the Vietnamese dong on Monday. Vietcombank sold the greenback at VND26,070, down 0.11% over the weekend, while the rate at unofficial exchange points fell 0.15% to around VND26,280.",
+      "Globally, the dollar index, which tracks the currency against the euro and five other peers, was steady at 106.13. It is up nearly 8% in 2026 and heading for its best year since 2022, Reuters reported.",
+      "The euro added 0.2% to $1.0705 but is on course for a 8.9% loss this year, its worst since 2015. The yen strengthened 0.1% to 161.955 per dollar, and sterling fell 0.3% to $1.27865."
      ],
-     "kt": "산타 랠리 기대, 반도체 수출 우려와 충돌",
+     "kt": "달러, 동화 대비 하락…달러지수는 올해 8% 가까이 상승",
      "kb": [
-      "월가는 연말 산타 랠리를 기대하고 있지만 반도체 수출 통제 우려가 이 기대와 부딪히고 있다고 CNBC 투자 클럽이 밝혔습니다. 클럽은 포트폴리오를 조정하면서 기술주 밖에서 기회를 계속 찾고 있다고 설명했습니다.",
-      "CNBC는 앞서 하원이 AI 수출 통제를 강화하는 법안을 통과시킨 뒤 반도체주가 압박을 받았다고 전했습니다. 엔비디아는 12월 24일 0.72% 오른 141.83달러로 마감했고 TSMC는 0.5% 내린 348.11달러였습니다."
+      "미국 달러는 월요일 베트남 동화 대비 약세를 보였습니다. 비엣콤은행의 달러 매도가는 주말 동안 0.11% 내린 2만6070동이었고, 비공식 환전소 시세는 0.15% 내린 2만6280동 안팎이었습니다.",
+      "세계 시장에서 유로 등 주요 6개 통화 대비 달러 가치를 나타내는 달러지수는 106.13에서 보합이었습니다. 올해 8% 가까이 올라 2022년 이후 가장 좋은 한 해를 향하고 있다고 로이터는 전했습니다.",
+      "유로는 0.2% 올라 1.0705달러가 됐지만 올해 8.9% 하락해 2015년 이후 최악의 해를 맞을 전망입니다. 엔은 0.1% 올라 달러당 161.955엔, 파운드는 0.3% 내려 1.27865달러였습니다."
      ],
-     "src": "CNBC",
-     "date": "Dec. 27",
-     "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+     "src": "VnExpress International",
+     "date": "Dec. 28",
+     "url": "https://e.vnexpress.net/news/business/markets/dollar-slides-against-dong-5160994.html",
      "g": [
-      "stocks",
-      "export-controls"
+      "currency"
      ],
      "sym": [
-      "NVDA",
-      "TSM"
+      "DX-Y.NYB",
+      "VND=X"
      ]
     }
    ]
@@ -179,75 +192,78 @@
    "items": [
     {
      "id": "t1",
-     "t": "USTR proposes new Section 301 duties on Cambodia, India, China",
-     "d": "USTR found excess-capacity policies in Cambodia, India and China actionable and proposed added duties on all their products, with a hearing.",
+     "t": "U.S. and China extend trade truce by six months to July 10",
+     "d": "Bessent and Greer said the truce that was due to expire Jan. 10 now runs to July 10, while Trump weighs a bill tightening AI chip export controls.",
      "b": [
-      "The U.S. Trade Representative determined in Dec. 3 notices that Cambodia's acts, policies and practices on structural excess capacity and production in manufacturing sectors are unreasonable and burden U.S. commerce, making them actionable under Section 301 of the Trade Act of 1974.",
-      "For Cambodia, USTR proposes additional duties on all products, except as provided in the notice. Parallel notices reached the same finding for India and China, proposing duties on all products of China and up to all products of India.",
-      "USTR is seeking public comment on the proposed action and will hold a public hearing. Cambodia is a significant apparel supplier, so a final duty could change the cost gap between Cambodian and Vietnamese garments for U.S. buyers."
+      "The U.S. and China agreed on Dec. 23 to extend their trade truce by six months. Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said the agreement, set to expire Jan. 10, now runs through July 10, which 'avoids unnecessary disruption to the economy.'",
+      "President Donald Trump said both sides would avoid further escalation on tariffs. He has not committed to signing bipartisan legislation that would limit approvals of advanced AI chip sales to China. China's Commerce Ministry threatened retaliation, and Reuters reported Beijing was weighing broader rare-earth export limits.",
+      "The original truce, struck in October 2025, eased U.S. trade restrictions in return for easing of China's critical-mineral curbs. Tariffs on Chinese goods had climbed as high as 145% before it. This is the second extension since September."
      ],
-     "kt": "USTR, 캄보디아·인도·중국에 301조 추가 관세 제안",
+     "kt": "미중, 무역 휴전 6개월 연장해 7월 10일까지",
      "kb": [
-      "미국 무역대표부(USTR)는 12월 3일 공고에서 캄보디아의 제조업 구조적 과잉 생산 관련 행위와 관행이 부당하며 미국 상업에 부담을 준다고 판단했습니다. 무역법 301조에 따라 조치가 가능하다는 결론입니다.",
-      "캄보디아에 대해서는 공고에 명시된 예외를 제외한 모든 제품에 추가 관세를 부과하는 방안을 제안했습니다. 인도와 중국에도 같은 판단을 내렸고, 중국은 모든 제품에, 인도는 최대 모든 제품에 추가 관세를 제안했습니다.",
-      "USTR은 제안된 조치에 대한 의견을 받고 공청회를 열 예정입니다. 캄보디아는 주요 의류 공급국이어서 최종 관세가 확정되면 미국 바이어 입장에서 캄보디아산과 베트남산 의류의 가격 격차가 달라질 수 있습니다."
+      "미국과 중국은 12월 23일 무역 휴전을 6개월 연장하기로 했습니다. 스콧 베선트 재무장관과 제이미슨 그리어 무역대표부 대표는 1월 10일 만료 예정이던 합의를 7월 10일까지 늘린다고 밝혔고, 경제에 불필요한 혼란을 피하기 위한 것이라고 설명했습니다.",
+      "트럼프 대통령은 양측이 관세를 둘러싼 추가 확전을 피할 것이라고 말했습니다. 다만 중국에 대한 첨단 AI 반도체 판매 승인을 제한하는 초당적 법안에는 서명 여부를 밝히지 않았습니다. 중국 상무부는 보복을 경고했고, 로이터는 베이징이 희토류 수출 제한 확대를 검토 중이라고 전했습니다.",
+      "2025년 10월 체결된 기존 휴전은 미국이 무역 제한을 완화하는 대신 중국이 핵심 광물 규제를 푸는 내용이었습니다. 그 전에는 중국산 제품 관세가 최대 145%까지 올랐습니다. 9월 이후 두 번째 연장입니다."
      ],
-     "src": "Federal Register",
-     "date": "Dec. 3",
-     "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+     "src": "CNBC",
+     "date": "Dec. 23",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
      "g": [
-      "tariffs",
       "trade-deals",
-      "cambodia",
-      "india",
-      "china"
+      "export-controls",
+      "china",
+      "bessent",
+      "greer"
+     ],
+     "sym": [
+      "NVDA"
      ]
     },
     {
      "id": "t2",
-     "t": "Salazar warns U.S. trade policy risks pushing Mexico, Canada to China",
-     "d": "The former ambassador to Mexico said tariff uncertainty and no 16-year USMCA extension weaken North America's competitiveness.",
+     "t": "India signs EU deal after U.S. pact, targets $2 trillion in exports",
+     "d": "Modi's EU agreement covers 99.5% of India's exports to the bloc; Nomura says the 17% U.S. tariff on Indian goods beats several Asian rivals.",
      "b": [
-      "Former U.S. Ambassador to Mexico Ken Salazar warned on Dec. 22 that tariff and trade-deal uncertainty could drive Mexico and Canada toward closer economic ties with China. He spoke at a webinar hosted by the United States Hispanic Business Council, FreightWaves reported.",
-      "Salazar noted that the Trump administration declined to commit to a 16-year extension of the USMCA during its 2026 joint review. He said companies need long-term legal certainty to invest, and that annual reviews make capital spending harder to justify.",
-      "Mexico remains the largest U.S. trading partner, with bilateral commerce near $1 trillion a year. Salazar urged investment in border infrastructure and security, and said the next six months \"will define this future for us for the next century.\""
+      "Indian Prime Minister Narendra Modi signed a free trade agreement with the European Union, days after a Canada deal and an interim U.S. pact. Modi said the EU agreement gives preferential access to 99.5% of India's exports to the bloc.",
+      "Nomura expects the 17% U.S. levy on Indian goods, lower than for several Asian competitors, to bring longer-term advantages, though final U.S. tariffs lock in only after ratification. India targets $2 trillion in exports by 2031, from under $1 trillion last fiscal year.",
+      "Analysts said gains will take time: State Street sees the 'aha moment' around 2030, and growth depends on how well local firms use the access. For Vietnam's garment makers, India's lower U.S. rate is a competitive point to watch."
      ],
-     "kt": "살라사르 \"美 무역정책, 멕시코·캐나다를 중국 쪽으로 밀 수 있다\"",
+     "kt": "인도, 미국 합의 이어 EU와 협정 체결…수출 2조 달러 목표",
      "kb": [
-      "켄 살라사르 전 주멕시코 미국대사는 12월 22일 관세와 무역협정의 불확실성이 멕시코와 캐나다를 중국과의 경제 협력 쪽으로 이끌 수 있다고 경고했습니다. 미국히스패닉기업협의회 웨비나에서 한 발언이라고 프레이트웨이브스가 전했습니다.",
-      "살라사르 전 대사는 트럼프 행정부가 2026년 USMCA 공동 검토에서 16년 연장 약속을 하지 않았다고 짚었습니다. 기업이 투자하려면 장기적인 법적 확실성이 필요하고, 매년 검토하면 설비 투자를 정당화하기 어렵다고 말했습니다.",
-      "멕시코는 여전히 미국 최대 교역 상대국으로 양국 교역액이 연 1조 달러에 가깝습니다. 살라사르 전 대사는 국경 인프라와 치안에 대한 투자를 촉구하며 앞으로 6개월이 다음 100년을 좌우할 것이라고 말했습니다."
+      "나렌드라 모디 인도 총리는 캐나다 합의와 미국과의 잠정 합의에 이어 유럽연합과 자유무역협정에 서명했습니다. 모디 총리는 이번 협정으로 EU로 가는 인도 수출품의 99.5%가 특혜 시장 접근을 받는다고 밝혔습니다.",
+      "노무라는 인도산 제품에 대한 미국의 17% 관세가 일부 아시아 경쟁국보다 낮아 장기적으로 유리하다고 봤습니다. 다만 미국 관세는 비준 이후 확정됩니다. 인도는 지난 회계연도 1조 달러 미만이던 수출을 2031년까지 2조 달러로 늘리는 것이 목표입니다.",
+      "전문가들은 성과가 나타나기까지 시간이 걸린다고 말했습니다. 스테이트스트리트는 2030년경을 분기점으로 보며, 성장은 현지 기업이 시장 접근을 얼마나 활용하느냐에 달렸다고 했습니다. 베트남 봉제업체로서는 인도의 낮은 미국 관세율이 지켜볼 경쟁 요소입니다."
      ],
-     "src": "FreightWaves",
-     "date": "Dec. 27",
-     "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
+     "src": "CNBC",
+     "date": "Dec. 17",
+     "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
      "g": [
       "trade-deals",
       "tariffs",
-      "mexico",
-      "us",
-      "china"
+      "india"
      ]
     },
     {
      "id": "t3",
-     "t": "White House warns chip export bill could trigger China move on Taiwan",
-     "d": "The Hill reported on Dec. 27 that the White House warned a bill tightening chip exports could provoke a Chinese attack on Taiwan.",
+     "t": "Asia-U.S. container rates rise 3% to $6,811 on tariff and demand fears",
+     "d": "Rates rose on all four major trans-Pacific lanes; Asia-U.S. East Coast hit $8,616 per FEU as shippers frontload ahead of possible February tariffs.",
      "b": [
-      "The Hill reported on Dec. 27 that the White House has warned that a bill to tighten chip exports could trigger a Chinese attack on Taiwan. The report's full text was not available for this issue. Separately, CNBC reported that President Trump left open whether he would sign an AI chip export control bill."
+      "Container rates rose again on all four major trans-Pacific export lanes, Freightos said. Asia-U.S. West Coast prices rose 3% to $6,811 per forty-foot container, and Asia-U.S. East Coast rates also rose 3%, to $8,616. Daily prices this week are already about $500 higher.",
+      "Freightos said shippers may be frontloading cargo ahead of possible tariff increases in February tied to the Section 301 report, on top of pre-Lunar New Year demand. Carriers have announced increases of $1,000 per FEU or more for the new year.",
+      "Asia-North Europe rates rose 1% to $4,497 and Asia-Mediterranean rose 4% to $7,311. Freightos expects congestion in the Far East to worsen over the Lunar New Year period, with volatility likely around the Jan. 10 truce deadline."
      ],
-     "kt": "백악관 \"반도체 수출 법안, 중국의 대만 공격 부를 수 있어\"",
+     "kt": "아시아발 미국행 컨테이너 운임 3% 올라 6811달러",
      "kb": [
-      "더힐은 12월 27일 백악관이 반도체 수출을 강화하는 법안이 중국의 대만 공격을 촉발할 수 있다고 경고했다고 보도했습니다. 이번 호에서는 기사 전문을 확인하지 못했습니다. 별도로 CNBC는 트럼프 대통령이 AI 반도체 수출 통제 법안에 서명할지 여부를 열어 두고 있다고 전했습니다."
+      "프레이토스에 따르면 컨테이너 운임은 태평양 횡단 4개 주요 수출 항로에서 모두 올랐습니다. 아시아발 미 서안 운임은 40피트 컨테이너당 3% 오른 6811달러, 동안 운임도 3% 올라 8616달러였습니다. 이번 주 일일 운임은 이미 약 500달러 더 높습니다.",
+      "프레이토스는 설 연휴 전 수요에 더해 301조 보고서와 관련해 2월에 관세가 오를 가능성에 대비해 화주들이 물량을 앞당겨 보내고 있을 수 있다고 밝혔습니다. 선사들은 새해에 컨테이너당 1000달러 이상 인상을 발표했습니다.",
+      "아시아발 북유럽 운임은 1% 오른 4497달러, 지중해행은 4% 오른 7311달러였습니다. 프레이토스는 설 연휴 기간 극동 항만 혼잡이 심해질 것으로 보며, 1월 10일 휴전 시한 전후로 변동성이 클 것으로 내다봤습니다."
      ],
-     "src": "The Hill",
-     "date": "Dec. 27",
-     "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
+     "src": "FreightWaves",
+     "date": "Dec. 23",
+     "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
      "g": [
-      "export-controls",
-      "ai-chips",
-      "china",
-      "us"
+      "logistics",
+      "tariffs"
      ]
     }
    ]
@@ -258,75 +274,74 @@
    "items": [
     {
      "id": "s1",
-     "t": "India's textile ministry plans wider exporter base for $100B target",
-     "d": "The ministry wants to treble textile and apparel exports to $100 billion by 2030, starting with 2.62 lakh firms holding export codes in textiles.",
+     "t": "Primark-backed review: Bangladesh garment helpline works, with gaps",
+     "d": "The Remedy Project's review of the Amader Kotha Helpline found high satisfaction but said complex cases and anti-retaliation safeguards need work.",
      "b": [
-      "India's Textiles Ministry is drafting a strategy to treble textile and apparel exports to $100 billion by 2030, BusinessLine reported. The plan uses the Importer Exporter Code database to push existing exporters to scale up, turn intermittent exporters into regular suppliers and bring in new players.",
-      "The ministry has identified 2.62 lakh entities with export codes that list textiles as their main business, many of which export little or not at all. It plans a district-level mobilisation programme covering 200 districts, split between 100 champion and 100 aspirational districts.",
-      "It is also working with the Indian Institute of Foreign Trade on training modules specific to products and countries, and will help exporters with compliance and standards. The push runs alongside a Commerce Department outreach on free trade agreements expected to start in January 2027."
+      "A Primark-commissioned evaluation of the Amader Kotha Helpline, an independent channel for Bangladesh garment workers to raise safety and labour concerns, found users generally regard it as effective and timely. The Remedy Project, part of Diginex, carried out the review.",
+      "The report, 'From Grievance to Meaningful Remedy,' assessed the helpline against the UN Guiding Principles on Business and Human Rights. It found high satisfaction and timely resolution among surveyed users, but said outcomes could improve where cases need more involved remediation.",
+      "Recommended fixes include giving workers a greater role in shaping solutions and strengthening safeguards against retaliation. Primark's Vishal Gadhavi said the company will use the findings to strengthen its work with brands, factories and grievance operators."
      ],
-     "kt": "인도 섬유부, 1000억 달러 목표 위해 수출업체 저변 확대",
+     "kt": "프라이마크 의뢰 평가, 방글라데시 봉제 근로자 상담전화 효과적이나 보완 필요",
      "kb": [
-      "인도 섬유부는 섬유·의류 수출을 2030년까지 세 배인 1000억 달러로 늘리기 위한 전략을 마련하고 있다고 비즈니스라인이 전했습니다. 수출입 코드 데이터베이스로 기존 수출업체의 규모 확대를 유도하고, 간헐적 수출업체를 정규 공급업체로 만들며 신규 업체를 끌어들이겠다는 구상입니다.",
-      "섬유부는 섬유를 주력 업종으로 신고한 수출 코드 보유 업체 26만2000곳을 확인했는데, 상당수는 수출이 적거나 전혀 없습니다. 우수 지역 100곳과 육성 지역 100곳 등 200개 지역을 대상으로 지역 단위 홍보 프로그램을 추진합니다.",
-      "인도 대외무역대학과 제품별, 국가별 수출 교육 과정도 개발하고 규정 준수와 표준 대응도 지원할 계획입니다. 2027년 1월 시작 예정인 상무부의 자유무역협정 활용 홍보와 병행됩니다."
+      "프라이마크가 의뢰한 평가에서 방글라데시 봉제 근로자가 안전과 노동 문제를 제기하는 독립 채널인 '아마데르 코타' 상담전화를 이용자들이 대체로 효과적이고 신속하다고 본다는 결과가 나왔습니다. 평가는 디진엑스 산하 리메디 프로젝트가 맡았습니다.",
+      "보고서 '불만에서 의미 있는 구제로'는 유엔 기업과 인권 이행원칙에 따라 상담전화를 평가했습니다. 조사 대상 이용자의 만족도가 높고 처리도 제때 이뤄졌지만, 더 복잡한 구제가 필요한 사례에서는 결과를 개선할 여지가 있다고 지적했습니다.",
+      "개선안으로는 해결책을 정하는 데 근로자의 역할을 키우고 보복 방지 장치를 강화하는 것이 제시됐습니다. 프라이마크의 비샬 가드하비는 이번 결과를 바탕으로 브랜드, 공장, 상담전화 운영 주체의 협력을 강화하겠다고 밝혔습니다."
      ],
-     "src": "BusinessLine",
-     "date": "Dec. 27",
-     "url": "https://www.thehindubusinessline.com/economy/textile-ministry-eyes-wider-exporter-base-to-achieve-100-billion-target-leverage-ftas/article71862233.ece",
+     "src": "Just Style",
+     "date": "Dec. 23",
+     "url": "https://www.just-style.com/news/bangladesh-garment-workers-helpline/",
      "g": [
-      "trade-deals",
-      "fiber-fabric",
-      "india"
+      "factory-labor",
+      "forced-labor-dd",
+      "bangladesh"
      ],
      "tag": "Asia"
     },
     {
      "id": "s2",
-     "t": "Sri Lanka trains exporters for EU packaging rules covering apparel",
-     "d": "The EU packaging regulation applies from Aug. 12, 2026, and Sri Lanka's export board trained exporters and SMEs to keep EU market access.",
+     "t": "U.S. apparel spending flat in 2026 as resale grows 22%",
+     "d": "Consumer Edge says resale was the fastest-growing category for a second year, while footwear and athletic apparel fell for a third straight year.",
      "b": [
-      "Sri Lanka's Export Development Board held a training programme to help exporters and small firms comply with new European Union packaging and waste rules, EconomyNext reported. The EU's Regulation (EU) 2025/40 applies from Aug. 12, 2026.",
-      "The rules affect Sri Lankan exports including food, beverages, tea, spices, rubber products, apparel and other consumer goods. Bureau Veritas experts explained requirements, including those taking effect in 2028 and 2030, plus food-contact standards, environmental claims and certification.",
-      "EDB Chairman Mangala Wijesinghe said compliance is important to maintain access to the EU market. Any garment maker selling into Europe, including those in Vietnam, falls under the same regulation."
+      "U.S. apparel spending was flat in 2026 while resale grew 22%, making it the sector's fastest-growing category for a second year, according to Consumer Edge's report 'Apparel Industry Report: Heading into 2027.' Vinted grew from a minimal U.S. presence to about a quarter of resale spending.",
+      "Weakness was most pronounced in footwear, athletic apparel, fast fashion and plus-size clothing. Footwear and athletic apparel spending declined for a third consecutive year, with Nike and Lululemon weighing on the category.",
+      "Households earning at least $150,000 shifted toward value brands: Quince doubled its share of family apparel spending to about 7%, and Uniqlo gained nearly two points of fast-fashion share. Consumer Edge's Michael Gunther said shoppers are choosing differently, not standing still."
      ],
-     "kt": "스리랑카, 수출업체에 EU 포장 규정 교육",
+     "kt": "미국 의류 지출 올해 제자리, 중고 거래는 22% 성장",
      "kb": [
-      "스리랑카 수출개발청(EDB)이 수출업체와 중소기업의 EU 포장·폐기물 규정 준수를 돕는 교육을 열었다고 이코노미넥스트가 전했습니다. EU 규정(Regulation (EU) 2025/40)은 2026년 8월 12일부터 적용됩니다.",
-      "이 규정은 식품, 음료, 차, 향신료, 고무 제품, 의류 등 스리랑카의 수출 품목에 영향을 줍니다. 베리타스 전문가들이 2028년과 2030년에 시행되는 요건, 식품 접촉 소재 기준, 환경 표시와 인증을 설명했습니다.",
-      "망갈라 위제싱헤 EDB 회장은 EU 시장 접근을 유지하려면 규정 준수가 중요하다고 강조했습니다. 베트남을 포함해 유럽에 판매하는 모든 봉제업체가 같은 규정의 적용을 받습니다."
+      "컨슈머 엣지의 보고서 '2027년을 향한 의류 산업 보고서'에 따르면 올해 미국 의류 지출은 제자리였고 중고 거래는 22% 늘어 2년 연속 가장 빠르게 성장한 분야가 됐습니다. 빈티드는 미국 내 존재감이 미미했다가 중고 지출의 약 4분의 1을 차지하게 됐습니다.",
+      "부진은 신발, 애슬레틱 의류, 패스트패션, 플러스사이즈 의류에서 두드러졌습니다. 신발과 애슬레틱 의류 지출은 3년 연속 줄었고 나이키와 룰루레몬이 이 분야에 부담이 됐습니다.",
+      "연소득 15만 달러 이상 가구는 가성비 브랜드로 옮겨 갔습니다. 퀸스는 가족 의류 지출 점유율이 약 7%로 두 배가 됐고 유니클로는 패스트패션 점유율이 2%포인트 가까이 올랐습니다. 마이클 건터는 소비자가 멈춘 것이 아니라 다르게 선택하고 있다고 말했습니다."
      ],
-     "src": "EconomyNext",
-     "date": "Dec. 25",
-     "url": "https://economynext.com/sri-lanka-trains-exporters-to-comply-with-new-eu-packaging-rules-293728/",
+     "src": "Just Style",
+     "date": "Dec. 22",
+     "url": "https://www.just-style.com/news/us-apparel-resale-spending/",
      "g": [
-      "environment",
-      "trade-deals",
-      "sri-lanka",
-      "eu"
+      "consumer-demand",
+      "brand-results"
      ],
-     "tag": "Asia"
+     "tag": "Americas"
     },
     {
      "id": "s3",
-     "t": "India plans month-long FTA outreach from Jan. 5 for exporters",
-     "d": "Commerce will run workshops until Feb. 5 in clusters including Tirupur and Ludhiana; a presentation goes to the Council of Ministers on Dec. 30.",
+     "t": "India eases Textile PLI rules after only two Round 4 applications",
+     "d": "Minimum turnover drops to Rs 100 crore and the tenure runs to FY2033-34; both applicants so far are MSMEs.",
      "b": [
-      "India's Commerce Department plans a month-long outreach programme from Jan. 5, 2027, to familiarise exporters with the market access benefits of free trade agreements, an official told Business Standard. Workshops and outreach sessions will run until Feb. 5.",
-      "The focus is on export clusters such as Tirupur in Tamil Nadu, Bhadohi in Uttar Pradesh and Ludhiana in Punjab. Indian missions abroad will join by video conference, and industry associations will be encouraged to take business delegations to partner countries.",
-      "Since 2021 India has implemented deals with the UAE, Australia, EFTA, Oman, the UK, New Zealand and Mauritius, and has signed one with the EU. Preferential access for textiles and apparel is expected to make Indian goods more competitive against rivals such as Vietnam and Bangladesh."
+      "India's Ministry of Textiles made three changes to the fourth round of its PLI scheme after receiving only two applications as of Dec. 17. Both applicants are MSMEs, the group the revised rules aim to attract. The portal closes Dec. 31.",
+      "The minimum turnover under Part 2 falls from Rs 200 crore to Rs 100 crore, about $10.8 million, while the Rs 50 crore minimum investment is unchanged. The tenure for Round 4 companies is extended to FY2033-34.",
+      "Beneficiaries of the first three rounds can now migrate to Round 4 under conditions. Those rounds selected 170 companies, including 89 MSMEs. The scheme was approved in September 2021 with an outlay of Rs 10,683 crore for man-made fibre apparel, fabrics and technical textiles."
      ],
-     "kt": "인도, 1월 5일부터 한 달간 수출업체 대상 FTA 홍보",
+     "kt": "인도, 섬유 PLI 4차 신청 2건에 그쳐 규정 완화",
      "kb": [
-      "인도 상무부는 2027년 1월 5일부터 한 달간 수출업체에 자유무역협정의 시장 접근 혜택을 알리는 홍보 프로그램을 운영할 계획이라고 한 당국자가 비즈니스스탠더드에 말했습니다. 워크숍과 홍보 행사는 2월 5일까지 이어집니다.",
-      "타밀나두의 티루푸르, 우타르프라데시의 바도히, 펀자브의 루디아나 등 수출 산업 단지가 중심입니다. 해외 공관이 화상회의로 참여하고, 업계 단체는 협정 체결국에 사절단을 보내도록 권장됩니다.",
-      "인도는 2021년 이후 UAE, 호주, EFTA, 오만, 영국, 뉴질랜드, 모리셔스와의 협정을 시행했고 EU와는 협정에 서명했습니다. 섬유와 의류 등에 대한 우대 시장 접근으로 베트남, 방글라데시 같은 경쟁국보다 인도 제품의 경쟁력이 높아질 것으로 기대됩니다."
+      "인도 섬유부는 12월 17일 기준 신청이 2건에 그치자 PLI 4차 접수에 세 가지 변경을 도입했습니다. 두 신청자 모두 개정 규정이 겨냥한 중소기업입니다. 접수 포털은 12월 31일까지 열려 있습니다.",
+      "2부 최소 매출 요건은 200크로르 루피에서 100크로르 루피로 낮아졌고 약 1076만 달러에 해당합니다. 최소 투자 요건 50크로르 루피는 그대로입니다. 4차 승인 기업의 사업 기간은 2033~34 회계연도까지 늘어났습니다.",
+      "1~3차 수혜 기업은 조건을 충족하면 4차로 옮길 수 있습니다. 1~3차에서는 중소기업 89곳을 포함해 170개 기업이 선정됐습니다. 이 제도는 2021년 9월 1만683크로르 루피 규모로 승인돼 합성섬유 의류, 원단, 기술 섬유를 지원합니다."
      ],
-     "src": "Business Standard",
-     "date": "Dec. 27",
-     "url": "https://www.business-standard.com/economy/news/govt-plans-nationwide-fta-outreach-from-january-5-to-boost-export-gains-126122700250_1.html",
+     "src": "Apparel Resources",
+     "date": "Dec. 28",
+     "url": "https://apparelresources.com/business-news/manufacturing/textile-pli-scheme-gets-3-rule-changes-lukewarm-response-round-4/",
      "g": [
-      "trade-deals",
+      "relocation",
+      "fiber-fabric",
       "india"
      ],
      "tag": "Asia"
@@ -339,28 +354,73 @@
    "items": [
     {
      "id": "v1",
-     "t": "Vietnam's central bank offers new $1B FX swap with seven-day tenor",
-     "d": "The SBV could inject up to VND24.5 trillion ($942.6M) before year-end; it has cut the swap tenor from six months to seven days since November.",
+     "t": "Vietnam set to overtake Thailand as SE Asia's No. 2 economy on PPP",
+     "d": "IMF data put Vietnam's 2026 PPP GDP at 2.059 trillion international dollars, 3.8% above Thailand's 1.984 trillion; only Indonesia is larger.",
      "b": [
-      "The State Bank of Vietnam offered a new foreign exchange swap of up to $1 billion to credit institutions and foreign bank branches, VnExpress reported. It buys dollars spot at VND24,478 and sells them forward at VND24,482, with a seven-day tenor from Dec. 28 to Jan. 4, 2027.",
-      "If fully used, the operation would inject up to VND24.5 trillion ($942.6 million) before the year-end close. Since its first swap in November, the SBV has cut the limit to $1 billion per session and shortened the tenor from six months to 63, then 14 and now seven days.",
-      "The annualized differential on the swaps fell from 2.51% to 0.85%, and policy rates are unchanged. An SBV official said most intervention transactions this year were not executed, preserving reserves. Credit growth has exceeded 15%, and foreign currency supply remains abundant."
+      "Vietnam is on track to become Southeast Asia's second-largest economy in 2026 by purchasing power parity, overtaking Thailand. The IMF's October World Economic Outlook projects Vietnam's PPP GDP at 2.059 trillion international dollars, about 3.8% above Thailand's 1.984 trillion.",
+      "Only Indonesia, at 5.48 trillion, ranks higher in the region. Malaysia is projected fourth, followed by the Philippines and Singapore. Vietnam is expected to rank ninth in Asia and 23rd worldwide by this measure, one place ahead of Thailand in both.",
+      "PPP adjusts for price-level differences, so Vietnam's lower cost of goods and services lifts its output under this measure. VnExpress said the shift reflects a widening gap in economic growth between the two countries."
      ],
-     "kt": "베트남 중앙은행, 7일물 10억 달러 외환스와프 추가 제공",
+     "kt": "베트남, 구매력 기준 동남아 2위 경제 눈앞",
      "kb": [
-      "베트남 국가은행(SBV)이 신용기관과 외국계 은행 지점에 최대 10억 달러 규모의 외환스와프를 새로 제공했다고 VnExpress가 전했습니다. 현물 달러 매입가는 2만4478동, 선물 매도가는 2만4482동이며 12월 28일부터 2027년 1월 4일까지 7일물입니다.",
-      "전액 소진되면 연말 결산 전에 최대 24조5000억 동(9억4260만 달러)이 시중에 공급됩니다. SBV는 11월 첫 스와프 이후 회당 한도를 10억 달러로 줄이고 만기를 6개월에서 63일, 14일, 이번 7일로 단축했습니다.",
-      "스와프의 연환산 환율 차이는 2.51%에서 0.85%로 낮아졌고 기준금리는 그대로입니다. SBV 관계자는 올해 개입 거래의 대부분이 실제로 집행되지 않아 외환보유액을 지켰다고 말했습니다. 신용 증가율은 15%를 넘었고 외화 공급은 풍부합니다."
+      "베트남이 구매력평가 기준으로 올해 태국을 제치고 동남아 2위 경제가 될 전망입니다. IMF 10월 세계경제전망은 베트남의 구매력평가 GDP를 2조590억 국제달러로, 태국의 1조9840억 국제달러보다 약 3.8% 많을 것으로 봤습니다.",
+      "지역에서 베트남보다 큰 나라는 5조4800억 국제달러의 인도네시아뿐입니다. 말레이시아가 4위, 필리핀과 싱가포르가 뒤를 이을 전망입니다. 이 기준으로 베트남은 아시아 9위, 세계 23위로 두 순위 모두 태국보다 한 계단 위입니다.",
+      "구매력평가는 물가 수준 차이를 보정하므로 상품과 서비스 가격이 낮은 베트남의 산출이 더 크게 평가됩니다. VnExpress는 이번 변화가 두 나라 사이 경제 성장 격차가 벌어진 결과라고 전했습니다."
      ],
      "src": "VnExpress International",
-     "date": "Dec. 27",
-     "url": "https://e.vnexpress.net/news/business/economy/vietnam-central-bank-injects-up-to-942m-through-fresh-1b-fx-swap-5160695.html",
+     "date": "Dec. 28",
+     "url": "https://e.vnexpress.net/news/business/economy/vietnam-set-to-surpass-thailand-as-southeast-asia-s-second-largest-economy-by-purchasing-power-5160229.html",
      "g": [
-      "currency",
+      "consumer-demand",
+      "relocation",
       "vietnam"
+     ]
+    },
+    {
+     "id": "v2",
+     "t": "Trump-branded Hung Yen complex to pay $462M in land-use fees",
+     "d": "The Trump International complex is expected to account for about 33% of projected land-use revenue among 20 projects in the province's 2027 plan.",
+     "b": [
+      "A residential, tourism and golf complex belonging to the Trump Organization is expected to pay VND12 trillion, or $462 million, in land-use fees to Hung Yen Province next year. It is one of 20 projects in the province's revenue plan.",
+      "The payment would be the largest among the projects, about 33% of projected revenue. Land-use fees in Vietnam are generally one-time payments to the government for the right to use a parcel of land.",
+      "Trump International Hung Yen is a partnership between a subsidiary of local developer Kinh Bac and The Trump Organization. Work on the 888-hectare complex began in May 2025 at a projected cost of more than $1.5 billion."
      ],
-     "sym": [
-      "VND=X"
+     "kt": "트럼프 브랜드 흥옌 단지, 토지사용료 4억6200만 달러 낼 전망",
+     "kb": [
+      "트럼프 오가니제이션 소유의 주거·관광·골프 단지가 내년 흥옌성에 토지사용료로 12조 동, 약 4억6200만 달러를 낼 것으로 예상됩니다. 이 단지는 성이 내년 수입 계획에 올린 20개 사업 중 하나입니다.",
+      "이 금액은 사업들 가운데 가장 크며 예상 수입의 약 33%를 차지합니다. 베트남에서 토지사용료는 대체로 토지 사용권을 얻는 대가로 정부에 내는 일회성 납부금입니다.",
+      "트럼프 인터내셔널 흥옌은 현지 개발사 낀박의 자회사와 트럼프 오가니제이션이 함께 추진합니다. 888헥타르 규모 단지는 2025년 5월 착공했으며 예상 사업비는 15억 달러가 넘습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 28",
+     "url": "https://e.vnexpress.net/news/business/property/trump-international-hung-yen-complex-to-pay-462m-land-use-fees-5160901.html",
+     "g": [
+      "relocation",
+      "trump",
+      "vietnam"
+     ]
+    },
+    {
+     "id": "v3",
+     "t": "VPBank chairman falls off Forbes billionaires list as shares sink",
+     "d": "VPB shares closed at VND17,950, down about 20% this year, pushing Ngo Chi Dung's fortune below $1 billion.",
+     "b": [
+      "Ngo Chi Dung, chairman of VPBank, dropped off the Forbes global billionaires list as the bank's shares fell to their lowest level in 17 months. Forbes had put his net worth at $1.1 billion in February.",
+      "VPB shares closed at VND17,950, or $0.69, on Monday, the lowest since July last year and down about 20% since the start of the year. Dung holds more than 414 million shares, a 4.14% stake.",
+      "Dung became chairman in 2010 after serving as vice chairman of Techcombank and VIB. VPBank has become one of Vietnam's largest private banks, with charter capital of VND100 trillion, 41 times the level when he took over."
+     ],
+     "kt": "VP은행 회장, 주가 17개월 최저에 포브스 억만장자 명단서 탈락",
+     "kb": [
+      "VP은행의 응오찌중 회장이 은행 주가가 17개월 만의 최저로 떨어지면서 포브스 세계 억만장자 명단에서 빠졌습니다. 포브스는 2월 그의 순자산을 11억 달러로 평가했습니다.",
+      "VPB 주가는 월요일 1만7950동, 약 0.69달러로 마감해 지난해 7월 이후 가장 낮았고 연초 대비 약 20% 내렸습니다. 중 회장은 4억1400만 주 이상, 4.14%를 보유하고 있습니다.",
+      "중 회장은 테크콤은행과 VIB 부회장을 거쳐 2010년 VP은행 회장이 됐습니다. VP은행은 베트남 최대 민간은행의 하나로 성장했고 정관자본은 100조 동으로 그가 취임했을 때의 41배입니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 28",
+     "url": "https://e.vnexpress.net/news/business/billionaires/vpbank-chairman-ngo-chi-dung-falls-off-forbes-billionaires-list-5161135.html",
+     "g": [
+      "stocks",
+      "vietnam"
      ]
     }
    ]
@@ -371,22 +431,22 @@
    "items": [
     {
      "id": "f1",
-     "t": "Fed proposes updating 20+ bank-rule dollar thresholds, adds indexing",
-     "d": "The proposal would keep thresholds in step with the economy and adjust them every five years; comments are due 60 days after publication.",
+     "t": "Fed holds big-bank capital add-on at 2026 levels through 2027",
+     "d": "The additional requirement for the largest banks stays unchanged until a final rule revising it takes effect on Jan. 1, 2028.",
      "b": [
-      "The Federal Reserve Board invited comment on Dec. 17 on a proposal to update more than 20 fixed-dollar thresholds in its banking regulations to reflect changes in the economy. The thresholds help determine the scope and calibration of requirements for banking organizations.",
-      "The proposal would maintain a proportional relationship between the thresholds and overall U.S. economic activity and set up an automatic indexing mechanism that adjusts them every five years. Periodic updates, the Board said, restore the originally intended stringency of requirements.",
-      "Vice Chair for Supervision Michelle W. Bowman said small and regional banks have become subject to requirements designed for larger banks. Comments are due 60 days after the proposal publishes in the Federal Register. It is not a monetary policy action."
+      "The Federal Reserve Board announced on Dec. 21 that the additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through Dec. 31, 2027. It stays in place until the final rule revising it takes effect.",
+      "Changes to this requirement were finalized earlier this month, but they become effective on Jan. 1, 2028. The Board said keeping the current level will prevent unnecessary volatility in capital requirements in the meantime.",
+      "The action is a bank-capital matter, not a monetary policy decision. It does not change the policy rate, which the Fed last reviewed at its Dec. 9 meeting, and the next FOMC meeting is scheduled for Jan. 26-27."
      ],
-     "kt": "연준, 은행 규제 금액 기준 20여 개 조정안과 자동 연동 제안",
+     "kt": "연준, 대형은행 추가 자본요건 2027년까지 2026년 수준 유지",
      "kb": [
-      "연준 이사회는 12월 17일 은행 규정에 쓰이는 20여 개 고정 금액 기준을 경제 변화에 맞춰 조정하는 안에 대해 의견을 받겠다고 밝혔습니다. 이 기준들은 은행 조직에 적용되는 요건의 범위와 강도를 정합니다.",
-      "이번 안은 기준과 미국 경제 규모의 비례 관계를 유지하고, 5년마다 기준을 조정하는 자동 연동 방식을 도입하는 내용입니다. 이사회는 주기적 조정이 요건의 원래 의도된 엄격성을 되살린다고 설명했습니다.",
-      "미셸 보먼 감독 담당 부의장은 소규모 및 지역 은행이 대형 은행용으로 설계된 요건을 적용받게 됐다고 말했습니다. 의견 접수는 연방관보 게재 후 60일간입니다. 통화정책 조치는 아닙니다."
+      "연준 이사회는 12월 21일 최대 규모의 복잡한 은행들에 적용하는 추가 자본요건을 2027년 12월 31일까지 2026년 수준으로 유지한다고 발표했습니다. 이를 고치는 최종 규정이 발효될 때까지 현행 수준이 유지됩니다.",
+      "이 요건의 변경은 이달 초 확정됐지만 효력은 2028년 1월 1일부터 발생합니다. 이사회는 그 사이 현행 수준을 유지하면 자본요건의 불필요한 변동을 막을 수 있다고 밝혔습니다.",
+      "이번 조치는 은행 자본 문제이며 통화정책 결정이 아닙니다. 정책금리에는 영향이 없고, 연준이 마지막으로 점검한 12월 9일 회의 이후 다음 FOMC 회의는 1월 26~27일입니다."
      ],
      "src": "Federal Reserve",
-     "date": "Dec. 17",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+     "date": "Dec. 21",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
      "g": [
       "rates-fed"
      ]
@@ -400,69 +460,108 @@
    "items": [
     {
      "id": "b1",
-     "t": "Google adds Gemini guardrails against weakening cryptography",
-     "d": "Google updated its AI policy and its latest Gemini models, starting with Carbon and Neon, to block uses that reduce the security of widely used cryptography.",
+     "t": "Singapore charges ex-Nvidia customer Megaspeed over $162M in servers",
+     "d": "Prosecutors allege Megaspeed conspired to transfer 576 Nvidia-powered servers worth $161.84 million that were proceeds of crime.",
      "b": [
-      "Google said it is adding guardrails to stop its Gemini models from being used to weaken cryptography, TechCrunch reported. It updated its generative AI policy to state explicitly that using its models to reduce the security of widely used cryptography is prohibited.",
-      "It is also updating its latest Gemini models, starting with Carbon and Neon, to prevent their use in breaking widely used cryptographic schemes. Google cited extensive discussions with defenders and engagement with the U.S. government.",
-      "The move follows concern over threats to encryption, including research by Anthropic and OpenAI that found weaknesses in some cryptography but said they are not an immediate threat. Confusion over the findings contributed to a major selloff of bitcoin and other cryptocurrencies."
+      "Singapore charged former Nvidia customer Megaspeed on Monday with conspiring to transfer 576 servers worth $161.84 million that authorities allege were proceeds of fraud. The two charges fall under a law typically used in money-laundering cases, according to CNA.",
+      "The first charge covers 512 Dell H800 servers valued at $142.8 million, and the second covers 64 Asus H800 servers worth $19.04 million. Each charge carries a maximum fine of S$1 million or twice the value of the proceeds, whichever is higher.",
+      "Authorities have investigated Megaspeed since February 2025 over suspected false declarations on server purchases. The finance ministry appointed an inspector on Dec. 21 to examine it and three other companies. In a separate U.S. case, an indictment unsealed Dec. 8 named an executive who allegedly worked for Megaspeed."
      ],
-     "kt": "구글, 제미나이가 암호 보안을 약화하지 못하도록 안전장치 추가",
+     "kt": "싱가포르, 전 엔비디아 고객 메가스피드를 1억6200만 달러 서버 혐의로 기소",
      "kb": [
-      "구글은 제미나이 모델이 암호를 약화하는 데 쓰이지 않도록 안전장치를 추가한다고 밝혔다고 테크크런치가 전했습니다. 널리 쓰이는 암호의 보안을 낮추는 데 모델을 쓰는 것을 명시적으로 금지하도록 생성형 AI 정책도 고쳤습니다.",
-      "최신 제미나이 모델인 카본과 네온부터 널리 쓰이는 암호 방식을 깨는 데 사용되지 못하도록 업데이트합니다. 구글은 방어 담당자들과의 폭넓은 논의와 미국 정부와의 협의를 거쳤다고 밝혔습니다.",
-      "이번 조치는 암호화 위협에 대한 우려가 커진 데 따른 것입니다. 앤트로픽과 오픈AI는 일부 암호에서 약점을 발견했지만 당장의 위협은 아니라고 밝혔습니다. 이 혼란이 비트코인 등 암호화폐의 큰 매도세로 이어졌습니다."
+      "싱가포르는 월요일 엔비디아의 전 고객사 메가스피드를 1억6184만 달러 상당의 서버 576대를 이전하기로 공모한 혐의로 기소했습니다. 당국은 이 서버가 사기 범죄 수익이라고 보고 있습니다. CNA에 따르면 이 혐의는 보통 자금세탁 사건에 적용됩니다.",
+      "첫 번째 혐의는 1억4280만 달러 상당의 델 H800 서버 512대, 두 번째는 1904만 달러 상당의 에이수스 H800 서버 64대입니다. 각 혐의의 최고 벌금은 100만 싱가포르달러 또는 범죄 수익 가치의 두 배 중 큰 금액입니다.",
+      "당국은 서버 구매 신고가 허위인지 의심해 2025년 2월부터 메가스피드를 조사해 왔습니다. 재무부는 12월 21일 이 회사 등 4개 업체를 조사할 감독관을 지명했습니다. 별도의 미국 사건에서는 12월 8일 공개된 기소장에 메가스피드를 위해 일한 것으로 알려진 임원이 올랐습니다."
      ],
-     "src": "TechCrunch",
-     "date": "Dec. 27",
-     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "src": "CNBC",
+     "date": "Dec. 28",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
      "g": [
-      "ai-chips"
-     ]
+      "export-controls",
+      "ai-chips",
+      "nvidia"
+     ],
+     "sym": [
+      "NVDA"
+     ],
+     "v": {
+      "id": "bN0wh7LRMFs",
+      "title": "Singapore charges Megaspeed over $162 million in alleged criminal proceeds"
+     }
     },
     {
      "id": "b2",
-     "t": "Investor Heitzmann picks cybersecurity as his top 2027 play",
-     "d": "The Global X Cybersecurity ETF hit a record high and has returned more than 100% this year, with over a third of the gains this quarter.",
+     "t": "ASML to lobby against U.S. chip bill threatening China servicing",
+     "d": "The MATCH Act would bar some ASML sales to China and servicing of installed machines; ASML shares are down 21% this quarter.",
      "b": [
-      "FirstMark Capital founder Rick Heitzmann named cybersecurity his top play going into 2027, telling CNBC's \"Fast Money\" that AI makes attacks easier and cheaper to stage. He said old systems of record will be under constant attack and newer companies have also seen more attempts.",
-      "The Global X Cybersecurity ETF hit an all-time high on Thursday and has returned more than 100% so far this year, with more than a third of those gains coming this quarter. Heitzmann expects further M&A in the sector and named Okta as a possible target in 2027.",
-      "His view follows a warning from Microsoft CEO Satya Nadella last weekend that AI-powered cyberattacks could impose a permanent tax on businesses. Heitzmann sees the growing security burden as a long-term tailwind for the group."
+      "ASML plans to lobby U.S. lawmakers to change how the MATCH Act is implemented, a person with knowledge of the plan told CNBC. Congress passed the chip control package unanimously on Dec. 20 and 21. As written, it would stop ASML selling some less advanced machines to China and servicing existing ones.",
+      "ASML wants to keep servicing its installed base and to seek licenses case by case. If Trump signs the bill or a veto is overridden, allies get 150 days to align on rules. Mizuho's Jordan Klein called that ASML's 'best hope' and estimates it has about 345 machines in China.",
+      "The Dutch government says it will keep opposing the bill, and the EU trade commissioner is expected in Washington in January. ASML shares fell 3% on Tuesday and are down 21% in the fourth quarter amid a broader AI infrastructure selloff."
      ],
-     "kt": "투자자 하이츠먼, 2027년 최고 유망 분야로 사이버보안 지목",
+     "kt": "ASML, 중국 서비스 제한하는 美 반도체 법안 저지 로비 추진",
      "kb": [
-      "퍼스트마크캐피털 창업자 릭 하이츠먼은 CNBC '패스트 머니'에서 AI 때문에 공격이 더 쉽고 싸졌다며 사이버보안을 2027년 최고 유망 분야로 꼽았습니다. 오래된 기록 시스템은 계속 공격받을 것이고 신생 기업들도 공격 시도가 늘었다고 말했습니다.",
-      "글로벌X 사이버보안 ETF는 목요일 사상 최고치를 기록했고 올해 수익률이 100%를 넘었습니다. 이 가운데 3분의 1 이상이 이번 분기에 나왔습니다. 하이츠먼은 업계 인수합병이 더 이어질 것이라며 2027년 옥타가 인수 대상이 될 수 있다고 말했습니다.",
-      "사티아 나델라 마이크로소프트 CEO가 지난 주말 AI 기반 사이버 공격이 기업에 영구적인 세금이 될 수 있다고 경고한 데 이은 발언입니다. 하이츠먼은 커지는 보안 부담을 이 업종의 장기 호재로 봅니다."
+      "ASML은 MATCH 법의 시행 방식을 바꾸도록 미국 의원들을 설득할 계획이라고 사정에 밝은 인사가 CNBC에 전했습니다. 의회는 12월 20일과 21일 이 반도체 규제 패키지를 만장일치로 통과시켰습니다. 법안대로라면 ASML은 일부 구형 장비를 중국에 팔 수 없고 기존 장비 서비스도 할 수 없습니다.",
+      "ASML은 설치된 장비의 서비스를 계속하고 건별로 허가를 신청할 수 있기를 원합니다. 트럼프 대통령이 서명하거나 거부권이 뒤집히면 동맹국에는 규칙을 맞출 150일이 주어집니다. 미즈호의 조던 클라인은 이를 ASML의 최선의 희망이라고 했고 중국 내 장비를 약 345대로 추정했습니다.",
+      "네덜란드 정부는 계속 반대할 것이라고 밝혔고 EU 통상 담당 집행위원은 1월 워싱턴을 방문할 것으로 예상됩니다. ASML 주가는 화요일 3% 하락했고 AI 인프라 전반의 약세 속에 4분기 들어 21% 내렸습니다."
      ],
      "src": "CNBC",
-     "date": "Dec. 24",
-     "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+     "date": "Dec. 23",
+     "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
      "g": [
-      "stocks",
-      "ai-chips"
+      "export-controls",
+      "ai-chips",
+      "china"
      ]
     },
     {
      "id": "b3",
-     "t": "AI speeds up cyberattacks, but the tactics stay familiar",
-     "d": "Check Point counted 1,123 ransomware attacks in November, a record and up 54% from a year earlier.",
+     "t": "Nvidia has invested $70B in 2026, deepening AI firms' reliance on it",
+     "d": "Nvidia joined 148 funding rounds this year, up from 97 in 2025, but analysts say 2027 deal volume could fall as AI financing tightens.",
      "b": [
-      "AI is supercharging cyberattacks that hit businesses daily, CNBC reported, but the break-in methods remain familiar. Hackers still exploit phishing emails and weak passwords. Okta said this month that hackers used stolen credentials to target chipmakers and news organizations.",
-      "Check Point Software reported that organizations faced an average of 2,332 cyberattacks a week in November, up 16% from a year earlier. It counted 1,123 ransomware attacks, the highest on record and a 54% increase from November 2025.",
-      "Experts say the basics still apply: multi-factor authentication, password generators and updated software. Lior Div, CEO of 7AI, said the attacks are \"fast and furious\" rather than sophisticated. That does not erase the new risks from rapid AI advances."
+      "Nvidia has invested at least $70 billion in 2026, mostly in companies in the AI boom, earning the nickname 'central bank of AI.' Dealroom counts 148 funding rounds this year, up from 97 in 2025. Equity purchases hit $58 billion in the first nine months of its fiscal year.",
+      "It put $10 billion into Anthropic in November, backed OpenAI's $122 billion round, and bought $2 billion of CoreWeave stock. Analysts note most of the money returns to Nvidia as orders. S&P Global lowered its rating one notch to AA-.",
+      "Financing has come under pressure since mid-year as investors question infrastructure spending, and Nvidia faces investigations over export compliance and disclosures. Analysts say deal numbers and values could fall in 2027, though small startup investments may continue."
      ],
-     "kt": "AI가 사이버 공격을 가속하지만 수법은 익숙",
+     "kt": "엔비디아 올해 투자 700억 달러, AI 업계 의존 심화",
      "kb": [
-      "AI가 매일 기업을 덮치는 사이버 공격을 가속하고 있지만 침투 수법은 익숙하다고 CNBC가 전했습니다. 해커들은 여전히 피싱 이메일과 약한 비밀번호를 노립니다. 옥타는 이달 해커들이 탈취한 자격 증명으로 반도체 기업과 언론사를 노렸다고 밝혔습니다.",
-      "체크포인트는 11월 기업당 주간 평균 사이버 공격이 2332건으로 1년 전보다 16% 늘었다고 밝혔습니다. 랜섬웨어 공격은 1123건으로 사상 최다였고 2025년 11월보다 54% 많았습니다.",
-      "전문가들은 다중 인증, 비밀번호 생성기, 소프트웨어 업데이트 같은 기본이 여전히 유효하다고 말합니다. 7AI의 리오르 디브 CEO는 공격이 정교하기보다 빠르고 거셀 뿐이라고 했습니다. 그렇다고 AI 발전이 가져오는 새 위험이 사라지는 것은 아닙니다."
+      "엔비디아는 올해 AI 붐 관련 기업을 중심으로 최소 700억 달러를 투자해 'AI의 중앙은행'이라는 별명을 얻었습니다. 딜룸에 따르면 올해 참여한 투자 라운드는 148건으로 2025년의 97건보다 늘었습니다. 회계연도 첫 9개월 지분 매입액은 580억 달러였습니다.",
+      "엔비디아는 11월 앤트로픽에 100억 달러를 투자했고 오픈AI의 1220억 달러 라운드에 참여했으며 코어위브 주식 20억 달러어치를 샀습니다. 애널리스트들은 투자금 대부분이 주문으로 돌아온다고 말합니다. S&P 글로벌은 신용등급을 AA-로 한 단계 낮췄습니다.",
+      "하반기 들어 투자자들이 인프라 지출의 지속 가능성을 의심하면서 AI 자금 조달에 압력이 커졌고, 엔비디아는 수출 규정 준수와 공시를 둘러싼 조사를 받고 있습니다. 애널리스트들은 내년 투자 건수와 금액이 줄 수 있으나 초기 스타트업 소액 투자는 이어질 것으로 봅니다."
      ],
      "src": "CNBC",
-     "date": "Dec. 25",
-     "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+     "date": "Dec. 23",
+     "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
      "g": [
-      "ai-chips"
+      "ai-chips",
+      "stocks",
+      "nvidia"
+     ],
+     "sym": [
+      "NVDA",
+      "ANT"
+     ]
+    },
+    {
+     "id": "b4",
+     "t": "OpenAI, Anthropic and Meta race to launch voice AI tools",
+     "d": "Gartner says under 10% of enterprise voice interactions were handled autonomously this year and expects over 70% by 2030.",
+     "b": [
+      "OpenAI, Anthropic and Meta have all released voice features in recent weeks. OpenAI introduced Skydive, which lets users control a computer by talking, plus a voice model, GPT-Live-1.2. Anthropic unveiled 'quick write' to dictate into almost any app, and Meta announced Muse Realtime Voice.",
+      "Gartner said fewer than 10% of enterprise voice interactions were handled autonomously by speech models this year, and expects more than 70% by 2030. OpenAI said Skydive is compute-intensive: five hours would use up a Business Premium user's allotted usage.",
+      "Bessemer's Byron Deeter expects 'massive adoption' of enterprise voice next year. The firms must also win over wary users: a Pew survey found 45% expect AI to have a negative impact on society, up from 40% in February."
+     ],
+     "kt": "오픈AI·앤트로픽·메타, 음성 AI 도구 경쟁",
+     "kb": [
+      "오픈AI, 앤트로픽, 메타는 최근 몇 주 사이 모두 음성 기능을 내놓았습니다. 오픈AI는 말로 컴퓨터를 제어하는 '스카이다이브'와 음성 모델 GPT-Live-1.2를, 앤트로픽은 거의 모든 앱에 말로 입력하는 '퀵 라이트'를, 메타는 '뮤즈 리얼타임 보이스'를 공개했습니다.",
+      "가트너는 올해 기업 음성 상호작용 가운데 음성 모델이 자율 처리한 비중이 10% 미만이며 2030년에는 70%를 넘을 것으로 예상했습니다. 오픈AI는 스카이다이브가 연산 부담이 커서 비즈니스 프리미엄 이용자가 5시간 쓰면 할당 사용량을 모두 소진한다고 밝혔습니다.",
+      "베세머의 바이런 디터는 내년 기업용 음성 도입이 크게 늘 것으로 내다봤습니다. 다만 AI에 대한 반감도 넘어야 합니다. 퓨리서치 조사에서 AI가 사회에 부정적 영향을 줄 것이라는 응답이 2월 40%에서 12월 45%로 올랐습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 23",
+     "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+     "g": [
+      "ai-chips",
+      "automation"
      ]
     }
    ]
