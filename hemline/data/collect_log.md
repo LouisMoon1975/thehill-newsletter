@@ -267,3 +267,18 @@ One block per day: section kept/total and why links were dropped.
 - bigtech kept 24 of 24 | dropped: []
 - video kept 63 of 63 | dropped: []
 - prices: FAILED: []
+
+## 2026-12-29
+- trade kept 18 of 24 | dropped: ['short 617', 'short 582', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError']
+- FEED FAIL https://economynext.com/feed/ The read operation timed out
+- sourcing kept 22 of 23 | dropped: ['paywall']
+- vietnam kept 24 of 24 | dropped: []
+- fed kept 20 of 20 | dropped: []
+- bigtech kept 24 of 24 | dropped: []
+- FEED FAIL https://www.youtube.com/feeds/videos.xml?channel_id=UCrp_UI8XtuYfpiqluWLD7Lw HTTP Error 503: Service Unavailable
+- FEED FAIL https://www.youtube.com/feeds/videos.xml?channel_id=UCIALMKvObZNtJ6AmdCLP7Lg HTTP Error 503: Service Unavailable
+- FEED FAIL https://www.youtube.com/feeds/videos.xml?channel_id=UChqUTb7kYRX8-EiaN3XFrSQ HTTP Error 503: Service Unavailable
+- FEED FAIL https://www.youtube.com/feeds/videos.xml?channel_id=UCK7tptUDHh-RYDsdxO1-5QQ HTTP Error 503: Service Unavailable
+- FEED FAIL https://www.youtube.com/feeds/videos.xml?channel_id=UCCXoCcu9Rp7NPbTzIvogpZg HTTP Error 503: Service Unavailable
+- video kept 10 of 12 | dropped: ['0s', '0s']
+- prices: FAILED: []

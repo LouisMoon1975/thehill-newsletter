@@ -158,13 +158,6 @@
    "img": "https://www.freightwaves.com/wp-content/uploads/2026/12/22/Screenshot-2026-12-22-at-1.27.36-PM.png"
   },
   {
-   "title": "Democratic senators press Lutnick over TikTok settlement funds",
-   "url": "https://thehill.com/homenews/senate/6304761-democrats-press-lutnick-tiktok-settlement-funds/",
-   "date": "Mon, 28 Dec 2026 19:54:44 +0000",
-   "feed": "https://thehill.com/news/feed/",
-   "why": "fail HTTPError"
-  },
-  {
    "title": "US, China extend trade truce by six months as talks continue",
    "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
    "date": "Wed, 23 Dec 2026 16:19:00 -0500",
@@ -230,6 +223,16 @@
    "agency": "Trade Representative, Office of United States",
    "ok": 1,
    "dek": "The United States Trade Representative (Trade Representative) has determined that Bangladesh's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action includes additional duties on all products of Bangladesh except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
+   "site": "Federal Register"
+  },
+  {
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Indonesia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24544/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "feed": "federalregister.gov",
+   "agency": "Trade Representative, Office of United States",
+   "ok": 1,
+   "dek": "The United States Trade Representative (Trade Representative) has determined that Indonesia's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action includes additional duties on all products of Indonesia except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
    "site": "Federal Register"
   }
  ],
@@ -407,15 +410,37 @@
    "img": "https://i.dawn.com/large/2026/09/240730572a9417d.webp"
   },
   {
-   "title": "China's November net gold imports via Hong Kong fall 17.8% m/m",
-   "url": "https://www.brecorder.com/news/40455654/chinas-november-net-gold-imports-via-hong-kong-fall-178-mm",
-   "date": "Mon, 28 Dec 2026 17:08:07 +0500",
+   "title": "Russian oil exports beyond China, India remain limited in 2026",
+   "url": "https://www.brecorder.com/news/40455720/russian-oil-exports-beyond-china-india-remain-limited-in-2026",
+   "date": "Tue, 29 Dec 2026 05:12:13 +0500",
    "feed": "https://www.brecorder.com/feeds/latest-news",
    "ok": 1,
    "region": null,
-   "dek": "- China maintains a strong appetite for gold, driven by consistent central bank purchases and robust physical demand, despite import fluctuations",
+   "dek": "RUSSIA: Russian crude oil exports to markets outside its two biggest buyers, China and India, remained limited in...",
    "site": "Business Recorder",
-   "img": "https://i.brecorder.com/large/2026/07/220109151ce72bc.webp"
+   "img": "https://i.brecorder.com/large/2025/06/684b2f3e313c2.gif"
+  },
+  {
+   "title": "Japan’s Nov oil imports rise as US shipments surge",
+   "url": "https://www.brecorder.com/news/40455726/japans-nov-oil-imports-rise-as-us-shipments-surge",
+   "date": "Tue, 29 Dec 2026 05:12:13 +0500",
+   "feed": "https://www.brecorder.com/feeds/latest-news",
+   "ok": 1,
+   "region": null,
+   "dek": "TOKYO: Japan’s crude oil imports rose for a second straight month in November from a year earlier, up 5.3 percent to...",
+   "site": "Business Recorder",
+   "img": "https://i.brecorder.com/large/2024/07/1618593616b1538.jpg"
+  },
+  {
+   "title": "HCSTSI welcomes cut in industrial power tariffs",
+   "url": "https://www.brecorder.com/news/40455740/hcstsi-welcomes-cut-in-industrial-power-tariffs",
+   "date": "Tue, 29 Dec 2026 05:12:13 +0500",
+   "feed": "https://www.brecorder.com/feeds/latest-news",
+   "ok": 1,
+   "region": null,
+   "dek": "HYDERANAD: President Hyderabad Chamber of Small Traders & Small Industry, Nadeem Ahmed Siddiqui, Senior Vice...",
+   "site": "Business Recorder",
+   "img": "https://i.brecorder.com/large/2024/04/66147d6ee80de.jpg"
   },
   {
    "title": "Govt to build 10 sago factories to boost Papua's economy",
@@ -463,6 +488,39 @@
   }
  ],
  "vietnam": [
+  {
+   "title": "Vietnam handles over 152,000 smuggling, trade fraud, counterfeit goods cases in 2026",
+   "url": "https://e.vnexpress.net/news/business/economy/vietnam-handles-over-152-000-smuggling-trade-fraud-counterfeit-goods-cases-in-2026-5161140.html",
+   "date": "Tue, 29 Dec 2026 10:39:02 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Vietnam authorities detected and handled 152,019 cases of smuggling, trade fraud and counterfeit goods in 2026, up 23.08% from last year.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/dho-1798449084-8581-1798449689.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=oZPtRxhvRBX1mnxnH9rk8g"
+  },
+  {
+   "title": "Dollar gains 0.04% against dong",
+   "url": "https://e.vnexpress.net/news/business/markets/dollar-gains-0-04-against-dong-5161340.html",
+   "date": "Tue, 29 Dec 2026 10:34:27 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Vietcombank sold the dollar 0.04% higher at VND26,170 against the Vietnamese dong on Tuesday.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/29/a-u-s-dollar-bill-photo-by-uns-6807-4358-1798515017.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=uMsV2onlxcYSXm9soxp5lA"
+  },
+  {
+   "title": "Inside Velosar’s Hanoi R&D center, where 6,000 garment styles take shape each year",
+   "url": "https://e.vnexpress.net/photo/business/inside-velosars-hanoi-r-ampd-center-where-6000-garment-styles-take-shape-each-year-5159274.html",
+   "date": "Tue, 29 Dec 2026 10:30:00 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "With nearly 300 employees, Velosar’s Hanoi R&D center oversees the entire product development process, from fabric research and design to prototyping and testing.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/1797927567354-1539999878249367440-1539999878249367440-6668901ca167dbea64adcb9868ca7549-1797927629-1798441322.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=OTgpKhHvJMvQuGz9UfJG2w"
+  },
   {
    "title": "Maybank Singapore customers wait for hours to check accounts following cyber breach",
    "url": "https://e.vnexpress.net/news/business/companies/maybank-singapore-customers-wait-for-hours-to-check-accounts-following-cyber-breach-5161093.html",
@@ -693,39 +751,6 @@
    "dek": "Importers sourcing halal rice from Vietnam should verify certification details, production facilities, product coverage, validity dates and packaging requirements before placing orders, particularly when supplying Southeast Asian and Middle Eastern markets.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
    "img": "https://vcdn1-english.vnecdn.net/2026/12/25/327856y-1798172911-8188-1798172967.png?w=680&h=0&q=100&dpr=1&fit=crop&s=4EdCxPQSiA3tjdUDcS17Hg"
-  },
-  {
-   "title": "Dollar weakens against dong",
-   "url": "https://e.vnexpress.net/news/business/markets/dollar-weakens-against-dong-5160091.html",
-   "date": "Fri, 25 Dec 2026 11:16:17 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "The U.S. dollar fell against the Vietnamese dong on Friday.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/25/wm1wm1huy179196204578331791962-2688-3551-1798171729.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=73ZW2PQgpgdcD2iZR03X0g"
-  },
-  {
-   "title": "Malaysian tycoon's Yinson secures $3.6B oil-processing vessel contracts",
-   "url": "https://e.vnexpress.net/news/business/companies/malaysian-tycoon-s-yinson-secures-3-6b-oil-processing-vessel-contracts-5160064.html",
-   "date": "Fri, 25 Dec 2026 10:36:43 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Yinson Production, part of Malaysian tycoon Lim Han Weng's Yinson Holdings, has clinched contracts worth RM15 billion (US$3.6 billion) to build, sell and operate an oil-processing ship for Brazil's Petrobras.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/25/fpso-agogo-scaledx1152-jpeg-17-9023-4408-1798169481.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=glCFFnDk54zxjYw4sFMWFA"
-  },
-  {
-   "title": "World’s 10 richest families hold nearly $2 trillion in wealth in 2026",
-   "url": "https://e.vnexpress.net/news/business/billionaires/world-s-10-richest-families-hold-nearly-2-trillion-in-wealth-in-2026-5159638.html",
-   "date": "Fri, 25 Dec 2026 10:28:03 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Despite the AI boom creating a new generation of billionaires, the world’s 10 richest families continue to derive their fortunes from traditional industries, managing a combined fortune of US$1.96 trillion.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/24/1920px-alice-and-jim-walton-at-7204-3053-1798084952.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=bcCDh6_8iiGSvK73bz3Xaw"
   }
  ],
  "fed": [
@@ -951,6 +976,17 @@
   }
  ],
  "bigtech": [
+  {
+   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "date": "Tue, 29 Dec 2026 03:44:43 GMT",
+   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+   "ok": 1,
+   "region": null,
+   "dek": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+   "site": "CNBC",
+   "img": "https://image.cnbcfm.com/api/v1/image/108578012-1798503224988-gettyimages-2265405488-AFP_A2TE8LU.jpeg?v=1798503406&w=1920&h=1080"
+  },
   {
    "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
    "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
@@ -1194,469 +1230,77 @@
    "img": "https://image.cnbcfm.com/api/v1/image/108321059-1785871874808-108321059-1781273194282-IMG_9244.jpg?v=1785871902&w=1920&h=1080"
   },
   {
-   "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-   "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-   "date": "Tue, 22 Dec 2026 12:54:40 GMT",
-   "feed": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-   "ok": 1,
-   "region": null,
-   "dek": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
-   "site": "CNBC",
-   "img": "https://image.cnbcfm.com/api/v1/image/108267178-1771489879337-gettyimages-2261854815-AFP_984W8YD.jpeg?v=1782487838&w=1920&h=1080"
-  },
-  {
-   "title": "Can a word-guessing game keep AI under control?",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "date": "Mon, 28 Dec 2026 21:27:00 +0000",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "date": "Mon, 28 Dec 2026 22:30:28 +0000",
    "feed": "https://techcrunch.com/feed/",
    "ok": 1,
    "region": null,
-   "dek": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "dek": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
    "site": "TechCrunch",
-   "img": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+   "img": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
   }
  ],
  "video": [
   {
-   "id": "klOrx2hNEpk",
-   "title": "Steve Liesman: The president has more power to lower rates more quickly than the Fed",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T21:25:48+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "-pbqwAzuSmE",
-   "title": "Trump's move on exports is a surprise to the market but it shouldn't be: Roundhill's Drew Pettit",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T20:49:17+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "eyWLRdABy24",
-   "title": "President Trump: The Fed is the enemy",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T20:25:52+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "8B1OXeYjGeo",
-   "title": "The Investment Committee reacts to the U.S. military strike on Cuba",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T20:39:06+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "KQf2CnscYYE",
-   "title": "Squawk Pod: Precision strike in Cuba & AI chip export controls - 12/28/26 | Audio Only",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T19:26:40+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "blIPchLPAmA",
-   "title": "Market Midday: Stocks Lower, Defense Stocks Gain on Cuba Strike, Chip Export Controls",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T18:14:43+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "bN0wh7LRMFs",
-   "title": "Singapore charges Megaspeed over $162 million in alleged criminal proceeds",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T20:02:31+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "K7Uc0a-3uec",
-   "title": "President Trump on Cuba strikes: ‘The level of the accumulation of weapons was surprising’",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T19:27:50+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "PbYF6UP5iho",
-   "title": "President Trump holds a news conference in Florida following a U.S. strike on Cuba— 12/28/2026",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T17:03:25+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "16HVld8Brro",
-   "title": "Market Open: Stocks Lower, United States Attacks Cuba, Export Curbs Weigh on Chip Stocks",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T18:14:10+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "AImngw4Kxw0",
-   "title": "2027 should bring more IPOs, says former Nasdaq CEO Robert Greifeld",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T16:03:47+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "A9hjKobDO1U",
-   "title": "S&P 500 year-end target 8,700 for 2027: Fundstrat's Newton",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T17:24:38+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "orBb0mISzLw",
-   "title": "U.S. strike signals pressure for Cuba economic change: MCC Enterprises' Caruso-Cabrera",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T14:33:24+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "XMoA-_QZhdg",
-   "title": "Santa Claus Rally Hope",
-   "ch": "CNBC Television",
-   "date": "2026-12-28T08:00:30+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "lK9dKNGasgE",
-   "title": "US Targets Cuban Drone and Missile Sites",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T21:05:25+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "8pxgMf_eksU",
-   "title": "Trump 'Not Afraid to Lead' on Cuba, Says Haley Stevens",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T21:18:46+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "8OgoaQe4ZCQ",
-   "title": "Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T20:48:58+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "SKQK9MyCNrA",
-   "title": "Bloomberg Surveillance 12/28/2026",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T18:41:39+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "SrAscUkqGyg",
-   "title": "Trump Calls Cuba Strikes a Success, Warns Against Retaliation",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T20:20:53+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "-LQprKoXvAE",
-   "title": "The Strategic Objectives of the US Airstrikes on Cuba",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T18:00:58+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "nOcW-cDGHoM",
-   "title": "US Launches 'Precision Strike' on Cuba",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T11:49:56+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "GaCpeq6y9kg",
-   "title": "Why Lab-Grown Diamonds Are Disrupting the Diamond Industry",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T11:38:02+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "6i-ArmG9L7g",
-   "title": "Why Botswana Wants More of De Beers as Diamond Demand Slumps",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-27T17:09:33+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "s_t9kQyUKfM",
-   "title": "Christmas Sunday Special",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T06:33:37+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "ApaUNkKQNVs",
-   "title": "Privacy Concerns Over ChatGPT’s Memory Feature",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T06:46:27+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "XXws13iuJzc",
-   "title": "Dining and Food Trends to Watch in 2027",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T06:53:30+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "vHgzDfs3jd4",
-   "title": "Inflation, AI and Politics Shape Wall Street’s Outlook",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T07:40:02+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "lSjVBA8tn2U",
-   "title": "Christmas Saturday Special",
-   "ch": "Bloomberg Television",
-   "date": "2026-12-28T05:25:51+00:00",
-   "note": "length unknown"
+   "id": "LRYsGi1WNaw",
+   "title": "DeepSeek Found 3x More Security Flaws Than Frontier Models on the Same Budget",
+   "ch": "Yahoo Finance",
+   "date": "2026-12-29T03:12:09+00:00"
   },
   {
    "id": "c4qgIj9ALLI",
-   "title": "Deirdre Bosa Live (4:00–5:00 p.m. ET)",
+   "title": "The Entire AI Trade Still Rests on One Island | Deirdre Bosa Live",
    "ch": "Yahoo Finance",
-   "date": "2026-12-28T09:53:45+00:00",
-   "note": "length unknown"
+   "date": "2026-12-29T03:05:06+00:00"
   },
   {
    "id": "MJqYRXQMjro",
    "title": "Why Disney is cutting some spousal health coverage",
    "ch": "Yahoo Finance",
-   "date": "2026-12-28T21:13:11+00:00",
-   "note": "length unknown"
+   "date": "2026-12-28T21:13:11+00:00"
   },
   {
    "id": "7BJAMVrfg78",
    "title": "Lamborghini CEO: Why My Customers DON'T Want Electric Cars",
    "ch": "Yahoo Finance",
-   "date": "2026-12-28T20:15:44+00:00",
-   "note": "length unknown"
+   "date": "2026-12-28T20:15:44+00:00"
   },
   {
    "id": "91PKxXi-1m8",
    "title": "Nvidia’s leadership test and what moves stocks in 2027",
    "ch": "Yahoo Finance",
-   "date": "2026-12-28T19:56:44+00:00",
-   "note": "length unknown"
+   "date": "2026-12-29T03:37:53+00:00"
   },
   {
    "id": "i3qKrH3WtVg",
    "title": "Is the Fed a bigger problem than China, as Trump says? | The 8:30",
    "ch": "Yahoo Finance",
-   "date": "2026-12-28T19:26:28+00:00",
-   "note": "length unknown"
+   "date": "2026-12-28T19:26:28+00:00"
   },
   {
    "id": "qfPmfFQisBk",
    "title": "Is OpenAI ready to go public? | The 8:30",
    "ch": "Yahoo Finance",
-   "date": "2026-12-28T18:13:49+00:00",
-   "note": "length unknown"
+   "date": "2026-12-28T18:13:49+00:00"
   },
   {
    "id": "fKLGTF3dcmU",
    "title": "Will Trump slow-walk the new chip curbs on China? | The 8:30",
    "ch": "Yahoo Finance",
-   "date": "2026-12-28T19:45:02+00:00",
-   "note": "length unknown"
+   "date": "2026-12-28T23:02:19+00:00"
   },
   {
    "id": "dWYckJzukp8",
    "title": "What does the US strike in Cuba mean for markets? | The 8:30",
    "ch": "Yahoo Finance",
-   "date": "2026-12-28T18:48:55+00:00",
-   "note": "length unknown"
+   "date": "2026-12-28T18:48:55+00:00"
   },
   {
    "id": "qZ5fiwoz-qc",
    "title": "Chip stocks swung 5% or more 33 times this year, plus Trump's Cuba strike briefing | Sozzi Unleashed",
    "ch": "Yahoo Finance",
-   "date": "2026-12-28T21:12:51+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "rDsoaIE9alI",
-   "title": "Cuba strike, chip curbs and the Fed outlook | The 8:30",
-   "ch": "Yahoo Finance",
-   "date": "2026-12-28T20:05:56+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "-F3d0a7Xlb4",
-   "title": "This fast food chain turned taste testing into a science",
-   "ch": "Yahoo Finance",
-   "date": "2026-12-27T16:12:01+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "3GXTo0r0gc0",
-   "title": "LIVE: Artemis III moon rocket fueling test at Cape Canaveral",
-   "ch": "Reuters",
-   "date": "2026-12-28T21:11:28+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "quQaqlIf-kw",
-   "title": "Cubans in Miami celebrate US strikes",
-   "ch": "Reuters",
-   "date": "2026-12-28T21:13:08+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "iSC5OL58u54",
-   "title": "LIVE: Cubans demonstrate against US military strike in Havana",
-   "ch": "Reuters",
-   "date": "2026-12-28T21:04:36+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "g9E5ZUZMUA4",
-   "title": "LIVE: Groups in Berlin protest US attacks on Cuba",
-   "ch": "Reuters",
-   "date": "2026-12-28T21:04:59+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "dW3lesPY9Wk",
-   "title": "LIVE: Havana port after US military strike",
-   "ch": "Reuters",
-   "date": "2026-12-28T19:53:58+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "WEpkvNh3DGk",
-   "title": "LIVE: People in Paris protest US attacks on Cuba",
-   "ch": "Reuters",
-   "date": "2026-12-28T21:04:26+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "LyiE2IacU6s",
-   "title": "LIVE: People in Rome protest US attacks on Cuba",
-   "ch": "Reuters",
-   "date": "2026-12-28T21:18:23+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "PXHCRetEvoY",
-   "title": "Cuba's leaders ready to fight and die for country, foreign minister says",
-   "ch": "Reuters",
-   "date": "2026-12-28T19:28:34+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "oGuxjUnytZQ",
-   "title": "LIVE: Annual 'Good Riddance' to the year in Times Square ahead of New Year's Eve",
-   "ch": "Reuters",
-   "date": "2026-12-28T18:48:16+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "8ug9tVEb9xw",
-   "title": "LIVE: Cuba ambassador to the United Nations speaks at UN",
-   "ch": "Reuters",
-   "date": "2026-12-28T20:26:09+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "wqndZIXNP8c",
-   "title": "Rubio says it is 'intolerable' for Cuba to have offensive weapons",
-   "ch": "Reuters",
-   "date": "2026-12-28T18:08:02+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "1ZqejFjbkPk",
-   "title": "Why Trump’s Strike on Cuba May Be a Bigger Challenge Than Venezuela | WSJ",
-   "ch": "Wall Street Journal",
-   "date": "2026-12-28T20:44:39+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "HLq-oaFJxj8",
-   "title": "Why 100+ Ex-Astronauts Are Speaking Out About the U.S.’s Future | WSJ",
-   "ch": "Wall Street Journal",
-   "date": "2026-12-28T16:17:58+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "u6D8n3Zop5I",
-   "title": "MAJOR chip bill update: It won't need Trump's signature",
-   "ch": "Fox Business",
-   "date": "2026-12-28T20:37:34+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "0rbhzenGkhg",
-   "title": "'FOOLISH': Trump sends CHILLING message to Cuban leaders",
-   "ch": "Fox Business",
-   "date": "2026-12-28T20:00:42+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "WxEQlnD7eiY",
-   "title": "Xi's taking China's economy in 'ALL THE WRONG DIRECTIONS,' expert warns",
-   "ch": "Fox Business",
-   "date": "2026-12-28T20:22:43+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "U1kQ9pBg9NI",
-   "title": "'OBJECTIVES WERE MET': Trump signals SUCCESS after Cuba strikes",
-   "ch": "Fox Business",
-   "date": "2026-12-28T18:24:17+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "_edEWD2ytkk",
-   "title": "Congressman makes ALARMING claim about Cuba's drone capabilities",
-   "ch": "Fox Business",
-   "date": "2026-12-28T19:35:31+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "L4ASDxUD7VY",
-   "title": "President Trump delivers remarks after Cuba strikes",
-   "ch": "Fox Business",
-   "date": "2026-12-28T18:23:56+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "QMelRE5NHg0",
-   "title": "These days are coming to an END, Power the Future founder says",
-   "ch": "Fox Business",
-   "date": "2026-12-28T20:33:02+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "DyxgnMCvS-g",
-   "title": "'THEY BETTER BE CAREFUL': Trump fires off STARK warning to Tehran",
-   "ch": "Fox Business",
-   "date": "2026-12-28T21:15:05+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "dvY7LVA1NMU",
-   "title": "'BEGINNING OF THE END': Rep. Carlos Giménez reacts to overnight strike in Havana",
-   "ch": "Fox Business",
-   "date": "2026-12-28T19:28:28+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "A34QGlATS_M",
-   "title": "BREAKING: Trump strikes Cuba in STUNNING overnight military operation",
-   "ch": "Fox Business",
-   "date": "2026-12-28T20:10:30+00:00",
-   "note": "length unknown"
-  },
-  {
-   "id": "8zjW1SJ5ZlA",
-   "title": "'SOMETHING TO KEEP AN EYE ON': Economist flags 'BIG SURPRISE' from economic data",
-   "ch": "Fox Business",
-   "date": "2026-12-28T05:42:19+00:00",
-   "note": "length unknown"
+   "date": "2026-12-28T21:12:51+00:00"
   }
  ]
 }
