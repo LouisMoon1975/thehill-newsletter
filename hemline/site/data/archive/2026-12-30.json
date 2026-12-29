@@ -1,0 +1,532 @@
+{
+ "date": "2026-12-30",
+ "dateline": "Wednesday, Dec. 30, 2026",
+ "short": "Dec. 30",
+ "no": "",
+ "cand": [],
+ "more": [
+  {
+   "id": "x1",
+   "t": "India exports hold up in 2026 despite tariffs, Iran war shipping hit",
+   "d": "Goods exports reached about $466 billion in January-November versus $448 billion in all of 2025, PTI reported.",
+   "kt": "관세와 이란전 물류 차질에도 인도 올해 수출 선방",
+   "kd": "PTI에 따르면 인도의 1~11월 상품 수출은 약 4,660억 달러로 2025년 연간 4,480억 달러를 넘어섰습니다.",
+   "src": "BusinessLine",
+   "date": "Dec. 29",
+   "url": "https://www.thehindubusinessline.com/economy/exports-withstand-global-trade-turbulence-in-2026-focus-shifts-to-fta-gains-diversification-in-2027/article71867614.ece",
+   "g": [
+    "trade-deals",
+    "tariffs",
+    "india"
+   ]
+  },
+  {
+   "id": "x2",
+   "t": "India's China imports led by capital goods; FY26 deficit hit $112B",
+   "d": "The ministry said India's FY26 exports to China rose 36.6% and imports 16%, but the deficit widened to $112.16 billion.",
+   "kt": "인도 대중국 수입, 자본재 중심... 2025회계연도 적자 1,121억 달러",
+   "kd": "인도 정부는 2025회계연도 대중국 수출이 36.6%, 수입이 16% 늘었지만 무역적자는 1,121억6,000만 달러로 확대됐다고 밝혔습니다.",
+   "src": "BusinessLine",
+   "date": "Dec. 29",
+   "url": "https://www.thehindubusinessline.com/economy/industrial-inputs-capital-goods-dominate-indias-imports-from-china-as-economy-grows-govt/article71869042.ece",
+   "g": [
+    "trade-deals",
+    "india",
+    "china"
+   ]
+  },
+  {
+   "id": "x3",
+   "t": "Trump reportedly warns chip curbs could cause a large-scale trade war",
+   "d": "The WSJ reported Trump said the bill could hit chip stocks, while China weighs rare earth export limits in response.",
+   "kt": "트럼프, 반도체 규제가 대규모 무역전쟁 부를 수 있다고 경고했다고 보도",
+   "kd": "WSJ는 트럼프 대통령이 이 법안이 반도체주를 끌어내릴 수 있다고 말했다고 전했고, 중국은 보복으로 희토류 수출 제한을 검토 중입니다.",
+   "src": "CNBC",
+   "date": "Dec. 23",
+   "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+   "g": [
+    "export-controls",
+    "trade-deals",
+    "china",
+    "trump"
+   ]
+  },
+  {
+   "id": "x4",
+   "t": "SpaceX says Ukraine drone use of Starlink was extensive",
+   "d": "SpaceX said much of the unauthorized use ran through retail Starlink minis, not authorized military terminals.",
+   "kt": "스페이스X, 우크라이나의 스타링크 드론 무단 사용이 광범위했다고 밝혀",
+   "kd": "스페이스X는 무단 사용 상당수가 군 승인 단말기가 아닌 소매점에서 산 스타링크 미니를 통해 이뤄졌다고 밝혔습니다.",
+   "src": "CNBC",
+   "date": "Dec. 23",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "g": [
+    "automation"
+   ]
+  },
+  {
+   "id": "x5",
+   "t": "Vietnam pauses exit bans for some tax debtors until June 2028",
+   "d": "The resolution covers taxpayers no longer at registered addresses with VND50 million or more in unpaid principal tax.",
+   "kt": "베트남, 일부 체납자 출국금지 2028년 6월까지 유예",
+   "kd": "새 결의는 등록 주소에 더는 없는 납세자 가운데 원금 체납액이 5,000만동 이상인 경우 등에 적용됩니다.",
+   "src": "VnExpress International",
+   "date": "Dec. 26",
+   "url": "https://e.vnexpress.net/news/business/economy/vietnam-pauses-travel-restrictions-for-certain-tax-debtors-until-mid-2028-5160487.html",
+   "g": [
+    "consumer-demand",
+    "vietnam"
+   ]
+  },
+  {
+   "id": "x6",
+   "t": "Vietnamese billionaires' fortunes grow $12.6B in 2026",
+   "d": "Six billionaires hold $51.8 billion combined, with Vingroup chairman Pham Nhat Vuong at $36.7 billion, per Forbes.",
+   "kt": "베트남 억만장자 자산 2026년 126억 달러 증가",
+   "kd": "포브스 실시간 순위로 억만장자 6명의 자산은 518억 달러이며 빈그룹 팜녓브엉 회장이 367억 달러입니다.",
+   "src": "VnExpress International",
+   "date": "Dec. 25",
+   "url": "https://e.vnexpress.net/news/business/billionaires/vietnamese-billionaires-grow-12-6b-richer-in-2026-5160052.html",
+   "g": [
+    "stocks",
+    "vietnam"
+   ]
+  }
+ ],
+ "today": [
+  {
+   "t": "U.S. chip curbs become law Jan. 1, testing China truce",
+   "id": "b3"
+  },
+  {
+   "t": "Google says attacker stole Gemini model code",
+   "id": "b1"
+  },
+  {
+   "t": "Asia-U.S. West Coast container rates rise 11%",
+   "id": "t1"
+  }
+ ],
+ "sections": [
+  {
+   "id": "markets",
+   "name": "Markets",
+   "items": [
+    {
+     "id": "m1",
+     "t": "U.S. stocks slip on Tuesday as Alphabet breach hits tech",
+     "d": "The S&P 500 fell 0.34% to 7,393.40 and the Nasdaq 0.61% on Dec. 29, while cybersecurity stocks rose after Alphabet disclosed a breach of its Gemini code.",
+     "b": [
+      "U.S. stocks ended lower on Tuesday. The S&P 500 slipped 0.34% to 7,393.40, the Nasdaq Composite lost 0.61% to 24,936.33 and the Dow Jones Industrial Average eased 0.05% to 50,455.94, according to the latest market data for the Dec. 29 session.",
+      "CNBC's Investing Club noted that cyber stocks rose on Alphabet's AI breach. CNBC reported that CrowdStrike and Palo Alto Networks gained about 1.5%, while Alphabet fell 1.59% to 285.55 after saying an attacker stole code from two Gemini models.",
+      "Other big tech names were softer too: Nvidia dropped 1.23%, Meta 0.97% and Microsoft 0.41%. Retail was mixed, with Kohl's up 1.19% and Walmart up 0.23%, while Abercrombie fell 1.85% and Gap lost 0.58%."
+     ],
+     "kt": "알파벳 해킹 여파에 화요일 미국 증시 하락",
+     "kb": [
+      "미국 증시는 화요일 하락 마감했습니다. S&P 500은 0.34% 내린 7393.40, 나스닥 종합지수는 0.61% 내린 2만4936.33, 다우존스 산업평균지수는 0.05% 내린 5만455.94로 12월 29일 장을 마쳤습니다.",
+      "CNBC 투자 클럽은 알파벳의 AI 해킹 소식에 사이버 보안주가 올랐다고 전했습니다. CNBC에 따르면 크라우드스트라이크와 팔로알토 네트웍스는 약 1.5% 상승했고, 알파벳은 제미나이 모델 두 개의 코드가 유출됐다고 밝힌 뒤 1.59% 내린 285.55달러를 기록했습니다.",
+      "다른 대형 기술주도 약세였습니다. 엔비디아가 1.23%, 메타가 0.97%, 마이크로소프트가 0.41% 하락했습니다. 소매주는 엇갈려 콜스가 1.19%, 월마트가 0.23% 오른 반면 애버크롬비는 1.85%, 갭은 0.58% 내렸습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 29",
+     "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+     "g": [
+      "stocks",
+      "ai-chips"
+     ],
+     "sym": [
+      "^GSPC",
+      "^IXIC",
+      "^DJI",
+      "GOOGL",
+      "NVDA",
+      "KSS",
+      "ANF"
+     ],
+     "v": {
+      "id": "ublVybAvpZg",
+      "title": "Market Close: Stocks Fall, Bond Yields Rise, House Democrats Call Tech Leaders"
+     }
+    },
+    {
+     "id": "m2",
+     "t": "Dollar edges up 0.04% against dong; greenback near 21-month high",
+     "d": "Vietcombank sold the dollar at VND26,170 on Dec. 29, up 0.04%, while the dollar index held at 106.38 after the U.S. strikes on Cuba.",
+     "b": [
+      "Vietcombank sold the dollar 0.04% higher at VND26,170 against the Vietnamese dong on Tuesday. On the black market the greenback declined 0.15% to VND26,240, according to VnExpress International's daily currency report.",
+      "Globally the dollar stayed strong. The dollar index, which measures the greenback against a basket of currencies, held steady at 106.38 after a 0.25% gain in the prior session, just below the 21-month highs it hit earlier this month.",
+      "The report said U.S. strikes on Cuba added to geopolitical tensions that supported safe-haven demand, and that the dollar was on course for its best year since 2022. The yen added 0.1% to 162.58 per dollar, near a five-month low."
+     ],
+     "kt": "달러, 21개월 최고 근처 유지하며 동화 대비 0.04% 상승",
+     "kb": [
+      "비엣콤은행은 화요일 달러 매도가를 0.04% 오른 26,170동에 고시했습니다. 암시장에서는 달러가 0.15% 내린 26,240동에 거래됐습니다. VnExpress 인터내셔널의 일일 환율 보도에 따른 내용입니다.",
+      "국제 시장에서도 달러 강세가 이어졌습니다. 주요 통화 바스켓 대비 달러 가치를 나타내는 달러 지수는 직전 거래일 0.25% 상승한 뒤 106.38에서 보합을 보였고, 이달 초 기록한 21개월 최고치 바로 아래에 머물렀습니다.",
+      "보도는 미국의 쿠바 공습으로 지정학적 긴장이 커져 안전자산 수요가 이어졌고, 달러가 2022년 이후 최고의 한 해를 향하고 있다고 전했습니다. 엔화는 0.1% 올라 달러당 162.58엔으로 5개월 만의 최저치 근처에 있습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 29",
+     "url": "https://e.vnexpress.net/news/business/markets/dollar-gains-0-04-against-dong-5161340.html",
+     "g": [
+      "currency"
+     ],
+     "sym": [
+      "DX-Y.NYB",
+      "VND=X"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "name": "Trade",
+   "items": [
+    {
+     "id": "t1",
+     "t": "Asia-U.S. West Coast container rates rise for a second week",
+     "d": "Freightos data show West Coast rates up 11% in two weeks to about $7,400 per FEU as shippers front-load ahead of Lunar New Year and likely tariff increases.",
+     "b": [
+      "Container rates rose on all four major Asia trade lanes in the latest Freightos Baltic Index reading, FreightWaves reported. Trans-Pacific rates climbed for a second straight week, adding about $800 per FEU on both lanes over two weeks.",
+      "West Coast rates are up 11% over that span to about $7,400 per FEU, and East Coast rates are up 9% to about $9,100. Pre-Lunar New Year demand is the likely driver, and front-loading ahead of probable February tariff increases may add pressure.",
+      "The U.S. is likely to use its concluded Section 301 investigation to restore tariffs on China and other partners to IEEPA levels early next year, FreightWaves said. Shippers face higher ocean costs just as Lunar New Year factory closures approach."
+     ],
+     "kt": "아시아발 미국 서안 컨테이너 운임, 2주 연속 상승",
+     "kb": [
+      "프라이트웨이브스에 따르면 프레이토스 발틱 지수 최신 집계에서 아시아 4대 주요 항로 운임이 모두 올랐습니다. 태평양 횡단 운임은 2주 연속 상승해 두 노선 모두 2주간 FEU당 약 800달러가 늘었습니다.",
+      "같은 기간 서안 운임은 11% 올라 FEU당 약 7,400달러, 동안 운임은 9% 올라 약 9,100달러가 됐습니다. 춘절을 앞둔 수요가 주된 요인으로 보이며, 2월로 예상되는 관세 인상을 앞둔 선적 앞당기기도 영향을 준 것으로 보입니다.",
+      "프라이트웨이브스는 미국이 종결된 301조 조사를 이용해 내년 초 중국 등 교역국 관세를 IEEPA 관세 수준으로 되돌릴 가능성이 크다고 전했습니다. 춘절 공장 휴업이 다가오는 시점에 해상 운임 부담도 커지는 셈입니다."
+     ],
+     "src": "FreightWaves",
+     "date": "Dec. 29",
+     "url": "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears",
+     "g": [
+      "logistics",
+      "tariffs"
+     ]
+    },
+    {
+     "id": "t2",
+     "t": "Port Houston sets November record as loaded imports jump 28%",
+     "d": "The port handled 379,407 TEUs in November, up 13%, with loaded imports rising 28% to 183,817 TEUs on holiday demand and inventory replenishment.",
+     "b": [
+      "Port Houston recorded its busiest November ever for container traffic, handling 379,407 TEUs, up 13% from a year earlier. Loaded imports rose 28% to 183,817 TEUs and loaded exports rose 5% to 139,630 TEUs, both November records.",
+      "Port officials credited holiday shopping demand and inventory replenishment. Through November the port handled more than 4.14 million TEUs, up 4% on the year, and year-to-date loaded imports are up 9%.",
+      "CEO Charlie Jenkins said consumer demand for imported goods \"remains exceptionally strong.\" Upcoming Lunar New Year preparations could also influence shipments as businesses move goods ahead of seasonal shutdowns in Asia."
+     ],
+     "kt": "휴스턴항, 11월 물동량 사상 최고... 수입 적재 컨테이너 28% 급증",
+     "kb": [
+      "휴스턴항은 11월 컨테이너 물동량이 37만9,407TEU로 전년보다 13% 늘어 11월 기준 사상 최고를 기록했습니다. 수입 적재 컨테이너는 28% 늘어난 18만3,817TEU, 수출 적재 컨테이너는 5% 늘어난 13만9,630TEU로 모두 11월 최고였습니다.",
+      "항만 측은 연말 쇼핑 수요와 재고 보충을 이유로 들었습니다. 11월까지 누적 물동량은 414만TEU를 넘어 4% 늘었고, 올해 누적 수입 적재 컨테이너는 9% 증가했습니다.",
+      "찰리 젠킨스 최고경영자는 수입품에 대한 소비자 수요가 여전히 매우 강하다고 말했습니다. 기업들이 아시아의 계절 휴업에 앞서 물량을 옮기면서 춘절 준비도 선적에 영향을 줄 수 있다고 항만 측은 밝혔습니다."
+     ],
+     "src": "FreightWaves",
+     "date": "Dec. 22",
+     "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28",
+     "g": [
+      "consumer-demand",
+      "logistics"
+     ]
+    },
+    {
+     "id": "t3",
+     "t": "Ex-envoy warns tariff uncertainty may push Mexico, Canada to China",
+     "d": "Ken Salazar said Washington's trade policies risk weakening North America's competitiveness and that the next six months will shape USMCA's future.",
+     "b": [
+      "Former U.S. Ambassador to Mexico Ken Salazar warned that uncertainty over tariffs and trade agreements threatens regional competitiveness and could drive Mexico and Canada toward closer economic ties with China, FreightWaves reported.",
+      "Speaking at a Dec. 22 webinar hosted by the United States Hispanic Business Council, Salazar called on Washington to rebuild relationships with its neighbors, restore long-term trade certainty and address mounting costs for American businesses.",
+      "He said strengthening North American integration should be a priority for the incoming Congress and added: \"I think the next six months will define this future for us for the next century.\" The talk covered the USMCA, tariffs and immigration."
+     ],
+     "kt": "살라사르 전 대사 \"미국 관세 불확실성이 멕시코·캐나다를 중국 쪽으로 몰 수 있다\"",
+     "kb": [
+      "프라이트웨이브스에 따르면 켄 살라사르 전 주멕시코 미국 대사는 관세와 무역협정을 둘러싼 불확실성이 지역 경쟁력을 해치고 멕시코와 캐나다를 중국과의 경제 관계 강화로 이끌 수 있다고 경고했습니다.",
+      "살라사르 전 대사는 12월 22일 미국 히스패닉 비즈니스 협의회가 연 웨비나에서 미국이 이웃 두 나라와의 관계를 복원하고 장기적인 무역 확실성을 되찾아야 하며, 미국 기업의 비용 부담도 해결해야 한다고 촉구했습니다.",
+      "그는 북미 경제 통합 강화가 새 의회의 우선 과제가 되어야 한다고 말하며 \"앞으로 6개월이 향후 한 세기의 미래를 결정할 것\"이라고 했습니다. 논의는 USMCA, 관세, 이민 문제를 다뤘습니다."
+     ],
+     "src": "FreightWaves",
+     "date": "Dec. 27",
+     "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
+     "g": [
+      "tariffs",
+      "trade-deals"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sourcing",
+   "name": "Sourcing",
+   "items": [
+    {
+     "id": "s1",
+     "t": "Pakistan cuts industrial power tariff by nearly half to boost exports",
+     "d": "Prime Minister Shehbaz Sharif cut the industrial rate from Rs49.19 to Rs25.20 per unit from January 2027, as Pakistan's exports hit $18.85B in five months.",
+     "b": [
+      "Prime Minister Shehbaz Sharif announced an almost 50% cut in electricity tariffs for industry, lowering the rate from Rs49.19 to Rs25.20 per unit from January 2027, Business Recorder reported. He said the new rate would apply to large, medium and small industries.",
+      "Sharif said the cut would lower production costs and make Pakistani products more competitive in international and regional markets. He told factories to add shifts and urged industrialists to invest in technology and move beyond raw material exports toward value addition.",
+      "He said exports reached a record $18.85 billion in July to November of the fiscal year, up 14%, an extra $2.25 billion. Dawn reported the current industrial tariff is Rs36.82 per unit and that the new rate would stay for many years."
+     ],
+     "kt": "파키스탄, 산업용 전기요금 거의 절반 인하... 수출 확대 노려",
+     "kb": [
+      "비즈니스 레코더에 따르면 셰바즈 샤리프 파키스탄 총리는 산업용 전기요금을 2027년 1월부터 단위당 49.19루피에서 25.20루피로 낮춘다고 발표했습니다. 인하폭은 거의 50%이며 대·중·소 모든 산업에 적용됩니다.",
+      "샤리프 총리는 이번 인하가 생산비를 줄여 파키스탄 제품이 국제·지역 시장에서 경쟁력을 갖게 할 것이라고 말했습니다. 공장에는 교대 근무를 늘릴 것을, 기업인에게는 기술 투자와 원자재 수출을 넘어선 부가가치 확대를 당부했습니다.",
+      "그는 이번 회계연도 7~11월 수출이 14% 늘어 사상 최고인 188억5,000만 달러를 기록했고 증가분은 22억5,000만 달러라고 밝혔습니다. Dawn은 현재 산업용 요금이 단위당 36.82루피이며 새 요금은 수년간 유지될 것이라고 전했습니다."
+     ],
+     "src": "Business Recorder",
+     "date": "Dec. 30",
+     "url": "https://www.brecorder.com/news/40455949/power-tariff-pm-announces-50pc-cut-to-boost-industrial-output",
+     "g": [
+      "relocation",
+      "pakistan"
+     ],
+     "tag": "Asia"
+    },
+    {
+     "id": "s2",
+     "t": "India awaits decision on duty-free cotton imports as crop falls 14%",
+     "d": "The 11% cotton import duty waiver ends Dec. 31; the 2026-27 crop is seen 14% lower at 248.66 lakh bales and arrivals are at a four-year low.",
+     "b": [
+      "India's cotton trade and textile industry are awaiting a decision on extending duty-free cotton imports, BusinessLine reported. The 11% duty was waived from June 1 to Oct. 31 and extended to Dec. 31 because of a smaller domestic crop.",
+      "The first advance estimate puts the 2026-27 crop 14% lower at 248.66 lakh bales of 170 kg, hurt by lower acreage and drought in Maharashtra and Karnataka. The Confederation of Indian Textile Industry wants the waiver continued until supply keeps pace with demand.",
+      "Cumulative arrivals to Dec. 27 were 91 lakh bales, down 26% from 123 lakh a year earlier and a four-year low, as farmers hold back produce. Trader Anand Popat said spinning mills continue to book imported cotton for forward delivery."
+     ],
+     "kt": "인도, 면화 무관세 수입 연장 여부 주목... 올해 작황 14% 감소 전망",
+     "kb": [
+      "비즈니스라인에 따르면 인도 면화 업계와 섬유 업계는 면화 무관세 수입 연장 여부를 기다리고 있습니다. 11% 관세는 6월 1일부터 10월 31일까지 면제된 뒤 국내 생산 감소 우려로 12월 31일까지 연장됐습니다.",
+      "농업부의 1차 추정치는 2026-27 시즌 작황이 재배 면적 감소와 마하라슈트라, 카르나타카의 가뭄으로 14% 줄어든 2,486만6,000곤(1곤=170kg)이라고 봅니다. 인도섬유산업연합은 국내 공급이 수요를 따라갈 때까지 면세를 유지하라고 요구했습니다.",
+      "12월 27일까지 누적 출하량은 910만 곤으로 지난해 1,230만 곤보다 26% 적어 4년 만의 최저입니다. 농가가 출하를 미루고 있기 때문입니다. 거래업자 아난드 포팟은 방적 업체들이 수입 면화를 선물로 계속 계약하고 있다고 말했습니다."
+     ],
+     "src": "BusinessLine",
+     "date": "Dec. 29",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/govts-move-on-extending-duty-free-imports-to-set-price-trend-for-cotton-in-the-new-year/article71869145.ece",
+     "g": [
+      "fiber-fabric",
+      "tariffs",
+      "india"
+     ],
+     "tag": "Asia"
+    },
+    {
+     "id": "s3",
+     "t": "Indian industry body seeks end of 2.75% duty on rayon-grade wood pulp",
+     "d": "PHDCCI says India imports 92% of its wood pulp and rivals China, Indonesia and Thailand charge no duty, raising viscose costs for Indian apparel makers.",
+     "b": [
+      "The PHD Chamber of Commerce and Industry urged the government to remove the customs duty on rayon-grade wood pulp in the Union Budget 2027-28, Apparel Resources reported. The effective rate is 2.75%, made up of 2.5% basic duty plus a surcharge.",
+      "Wood pulp is the key raw material for viscose staple fibre and filament yarn and accounts for nearly 60% of staple fibre production cost. India imports about 92% of its requirement, the chamber said.",
+      "It noted that competing countries including China, Indonesia and Thailand charge zero duty. Around 63% of India's viscose fibre imports reportedly come from ASEAN countries under preferential access, creating a cost disadvantage for Indian manufacturers."
+     ],
+     "kt": "인도 업계 \"레이온용 목재펄프 2.75% 관세 폐지해야\"",
+     "kb": [
+      "어패럴 리소시스에 따르면 PHD 상공회의소는 2027-28 회계연도 연방 예산에서 레이온용 목재펄프 관세를 없애 달라고 정부에 촉구했습니다. 실효 관세율은 기본관세 2.5%에 부가세를 더한 2.75%입니다.",
+      "목재펄프는 비스코스 단섬유와 필라멘트사의 핵심 원료이며 단섬유 생산비의 60% 가까이를 차지합니다. 상의에 따르면 인도는 필요량의 약 92%를 수입에 의존합니다.",
+      "상의는 중국, 인도네시아, 태국 등 경쟁국은 관세가 없다고 지적했습니다. 인도의 비스코스 섬유 수입 가운데 약 63%는 우대 관세를 적용받는 아세안산으로 알려져 있어 인도 제조업체에 비용 불리함이 생긴다고 설명했습니다."
+     ],
+     "src": "Apparel Resources",
+     "date": "Dec. 29",
+     "url": "https://apparelresources.com/business-news/manufacturing/industry-body-seeks-removal-2-75-import-duty-rayon-grade-wood-pulp/",
+     "g": [
+      "fiber-fabric",
+      "tariffs",
+      "india"
+     ],
+     "tag": "Asia"
+    }
+   ]
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "items": [
+    {
+     "id": "v1",
+     "t": "Vietnam handles 152,019 smuggling and fraud cases in 2026, up 23%",
+     "d": "Counterfeit and IP cases jumped 111% to 10,416 and the State budget collected VND24.877 trillion ($960 million), up 61.6%, the anti-smuggling committee said.",
+     "b": [
+      "Vietnamese authorities detected and handled 152,019 cases of smuggling, trade fraud and counterfeit goods in 2026, up 23.08% from last year, according to figures the National Steering Committee for Anti-Smuggling, Trade Fraud and Counterfeit Goods announced on Monday.",
+      "Cases of trade and tax fraud rose 22.33% to 133,562, while counterfeit and intellectual property violations jumped 111.32% to 10,416. Illegal trading of prohibited and smuggled goods fell 14.49% to 8,041 cases.",
+      "The amount collected for the State budget reached VND24.877 trillion ($960 million), up 61.6%. Criminal proceedings were opened in 2,631 cases against 4,603 suspects. The committee said the problems remain complicated across border areas, localities and sectors."
+     ],
+     "kt": "베트남, 올해 밀수·무역사기·위조품 15만2,019건 적발... 23% 증가",
+     "kb": [
+      "베트남 당국은 올해 밀수, 무역사기, 위조품 사건 15만2,019건을 적발해 처리했다고 국가 밀수·무역사기·위조품 단속 위원회가 월요일 밝혔습니다. 지난해보다 23.08% 늘었습니다.",
+      "무역·세금 사기는 22.33% 늘어난 13만3,562건이었고, 위조품과 지식재산권 침해는 111.32% 급증한 1만416건이었습니다. 금지품·밀수품 불법 거래는 14.49% 줄어 8,041건이었습니다.",
+      "국가 예산 징수액은 24조8,770억동(약 9억6,000만 달러)으로 61.6% 늘었습니다. 형사 절차는 2,631건, 피의자 4,603명에 대해 시작됐습니다. 위원회는 국경 지역과 지방, 여러 업종에서 문제가 여전히 복잡하다고 밝혔습니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 28",
+     "url": "https://e.vnexpress.net/news/business/economy/vietnam-handles-over-152-000-smuggling-trade-fraud-counterfeit-goods-cases-in-2026-5161140.html",
+     "g": [
+      "origin-rules",
+      "vietnam"
+     ]
+    },
+    {
+     "id": "v2",
+     "t": "Vietnam central bank offers $1B seven-day FX swap before year-end",
+     "d": "The State Bank of Vietnam could inject up to $942M through the Dec. 28 to Jan. 4 swap, its fifth since November, as it keeps cutting tenors.",
+     "b": [
+      "The State Bank of Vietnam offered another foreign exchange swap worth up to $1 billion to credit institutions and foreign bank branches to ease short-term funding costs before year-end closing, VnExpress International reported.",
+      "Under its Dec. 25 announcement, the bank buys dollars spot at VND24,478 and sells forward at VND24,482, with a seven-day tenor from Dec. 28 to Jan. 4. Fully used, it would inject up to VND24.5 trillion ($942.6 million).",
+      "Since the first swap in November, the SBV has cut the limit from $2 billion to $1 billion and shortened tenors from six months to seven days. The annualized differential fell from 2.51% to 0.85%, and policy rates are unchanged."
+     ],
+     "kt": "베트남 중앙은행, 연말 앞두고 10억 달러 7일물 외환스왑 제공",
+     "kb": [
+      "VnExpress 인터내셔널에 따르면 베트남 국영은행은 연말 결산을 앞두고 단기 자금 비용을 낮추려고 신용기관과 외국은행 지점에 최대 10억 달러 규모의 외환스왑을 또 제공했습니다.",
+      "12월 25일 공지에 따르면 현물 달러 매입가는 24,478동, 선물 매도가는 24,482동이며 만기는 12월 28일부터 1월 4일까지 7일입니다. 전액 소진되면 최대 24조5,000억동(약 9억4,260만 달러)이 시중에 풀립니다.",
+      "11월 첫 스왑 이후 한도는 20억 달러에서 10억 달러로, 만기는 6개월에서 7일로 줄었습니다. 연환산 환율 차이는 2.51%에서 0.85%로 내렸고 정책금리는 그대로입니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 27",
+     "url": "https://e.vnexpress.net/news/business/economy/vietnam-central-bank-injects-up-to-942m-through-fresh-1b-fx-swap-5160695.html",
+     "g": [
+      "currency",
+      "vietnam"
+     ]
+    },
+    {
+     "id": "v3",
+     "t": "Velosar's Hanoi R&D center develops 6,000 garment styles a year",
+     "d": "The Pro Sports Group unit employs nearly 300 people overseeing fabric research, design, prototyping and testing under one roof.",
+     "b": [
+      "Velosar's research and development center, part of Pro Sports Group, sits in the Ngoc Hoi Industrial Cluster in Hanoi. It develops and launches around 6,000 garment styles each year, including Velosar apparel for the VnExpress Marathon series.",
+      "About 300 employees handle every stage from design and sample-making to fabric testing and garment finishing. Ideas become prototypes with full technical specifications before moving into production, and keeping teams together helps them refine prototypes.",
+      "The team uses 2D and 3D design software, programmable machinery and automated manufacturing technology. For the cold-season marathon, it chooses fabrics and designs for T-shirts, singlets and windbreakers suited to runners' movements."
+     ],
+     "kt": "하노이 벨로사 R&D센터, 연 6,000개 의류 스타일 개발",
+     "kb": [
+      "프로 스포츠 그룹 소속 벨로사의 연구개발 센터는 하노이 응옥호이 산업단지에 있습니다. VnExpress 마라톤 시리즈용 벨로사 의류를 포함해 해마다 약 6,000개 의류 스타일을 개발해 출시합니다.",
+      "직원 약 300명이 디자인과 샘플 제작부터 원단 시험, 의류 마감까지 전 과정을 맡습니다. 아이디어는 완전한 기술 사양을 갖춘 시제품이 된 뒤 생산으로 넘어가며, 팀이 한곳에 모여 있어 시제품을 계속 다듬을 수 있습니다.",
+      "팀은 2D·3D 디자인 소프트웨어와 프로그래밍 가능한 기계, 자동화 제조 기술을 활용합니다. 추운 계절에 열리는 마라톤에 맞춰 달리는 동작을 고려한 티셔츠, 민소매, 방풍 재킷의 원단과 디자인을 고릅니다."
+     ],
+     "src": "VnExpress International",
+     "date": "Dec. 29",
+     "url": "https://e.vnexpress.net/photo/business/inside-velosars-hanoi-r-ampd-center-where-6000-garment-styles-take-shape-each-year-5159274.html",
+     "g": [
+      "automation",
+      "vietnam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "name": "Fed",
+   "items": [
+    {
+     "id": "f1",
+     "t": "Fed and FDIC set 2027 asset-size thresholds for CRA small banks",
+     "d": "The thresholds, adjusted yearly by the CPI-W inflation measure, apply from Jan. 1 through Dec. 31, 2027.",
+     "b": [
+      "The Federal Reserve Board and the Federal Deposit Insurance Corporation announced the 2027 updated Community Reinvestment Act small bank and intermediate small bank asset-size thresholds under the currently applicable CRA regulations.",
+      "The regulations set the criteria by which agencies assess a bank's record of meeting community credit needs, including in low- and moderate-income neighborhoods. Institutions face different examination procedures depending on their asset-size class.",
+      "The thresholds are adjusted annually based on the average change in the CPI-W, a measure of inflation. They are in effect from Jan. 1, 2027 through Dec. 31, 2027. The Fed also posts a list of current and historical thresholds."
+     ],
+     "kt": "연준·FDIC, 2027년 지역재투자법 소규모 은행 자산 기준 발표",
+     "kb": [
+      "연방준비제도 이사회와 연방예금보험공사는 현재 적용 중인 지역재투자법(CRA) 규정에 따른 2027년 소규모 은행·중간 규모 소형 은행 자산 기준을 갱신해 발표했습니다.",
+      "이 규정은 저소득·중간소득 지역을 포함한 지역사회의 신용 수요를 은행이 얼마나 충족했는지 평가하는 기준을 정합니다. 금융기관은 자산 규모 등급에 따라 다른 검사 절차를 적용받습니다.",
+      "기준은 소비자물가지수의 하나인 CPI-W 평균 변동률에 따라 해마다 조정됩니다. 2027년 1월 1일부터 12월 31일까지 적용되며, 연준은 현재와 과거 기준 목록도 공개하고 있습니다."
+     ],
+     "src": "Federal Reserve",
+     "date": "Dec. 29",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+     "g": [
+      "rates-fed"
+     ]
+    }
+   ],
+   "fixed": "Target range 4.00–4.25%. Next meeting Jan. 26–27."
+  },
+  {
+   "id": "bigtech",
+   "name": "Big Tech",
+   "items": [
+    {
+     "id": "b1",
+     "t": "Google says attacker stole code of two Gemini AI models",
+     "d": "Alphabet told the SEC an attacker used an employee credential on Dec. 24-25 to copy code from Gemini 4 Hydrogen and Carbon; the stock fell 1.6%.",
+     "b": [
+      "Alphabet said an attacker stole code from versions of two Gemini models by breaking into a cloud testing environment. The hacker exploited a vulnerability involving an employee credential on Dec. 24 and 25, the company said in an SEC filing.",
+      "The copied code came from Gemini 4 Hydrogen and Gemini 4 Carbon. Google said its security teams blocked access and it saw no signs of model tampering, insider involvement or unauthorized access to customer, user or training data. It is working with law enforcement.",
+      "Alphabet's stock declined 1.6% Tuesday, while CrowdStrike and Palo Alto Networks rose about 1.5%. CNBC said AI advances are overwhelming security teams, so large companies now inform shareholders of incidents through regulatory filings."
+     ],
+     "kt": "구글 \"해커가 제미나이 AI 모델 두 개의 코드 탈취\"",
+     "kb": [
+      "알파벳은 해커가 클라우드 테스트 환경에 침입해 제미나이 모델 두 개 버전의 코드를 빼돌렸다고 밝혔습니다. 회사는 SEC 제출 문서에서 해커가 12월 24일과 25일 직원 자격 증명과 관련된 취약점을 악용했다고 설명했습니다.",
+      "유출된 코드는 제미나이 4 하이드로젠과 제미나이 4 카본 버전입니다. 구글은 보안팀이 접근을 차단했으며 모델 변조나 내부자 개입, 고객·사용자·학습 데이터 무단 접근 징후는 없다고 밝혔습니다. 현재 수사 당국과 협력하고 있습니다.",
+      "화요일 알파벳 주가는 1.6% 내렸고 크라우드스트라이크와 팔로알토 네트웍스는 약 1.5% 올랐습니다. CNBC는 AI 발전으로 보안팀이 감당하기 어려워지면서 대기업이 사고를 규제 공시로 주주에게 알리는 경우가 늘고 있다고 전했습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 29",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "g": [
+      "ai-chips",
+      "stocks"
+     ],
+     "sym": [
+      "GOOGL"
+     ]
+    },
+    {
+     "id": "b2",
+     "t": "Anthropic ends Claude Desktop fraud test after privacy backlash",
+     "d": "The test ran on under 10% of Free, Pro, Max and Ultra accounts from Dec. 15 to 27; Anthropic says it will delete the data collected.",
+     "b": [
+      "Anthropic said it is deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts. The tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27.",
+      "The company said it \"did not read your chats, documents, or anything you typed\" and did not run on Team and Enterprise accounts. It was launched to counter accounts reselling access to banned users and unsupported regions.",
+      "Critics included Gergely Orosz, who likened the tool to \"spyware,\" and CrowdStrike CEO George Kurtz. Anthropic wrote, \"We will find ways to be more transparent with users when conducting similar tests in the future.\""
+     ],
+     "kt": "앤트로픽, 개인정보 논란 일자 클로드 데스크톱 사기 방지 테스트 종료",
+     "kb": [
+      "앤트로픽은 일부 클로드 데스크톱 계정에서 정보를 수집해 개인정보 논란을 부른 사기 방지 테스트의 데이터를 삭제한다고 밝혔습니다. 이 도구는 12월 15일부터 27일까지 무료, 프로, 맥스, 울트라 계정의 10% 미만에서 실행됐습니다.",
+      "회사는 이 도구가 대화나 문서, 입력한 내용을 읽지 않았으며 팀·엔터프라이즈 계정에서는 실행되지 않았다고 설명했습니다. 차단된 사용자나 미지원 지역에 접근 권한을 되파는 계정이 늘어 도입했다고 합니다.",
+      "게르게이 오로스는 이 도구를 스파이웨어에 비유했고 크라우드스트라이크의 조지 커츠 최고경영자도 경고했습니다. 앤트로픽은 앞으로 비슷한 테스트를 할 때 이용자에게 더 투명하게 알리겠다고 밝혔습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 29",
+     "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+     "g": [
+      "ai-chips"
+     ],
+     "sym": [
+      "ANT"
+     ],
+     "v": {
+      "id": "TQMGZmOMuac",
+      "title": "What Anthropic's privacy backlash means for AI"
+     }
+    },
+    {
+     "id": "b3",
+     "t": "U.S. chip export curbs become law Jan. 1, testing China truce",
+     "d": "The Export Controls Modernization Act bans sales of Nvidia Blackwell chips to China; Trump will not sign it but has said he will let it take effect.",
+     "b": [
+      "A bill expanding chip export curbs on China takes effect in January, CNBC reported. The Export Controls Modernization Act requires Congress to be notified when certain chips are approved for sale to China and bans sales of Nvidia's more advanced Blackwell chips.",
+      "President Trump has refused to sign the bill, though it will still become law on Jan. 1. China has vowed retaliation. Wendy Cutler of the Asia Society said both sides still share an interest in avoiding a full-fledged trade war after the six-month truce extension.",
+      "Within 90 days, Commerce and State must identify the chipmaking tools and China-linked facilities that warrant controls, a list analyst Ed Mills called a likely flashpoint. Beijing could respond with limits on rare earths or U.S. agricultural access."
+     ],
+     "kt": "미국 반도체 수출 규제법 1월 1일 발효... 미중 휴전 시험대",
+     "kb": [
+      "CNBC에 따르면 중국에 대한 반도체 수출 규제를 넓히는 법안이 1월에 발효됩니다. 수출통제현대화법은 특정 칩의 대중 판매를 승인할 때 의회에 알리도록 하고, 엔비디아의 고성능 블랙웰 칩 판매를 금지합니다.",
+      "트럼프 대통령은 서명을 거부했지만 법은 1월 1일 발효됩니다. 중국은 보복을 예고했습니다. 아시아 소사이어티의 웬디 커틀러는 6개월 휴전 연장 이후 양측 모두 전면적인 무역전쟁을 피하는 데 공통의 이해가 있다고 말했습니다.",
+      "상무부와 국무부는 90일 안에 통제 대상 반도체 장비와 중국 연계 시설을 지정해야 하며, 애널리스트 에드 밀스는 이 목록이 갈등의 불씨가 될 것으로 봤습니다. 중국은 희토류 수출 제한이나 미국 농산물 접근 제한으로 대응할 수 있습니다."
+     ],
+     "src": "CNBC",
+     "date": "Dec. 29",
+     "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+     "g": [
+      "export-controls",
+      "ai-chips",
+      "china",
+      "trump"
+     ],
+     "sym": [
+      "NVDA"
+     ],
+     "v": {
+      "id": "J1UZmB9w7uY",
+      "title": "Trump Signals He'll Allow China Chip Curbs to Become Law"
+     }
+    }
+   ]
+  }
+ ]
+}
