@@ -15,7 +15,7 @@
 @font-face{font-family:Mono;src:url(fonts/IBMPlexMono-700.woff2);font-weight:700;font-display:swap}
 @font-face{font-family:KO3;src:url(fonts/Pretendard-400.woff2);font-weight:400;font-display:swap}
 @font-face{font-family:KO3;src:url(fonts/Pretendard-700.woff2);font-weight:700;font-display:swap}
-:root{--navy:#26282B;--ink:#1E1F21;--mid:#5B5D61;--line:#DDE0E3;--burg:#8A1C2B;--alert:#E5252A;--ko:KO3;--gold:#E3B04B;--sab:env(safe-area-inset-bottom,0px);--ease:cubic-bezier(.22,.8,.3,1)}
+:root{--hd:#F1F1EF;--hl:#DFDFDC;--navy:#26282B;--ink:#1E1F21;--mid:#5B5D61;--line:#DDE0E3;--burg:#8A1C2B;--alert:#E5252A;--ko:KO3;--gold:#E3B04B;--sab:env(safe-area-inset-bottom,0px);--ease:cubic-bezier(.22,.8,.3,1)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{scroll-padding-top:96px;-webkit-text-size-adjust:100%}
 body{background:#fff;color:var(--ink);font-family:Body,Georgia,serif;overscroll-behavior-y:contain}
@@ -122,10 +122,10 @@ body.vid .hd{transform:translateY(-90px)}
 @keyframes row{50%{background:#F7A9AB}}
 @keyframes blink{50%{opacity:.15}}
 /* article and chart sheet */
-.sheet{position:fixed;left:0;right:0;bottom:0;max-height:69vh;max-height:69dvh;background:#fff;border-radius:16px 16px 0 0;z-index:41;transform:translateY(102%);visibility:hidden;transition:transform .3s var(--ease),visibility .3s;display:flex;flex-direction:column}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:69vh;max-height:69dvh;background:#fff;border-radius:16px 16px 0 0;z-index:41;transform:translateY(102%);visibility:hidden;transition:transform .3s var(--ease),visibility .3s;display:flex;flex-direction:column;overflow:hidden}
 .sheet.on{transform:none;visibility:visible}
 .s2{z-index:40}
-.grab{height:30px;flex:none;display:grid;place-items:center;touch-action:none;cursor:grab}
+.grab{height:30px;flex:none;background:var(--hd);display:grid;place-items:center;touch-action:none;cursor:grab}
 .grab:before{content:"";width:40px;height:4px;border-radius:2px;background:#C3C8CE}
 .in{overflow-y:auto;overscroll-behavior:contain;padding:0 20px calc(22px + var(--sab))}
 .row{display:flex;justify-content:space-between;align-items:center;min-height:40px}
@@ -138,6 +138,9 @@ body.vid .hd{transform:translateY(-90px)}
 .art.ko p{font-family:var(--ko),sans-serif;font-size:15px;line-height:1.7;word-break:keep-all}
 .art .src{font:500 13px/1.5 Archivo;color:var(--mid);margin-top:17px;padding-top:12px;border-top:1px solid var(--line)}
 .art a{color:#1D4ED8;display:inline-block;padding:7px 0}
+/* Card header band (phones): off-white strip with the handle, section and EN/KO; stays on top while the text scrolls. Wide screens override below. */
+.art .row,.ch h2{position:sticky;top:0;z-index:1;background:var(--hd);margin:0 -20px 14px;padding:0 20px 10px;border-bottom:1px solid var(--hl)}
+.pl .art .row{top:-6px;margin-top:-6px;padding-top:6px}
 /* chart */
 .ch h2{font:700 19px Archivo}.ch .pr{font:700 25px Mono,monospace;margin-top:4px}.ch .pr small{font-size:15px;margin-left:8px}
 .ch svg{width:100%;height:auto;display:block;margin-top:8px;touch-action:pan-y;font-family:Archivo}
@@ -156,26 +159,26 @@ body.vid .hd{transform:translateY(-90px)}
 .rg button[aria-pressed=true]{background:var(--ink);color:#fff}
 .go{display:block;width:100%;margin-top:12px;padding:13px 0;border-top:1px solid var(--line);font:600 14.5px/1.4 Archivo;color:#1D4ED8}
 /* one video player, three sizes */
-.pl{position:fixed;z-index:45;right:0;bottom:0;width:100%;background:#fff;box-shadow:0 -3px 18px rgba(0,0,0,.2);transform:translateY(110%);visibility:hidden;transition:transform .3s var(--ease),visibility .3s,bottom .3s var(--ease);padding-bottom:var(--sab)}
+.pl{position:fixed;z-index:45;right:0;bottom:0;width:100%;background:#fff;border-radius:16px 16px 0 0;overflow:hidden;box-shadow:0 -3px 18px rgba(0,0,0,.2);transform:translateY(110%);visibility:hidden;transition:transform .3s var(--ease),visibility .3s,bottom .3s var(--ease),width .3s var(--ease),right .3s var(--ease),border-radius .3s;padding-bottom:var(--sab)}
 .pl.sheetv,.pl.mini2{transform:none;visibility:visible}
-.pl .bar{height:40px;display:flex;align-items:center;touch-action:none;position:relative;cursor:grab}
-.pl .bar:before{content:"";position:absolute;left:50%;margin-left:-20px;top:18px;width:40px;height:4px;border-radius:2px;background:#C3C8CE}
+.pl .bar{height:44px;display:flex;align-items:center;touch-action:none;position:relative;cursor:grab;background:var(--hd);border-bottom:1px solid var(--hl)}
+.pl .bar:before{content:"";position:absolute;left:50%;margin-left:-20px;top:13px;width:40px;height:4px;border-radius:2px;background:#C3C8CE}
 .pl .bar .x:first-of-type{margin-left:auto}
 .pl .fr{aspect-ratio:16/9;background:#000;position:relative;display:grid;place-items:center}
 .pl iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .pl .msg{color:#fff;font:500 14px/1.5 Archivo;padding:20px;text-align:center}.pl .msg a{color:#fff}
 .pl .inf{display:none;overflow-y:auto;overscroll-behavior:contain;padding:6px 20px 22px}
-.pl.tall .inf{display:block;height:calc(90dvh - 40px - 56.25vw)}
-.pl.mini2{width:46vw;min-width:200px;right:10px;bottom:calc(12px + var(--sab));padding:0;box-shadow:0 3px 14px rgba(0,0,0,.35)}
+.pl.tall .inf{display:block;height:calc(90dvh - 44px - 56.25vw)}
+.pl.mini2{width:46vw;min-width:200px;right:10px;bottom:calc(12px + var(--sab));padding:0;border-radius:10px;box-shadow:0 3px 14px rgba(0,0,0,.35)}
 .pl.mini2 .inf,.pl.mini2 .bar .m,.pl.mini2 .bar .f{display:none}
-.pl.mini2 .bar{height:34px}.pl.mini2 .bar:before{display:none}
+.pl.mini2 .bar{height:34px;border-bottom:0}.pl.mini2 .bar:before{display:none}
 .pl.mini2 .bar:after{content:attr(data-t);order:-1;flex:1;min-width:0;font:500 12px/34px Archivo;padding-left:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pl.mini2 .bar .x{height:34px;width:38px}
 .toast{position:fixed;left:50%;bottom:calc(26px + var(--sab));transform:translateX(-50%);background:var(--ink);color:#fff;font:500 14px Archivo;padding:11px 16px;border-radius:8px;z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}
 /* Wide screens (unfolded foldables, tablets): the list stays on the left at a slightly larger size; a story, chart or video opens as a card in the space to the right.
    Very wide (tablet landscape): the markets panel stays open as a first column with its own scroll. JS sets html.wide / html.wide3 so the switch can run inside a view transition. */
-.wide{--mw:0px;--mg:0px;--lw:max(390px,46vw);--z:1;--hd:#F1F1EF;--ar:#E6E6E3;--hl:#DFDFDC;--e:16px;--o:max(var(--e),calc((100vw - var(--mw) - var(--mg) - var(--lw) - 692px) / 2));--l:calc(var(--o) + var(--mw) + var(--mg));--x:calc(var(--l) + var(--lw) + 12px);--cw:min(680px,calc(100vw - var(--x) - var(--e)))}
+.wide{--mw:0px;--mg:0px;--lw:max(390px,46vw);--z:1;--ar:#E6E6E3;--e:16px;--o:max(var(--e),calc((100vw - var(--mw) - var(--mg) - var(--lw) - 692px) / 2));--l:calc(var(--o) + var(--mw) + var(--mg));--x:calc(var(--l) + var(--lw) + 12px);--cw:min(680px,calc(100vw - var(--x) - var(--e)))}
 .wide3{--e:24px;--mw:300px;--mg:12px;--lw:520px;--z:1.1}
 .wide body{background:#D5D5D4}
 /* The list is a card that scrolls with the page; markets and the story are cards that scroll on their own. The three sit centred as one group. */
@@ -329,9 +332,9 @@ $('pb').addEventListener('click',e=>{if(!e.target.closest('button'))V.expand()})
 drag($('pb'),'y',d=>{const p=$('pl');p.classList.add('drag');if(V.state==='mini'||d>0)p.style.transform=`translateY(${Math.max(0,d)}px)`},(d,v,moved)=>{
   const p=$('pl');p.classList.remove('drag');p.style.transform='';
   if(V.state==='mini'){if(!moved)return;if(d>30)V.stop();else if(d<-20)V.expand();return}
-  if(d<-30){p.classList.add('tall');return}
-  if(p.classList.contains('tall')){if(d>40)p.classList.remove('tall');return}
-  if(d>p.offsetHeight*.55)V.close();else if(d>30)back();
+  if(d<-60||v<-.6){p.classList.add('tall');return}
+  if(p.classList.contains('tall')){if(d>60||v>.6)p.classList.remove('tall');return}
+  if(d>p.offsetHeight*.55)V.close();else if(d>90||v>.6)back();
 });
 {const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.async=true;document.head.append(s)}
 
