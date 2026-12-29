@@ -282,3 +282,14 @@ One block per day: section kept/total and why links were dropped.
 - FEED FAIL https://www.youtube.com/feeds/videos.xml?channel_id=UCCXoCcu9Rp7NPbTzIvogpZg HTTP Error 503: Service Unavailable
 - video kept 10 of 12 | dropped: ['0s', '0s']
 - prices: FAILED: []
+
+## 2026-12-30
+- trade kept 18 of 24 | dropped: ['short 617', 'short 582', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError']
+- FEED FAIL https://www.business-standard.com/rss/economy-102.rss HTTP Error 403: Forbidden
+- FEED FAIL https://economynext.com/feed/ HTTP Error 500: Internal Server Error
+- sourcing kept 21 of 22 | dropped: ['paywall']
+- vietnam kept 24 of 24 | dropped: []
+- fed kept 20 of 20 | dropped: []
+- bigtech kept 24 of 24 | dropped: []
+- video kept 56 of 56 | dropped: []
+- prices: FAILED: []
