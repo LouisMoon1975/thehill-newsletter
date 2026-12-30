@@ -19,8 +19,8 @@ function extractTag(block, tag) {
     .trim();
 }
 
-async function fetchNews(limit = 8) {
-  const res = await fetch(RSS_URL);
+async function fetchNews(limit = 8, url = RSS_URL) {
+  const res = await fetch(url);
   if (!res.ok) throw new Error(`RSS fetch failed: ${res.status}`);
   const xml = await res.text();
 
@@ -47,5 +47,5 @@ module.exports = { fetchNews };
 
 if (require.main === module) {
   const limit = parseInt(process.argv[2], 10) || 8;
-  fetchNews(limit).then((items) => console.log(JSON.stringify(items, null, 2)));
+  fetchNews(limit, process.argv[3]).then((items) => console.log(JSON.stringify(items, null, 2)));
 }

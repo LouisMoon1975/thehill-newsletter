@@ -6,6 +6,9 @@ const ARCHIVE_RETENTION_DAYS = 90;
 
 // 섹션 순서는 날마다 같게 둔다 (탭 위치가 바뀌지 않도록). 목록에 없는 값은 "기타".
 const SECTIONS = ["백악관", "의회", "외교·안보", "경제", "선거", "법원"];
+const SECTION_EN = { "백악관": "White House", "의회": "Congress", "외교·안보": "World & Security", "경제": "Economy", "선거": "Elections", "법원": "Courts", "기타": "Other" };
+// keywords.json 값의 영어 표기. 없는 키워드는 영어판에서 꼬리표를 숨긴다.
+const KW_EN = { "관세": "Tariffs", "수출규제": "Export controls", "대중관계": "U.S.-China", "니카라과": "Nicaragua", "스캇 베센트": "Scott Bessent", "트럼프": "Trump", "중간선거": "Midterms", "중국": "China", "베트남": "Vietnam", "이란": "Iran", "중미": "Central America" };
 
 // 입력 (JSON): { today: [3줄], items: [...] } 또는 예전 형식인 items 배열.
 // item: { title_ko, description_ko, summary_ko, lead, section, title_en, link, image, category }
@@ -17,7 +20,16 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
   const dateFull = formatDateKoreanFull();
   const ogDescription = escapeHtml(items.slice(0, 3).map((item) => item.title_ko).join(" · "));
   const lead = (it) => escapeHtml(it.lead || it.description_ko || "");
-  const kw = (it) => (it.category ? `<span class="kw">${escapeHtml(it.category)}</span>` : "");
+  // 영어판: today_en, items[].lead_en/summary_en 이 있을 때만 KO·EN 전환을 켠다.
+  const hasEn = !Array.isArray(data) && Array.isArray(data.today_en) && data.today_en.length > 0 && items.some((i) => i.summary_en);
+  const en = (v) => (hasEn ? ` data-en="${escapeHtml(v || "")}"` : "");
+  const kwText = (it, sec) => [sec ? it.section : "", it.category].filter(Boolean);
+  const kwEn = (it, sec) => [sec ? SECTION_EN[it.section] : "", KW_EN[it.category]].filter(Boolean).join(" · ");
+  const kw = (it) => (it.category ? `<span class="kw"${en(KW_EN[it.category])}>${escapeHtml(it.category)}</span>` : "");
+  const iso = todayIso || formatDateISO();
+  const day = new Date(iso + "T00:00:00");
+  const dateKo = `${day.getMonth() + 1}.${day.getDate()} ${"일월화수목금토"[day.getDay()]}`;
+  const dateEn = day.toLocaleDateString("en-US", { month: "short", day: "numeric", weekday: "short" });
 
   const top = items[0];
   const groups = {};
@@ -28,22 +40,22 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
   const order = [...SECTIONS, "기타", ""].filter((s) => groups[s]);
   const row = ([it, i], j) => `
         <a class="row" href="${escapeHtml(it.link)}" data-i="${i}">
-          <div class="txt">${kw(it)}<h3>${escapeHtml(it.title_ko)}</h3><p>${lead(it)}</p></div>
+          <div class="txt">${kw(it)}<h3${en(it.title_en)}>${escapeHtml(it.title_ko)}</h3><p${en(it.lead_en)}>${lead(it)}</p></div>
           ${j === 0 && it.image ? `<img src="${escapeHtml(it.image)}" alt="" loading="lazy">` : ""}
         </a>`;
   const sections = order
     .map((s, n) => `
     <section class="group" id="s-${n}">
-      ${s ? `<h2 class="gh">${escapeHtml(s)}</h2>` : ""}
+      ${s ? `<h2 class="gh"${en(SECTION_EN[s])}>${escapeHtml(s)}</h2>` : ""}
       <div class="list">${groups[s].map(row).join("")}
       </div>
     </section>`)
     .join("");
   const tabs = order.some(Boolean)
-    ? `<nav class="tabs" aria-label="섹션">${order.map((s, n) => (s ? `<a href="#s-${n}">${escapeHtml(s)}</a>` : "")).join("")}</nav>`
+    ? `<nav class="tabs" aria-label="섹션">${order.map((s, n) => (s ? `<a href="#s-${n}"${en(SECTION_EN[s])}>${escapeHtml(s)}</a>` : "")).join("")}</nav>`
     : "";
   const sheetData = JSON.stringify(
-    items.map((it) => ({ t: it.title_ko, s: it.summary_ko || it.description_ko || "", e: it.title_en || "", u: it.link, m: it.image || "", k: [it.section, it.category].filter(Boolean).join(" · ") }))
+    items.map((it) => ({ t: it.title_ko, s: it.summary_ko || it.description_ko || "", e: it.title_en || "", u: it.link, m: it.image || "", k: kwText(it, 1).join(" · "), se: it.summary_en || "", ke: kwEn(it, 1) }))
   ).replace(/</g, "\\u003c");
 
   return `<!doctype html>
@@ -62,7 +74,7 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
 <meta name="twitter:description" content="${ogDescription}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;900${hasEn ? "&family=Inter:wght@400;500;600;700;800" : ""}&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css" rel="stylesheet">
 <style>
   :root { --navy: #0A2240; --red: #CC0000; --ink: #14202E; --mute: #57657A; --line: #E3E6EB; --soft: #F4F6F9; }
@@ -70,18 +82,20 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
   body { margin: 0; background: #fff; color: var(--ink); font-family: "SUIT Variable", SUIT, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; -webkit-font-smoothing: antialiased; }
   a { color: inherit; text-decoration: none; }
 
-  .band { position: relative; display: flex; align-items: center; gap: 2px; background: var(--navy); padding: 10px 8px 13px 18px; box-shadow: inset 0 -3px var(--red); }
+  .band { position: relative; display: flex; align-items: center; gap: 10px; background: var(--navy); padding: 10px 8px 13px 18px; box-shadow: inset 0 -3px var(--red); }
   .band .bg { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% - 3px); object-fit: cover; object-position: center 45%; opacity: 0.15; pointer-events: none; }
   .band .in { position: relative; flex: 1; min-width: 0; }
   .band h1 { font-size: 22px; line-height: 1.2; margin: 0 0 2px; color: #fff; }
   .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; letter-spacing: -0.01em; }
-  .briefing { font-weight: 500; font-size: 0.8em; opacity: 0.9; }
-  .band p { margin: 0; font-size: 12.5px; color: rgba(255,255,255,0.8); }
-  .cal { position: relative; width: 44px; height: 44px; display: grid; place-items: center; border: none; border-radius: 8px; background: none; color: #fff; cursor: pointer; }
-  .cal svg { width: 26px; height: 26px; }
-  .cal[aria-expanded=true] { background: rgba(255,255,255,0.16); }
+  .briefing { font-family: 'Roboto Slab', Georgia, serif; font-weight: 500; font-size: 0.8em; opacity: 0.92; }
+  .band .dt { font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,0.75); margin-left: 9px; white-space: nowrap; }
+  .band p { margin: 0; font-size: 12.5px; letter-spacing: 0.01em; color: rgba(255,255,255,0.8); }
+  html[lang=en] body { font-family: Inter, "SUIT Variable", SUIT, -apple-system, sans-serif; }
+  .cal { position: relative; flex-shrink: 0; width: 40px; height: 40px; display: grid; place-items: center; border: none; border-radius: 8px; background: rgba(255,255,255,0.16); color: #fff; cursor: pointer; }
+  .cal svg { width: 25px; height: 25px; }
+  .cal:hover, .cal[aria-expanded=true] { background: rgba(255,255,255,0.3); }
   .share-wrap { position: relative; flex-shrink: 0; }
-  .share-btn { width: 44px; height: 44px; padding: 3px; border: none; border-radius: 8px; overflow: hidden; cursor: pointer; background: rgba(255,255,255,0.85); }
+  .share-btn { width: 40px; height: 40px; padding: 3px; border: none; border-radius: 8px; overflow: hidden; cursor: pointer; background: rgba(255,255,255,0.85); }
   .share-btn img { width: 100%; height: 100%; object-fit: cover; border-radius: 5px; display: block; }
   .ar { border-bottom: 1px solid var(--line); }
   .calbox { max-width: 340px; margin: 0 auto; padding: 10px 18px 16px; }
@@ -107,6 +121,12 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
   .credit { max-width: 1120px; margin: 0 auto; padding: 20px 18px 40px; border-top: 1px solid var(--line); text-align: center; font-size: 12.5px; color: var(--mute); }
   .kw { display: inline-block; font-size: 12px; font-weight: 700; color: var(--red); letter-spacing: 0.02em; margin-bottom: 5px; }
 
+  .tl { display: flex; align-items: center; justify-content: space-between; margin: -4px 0 6px; }
+  .tl h2 { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); }
+  .lang { display: flex; align-items: center; color: var(--line); }
+  .lang button { border: none; background: none; padding: 8px 6px; font: inherit; font-size: 12.5px; font-weight: 700; color: var(--mute); cursor: pointer; }
+  .lang button[aria-pressed=true] { color: var(--navy); text-decoration: underline 2px var(--red); text-underline-offset: 5px; }
+  .kw:empty { display: none; }
   .brief { list-style: none; margin: 0 0 22px; padding: 0 0 16px; border-bottom: 1px solid var(--line); }
   .brief li { position: relative; padding: 0 0 8px 16px; font-size: 15.5px; line-height: 1.5; font-weight: 600; }
   .brief li:last-child { padding-bottom: 0; }
@@ -117,7 +137,6 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
   .top img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 12px; background: var(--soft); }
   .top h2 { font-size: 23px; line-height: 1.32; font-weight: 800; color: var(--navy); margin: 0 0 8px; letter-spacing: -0.01em; }
   .top p { font-size: 15.5px; line-height: 1.55; color: var(--mute); margin: 0 0 8px; }
-  .more { font-size: 13.5px; font-weight: 700; color: var(--red); }
 
   .tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; background: #fff; margin: 0 -18px; padding: 0 18px; border-bottom: 1px solid var(--line); }
   .tabs::-webkit-scrollbar { display: none; }
@@ -170,8 +189,8 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
   <header class="band">
     <img class="bg" src="https://commons.wikimedia.org/wiki/Special:FilePath/White_House.jpg" alt="">
     <div class="in">
-      <h1><span class="brand">The Hill</span> <span class="briefing">Briefing</span></h1>
-      <p>${dateFull}</p>
+      <h1><span class="brand">The Hill</span> <span class="briefing">Briefing</span><span class="dt"${en(dateEn)}>${dateKo}</span></h1>
+      <p>U.S. politics, every morning</p>
     </div>
     <button class="cal" id="cal" type="button" aria-label="지난 브리핑" aria-expanded="false" aria-controls="ar"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="2.5"/><path d="M5 12.5h22M11 4.5v5M21 4.5v5M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/></svg></button>
     <div class="share-wrap">
@@ -181,21 +200,21 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
       <div id="share-menu" class="share-menu" hidden>
         <button type="button" data-action="telegram"><span class="dot telegram">T</span>Telegram</button>
         <button type="button" data-action="zalo"><span class="dot zalo">Z</span>Zalo</button>
-        <button type="button" data-action="copy"><span class="dot copy">🔗</span>링크 복사</button>
-        <button type="button" data-action="native"><span class="dot native">…</span>다른 방법으로 공유</button>
+        <button type="button" data-action="copy"><span class="dot copy">🔗</span><span${en("Copy link")}>링크 복사</span></button>
+        <button type="button" data-action="native"><span class="dot native">…</span><span${en("More options")}>다른 방법으로 공유</span></button>
       </div>
     </div>
   </header>
   <div class="ar" id="ar" hidden><div class="calbox" id="calbox"></div></div>
   <main class="content">
-    <ul class="brief">${today.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ul>
+    <div class="tl"><h2>Today's Top Lines</h2>${hasEn ? `<div class="lang" role="group" aria-label="언어"><button type="button" data-l="ko" aria-pressed="true">KO</button>·<button type="button" data-l="en" aria-pressed="false">EN</button></div>` : ""}</div>
+    <ul class="brief">${today.map((t, k) => `<li${en(hasEn ? data.today_en[k] : "")}>${escapeHtml(t)}</li>`).join("")}</ul>
     <a class="top" href="${escapeHtml(top.link)}" data-i="0">
       ${top.image ? `<img src="${escapeHtml(top.image)}" alt="">` : ""}
       <div>
-        <span class="kw">${escapeHtml([top.section, top.category].filter(Boolean).join(" · ") || "톱기사")}</span>
-        <h2>${escapeHtml(top.title_ko)}</h2>
-        <p>${lead(top)}</p>
-        <span class="more">요약 읽기</span>
+        <span class="kw"${en(kwEn(top, 1))}>${escapeHtml(kwText(top, 1).join(" · "))}</span>
+        <h2${en(top.title_en)}>${escapeHtml(top.title_ko)}</h2>
+        <p${en(top.lead_en)}>${lead(top)}</p>
       </div>
     </a>
     ${tabs}${sections}
@@ -246,8 +265,8 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
       var mi = 0;
       function draw() {
         var ym = months[mi], y = +ym.slice(0, 4), m = +ym.slice(5, 7), first = new Date(y, m - 1, 1).getDay(), n = new Date(y, m, 0).getDate();
-        var h = '<div class="calhd"><button type="button" data-d="1" aria-label="이전 달"' + (mi < months.length - 1 ? '' : ' disabled') + '>‹</button>' + y + '년 ' + m + '월<button type="button" data-d="-1" aria-label="다음 달"' + (mi > 0 ? '' : ' disabled') + '>›</button></div><div class="calg">';
-        '일월화수목금토'.split('').forEach(function (w) { h += '<b>' + w + '</b>'; });
+        var h = '<div class="calhd"><button type="button" data-d="1" aria-label="이전 달"' + (mi < months.length - 1 ? '' : ' disabled') + '>‹</button>' + (window.LANG === 'en' ? new Date(y, m - 1, 1).toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : y + '년 ' + m + '월') + '<button type="button" data-d="-1" aria-label="다음 달"' + (mi > 0 ? '' : ' disabled') + '>›</button></div><div class="calg">';
+        (window.LANG === 'en' ? 'SMTWTFS' : '일월화수목금토').split('').forEach(function (w) { h += '<b>' + w + '</b>'; });
         for (var i = 0; i < first; i++) h += '<span></span>';
         for (var d = 1; d <= n; d++) {
           var iso = ym + '-' + (d < 10 ? '0' : '') + d;
@@ -277,7 +296,7 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
       <div class="hd"><span class="grab"></span><span class="kw" id="sh-k"></span><h2 id="sh-t"></h2><button class="x" type="button" aria-label="닫기">✕</button></div>
       <div class="bd">
         <p id="sh-s"></p>
-        <a class="src" id="sh-u" target="_blank" rel="noopener"><img id="sh-m" alt=""><div><p id="sh-e"></p><span>원문 기사 보기 →</span></div></a>
+        <a class="src" id="sh-u" target="_blank" rel="noopener"><img id="sh-m" alt=""><div><p id="sh-e"></p><span${en("Read the original →")}>원문 기사 보기 →</span></div></a>
       </div>
     </div>
   </div>
@@ -288,7 +307,7 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
       function $(id) { return document.getElementById(id); }
       function open(i) {
         var d = D[i];
-        $('sh-k').textContent = d.k; $('sh-t').textContent = d.t; $('sh-s').textContent = d.s; $('sh-e').textContent = d.e;
+        var E = window.LANG === 'en'; $('sh-k').textContent = E ? d.ke : d.k; $('sh-t').textContent = E ? d.e : d.t; $('sh-s').textContent = E && d.se ? d.se : d.s; $('sh-e').textContent = E ? '' : d.e;
         $('sh-u').href = d.u; $('sh-m').hidden = !d.m; if (d.m) $('sh-m').src = d.m;
         sh.hidden = false; card.scrollTop = 0; card.style.transform = '';
         document.documentElement.style.overflow = 'hidden';
@@ -318,6 +337,21 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
         if (dy > 90 || dy / (Date.now() - t0) > 0.6) close(); else card.style.transform = '';
       }
       hd.addEventListener('pointerup', up); hd.addEventListener('pointercancel', up);
+
+      var L = document.querySelector('.lang');
+      function setLang(l) {
+        window.LANG = l; document.documentElement.lang = l;
+        document.querySelectorAll('[data-en]').forEach(function (el) {
+          if (el.dataset.ko === undefined) el.dataset.ko = el.textContent;
+          el.textContent = l === 'en' ? el.dataset.en : el.dataset.ko;
+        });
+        L.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.l === l); });
+        try { localStorage.hillLang = l; } catch (e) {}
+      }
+      if (L) {
+        L.addEventListener('click', function (e) { var b = e.target.closest('button[data-l]'); if (b) setLang(b.dataset.l); });
+        try { if (localStorage.hillLang === 'en') setLang('en'); } catch (e) {}
+      }
     })();
   </script>
 </body>
