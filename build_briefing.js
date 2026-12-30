@@ -74,7 +74,7 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
 <meta name="twitter:description" content="${ogDescription}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;900${hasEn ? "&family=Inter:wght@400;500;600;700;800" : ""}&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;900${hasEn ? "&family=IBM+Plex+Sans:wght@400;500;600;700" : ""}&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css" rel="stylesheet">
 <style>
   :root { --navy: #0A2240; --red: #CC0000; --ink: #14202E; --mute: #57657A; --line: #E3E6EB; --soft: #F4F6F9; }
@@ -90,7 +90,8 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
   .briefing { font-family: 'Roboto Slab', Georgia, serif; font-weight: 500; font-size: 0.8em; opacity: 0.92; }
   .band .dt { font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,0.75); margin-left: 9px; white-space: nowrap; }
   .band p { margin: 0; font-size: 12.5px; letter-spacing: 0.01em; color: rgba(255,255,255,0.8); }
-  html[lang=en] body { font-family: Inter, "SUIT Variable", SUIT, -apple-system, sans-serif; }
+  html[lang=en] body { font-family: "IBM Plex Sans", "SUIT Variable", SUIT, -apple-system, sans-serif; }
+  html[lang=en] .sheet .bd > p { line-height: 1.55; }
   .cal { position: relative; flex-shrink: 0; width: 40px; height: 40px; display: grid; place-items: center; border: none; border-radius: 8px; background: rgba(255,255,255,0.16); color: #fff; cursor: pointer; }
   .cal svg { width: 25px; height: 25px; }
   .cal:hover, .cal[aria-expanded=true] { background: rgba(255,255,255,0.3); }
