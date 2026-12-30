@@ -122,11 +122,12 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
   .credit { max-width: 1120px; margin: 0 auto; padding: 20px 18px 40px; border-top: 1px solid var(--line); text-align: center; font-size: 12.5px; color: var(--mute); }
   .kw { display: inline-block; font-size: 12px; font-weight: 700; color: var(--red); letter-spacing: 0.02em; margin-bottom: 5px; }
 
-  .tl { display: flex; align-items: center; justify-content: space-between; margin: -4px 0 6px; }
+  .tl { display: flex; align-items: center; justify-content: space-between; margin: -2px 0 10px; }
   .tl h2 { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); }
-  .lang { display: flex; align-items: center; color: var(--line); }
-  .lang button { border: none; background: none; padding: 8px 6px; font: inherit; font-size: 12.5px; font-weight: 700; color: var(--mute); cursor: pointer; }
-  .lang button[aria-pressed=true] { color: var(--navy); text-decoration: underline 2px var(--red); text-underline-offset: 5px; }
+  /* Drawstring(통역 앱) 상담 목업의 남색 세그먼트 버튼 */
+  .lang { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--navy); border-radius: 6px; overflow: hidden; }
+  .lang button { border: none; background: #fff; padding: 6px 12px; min-width: 44px; font: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; color: var(--navy); cursor: pointer; }
+  .lang button[aria-pressed=true] { background: var(--navy); color: #fff; }
   .kw:empty { display: none; }
   .brief { list-style: none; margin: 0 0 22px; padding: 0 0 16px; border-bottom: 1px solid var(--line); }
   .brief li { position: relative; padding: 0 0 8px 16px; font-size: 15.5px; line-height: 1.5; font-weight: 600; }
@@ -208,7 +209,7 @@ function buildHtml(data, pageUrl, dates = [], todayIso = "") {
   </header>
   <div class="ar" id="ar" hidden><div class="calbox" id="calbox"></div></div>
   <main class="content">
-    <div class="tl"><h2>Today's Top Lines</h2>${hasEn ? `<div class="lang" role="group" aria-label="언어"><button type="button" data-l="ko" aria-pressed="true">KO</button>·<button type="button" data-l="en" aria-pressed="false">EN</button></div>` : ""}</div>
+    <div class="tl"><h2>Today's Top Lines</h2>${hasEn ? `<div class="lang" role="group" aria-label="언어"><button type="button" data-l="ko" aria-pressed="true">KO</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>` : ""}</div>
     <ul class="brief">${today.map((t, k) => `<li${en(hasEn ? data.today_en[k] : "")}>${escapeHtml(t)}</li>`).join("")}</ul>
     <a class="top" href="${escapeHtml(top.link)}" data-i="0">
       ${top.image ? `<img src="${escapeHtml(top.image)}" alt="">` : ""}

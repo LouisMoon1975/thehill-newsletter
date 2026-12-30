@@ -62,11 +62,12 @@
   .credit { max-width: 1120px; margin: 0 auto; padding: 20px 18px 40px; border-top: 1px solid var(--line); text-align: center; font-size: 12.5px; color: var(--mute); }
   .kw { display: inline-block; font-size: 12px; font-weight: 700; color: var(--red); letter-spacing: 0.02em; margin-bottom: 5px; }
 
-  .tl { display: flex; align-items: center; justify-content: space-between; margin: -4px 0 6px; }
+  .tl { display: flex; align-items: center; justify-content: space-between; margin: -2px 0 10px; }
   .tl h2 { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); }
-  .lang { display: flex; align-items: center; color: var(--line); }
-  .lang button { border: none; background: none; padding: 8px 6px; font: inherit; font-size: 12.5px; font-weight: 700; color: var(--mute); cursor: pointer; }
-  .lang button[aria-pressed=true] { color: var(--navy); text-decoration: underline 2px var(--red); text-underline-offset: 5px; }
+  /* Drawstring(통역 앱) 상담 목업의 남색 세그먼트 버튼 */
+  .lang { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--navy); border-radius: 6px; overflow: hidden; }
+  .lang button { border: none; background: #fff; padding: 6px 12px; min-width: 44px; font: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; color: var(--navy); cursor: pointer; }
+  .lang button[aria-pressed=true] { background: var(--navy); color: #fff; }
   .kw:empty { display: none; }
   .brief { list-style: none; margin: 0 0 22px; padding: 0 0 16px; border-bottom: 1px solid var(--line); }
   .brief li { position: relative; padding: 0 0 8px 16px; font-size: 15.5px; line-height: 1.5; font-weight: 600; }
@@ -148,7 +149,7 @@
   </header>
   <div class="ar" id="ar" hidden><div class="calbox" id="calbox"></div></div>
   <main class="content">
-    <div class="tl"><h2>Today's Top Lines</h2><div class="lang" role="group" aria-label="언어"><button type="button" data-l="ko" aria-pressed="true">KO</button>·<button type="button" data-l="en" aria-pressed="false">EN</button></div></div>
+    <div class="tl"><h2>Today's Top Lines</h2><div class="lang" role="group" aria-label="언어"><button type="button" data-l="ko" aria-pressed="true">KO</button><button type="button" data-l="en" aria-pressed="false">EN</button></div></div>
     <ul class="brief"><li data-en="The Cuba strikes have turned into a fight over Rubio&#39;s 2028 plans and talk of impeachment.">쿠바 공습의 정당성 논란이 루비오의 대선 구상과 탄핵 논의로 번졌다.</li><li data-en="Democrats set their Senate committee seats before taking both chambers on Jan. 3.">민주당은 1월 3일 상하원 다수당 복귀를 앞두고 상원 위원회 배정을 마쳤다.</li><li data-en="Trump signed a bipartisan health bill, and the FAA eased its Cuba flight ban.">트럼프 대통령이 초당적 의료법안에 서명했고 FAA는 쿠바 비행제한을 일부 풀었다.</li></ul>
     <a class="top" href="https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/" data-i="0">
       <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/Rubio_Vakil-Wilson_AP_AlexBrandon.jpg?w=900" alt="">
