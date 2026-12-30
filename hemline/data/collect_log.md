@@ -304,3 +304,13 @@ One block per day: section kept/total and why links were dropped.
 - bigtech kept 24 of 24 | dropped: []
 - video kept 57 of 57 | dropped: []
 - prices: FAILED: []
+
+## 2026-12-31
+- trade kept 17 of 24 | dropped: ['short 617', 'short 582', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError', 'fail HTTPError']
+- FEED FAIL https://www.business-standard.com/rss/economy-102.rss HTTP Error 403: Forbidden
+- sourcing kept 22 of 23 | dropped: ['paywall']
+- vietnam kept 24 of 24 | dropped: []
+- fed kept 20 of 20 | dropped: []
+- bigtech kept 24 of 24 | dropped: []
+- video kept 52 of 55 | dropped: ['0s', '0s', '0s']
+- prices: FAILED: []
