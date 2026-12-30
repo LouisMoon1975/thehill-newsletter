@@ -10,7 +10,7 @@ const SECTIONS = ["백악관", "의회", "외교·안보", "경제", "선거", "
 // 입력 (JSON): { today: [3줄], items: [...] } 또는 예전 형식인 items 배열.
 // item: { title_ko, description_ko, summary_ko, lead, section, title_en, link, image, category }
 // lead: 목록용 한 줄 요약, section: SECTIONS 중 하나, summary_ko: 시트에 여는 상세 요약
-function buildHtml(data, pageUrl) {
+function buildHtml(data, pageUrl, dates = [], todayIso = "") {
   const items = Array.isArray(data) ? data : data.items;
   const today = (!Array.isArray(data) && data.today && data.today.length ? data.today : items.slice(0, 3).map((i) => i.lead || i.description_ko)).slice(0, 3);
   const dateStr = formatDateKorean();
@@ -26,10 +26,10 @@ function buildHtml(data, pageUrl) {
     (groups[s] = groups[s] || []).push([it, k + 1]);
   });
   const order = [...SECTIONS, "기타", ""].filter((s) => groups[s]);
-  const row = ([it, i]) => `
+  const row = ([it, i], j) => `
         <a class="row" href="${escapeHtml(it.link)}" data-i="${i}">
           <div class="txt">${kw(it)}<h3>${escapeHtml(it.title_ko)}</h3><p>${lead(it)}</p></div>
-          ${it.image ? `<img src="${escapeHtml(it.image)}" alt="" loading="lazy">` : ""}
+          ${j === 0 && it.image ? `<img src="${escapeHtml(it.image)}" alt="" loading="lazy">` : ""}
         </a>`;
   const sections = order
     .map((s, n) => `
@@ -70,24 +70,30 @@ function buildHtml(data, pageUrl) {
   body { margin: 0; background: #fff; color: var(--ink); font-family: "SUIT Variable", SUIT, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; -webkit-font-smoothing: antialiased; }
   a { color: inherit; text-decoration: none; }
 
-  .topbar { position: relative; background: var(--navy); padding: 14px 16px 17px; box-shadow: inset 0 -3px var(--red); }
-  .topbar-bg-clip { position: absolute; inset: 0 0 3px; overflow: hidden; z-index: 0; }
-  .topbar-bgimg { position: absolute; top: 0; height: 100%; object-fit: cover; opacity: 0.16; transform: scale(1.7); }
-  .topbar-bgimg:nth-child(1) { left: 2%; width: 18%; transform-origin: 30% center; }
-  .topbar-bgimg:nth-child(2) { left: 41%; width: 18%; transform-origin: 50% 30%; }
-  .topbar-bgimg:nth-child(3) { left: 80%; width: 18%; transform-origin: 50% center; }
-  .topbar-inner { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-  .topbar-left h1 { font-size: 24px; margin: 0 0 4px; color: #fff; }
-  .topbar-left .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; letter-spacing: -0.01em; }
-  .topbar-left .briefing { font-weight: 500; font-size: 0.8em; opacity: 0.9; }
-  .topbar-left p { margin: 0; font-size: 13.5px; color: rgba(255,255,255,0.82); }
-  .topbar-right { text-align: right; font-size: 13px; color: rgba(255,255,255,0.85); line-height: 1.6; }
-  .topbar-right p { margin: 0; }
-  .topbar-right a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
-  .topbar-right-group { display: flex; align-items: center; gap: 12px; }
+  .band { position: relative; display: flex; align-items: center; gap: 2px; background: var(--navy); padding: 10px 8px 13px 18px; box-shadow: inset 0 -3px var(--red); }
+  .band .bg { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% - 3px); object-fit: cover; object-position: center 45%; opacity: 0.15; pointer-events: none; }
+  .band .in { position: relative; flex: 1; min-width: 0; }
+  .band h1 { font-size: 22px; line-height: 1.2; margin: 0 0 2px; color: #fff; }
+  .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; letter-spacing: -0.01em; }
+  .briefing { font-weight: 500; font-size: 0.8em; opacity: 0.9; }
+  .band p { margin: 0; font-size: 12.5px; color: rgba(255,255,255,0.8); }
+  .cal { position: relative; width: 44px; height: 44px; display: grid; place-items: center; border: none; border-radius: 8px; background: none; color: #fff; cursor: pointer; }
+  .cal svg { width: 26px; height: 26px; }
+  .cal[aria-expanded=true] { background: rgba(255,255,255,0.16); }
   .share-wrap { position: relative; flex-shrink: 0; }
-  .share-btn { width: 48px; height: 48px; padding: 3px; border: none; border-radius: 8px; overflow: hidden; cursor: pointer; background: rgba(255,255,255,0.85); }
+  .share-btn { width: 44px; height: 44px; padding: 3px; border: none; border-radius: 8px; overflow: hidden; cursor: pointer; background: rgba(255,255,255,0.85); }
   .share-btn img { width: 100%; height: 100%; object-fit: cover; border-radius: 5px; display: block; }
+  .ar { border-bottom: 1px solid var(--line); }
+  .calbox { max-width: 340px; margin: 0 auto; padding: 10px 18px 16px; }
+  .calhd { display: flex; align-items: center; justify-content: space-between; font-size: 14px; font-weight: 800; color: var(--navy); }
+  .calhd button { width: 40px; height: 40px; border: none; background: none; font-size: 20px; color: var(--navy); cursor: pointer; }
+  .calhd button:disabled { visibility: hidden; }
+  .calg { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-size: 13.5px; }
+  .calg b { font-size: 11.5px; font-weight: 600; color: var(--mute); padding: 4px 0; }
+  .calg span, .calg a { padding: 7px 0; color: #B9BFC8; }
+  .calg a { color: var(--navy); font-weight: 700; border-radius: 4px; }
+  .calg a:hover { background: var(--soft); }
+  .calg a.cur { background: var(--navy); color: #fff; }
   .share-menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; background: #fff; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); padding: 6px; min-width: 160px; }
   .share-menu button { display: flex; align-items: center; gap: 10px; width: 100%; border: none; background: none; padding: 9px 10px; border-radius: 6px; cursor: pointer; font: inherit; font-size: 13px; color: var(--ink); text-align: left; }
   .share-menu button:hover { background: var(--soft); }
@@ -97,14 +103,15 @@ function buildHtml(data, pageUrl) {
   .share-menu .dot.copy { background: #6b7280; }
   .share-menu .dot.native { background: var(--navy); }
 
-  .content { max-width: 1120px; margin: 0 auto; padding: 18px 18px 64px; }
+  .content { max-width: 1120px; margin: 0 auto; padding: 18px 18px 36px; }
+  .credit { max-width: 1120px; margin: 0 auto; padding: 20px 18px 40px; border-top: 1px solid var(--line); text-align: center; font-size: 12.5px; color: var(--mute); }
   .kw { display: inline-block; font-size: 12px; font-weight: 700; color: var(--red); letter-spacing: 0.02em; margin-bottom: 5px; }
 
-  .today { border-top: 2px solid var(--navy); padding-top: 12px; margin-bottom: 26px; }
-  .today h2, .gh { font-size: 13px; font-weight: 800; letter-spacing: 0.08em; color: var(--navy); margin: 0 0 10px; }
-  .today ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
-  .today li { counter-increment: t; position: relative; padding: 0 0 10px 26px; font-size: 15.5px; line-height: 1.5; font-weight: 600; }
-  .today li::before { content: counter(t); position: absolute; left: 0; top: 1px; font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; color: var(--red); }
+  .brief { list-style: none; margin: 0 0 22px; padding: 0 0 16px; border-bottom: 1px solid var(--line); }
+  .brief li { position: relative; padding: 0 0 8px 16px; font-size: 15.5px; line-height: 1.5; font-weight: 600; }
+  .brief li:last-child { padding-bottom: 0; }
+  .brief li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; background: var(--red); }
+  .gh { font-size: 13px; font-weight: 800; letter-spacing: 0.08em; color: var(--navy); }
 
   .top { display: block; margin-bottom: 28px; }
   .top img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 12px; background: var(--soft); }
@@ -112,10 +119,11 @@ function buildHtml(data, pageUrl) {
   .top p { font-size: 15.5px; line-height: 1.55; color: var(--mute); margin: 0 0 8px; }
   .more { font-size: 13.5px; font-weight: 700; color: var(--red); }
 
-  .tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; background: #fff; margin: 0 -18px 6px; padding: 10px 18px; border-bottom: 1px solid var(--line); }
+  .tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; background: #fff; margin: 0 -18px; padding: 0 18px; border-bottom: 1px solid var(--line); }
   .tabs::-webkit-scrollbar { display: none; }
-  .tabs a { flex-shrink: 0; font-size: 13.5px; font-weight: 700; color: var(--navy); border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; }
-  .tabs a:active, .tabs a:hover { border-color: var(--navy); }
+  .tabs a { flex-shrink: 0; font-size: 14.5px; font-weight: 700; color: var(--mute); padding: 12px 0 9px; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .tabs a:hover { color: var(--navy); }
+  .tabs a.on { color: var(--navy); border-bottom-color: var(--red); }
 
   .group { scroll-margin-top: 58px; padding-top: 18px; }
   .gh { border-top: 2px solid var(--navy); padding-top: 10px; margin: 0; }
@@ -143,14 +151,15 @@ function buildHtml(data, pageUrl) {
   .src span { font-size: 14px; font-weight: 700; color: var(--red); }
 
   @media (min-width: 900px) {
-    .topbar { padding: 18px 24px 21px; }
-    .topbar-left h1 { font-size: 28px; }
-    .content { padding: 28px 24px 80px; }
-    .lead-area { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: start; margin-bottom: 8px; }
-    .top img { aspect-ratio: 2 / 1; }
+    .band { padding: 12px max(16px, calc((100% - 1088px) / 2)) 15px max(24px, calc((100% - 1072px) / 2)); }
+    .band h1 { font-size: 26px; }
+    .calbox { margin-right: max(8px, calc((100% - 1088px) / 2)); }
+    .content { padding: 28px 24px 48px; }
+    .brief li { font-size: 16.5px; }
+    .top { display: flex; gap: 32px; align-items: center; }
+    .top img { width: 56%; flex-shrink: 0; margin: 0; aspect-ratio: 16 / 10; }
     .top h2 { font-size: 28px; }
-    .today li { font-size: 16px; padding-bottom: 14px; }
-    .tabs { margin: 0 0 6px; padding: 10px 0; }
+    .tabs { margin: 0; padding: 0; }
     .list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
     .sheet .card { left: 50%; right: auto; width: 680px; margin-left: -340px; }
   }
@@ -158,129 +167,110 @@ function buildHtml(data, pageUrl) {
 </style>
 </head>
 <body>
-  <div class="topbar">
-    <div class="topbar-bg-clip">
-      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/White_House.jpg" alt="">
-      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/United_States_Capitol_west_front_edit2.jpg" alt="">
-      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Wall_Street_sign.jpg" alt="">
+  <header class="band">
+    <img class="bg" src="https://commons.wikimedia.org/wiki/Special:FilePath/White_House.jpg" alt="">
+    <div class="in">
+      <h1><span class="brand">The Hill</span> <span class="briefing">Briefing</span></h1>
+      <p>${dateFull}</p>
     </div>
-    <div class="topbar-inner">
-      <div class="topbar-left">
-        <h1><span class="brand">The Hill</span> <span class="briefing">Briefing</span></h1>
-        <p>${dateFull} · thehill.com 요약 ${items.length}건</p>
-      </div>
-      <div class="topbar-right-group">
-        <div class="topbar-right">
-          <p>매일 아침 업데이트</p>
-          <a href="archive/">지난 브리핑 보기</a>
-        </div>
-        <div class="share-wrap">
-          <button id="share-btn" class="share-btn" type="button" aria-label="이 페이지 공유하기" title="공유하기">
-            <img id="share-btn-img" src="${pageUrl}assets/share.gif" alt="공유">
-          </button>
-          <div id="share-menu" class="share-menu" hidden>
-            <button type="button" data-action="telegram"><span class="dot telegram">T</span>Telegram</button>
-            <button type="button" data-action="zalo"><span class="dot zalo">Z</span>Zalo</button>
-            <button type="button" data-action="copy"><span class="dot copy">🔗</span>링크 복사</button>
-            <button type="button" data-action="native"><span class="dot native">…</span>다른 방법으로 공유</button>
-          </div>
-        </div>
+    <button class="cal" id="cal" type="button" aria-label="지난 브리핑" aria-expanded="false" aria-controls="ar"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="2.5"/><path d="M5 12.5h22M11 4.5v5M21 4.5v5M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/></svg></button>
+    <div class="share-wrap">
+      <button id="share-btn" class="share-btn" type="button" aria-label="이 페이지 공유하기" title="공유하기">
+        <img id="share-btn-img" src="${pageUrl}assets/share.gif" alt="공유">
+      </button>
+      <div id="share-menu" class="share-menu" hidden>
+        <button type="button" data-action="telegram"><span class="dot telegram">T</span>Telegram</button>
+        <button type="button" data-action="zalo"><span class="dot zalo">Z</span>Zalo</button>
+        <button type="button" data-action="copy"><span class="dot copy">🔗</span>링크 복사</button>
+        <button type="button" data-action="native"><span class="dot native">…</span>다른 방법으로 공유</button>
       </div>
     </div>
-  </div>
-  <script>
-    (function () {
-      var btn = document.getElementById('share-btn');
-      var img = document.getElementById('share-btn-img');
-      var gifSrc = '${pageUrl}assets/share.gif';
-      var staticSrc = null;
-
-      var loader = new Image();
-      loader.crossOrigin = 'anonymous';
-      loader.onload = function () {
-        try {
-          var canvas = document.createElement('canvas');
-          canvas.width = loader.naturalWidth;
-          canvas.height = loader.naturalHeight;
-          canvas.getContext('2d').drawImage(loader, 0, 0);
-          staticSrc = canvas.toDataURL();
-          img.src = staticSrc;
-        } catch (e) {}
-      };
-      loader.src = gifSrc;
-
-      btn.addEventListener('mouseenter', function () { img.src = gifSrc; });
-      btn.addEventListener('mouseleave', function () { if (staticSrc) img.src = staticSrc; });
-
-      var menu = document.getElementById('share-menu');
-
-      btn.addEventListener('click', function (e) {
-        e.stopPropagation();
-        var isMobile = window.matchMedia('(max-width: 640px)').matches;
-        if (isMobile) {
-          var shareUrl = location.href;
-          if (navigator.share) {
-            navigator.share({ title: document.title, url: shareUrl }).catch(function () {});
-          } else if (navigator.clipboard) {
-            navigator.clipboard.writeText(shareUrl).then(function () {
-              btn.title = '링크 복사됨!';
-              setTimeout(function () { btn.title = '공유하기'; }, 1500);
-            });
-          }
-          return;
-        }
-        menu.hidden = !menu.hidden;
-      });
-
-      document.addEventListener('click', function (e) {
-        if (!menu.hidden && !menu.contains(e.target) && e.target !== btn) {
-          menu.hidden = true;
-        }
-      });
-
-      menu.addEventListener('click', function (e) {
-        var actionBtn = e.target.closest('button[data-action]');
-        if (!actionBtn) return;
-        var shareUrl = location.href;
-        var action = actionBtn.getAttribute('data-action');
-
-        if (action === 'telegram') {
-          window.open('https://t.me/share/url?url=' + encodeURIComponent(shareUrl) + '&text=' + encodeURIComponent(document.title), '_blank');
-        } else if (action === 'zalo') {
-          window.open('https://zalo.me/share?u=' + encodeURIComponent(shareUrl), '_blank');
-        } else if (action === 'copy') {
-          if (navigator.clipboard) {
-            navigator.clipboard.writeText(shareUrl).then(function () {
-              actionBtn.lastChild.textContent = '복사됨!';
-              setTimeout(function () { actionBtn.lastChild.textContent = '링크 복사'; }, 1500);
-            });
-          }
-        } else if (action === 'native') {
-          if (navigator.share) {
-            navigator.share({ title: document.title, url: shareUrl }).catch(function () {});
-          }
-        }
-        menu.hidden = true;
-      });
-    })();
-  </script>
+  </header>
+  <div class="ar" id="ar" hidden><div class="calbox" id="calbox"></div></div>
   <main class="content">
-    <div class="lead-area">
-      <a class="top" href="${escapeHtml(top.link)}" data-i="0">
-        ${top.image ? `<img src="${escapeHtml(top.image)}" alt="">` : ""}
-        <span class="kw">${escapeHtml([top.section, top.category].filter(Boolean).join(" · ") || "오늘의 톱기사")}</span>
+    <ul class="brief">${today.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ul>
+    <a class="top" href="${escapeHtml(top.link)}" data-i="0">
+      ${top.image ? `<img src="${escapeHtml(top.image)}" alt="">` : ""}
+      <div>
+        <span class="kw">${escapeHtml([top.section, top.category].filter(Boolean).join(" · ") || "톱기사")}</span>
         <h2>${escapeHtml(top.title_ko)}</h2>
         <p>${lead(top)}</p>
         <span class="more">요약 읽기</span>
-      </a>
-      <section class="today">
-        <h2>오늘의 3줄</h2>
-        <ol>${today.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ol>
-      </section>
-    </div>
+      </div>
+    </a>
     ${tabs}${sections}
   </main>
+  <footer class="credit">Curated by Louis · © ${(todayIso || formatDateISO()).slice(0, 4)}</footer>
 
+  <script>
+    (function () {
+      var btn = document.getElementById('share-btn'), img = document.getElementById('share-btn-img'), menu = document.getElementById('share-menu');
+      var gif = '${pageUrl}assets/share.gif', still = null, busy = false;
+      var l = new Image(); l.crossOrigin = 'anonymous';
+      l.onload = function () {
+        try { var c = document.createElement('canvas'); c.width = l.naturalWidth; c.height = l.naturalHeight; c.getContext('2d').drawImage(l, 0, 0); still = c.toDataURL(); if (!busy) img.src = still; } catch (e) {}
+      };
+      l.src = gif;
+      function dance(on) { busy = on; img.src = on || !still ? gif : still; }
+      btn.addEventListener('mouseenter', function () { if (!busy) img.src = gif; });
+      btn.addEventListener('mouseleave', function () { if (!busy && still) img.src = still; });
+      function share() {
+        dance(true);
+        var url = location.href;
+        var p = navigator.share ? navigator.share({ title: document.title, url: url })
+          : navigator.clipboard ? navigator.clipboard.writeText(url).then(function () { btn.title = '링크 복사됨!'; return new Promise(function (r) { setTimeout(r, 1500); }); })
+          : Promise.resolve();
+        p.catch(function () {}).then(function () { btn.title = '공유하기'; dance(false); });
+      }
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (matchMedia('(max-width: 640px)').matches) return share();
+        menu.hidden = !menu.hidden; dance(!menu.hidden);
+      });
+      document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) { menu.hidden = true; dance(false); } });
+      menu.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-action]'); if (!b) return;
+        e.stopPropagation(); menu.hidden = true;
+        var url = location.href, a = b.dataset.action;
+        if (a === 'telegram') window.open('https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(document.title), '_blank');
+        else if (a === 'zalo') window.open('https://zalo.me/share?u=' + encodeURIComponent(url), '_blank');
+        else if (a === 'native') return share();
+        else if (navigator.clipboard) navigator.clipboard.writeText(url);
+        setTimeout(function () { dance(false); }, 1500);
+      });
+
+      var A = ${JSON.stringify(dates)}, cur = '${todayIso}', base = '${pageUrl}archive/';
+      var cal = document.getElementById('cal'), ar = document.getElementById('ar'), box = document.getElementById('calbox');
+      var have = {}; A.forEach(function (d) { have[d] = 1; });
+      var months = A.map(function (d) { return d.slice(0, 7); }).filter(function (m, i, a) { return a.indexOf(m) === i; }).sort().reverse();
+      var mi = 0;
+      function draw() {
+        var ym = months[mi], y = +ym.slice(0, 4), m = +ym.slice(5, 7), first = new Date(y, m - 1, 1).getDay(), n = new Date(y, m, 0).getDate();
+        var h = '<div class="calhd"><button type="button" data-d="1" aria-label="이전 달"' + (mi < months.length - 1 ? '' : ' disabled') + '>‹</button>' + y + '년 ' + m + '월<button type="button" data-d="-1" aria-label="다음 달"' + (mi > 0 ? '' : ' disabled') + '>›</button></div><div class="calg">';
+        '일월화수목금토'.split('').forEach(function (w) { h += '<b>' + w + '</b>'; });
+        for (var i = 0; i < first; i++) h += '<span></span>';
+        for (var d = 1; d <= n; d++) {
+          var iso = ym + '-' + (d < 10 ? '0' : '') + d;
+          h += have[iso] ? '<a href="' + base + iso + '.html"' + (iso === cur ? ' class="cur" aria-current="date"' : '') + '>' + d + '</a>' : '<span>' + d + '</span>';
+        }
+        box.innerHTML = h + '</div>';
+      }
+      box.addEventListener('click', function (e) { var b = e.target.closest('button[data-d]'); if (b) { mi += +b.dataset.d; draw(); } });
+      cal.addEventListener('click', function () {
+        var on = ar.hidden;
+        if (on && months.length) { mi = Math.max(0, months.indexOf(cur.slice(0, 7))); draw(); }
+        ar.hidden = !on; cal.setAttribute('aria-expanded', on);
+      });
+
+      var tabs = [].slice.call(document.querySelectorAll('.tabs a'));
+      if (tabs.length && window.IntersectionObserver) {
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) tabs.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); });
+        }, { rootMargin: '-60px 0px -60% 0px' });
+        tabs.forEach(function (a) { var g = document.querySelector(a.getAttribute('href')); if (g) io.observe(g); });
+      }
+    })();
+  </script>
   <div id="sheet" class="sheet" hidden>
     <div class="back"></div>
     <div class="card" role="dialog" aria-modal="true" aria-labelledby="sh-t">
@@ -407,11 +397,10 @@ function main() {
   const archiveDir = path.join(docsDir, "archive");
   fs.mkdirSync(docsDir, { recursive: true });
 
-  const html = buildHtml(data, pageUrl);
-  fs.writeFileSync(path.join(docsDir, "index.html"), html, "utf8");
-
   const todayIso = formatDateISO();
   const keptDates = pruneAndListArchive(archiveDir, todayIso);
+  const html = buildHtml(data, pageUrl, keptDates, todayIso);
+  fs.writeFileSync(path.join(docsDir, "index.html"), html, "utf8");
   fs.writeFileSync(path.join(archiveDir, `${todayIso}.html`), html, "utf8");
   fs.writeFileSync(path.join(archiveDir, "index.html"), buildArchiveIndexHtml(keptDates), "utf8");
 

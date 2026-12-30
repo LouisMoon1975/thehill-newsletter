@@ -22,24 +22,30 @@
   body { margin: 0; background: #fff; color: var(--ink); font-family: "SUIT Variable", SUIT, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; -webkit-font-smoothing: antialiased; }
   a { color: inherit; text-decoration: none; }
 
-  .topbar { position: relative; background: var(--navy); padding: 14px 16px 17px; box-shadow: inset 0 -3px var(--red); }
-  .topbar-bg-clip { position: absolute; inset: 0 0 3px; overflow: hidden; z-index: 0; }
-  .topbar-bgimg { position: absolute; top: 0; height: 100%; object-fit: cover; opacity: 0.16; transform: scale(1.7); }
-  .topbar-bgimg:nth-child(1) { left: 2%; width: 18%; transform-origin: 30% center; }
-  .topbar-bgimg:nth-child(2) { left: 41%; width: 18%; transform-origin: 50% 30%; }
-  .topbar-bgimg:nth-child(3) { left: 80%; width: 18%; transform-origin: 50% center; }
-  .topbar-inner { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
-  .topbar-left h1 { font-size: 24px; margin: 0 0 4px; color: #fff; }
-  .topbar-left .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; letter-spacing: -0.01em; }
-  .topbar-left .briefing { font-weight: 500; font-size: 0.8em; opacity: 0.9; }
-  .topbar-left p { margin: 0; font-size: 13.5px; color: rgba(255,255,255,0.82); }
-  .topbar-right { text-align: right; font-size: 13px; color: rgba(255,255,255,0.85); line-height: 1.6; }
-  .topbar-right p { margin: 0; }
-  .topbar-right a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
-  .topbar-right-group { display: flex; align-items: center; gap: 12px; }
+  .band { position: relative; display: flex; align-items: center; gap: 2px; background: var(--navy); padding: 10px 8px 13px 18px; box-shadow: inset 0 -3px var(--red); }
+  .band .bg { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% - 3px); object-fit: cover; object-position: center 45%; opacity: 0.15; pointer-events: none; }
+  .band .in { position: relative; flex: 1; min-width: 0; }
+  .band h1 { font-size: 22px; line-height: 1.2; margin: 0 0 2px; color: #fff; }
+  .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; letter-spacing: -0.01em; }
+  .briefing { font-weight: 500; font-size: 0.8em; opacity: 0.9; }
+  .band p { margin: 0; font-size: 12.5px; color: rgba(255,255,255,0.8); }
+  .cal { position: relative; width: 44px; height: 44px; display: grid; place-items: center; border: none; border-radius: 8px; background: none; color: #fff; cursor: pointer; }
+  .cal svg { width: 26px; height: 26px; }
+  .cal[aria-expanded=true] { background: rgba(255,255,255,0.16); }
   .share-wrap { position: relative; flex-shrink: 0; }
-  .share-btn { width: 48px; height: 48px; padding: 3px; border: none; border-radius: 8px; overflow: hidden; cursor: pointer; background: rgba(255,255,255,0.85); }
+  .share-btn { width: 44px; height: 44px; padding: 3px; border: none; border-radius: 8px; overflow: hidden; cursor: pointer; background: rgba(255,255,255,0.85); }
   .share-btn img { width: 100%; height: 100%; object-fit: cover; border-radius: 5px; display: block; }
+  .ar { border-bottom: 1px solid var(--line); }
+  .calbox { max-width: 340px; margin: 0 auto; padding: 10px 18px 16px; }
+  .calhd { display: flex; align-items: center; justify-content: space-between; font-size: 14px; font-weight: 800; color: var(--navy); }
+  .calhd button { width: 40px; height: 40px; border: none; background: none; font-size: 20px; color: var(--navy); cursor: pointer; }
+  .calhd button:disabled { visibility: hidden; }
+  .calg { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-size: 13.5px; }
+  .calg b { font-size: 11.5px; font-weight: 600; color: var(--mute); padding: 4px 0; }
+  .calg span, .calg a { padding: 7px 0; color: #B9BFC8; }
+  .calg a { color: var(--navy); font-weight: 700; border-radius: 4px; }
+  .calg a:hover { background: var(--soft); }
+  .calg a.cur { background: var(--navy); color: #fff; }
   .share-menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; background: #fff; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); padding: 6px; min-width: 160px; }
   .share-menu button { display: flex; align-items: center; gap: 10px; width: 100%; border: none; background: none; padding: 9px 10px; border-radius: 6px; cursor: pointer; font: inherit; font-size: 13px; color: var(--ink); text-align: left; }
   .share-menu button:hover { background: var(--soft); }
@@ -49,14 +55,15 @@
   .share-menu .dot.copy { background: #6b7280; }
   .share-menu .dot.native { background: var(--navy); }
 
-  .content { max-width: 1120px; margin: 0 auto; padding: 18px 18px 64px; }
+  .content { max-width: 1120px; margin: 0 auto; padding: 18px 18px 36px; }
+  .credit { max-width: 1120px; margin: 0 auto; padding: 20px 18px 40px; border-top: 1px solid var(--line); text-align: center; font-size: 12.5px; color: var(--mute); }
   .kw { display: inline-block; font-size: 12px; font-weight: 700; color: var(--red); letter-spacing: 0.02em; margin-bottom: 5px; }
 
-  .today { border-top: 2px solid var(--navy); padding-top: 12px; margin-bottom: 26px; }
-  .today h2, .gh { font-size: 13px; font-weight: 800; letter-spacing: 0.08em; color: var(--navy); margin: 0 0 10px; }
-  .today ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
-  .today li { counter-increment: t; position: relative; padding: 0 0 10px 26px; font-size: 15.5px; line-height: 1.5; font-weight: 600; }
-  .today li::before { content: counter(t); position: absolute; left: 0; top: 1px; font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; color: var(--red); }
+  .brief { list-style: none; margin: 0 0 22px; padding: 0 0 16px; border-bottom: 1px solid var(--line); }
+  .brief li { position: relative; padding: 0 0 8px 16px; font-size: 15.5px; line-height: 1.5; font-weight: 600; }
+  .brief li:last-child { padding-bottom: 0; }
+  .brief li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; background: var(--red); }
+  .gh { font-size: 13px; font-weight: 800; letter-spacing: 0.08em; color: var(--navy); }
 
   .top { display: block; margin-bottom: 28px; }
   .top img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 12px; background: var(--soft); }
@@ -64,10 +71,11 @@
   .top p { font-size: 15.5px; line-height: 1.55; color: var(--mute); margin: 0 0 8px; }
   .more { font-size: 13.5px; font-weight: 700; color: var(--red); }
 
-  .tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; background: #fff; margin: 0 -18px 6px; padding: 10px 18px; border-bottom: 1px solid var(--line); }
+  .tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; background: #fff; margin: 0 -18px; padding: 0 18px; border-bottom: 1px solid var(--line); }
   .tabs::-webkit-scrollbar { display: none; }
-  .tabs a { flex-shrink: 0; font-size: 13.5px; font-weight: 700; color: var(--navy); border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; }
-  .tabs a:active, .tabs a:hover { border-color: var(--navy); }
+  .tabs a { flex-shrink: 0; font-size: 14.5px; font-weight: 700; color: var(--mute); padding: 12px 0 9px; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .tabs a:hover { color: var(--navy); }
+  .tabs a.on { color: var(--navy); border-bottom-color: var(--red); }
 
   .group { scroll-margin-top: 58px; padding-top: 18px; }
   .gh { border-top: 2px solid var(--navy); padding-top: 10px; margin: 0; }
@@ -95,14 +103,15 @@
   .src span { font-size: 14px; font-weight: 700; color: var(--red); }
 
   @media (min-width: 900px) {
-    .topbar { padding: 18px 24px 21px; }
-    .topbar-left h1 { font-size: 28px; }
-    .content { padding: 28px 24px 80px; }
-    .lead-area { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: start; margin-bottom: 8px; }
-    .top img { aspect-ratio: 2 / 1; }
+    .band { padding: 12px max(16px, calc((100% - 1088px) / 2)) 15px max(24px, calc((100% - 1072px) / 2)); }
+    .band h1 { font-size: 26px; }
+    .calbox { margin-right: max(8px, calc((100% - 1088px) / 2)); }
+    .content { padding: 28px 24px 48px; }
+    .brief li { font-size: 16.5px; }
+    .top { display: flex; gap: 32px; align-items: center; }
+    .top img { width: 56%; flex-shrink: 0; margin: 0; aspect-ratio: 16 / 10; }
     .top h2 { font-size: 28px; }
-    .today li { font-size: 16px; padding-bottom: 14px; }
-    .tabs { margin: 0 0 6px; padding: 10px 0; }
+    .tabs { margin: 0; padding: 0; }
     .list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
     .sheet .card { left: 50%; right: auto; width: 680px; margin-left: -340px; }
   }
@@ -110,126 +119,37 @@
 </style>
 </head>
 <body>
-  <div class="topbar">
-    <div class="topbar-bg-clip">
-      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/White_House.jpg" alt="">
-      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/United_States_Capitol_west_front_edit2.jpg" alt="">
-      <img class="topbar-bgimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Wall_Street_sign.jpg" alt="">
+  <header class="band">
+    <img class="bg" src="https://commons.wikimedia.org/wiki/Special:FilePath/White_House.jpg" alt="">
+    <div class="in">
+      <h1><span class="brand">The Hill</span> <span class="briefing">Briefing</span></h1>
+      <p>2026년 12월 30일</p>
     </div>
-    <div class="topbar-inner">
-      <div class="topbar-left">
-        <h1><span class="brand">The Hill</span> <span class="briefing">Briefing</span></h1>
-        <p>2026년 12월 30일 · thehill.com 요약 10건</p>
-      </div>
-      <div class="topbar-right-group">
-        <div class="topbar-right">
-          <p>매일 아침 업데이트</p>
-          <a href="archive/">지난 브리핑 보기</a>
-        </div>
-        <div class="share-wrap">
-          <button id="share-btn" class="share-btn" type="button" aria-label="이 페이지 공유하기" title="공유하기">
-            <img id="share-btn-img" src="https://louismoon1975.github.io/thehill-newsletter/assets/share.gif" alt="공유">
-          </button>
-          <div id="share-menu" class="share-menu" hidden>
-            <button type="button" data-action="telegram"><span class="dot telegram">T</span>Telegram</button>
-            <button type="button" data-action="zalo"><span class="dot zalo">Z</span>Zalo</button>
-            <button type="button" data-action="copy"><span class="dot copy">🔗</span>링크 복사</button>
-            <button type="button" data-action="native"><span class="dot native">…</span>다른 방법으로 공유</button>
-          </div>
-        </div>
+    <button class="cal" id="cal" type="button" aria-label="지난 브리핑" aria-expanded="false" aria-controls="ar"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="2.5"/><path d="M5 12.5h22M11 4.5v5M21 4.5v5M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/></svg></button>
+    <div class="share-wrap">
+      <button id="share-btn" class="share-btn" type="button" aria-label="이 페이지 공유하기" title="공유하기">
+        <img id="share-btn-img" src="https://louismoon1975.github.io/thehill-newsletter/assets/share.gif" alt="공유">
+      </button>
+      <div id="share-menu" class="share-menu" hidden>
+        <button type="button" data-action="telegram"><span class="dot telegram">T</span>Telegram</button>
+        <button type="button" data-action="zalo"><span class="dot zalo">Z</span>Zalo</button>
+        <button type="button" data-action="copy"><span class="dot copy">🔗</span>링크 복사</button>
+        <button type="button" data-action="native"><span class="dot native">…</span>다른 방법으로 공유</button>
       </div>
     </div>
-  </div>
-  <script>
-    (function () {
-      var btn = document.getElementById('share-btn');
-      var img = document.getElementById('share-btn-img');
-      var gifSrc = 'https://louismoon1975.github.io/thehill-newsletter/assets/share.gif';
-      var staticSrc = null;
-
-      var loader = new Image();
-      loader.crossOrigin = 'anonymous';
-      loader.onload = function () {
-        try {
-          var canvas = document.createElement('canvas');
-          canvas.width = loader.naturalWidth;
-          canvas.height = loader.naturalHeight;
-          canvas.getContext('2d').drawImage(loader, 0, 0);
-          staticSrc = canvas.toDataURL();
-          img.src = staticSrc;
-        } catch (e) {}
-      };
-      loader.src = gifSrc;
-
-      btn.addEventListener('mouseenter', function () { img.src = gifSrc; });
-      btn.addEventListener('mouseleave', function () { if (staticSrc) img.src = staticSrc; });
-
-      var menu = document.getElementById('share-menu');
-
-      btn.addEventListener('click', function (e) {
-        e.stopPropagation();
-        var isMobile = window.matchMedia('(max-width: 640px)').matches;
-        if (isMobile) {
-          var shareUrl = location.href;
-          if (navigator.share) {
-            navigator.share({ title: document.title, url: shareUrl }).catch(function () {});
-          } else if (navigator.clipboard) {
-            navigator.clipboard.writeText(shareUrl).then(function () {
-              btn.title = '링크 복사됨!';
-              setTimeout(function () { btn.title = '공유하기'; }, 1500);
-            });
-          }
-          return;
-        }
-        menu.hidden = !menu.hidden;
-      });
-
-      document.addEventListener('click', function (e) {
-        if (!menu.hidden && !menu.contains(e.target) && e.target !== btn) {
-          menu.hidden = true;
-        }
-      });
-
-      menu.addEventListener('click', function (e) {
-        var actionBtn = e.target.closest('button[data-action]');
-        if (!actionBtn) return;
-        var shareUrl = location.href;
-        var action = actionBtn.getAttribute('data-action');
-
-        if (action === 'telegram') {
-          window.open('https://t.me/share/url?url=' + encodeURIComponent(shareUrl) + '&text=' + encodeURIComponent(document.title), '_blank');
-        } else if (action === 'zalo') {
-          window.open('https://zalo.me/share?u=' + encodeURIComponent(shareUrl), '_blank');
-        } else if (action === 'copy') {
-          if (navigator.clipboard) {
-            navigator.clipboard.writeText(shareUrl).then(function () {
-              actionBtn.lastChild.textContent = '복사됨!';
-              setTimeout(function () { actionBtn.lastChild.textContent = '링크 복사'; }, 1500);
-            });
-          }
-        } else if (action === 'native') {
-          if (navigator.share) {
-            navigator.share({ title: document.title, url: shareUrl }).catch(function () {});
-          }
-        }
-        menu.hidden = true;
-      });
-    })();
-  </script>
+  </header>
+  <div class="ar" id="ar" hidden><div class="calbox" id="calbox"></div></div>
   <main class="content">
-    <div class="lead-area">
-      <a class="top" href="https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/" data-i="0">
-        <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/Rubio_Vakil-Wilson_AP_AlexBrandon.jpg?w=900" alt="">
+    <ul class="brief"><li>쿠바 공습의 정당성 논란이 루비오의 대선 구상과 탄핵 논의로 번졌다.</li><li>민주당은 1월 3일 상하원 다수당 복귀를 앞두고 상원 위원회 배정을 마쳤다.</li><li>트럼프 대통령이 초당적 의료법안에 서명했고 FAA는 쿠바 비행제한을 일부 풀었다.</li></ul>
+    <a class="top" href="https://thehill.com/homenews/administration/6306985-rubio-trump-cuba-strikes/" data-i="0">
+      <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/Rubio_Vakil-Wilson_AP_AlexBrandon.jpg?w=900" alt="">
+      <div>
         <span class="kw">외교·안보 · 트럼프</span>
         <h2>쿠바 공습, 루비오 대선 발목 잡나</h2>
         <p>쿠바계 매파 루비오의 2028년 대선 구상에 공습 논란이 부담으로 떠올랐다.</p>
         <span class="more">요약 읽기</span>
-      </a>
-      <section class="today">
-        <h2>오늘의 3줄</h2>
-        <ol><li>쿠바 공습의 정당성 논란이 루비오의 대선 구상과 탄핵 논의로 번졌다.</li><li>민주당은 1월 3일 상하원 다수당 복귀를 앞두고 상원 위원회 배정을 마쳤다.</li><li>트럼프 대통령이 초당적 의료법안에 서명했고 FAA는 쿠바 비행제한을 일부 풀었다.</li></ol>
-      </section>
-    </div>
+      </div>
+    </a>
     <nav class="tabs" aria-label="섹션"><a href="#s-0">백악관</a><a href="#s-1">의회</a><a href="#s-2">외교·안보</a></nav>
     <section class="group" id="s-0">
       <h2 class="gh">백악관</h2>
@@ -240,7 +160,7 @@
         </a>
         <a class="row" href="https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package/" data-i="3">
           <div class="txt"><span class="kw">트럼프</span><h3>트럼프, 초당적 의료법안 서명</h3><p>수년간 논의된 소규모 의료 법안을 묶은 &#39;건강관리 확장 및 개선법&#39;이다.</p></div>
-          <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/leading_trump_122426_ap_jacquelyn-martin.jpg?w=900" alt="" loading="lazy">
+          
         </a>
       </div>
     </section>
@@ -253,23 +173,23 @@
         </a>
         <a class="row" href="https://thehill.com/homenews/house/6306866-democrats-impeach-trump-cuba/" data-i="4">
           <div class="txt"><span class="kw">트럼프</span><h3>트럼프, 탄핵 유도 의혹 제기</h3><p>하원 법사위 존슨 의원은 쿠바 공습이 민주당의 탄핵을 유도하려는 수라고 주장했다.</p></div>
-          <img src="https://thehill.com/wp-content/uploads/sites/2/2025/09/johnsonhank_091725gn01_w.jpg?w=900" alt="" loading="lazy">
+          
         </a>
         <a class="row" href="https://thehill.com/the-120/6306695-schumer-unveils-senate-committee-assignments/" data-i="5">
           <div class="txt"><h3>민주당 상원 위원회 배정 발표</h3><p>1월 3일 다수당 복귀를 앞두고 셰로드 브라운이 초선 복귀 의원 중 유일한 위원장이 됐다.</p></div>
-          <img src="https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26314028882193-e1798577833981.jpg?w=900" alt="" loading="lazy">
+          
         </a>
         <a class="row" href="https://thehill.com/homenews/senate/6306766-fetterman-senate-foreign-relations-committee/" data-i="6">
           <div class="txt"><h3>페터먼, 외교위 자리 확보</h3><p>민주당의 대표적 친이스라엘 의원으로, 외교위 세력 구도가 바뀔 전망이다.</p></div>
-          <img src="https://thehill.com/wp-content/uploads/sites/2/2025/05/fettermanjohn_050825gn05_w.jpg?w=900" alt="" loading="lazy">
+          
         </a>
         <a class="row" href="https://thehill.com/homenews/senate/6306648-coons-affordability-next-congress/" data-i="8">
           <div class="txt"><span class="kw">트럼프</span><h3>쿤스 &quot;탄핵보다 물가 집중해야&quot;</h3><p>다수당 복귀를 앞둔 민주당 안에서 탄핵 시기를 둘러싼 이견이 이어지고 있다.</p></div>
-          <img src="https://thehill.com/wp-content/uploads/sites/2/2025/07/AP25030597464455-e1751564051192.jpg?w=900" alt="" loading="lazy">
+          
         </a>
         <a class="row" href="https://thehill.com/policy/technology/6306668-sanders-invites-ai-ceos-testify-senate-health-panel/" data-i="9">
           <div class="txt"><h3>샌더스, AI CEO 청문회 소환</h3><p>머스크·저커버그·올트먼·아모데이·피차이에게 HELP 위원회 출석을 요청했다.</p></div>
-          <img src="https://thehill.com/wp-content/uploads/sites/2/2026/11/sandersbernie_111026gn05_w.jpg?w=900" alt="" loading="lazy">
+          
         </a>
       </div>
     </section>
@@ -283,7 +203,77 @@
       </div>
     </section>
   </main>
+  <footer class="credit">Curated by Louis · © 2026</footer>
 
+  <script>
+    (function () {
+      var btn = document.getElementById('share-btn'), img = document.getElementById('share-btn-img'), menu = document.getElementById('share-menu');
+      var gif = 'https://louismoon1975.github.io/thehill-newsletter/assets/share.gif', still = null, busy = false;
+      var l = new Image(); l.crossOrigin = 'anonymous';
+      l.onload = function () {
+        try { var c = document.createElement('canvas'); c.width = l.naturalWidth; c.height = l.naturalHeight; c.getContext('2d').drawImage(l, 0, 0); still = c.toDataURL(); if (!busy) img.src = still; } catch (e) {}
+      };
+      l.src = gif;
+      function dance(on) { busy = on; img.src = on || !still ? gif : still; }
+      btn.addEventListener('mouseenter', function () { if (!busy) img.src = gif; });
+      btn.addEventListener('mouseleave', function () { if (!busy && still) img.src = still; });
+      function share() {
+        dance(true);
+        var url = location.href;
+        var p = navigator.share ? navigator.share({ title: document.title, url: url })
+          : navigator.clipboard ? navigator.clipboard.writeText(url).then(function () { btn.title = '링크 복사됨!'; return new Promise(function (r) { setTimeout(r, 1500); }); })
+          : Promise.resolve();
+        p.catch(function () {}).then(function () { btn.title = '공유하기'; dance(false); });
+      }
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (matchMedia('(max-width: 640px)').matches) return share();
+        menu.hidden = !menu.hidden; dance(!menu.hidden);
+      });
+      document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) { menu.hidden = true; dance(false); } });
+      menu.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-action]'); if (!b) return;
+        e.stopPropagation(); menu.hidden = true;
+        var url = location.href, a = b.dataset.action;
+        if (a === 'telegram') window.open('https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(document.title), '_blank');
+        else if (a === 'zalo') window.open('https://zalo.me/share?u=' + encodeURIComponent(url), '_blank');
+        else if (a === 'native') return share();
+        else if (navigator.clipboard) navigator.clipboard.writeText(url);
+        setTimeout(function () { dance(false); }, 1500);
+      });
+
+      var A = ["2026-12-30","2026-12-29","2026-12-28","2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-20","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-15","2026-12-14","2026-12-13","2026-12-12","2026-12-11","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-02","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-08","2026-11-07","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-11-01","2026-10-31","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-25","2026-10-24","2026-10-23","2026-10-22","2026-10-21","2026-10-20","2026-10-19","2026-10-18","2026-10-17","2026-10-16","2026-10-15","2026-10-14","2026-10-13","2026-10-12","2026-10-11","2026-10-10","2026-10-09","2026-10-08","2026-10-07","2026-10-06","2026-10-05","2026-10-04","2026-10-03","2026-10-02","2026-10-01"], cur = '2026-12-30', base = 'https://louismoon1975.github.io/thehill-newsletter/archive/';
+      var cal = document.getElementById('cal'), ar = document.getElementById('ar'), box = document.getElementById('calbox');
+      var have = {}; A.forEach(function (d) { have[d] = 1; });
+      var months = A.map(function (d) { return d.slice(0, 7); }).filter(function (m, i, a) { return a.indexOf(m) === i; }).sort().reverse();
+      var mi = 0;
+      function draw() {
+        var ym = months[mi], y = +ym.slice(0, 4), m = +ym.slice(5, 7), first = new Date(y, m - 1, 1).getDay(), n = new Date(y, m, 0).getDate();
+        var h = '<div class="calhd"><button type="button" data-d="1" aria-label="이전 달"' + (mi < months.length - 1 ? '' : ' disabled') + '>‹</button>' + y + '년 ' + m + '월<button type="button" data-d="-1" aria-label="다음 달"' + (mi > 0 ? '' : ' disabled') + '>›</button></div><div class="calg">';
+        '일월화수목금토'.split('').forEach(function (w) { h += '<b>' + w + '</b>'; });
+        for (var i = 0; i < first; i++) h += '<span></span>';
+        for (var d = 1; d <= n; d++) {
+          var iso = ym + '-' + (d < 10 ? '0' : '') + d;
+          h += have[iso] ? '<a href="' + base + iso + '.html"' + (iso === cur ? ' class="cur" aria-current="date"' : '') + '>' + d + '</a>' : '<span>' + d + '</span>';
+        }
+        box.innerHTML = h + '</div>';
+      }
+      box.addEventListener('click', function (e) { var b = e.target.closest('button[data-d]'); if (b) { mi += +b.dataset.d; draw(); } });
+      cal.addEventListener('click', function () {
+        var on = ar.hidden;
+        if (on && months.length) { mi = Math.max(0, months.indexOf(cur.slice(0, 7))); draw(); }
+        ar.hidden = !on; cal.setAttribute('aria-expanded', on);
+      });
+
+      var tabs = [].slice.call(document.querySelectorAll('.tabs a'));
+      if (tabs.length && window.IntersectionObserver) {
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) tabs.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); });
+        }, { rootMargin: '-60px 0px -60% 0px' });
+        tabs.forEach(function (a) { var g = document.querySelector(a.getAttribute('href')); if (g) io.observe(g); });
+      }
+    })();
+  </script>
   <div id="sheet" class="sheet" hidden>
     <div class="back"></div>
     <div class="card" role="dialog" aria-modal="true" aria-labelledby="sh-t">
