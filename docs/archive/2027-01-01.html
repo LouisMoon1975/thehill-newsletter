@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A2240">
+<title>1월 1일 The Hill Briefing</title>
+<meta property="og:type" content="article">
+<meta property="og:title" content="1월 1일 The Hill Briefing">
+<meta property="og:description" content="트럼프, 젤딘 유엔대사 겸임 지명 · 트럼프, 쿠바 추가 공격 경고 · 트럼프, 수출입은행법에 서명">
+<meta property="og:url" content="https://louismoon1975.github.io/thehill-newsletter/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="1월 1일 The Hill Briefing">
+<meta name="twitter:description" content="트럼프, 젤딘 유엔대사 겸임 지명 · 트럼프, 쿠바 추가 공격 경고 · 트럼프, 수출입은행법에 서명">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css" rel="stylesheet">
+<style>
+  :root { --navy: #0A2240; --red: #CC0000; --ink: #14202E; --mute: #57657A; --line: #E3E6EB; --soft: #F4F6F9; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); font-family: "SUIT Variable", SUIT, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+
+  .band { position: relative; display: flex; align-items: center; gap: 10px; background: var(--navy); padding: 10px 8px 13px 18px; box-shadow: inset 0 -3px var(--red); }
+  .band .bg { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% - 3px); object-fit: cover; object-position: center 45%; opacity: 0.15; pointer-events: none; }
+  .band .in { position: relative; flex: 1; min-width: 0; }
+  .band h1 { font-size: 22px; line-height: 1.2; margin: 0 0 2px; color: #fff; }
+  .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; letter-spacing: -0.01em; }
+  .briefing { font-family: 'Roboto Slab', Georgia, serif; font-weight: 500; font-size: 0.8em; opacity: 0.92; }
+  .band .dt { font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,0.75); margin-left: 9px; white-space: nowrap; }
+  .band p { margin: 0; font-size: 12.5px; letter-spacing: 0.01em; color: rgba(255,255,255,0.8); }
+  html[lang=en] body { font-family: "IBM Plex Sans", "SUIT Variable", SUIT, -apple-system, sans-serif; }
+  html[lang=en] .sheet .bd > p { line-height: 1.55; }
+  .cal { position: relative; flex-shrink: 0; width: 40px; height: 40px; display: grid; place-items: center; border: none; border-radius: 8px; background: rgba(255,255,255,0.16); color: #fff; cursor: pointer; }
+  .cal svg { width: 25px; height: 25px; }
+  .cal:hover, .cal[aria-expanded=true] { background: rgba(255,255,255,0.3); }
+  .share-wrap { position: relative; flex-shrink: 0; }
+  .share-btn { width: 40px; height: 40px; padding: 3px; border: none; border-radius: 8px; overflow: hidden; cursor: pointer; background: rgba(255,255,255,0.85); }
+  .share-btn img { width: 100%; height: 100%; object-fit: cover; border-radius: 5px; display: block; }
+  .ar { border-bottom: 1px solid var(--line); }
+  .calbox { max-width: 340px; margin: 0 auto; padding: 10px 18px 16px; }
+  .calhd { display: flex; align-items: center; justify-content: space-between; font-size: 14px; font-weight: 800; color: var(--navy); }
+  .calhd button { width: 40px; height: 40px; border: none; background: none; font-size: 20px; color: var(--navy); cursor: pointer; }
+  .calhd button:disabled { visibility: hidden; }
+  .calg { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-size: 13.5px; }
+  .calg b { font-size: 11.5px; font-weight: 600; color: var(--mute); padding: 4px 0; }
+  .calg span, .calg a { padding: 7px 0; color: #B9BFC8; }
+  .calg a { color: var(--navy); font-weight: 700; border-radius: 4px; }
+  .calg a:hover { background: var(--soft); }
+  .calg a.cur { background: var(--navy); color: #fff; }
+  .share-menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; background: #fff; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); padding: 6px; min-width: 160px; }
+  .share-menu button { display: flex; align-items: center; gap: 10px; width: 100%; border: none; background: none; padding: 9px 10px; border-radius: 6px; cursor: pointer; font: inherit; font-size: 13px; color: var(--ink); text-align: left; }
+  .share-menu button:hover { background: var(--soft); }
+  .share-menu .dot { width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: #fff; }
+  .share-menu .dot.telegram { background: #29a9eb; }
+  .share-menu .dot.zalo { background: #0068ff; }
+  .share-menu .dot.copy { background: #6b7280; }
+  .share-menu .dot.native { background: var(--navy); }
+
+  .content { max-width: 1120px; margin: 0 auto; padding: 18px 18px 36px; }
+  .credit { max-width: 1120px; margin: 0 auto; padding: 20px 18px 40px; border-top: 1px solid var(--line); text-align: center; font-size: 12.5px; color: var(--mute); }
+  .kw { display: inline-block; font-size: 12px; font-weight: 700; color: var(--red); letter-spacing: 0.02em; margin-bottom: 5px; }
+
+  .tl { display: flex; align-items: center; justify-content: space-between; margin: -2px 0 10px; }
+  .tl h2 { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); }
+  /* Drawstring(통역 앱) 상담 목업의 남색 세그먼트 버튼 */
+  .lang { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--navy); border-radius: 6px; overflow: hidden; }
+  .lang button { border: none; background: #fff; padding: 6px 12px; min-width: 44px; font: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; color: var(--navy); cursor: pointer; }
+  .lang button[aria-pressed=true] { background: var(--navy); color: #fff; }
+  .kw:empty { display: none; }
+  .brief { list-style: none; margin: 0 0 22px; padding: 0 0 16px; border-bottom: 1px solid var(--line); }
+  .brief li { position: relative; padding: 0 0 8px 16px; font-size: 15.5px; line-height: 1.5; font-weight: 600; }
+  .brief li:last-child { padding-bottom: 0; }
+  .brief li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; background: var(--red); }
+  .gh { font-size: 13px; font-weight: 800; letter-spacing: 0.08em; color: var(--navy); }
+
+  .top { display: block; margin-bottom: 28px; }
+  .top img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 12px; background: var(--soft); }
+  .top h2 { font-size: 23px; line-height: 1.32; font-weight: 800; color: var(--navy); margin: 0 0 8px; letter-spacing: -0.01em; }
+  .top p { font-size: 15.5px; line-height: 1.55; color: var(--mute); margin: 0 0 8px; }
+
+  .tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; background: #fff; margin: 0 -18px; padding: 0 18px; border-bottom: 1px solid var(--line); }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs a { flex-shrink: 0; font-size: 14.5px; font-weight: 700; color: var(--mute); padding: 12px 0 9px; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .tabs a:hover { color: var(--navy); }
+  .tabs a.on { color: var(--navy); border-bottom-color: var(--red); }
+
+  .group { scroll-margin-top: 58px; padding-top: 18px; }
+  .gh { border-top: 2px solid var(--navy); padding-top: 10px; margin: 0; }
+  .row { display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .row .txt { flex: 1; min-width: 0; }
+  .row h3 { font-size: 17px; line-height: 1.38; font-weight: 700; color: var(--navy); margin: 0 0 4px; }
+  .row p { font-size: 14px; line-height: 1.5; color: var(--mute); margin: 0; }
+  .row img { width: 76px; height: 76px; object-fit: cover; border-radius: 4px; flex-shrink: 0; background: var(--soft); }
+  .row:hover h3, .top:hover h2 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+  .sheet { position: fixed; inset: 0; z-index: 50; }
+  .sheet .back { position: absolute; inset: 0; background: rgba(10,34,64,0.45); opacity: 0; transition: opacity .3s; }
+  .sheet .card { position: absolute; left: 0; right: 0; bottom: 0; max-height: 88dvh; overflow-y: auto; overscroll-behavior: contain; background: #fff; border-radius: 16px 16px 0 0; transform: translateY(100%); transition: transform .34s cubic-bezier(.2,.8,.2,1); }
+  .sheet.on .back { opacity: 1; }
+  .sheet.on .card { transform: none; }
+  .sheet .hd { position: sticky; top: 0; z-index: 1; background: var(--soft); border-bottom: 1px solid var(--line); padding: 22px 52px 14px 20px; touch-action: none; }
+  .sheet .grab { position: absolute; top: 8px; left: 50%; width: 40px; height: 4px; margin-left: -20px; border-radius: 2px; background: #C5CBD3; }
+  .sheet .hd h2 { font-size: 20px; line-height: 1.35; font-weight: 800; color: var(--navy); margin: 0; }
+  .sheet .x { position: absolute; top: 14px; right: 10px; width: 40px; height: 40px; border: none; background: none; font-size: 18px; color: var(--mute); cursor: pointer; }
+  .sheet .bd { padding: 18px 20px 28px; }
+  .sheet .bd > p { font-size: 16px; line-height: 1.75; margin: 0 0 20px; }
+  .src { display: flex; gap: 12px; align-items: center; border-top: 1px solid var(--line); padding-top: 16px; }
+  .src img { width: 64px; height: 64px; object-fit: cover; border-radius: 4px; flex-shrink: 0; }
+  .src p { font-size: 13px; font-weight: 600; color: var(--mute); margin: 0 0 4px; line-height: 1.4; }
+  .src span { font-size: 14px; font-weight: 700; color: var(--red); }
+
+  @media (min-width: 900px) {
+    .band { padding: 12px max(16px, calc((100% - 1088px) / 2)) 15px max(24px, calc((100% - 1072px) / 2)); }
+    .band h1 { font-size: 26px; }
+    .calbox { margin-right: max(8px, calc((100% - 1088px) / 2)); }
+    .content { padding: 28px 24px 48px; }
+    .brief li { font-size: 16.5px; }
+    .top { display: flex; gap: 32px; align-items: center; }
+    .top img { width: 56%; flex-shrink: 0; margin: 0; aspect-ratio: 16 / 10; }
+    .top h2 { font-size: 28px; }
+    .tabs { margin: 0; padding: 0; }
+    .list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+    .sheet .card { left: 50%; right: auto; width: 680px; margin-left: -340px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .sheet .back, .sheet .card { transition: none; } }
+</style>
+</head>
+<body>
+  <header class="band">
+    <img class="bg" src="https://commons.wikimedia.org/wiki/Special:FilePath/White_House.jpg" alt="">
+    <div class="in">
+      <h1><span class="brand">The Hill</span> <span class="briefing">Briefing</span><span class="dt" data-en="Fri, Jan 1">1.1 금</span></h1>
+      <p>U.S. politics, every morning</p>
+    </div>
+    <button class="cal" id="cal" type="button" aria-label="지난 브리핑" aria-expanded="false" aria-controls="ar"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="2.5"/><path d="M5 12.5h22M11 4.5v5M21 4.5v5M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/></svg></button>
+    <div class="share-wrap">
+      <button id="share-btn" class="share-btn" type="button" aria-label="이 페이지 공유하기" title="공유하기">
+        <img id="share-btn-img" src="https://louismoon1975.github.io/thehill-newsletter/assets/share.gif" alt="공유">
+      </button>
+      <div id="share-menu" class="share-menu" hidden>
+        <button type="button" data-action="telegram"><span class="dot telegram">T</span>Telegram</button>
+        <button type="button" data-action="zalo"><span class="dot zalo">Z</span>Zalo</button>
+        <button type="button" data-action="copy"><span class="dot copy">🔗</span><span data-en="Copy link">링크 복사</span></button>
+        <button type="button" data-action="native"><span class="dot native">…</span><span data-en="More options">다른 방법으로 공유</span></button>
+      </div>
+    </div>
+  </header>
+  <div class="ar" id="ar" hidden><div class="calbox" id="calbox"></div></div>
+  <main class="content">
+    <div class="tl"><h2>Today's Top Lines</h2><div class="lang" role="group" aria-label="언어"><button type="button" data-l="ko" aria-pressed="true">KO</button><button type="button" data-l="en" aria-pressed="false">EN</button></div></div>
+    <ul class="brief"><li data-en="President Trump named EPA Administrator Lee Zeldin as acting U.S. ambassador to the United Nations, reshuffling his foreign policy team.">트럼프 대통령이 리 젤딘 환경보호청장을 유엔주재 미국대사 대행으로 겸임 지명했다.</li><li data-en="With Cuba holding off on retaliation after a U.S. strike on a naval shipyard, Trump kept open the possibility of a bigger attack while the Pentagon ordered Southern Command to refine contingency plans for Guantanamo Bay.">쿠바 해군 조선소 공격 이후 쿠바가 보복하지 않자 트럼프 대통령은 더 강한 공격 가능성을 열어뒀고, 국방부는 관타나모 기지 방어를 위한 비상계획 정비를 남부사령부에 지시했다.</li><li data-en="Trump capped a busy final week of the year by signing 175 bills, including one limiting his family&#39;s stake in Export-Import Bank transactions.">트럼프 대통령은 수출입은행 거래에서 자신과 가족의 이익을 제한하는 법안을 포함해 연말 마지막 주에만 175건의 법안에 서명했다.</li></ul>
+    <a class="top" href="https://thehill.com/homenews/administration/6309250-live-updates-trump-dc-projects-cuba/" data-i="0">
+      <img src="https://thehill.com/wp-content/uploads/sites/2/2026/08/6a722ea16ca763.14741096-e1798752278825.jpeg?w=900" alt="">
+      <div>
+        <span class="kw" data-en="World &amp; Security · Trump">외교·안보 · 트럼프</span>
+        <h2 data-en="Live updates: Trump names Zeldin interim UN ambassador; DC project plans face debate">트럼프, 젤딘 유엔대사 겸임 지명</h2>
+        <p data-en="Mike Waltz moves to the press secretary role as Zeldin adds the UN post.">왈츠는 금요일부터 백악관 대변인 맡아</p>
+      </div>
+    </a>
+    <nav class="tabs" aria-label="섹션"><a href="#s-0" data-en="Congress">의회</a><a href="#s-1" data-en="World &amp; Security">외교·안보</a><a href="#s-2" data-en="Economy">경제</a></nav>
+    <section class="group" id="s-0">
+      <h2 class="gh" data-en="Congress">의회</h2>
+      <div class="list">
+        <a class="row" href="https://thehill.com/homenews/house/6310255-jeffries-evaluates-china-select-committee-future/" data-i="6">
+          <div class="txt"><span class="kw" data-en="U.S.-China">대중관계</span><h3 data-en="Jeffries won&#39;t commit to China select panel in new Congress">제프리스, 中특위 존속 유보</h3><p data-en="Jeffries is weighing whether to keep the China select committee alive.">새 의회서 중국특위 유지 여부 저울질</p></div>
+          <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/jeffrieshakeem_090326gn19_w.jpg?w=900" alt="" loading="lazy">
+        </a>
+        <a class="row" href="https://thehill.com/policy/energy-environment/6310951-republicans-trump-veto-permitting-reform/" data-i="9">
+          <div class="txt"><span class="kw" data-en="Trump">트럼프</span><h3 data-en="Key Republicans condemn Trump&#39;s latest vetoes, eye overrides">공화 일부, 트럼프 거부권 반발</h3><p data-en="GOP lawmakers may seek overrides after Trump vetoed two bills.">콜로라도 수로 사업 등 두 법안 거부에 재의결 시사</p></div>
+          
+        </a>
+      </div>
+    </section>
+    <section class="group" id="s-1">
+      <h2 class="gh" data-en="World &amp; Security">외교·안보</h2>
+      <div class="list">
+        <a class="row" href="https://thehill.com/policy/defense/6309067-trump-cuba-airstrikes-next-move/" data-i="1">
+          <div class="txt"><span class="kw" data-en="Trump">트럼프</span><h3 data-en="Trump threatened a bigger attack against Cuba: What that might look like">트럼프, 쿠바 추가 공격 경고</h3><p data-en="Trump warned of an &quot;overwhelming attack&quot; if Cuba won&#39;t negotiate.">쿠바가 협상 거부하면 전면 공격 가능성 거론</p></div>
+          <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/Cuba_122926_Mitchell_AP_RamonEspinosa.jpg?w=900" alt="" loading="lazy">
+        </a>
+        <a class="row" href="https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/" data-i="3">
+          <div class="txt"><span class="kw" data-en="Trump">트럼프</span><h3 data-en="Trump names Zeldin acting UN ambassador in addition to EPA role">젤딘, 유엔대사 대행 겸직</h3><p data-en="Zeldin keeps his EPA post while adding the UN ambassador role.">환경보호청장 업무는 그대로 유지하며 겸임</p></div>
+          
+        </a>
+        <a class="row" href="https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/" data-i="4">
+          <div class="txt"><span class="kw" data-en="U.S.-China">대중관계</span><h3 data-en="Trump signs legislation banning Chinese cars through 2042">트럼프, 중국산 차 수입 금지법 서명</h3><p data-en="The law bars importing, making or selling Chinese-made vehicles until 2042.">2042년까지 중국산 차량 수입·제조·판매 금지</p></div>
+          
+        </a>
+        <a class="row" href="https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/" data-i="7">
+          <div class="txt"><span class="kw" data-en="Trump">트럼프</span><h3 data-en="Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes">칼슨, 헤그세스 이란공격론 비판</h3><p data-en="Carlson warned the U.S. is &quot;once again on the brink&quot; of striking Iran.">&quot;美, 또다시 이란 공격 문턱에&quot; 경고</p></div>
+          
+        </a>
+        <a class="row" href="https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/" data-i="8">
+          <div class="txt"><span class="kw" data-en="Trump">트럼프</span><h3 data-en="Iran warns US against renewed strikes as oil prices jump">이란, 美 재공격 시 반격 경고</h3><p data-en="Iran&#39;s FM said forces are &quot;loaded and locked&quot; as oil prices surged.">외무장관 &quot;군 전력 완비&quot; 경고, 유가 급등</p></div>
+          
+        </a>
+      </div>
+    </section>
+    <section class="group" id="s-2">
+      <h2 class="gh" data-en="Economy">경제</h2>
+      <div class="list">
+        <a class="row" href="https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/" data-i="2">
+          <div class="txt"><span class="kw" data-en="Trump">트럼프</span><h3 data-en="Trump signs bill restricting his family from benefiting from Export-Import Bank transactions">트럼프, 수출입은행법에 서명</h3><p data-en="The law bars Trump and his family from profiting off EXIM Bank deals.">본인·가족의 은행 거래 이익 제한 조항 포함</p></div>
+          <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831709279-e1798225376484.jpg?w=900" alt="" loading="lazy">
+        </a>
+        <a class="row" href="https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/" data-i="5">
+          <div class="txt"><span class="kw" data-en="Tariffs">관세</span><h3 data-en="White House lowers Canadian auto tariffs, backing off 50 percent threat">美, 캐나다 자동차 관세 인하</h3><p data-en="The new 35% rate replaces the threatened 50% tariff on Canadian autos.">50% 위협에서 물러나 35%로 확정</p></div>
+          
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="credit">Curated by Louis · © 2027</footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('share-btn'), img = document.getElementById('share-btn-img'), menu = document.getElementById('share-menu');
+      var gif = 'https://louismoon1975.github.io/thehill-newsletter/assets/share.gif', still = null, busy = false;
+      var l = new Image(); l.crossOrigin = 'anonymous';
+      l.onload = function () {
+        try { var c = document.createElement('canvas'); c.width = l.naturalWidth; c.height = l.naturalHeight; c.getContext('2d').drawImage(l, 0, 0); still = c.toDataURL(); if (!busy) img.src = still; } catch (e) {}
+      };
+      l.src = gif;
+      function dance(on) { busy = on; img.src = on || !still ? gif : still; }
+      btn.addEventListener('mouseenter', function () { if (!busy) img.src = gif; });
+      btn.addEventListener('mouseleave', function () { if (!busy && still) img.src = still; });
+      function share() {
+        dance(true);
+        var url = location.href;
+        var p = navigator.share ? navigator.share({ title: document.title, url: url })
+          : navigator.clipboard ? navigator.clipboard.writeText(url).then(function () { btn.title = '링크 복사됨!'; return new Promise(function (r) { setTimeout(r, 1500); }); })
+          : Promise.resolve();
+        p.catch(function () {}).then(function () { btn.title = '공유하기'; dance(false); });
+      }
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (matchMedia('(max-width: 640px)').matches) return share();
+        menu.hidden = !menu.hidden; dance(!menu.hidden);
+      });
+      document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) { menu.hidden = true; dance(false); } });
+      menu.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-action]'); if (!b) return;
+        e.stopPropagation(); menu.hidden = true;
+        var url = location.href, a = b.dataset.action;
+        if (a === 'telegram') window.open('https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(document.title), '_blank');
+        else if (a === 'zalo') window.open('https://zalo.me/share?u=' + encodeURIComponent(url), '_blank');
+        else if (a === 'native') return share();
+        else if (navigator.clipboard) navigator.clipboard.writeText(url);
+        setTimeout(function () { dance(false); }, 1500);
+      });
+
+      var A = ["2027-01-01","2026-12-31","2026-12-30","2026-12-29","2026-12-28","2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-20","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-15","2026-12-14","2026-12-13","2026-12-12","2026-12-11","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-02","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-08","2026-11-07","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-11-01","2026-10-31","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-25","2026-10-24","2026-10-23","2026-10-22","2026-10-21","2026-10-20","2026-10-19","2026-10-18","2026-10-17","2026-10-16","2026-10-15","2026-10-14","2026-10-13","2026-10-12","2026-10-11","2026-10-10","2026-10-09","2026-10-08","2026-10-07","2026-10-06","2026-10-05","2026-10-04","2026-10-03"], cur = '2027-01-01', base = 'https://louismoon1975.github.io/thehill-newsletter/archive/';
+      var cal = document.getElementById('cal'), ar = document.getElementById('ar'), box = document.getElementById('calbox');
+      var have = {}; A.forEach(function (d) { have[d] = 1; });
+      var months = A.map(function (d) { return d.slice(0, 7); }).filter(function (m, i, a) { return a.indexOf(m) === i; }).sort().reverse();
+      var mi = 0;
+      function draw() {
+        var ym = months[mi], y = +ym.slice(0, 4), m = +ym.slice(5, 7), first = new Date(y, m - 1, 1).getDay(), n = new Date(y, m, 0).getDate();
+        var h = '<div class="calhd"><button type="button" data-d="1" aria-label="이전 달"' + (mi < months.length - 1 ? '' : ' disabled') + '>‹</button>' + (window.LANG === 'en' ? new Date(y, m - 1, 1).toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : y + '년 ' + m + '월') + '<button type="button" data-d="-1" aria-label="다음 달"' + (mi > 0 ? '' : ' disabled') + '>›</button></div><div class="calg">';
+        (window.LANG === 'en' ? 'SMTWTFS' : '일월화수목금토').split('').forEach(function (w) { h += '<b>' + w + '</b>'; });
+        for (var i = 0; i < first; i++) h += '<span></span>';
+        for (var d = 1; d <= n; d++) {
+          var iso = ym + '-' + (d < 10 ? '0' : '') + d;
+          h += have[iso] ? '<a href="' + base + iso + '.html"' + (iso === cur ? ' class="cur" aria-current="date"' : '') + '>' + d + '</a>' : '<span>' + d + '</span>';
+        }
+        box.innerHTML = h + '</div>';
+      }
+      box.addEventListener('click', function (e) { var b = e.target.closest('button[data-d]'); if (b) { mi += +b.dataset.d; draw(); } });
+      cal.addEventListener('click', function () {
+        var on = ar.hidden;
+        if (on && months.length) { mi = Math.max(0, months.indexOf(cur.slice(0, 7))); draw(); }
+        ar.hidden = !on; cal.setAttribute('aria-expanded', on);
+      });
+
+      var tabs = [].slice.call(document.querySelectorAll('.tabs a'));
+      if (tabs.length && window.IntersectionObserver) {
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) tabs.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); });
+        }, { rootMargin: '-60px 0px -60% 0px' });
+        tabs.forEach(function (a) { var g = document.querySelector(a.getAttribute('href')); if (g) io.observe(g); });
+      }
+    })();
+  </script>
+  <div id="sheet" class="sheet" hidden>
+    <div class="back"></div>
+    <div class="card" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+      <div class="hd"><span class="grab"></span><span class="kw" id="sh-k"></span><h2 id="sh-t"></h2><button class="x" type="button" aria-label="닫기">✕</button></div>
+      <div class="bd">
+        <p id="sh-s"></p>
+        <a class="src" id="sh-u" target="_blank" rel="noopener"><img id="sh-m" alt=""><div><p id="sh-e"></p><span data-en="Read the original →">원문 기사 보기 →</span></div></a>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var D = [{"t":"트럼프, 젤딘 유엔대사 겸임 지명","s":"트럼프 대통령이 목요일 리 젤딘 환경보호청장을 유엔주재 미국대사 대행으로 지명했다. 젤딘은 환경보호청장 업무도 계속 맡는다. 국가안보보좌관이었던 마이크 왈츠는 금요일부터 백악관 대변인으로 자리를 옮긴다. 워싱턴에서는 트럼프 행정부가 추진해온 수도 개발 사업들도 주요 절차를 앞두고 있다.","e":"Live updates: Trump names Zeldin interim UN ambassador; DC project plans face debate","u":"https://thehill.com/homenews/administration/6309250-live-updates-trump-dc-projects-cuba/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/08/6a722ea16ca763.14741096-e1798752278825.jpeg?w=900","k":"외교·안보 · 트럼프","se":"President Trump on Thursday named Environmental Protection Agency Administrator Lee Zeldin as acting U.S. ambassador to the United Nations. Zeldin will keep his EPA post while taking on the additional UN role. The move comes as Mike Waltz, the outgoing national security adviser, shifts into the White House press secretary job starting Friday. Separately, several of Trump's proposed redevelopment projects for Washington, D.C., including an overhaul of East Potomac Park's golf courses and the Tidal Basin, are nearing a key planning review this week.","ke":"World & Security · Trump"},{"t":"트럼프, 쿠바 추가 공격 경고","s":"트럼프 행정부의 이번 주 쿠바 해군 조선소 공격이 추가 군사 보복의 발판이 됐다. 쿠바 공산 정권이 협상에 응하지 않겠다는 뜻을 밝히면서 양측 긴장은 쉽게 가라앉지 않는다. 트럼프 대통령은 월요일 쿠바가 협상 테이블에 나오거나 보복하지 않으면 \"압도적인 공격\"을 가하겠다고 위협했다. 실제 다음 공격의 규모가 어느 정도일지는 아직 불확실하다.","e":"Trump threatened a bigger attack against Cuba: What that might look like","u":"https://thehill.com/policy/defense/6309067-trump-cuba-airstrikes-next-move/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/Cuba_122926_Mitchell_AP_RamonEspinosa.jpg?w=900","k":"외교·안보 · 트럼프","se":"The Trump administration's strike this week on a Cuban naval shipyard has set the stage for further U.S. military action against the island. Cuba's communist government has signaled it will not make concessions to Washington, keeping tensions high. President Trump said Monday he would launch an \"overwhelming attack\" if Cuba fails to negotiate or retaliates against U.S. forces. The exact scale of any follow-up strike has not been disclosed.","ke":"World & Security · Trump"},{"t":"트럼프, 수출입은행법에 서명","s":"트럼프 대통령이 수요일 수출입은행(EXIM) 관련 입법에 서명했다. 이 법은 대통령 본인과 가족이 은행 거래로 이익을 보지 못하도록 제한하는 조항을 담았다. 수출입은행은 미국의 공식 수출신용기관으로, 이번 법으로 5년 더 운영을 이어간다. 트럼프 대통령은 이날 함께 103건의 법안을 처리했다.","e":"Trump signs bill restricting his family from benefiting from Export-Import Bank transactions","u":"https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831709279-e1798225376484.jpg?w=900","k":"경제 · 트럼프","se":"President Trump on Wednesday signed legislation reauthorizing the Export-Import Bank of the United States for five more years. The bill includes a provision barring Trump and his family from profiting off EXIM Bank transactions. EXIM is the country's official export credit agency, which backs U.S. exporters' financing deals. The signing was one of 103 bills Trump enacted that day.","ke":"Economy · Trump"},{"t":"젤딘, 유엔대사 대행 겸직","s":"트럼프 대통령이 목요일 리 젤딘 환경보호청장을 유엔주재 미국대사 대행으로 추가 임명한다고 밝혔다. 트럼프 대통령은 젤딘이 환경보호청장으로서 훌륭한 역할을 하고 있다며 겸임 배경을 설명했다. 젤딘은 기존 환경보호청장직을 유지한 채 유엔 대사 업무를 함께 수행하게 된다.","e":"Trump names Zeldin acting UN ambassador in addition to EPA role","u":"https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/05/zeldinlee_042826gn06_w.jpg?w=900","k":"외교·안보 · 트럼프","se":"President Trump announced Thursday that EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations. Trump praised Zeldin's performance at the EPA in announcing the dual role. Zeldin will keep his post at the agency while taking on the added UN assignment.","ke":"World & Security · Trump"},{"t":"트럼프, 중국산 차 수입 금지법 서명","s":"트럼프 대통령이 수요일 중국산 자동차를 최소 2042년까지 금지하는 법안에 서명했다. 이번 2026년 커넥티드 차량 안보법은 이달 초 의회에서 초당적 지지로 통과됐다. 법은 국가 안보 보호와 미국 자동차 산업 지원을 명분으로 중국산 차량의 수입, 제조, 판매를 모두 막는다.","e":"Trump signs legislation banning Chinese cars through 2042","u":"https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/6b34187719c6a5.43981662-e1798736051514.jpeg?w=900","k":"외교·안보 · 대중관계","se":"President Trump signed a bill Wednesday banning Chinese-made cars in the U.S. through at least 2042. The Connected Vehicle Security Act of 2026 passed Congress with bipartisan support earlier this month. The law blocks the import, manufacture and sale of vehicles tied to China, citing both national security concerns and support for the U.S. auto industry.","ke":"World & Security · U.S.-China"},{"t":"美, 캐나다 자동차 관세 인하","s":"백악관이 목요일 캐나다산 자동차와 부품에 35%의 관세를 부과한다고 발표했다. 당초 예고됐던 50% 관세보다는 낮은 수준이다. 백악관 팩트시트에 따르면 새 세율은 관보 게재 후 일주일 안에 발효된다. 이번 결정으로 양국 간 무역 갈등은 일단 한 고비를 넘겼다.","e":"White House lowers Canadian auto tariffs, backing off 50 percent threat","u":"https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/11/6ae7aeca541262.98890074-e1798756048270.jpeg?w=900","k":"경제 · 관세","se":"The White House announced Thursday a 35% tariff on Canadian cars and auto parts, stepping back from an earlier threat of a 50% rate. The new tariff is set to take effect within a week of its publication in the Federal Register, according to a White House fact sheet. The move marks a partial de-escalation in trade tensions between the U.S. and Canada over the auto sector.","ke":"Economy · Tariffs"},{"t":"제프리스, 中특위 존속 유보","s":"하원의장 지명자 하킴 제프리스 사무실이 목요일 대중국 특별위원회 존속 여부를 검토 중이라고 밝혔다. 제프리스 대변인 크리스티 스티븐슨은 민주당이 중국과의 전략 경쟁에서 미국이 앞서야 한다는 데 공감한다고 말했다. 다만 특위를 그대로 유지할지에 대해서는 구체적 답을 피했다.","e":"Jeffries won't commit to China select panel in new Congress","u":"https://thehill.com/homenews/house/6310255-jeffries-evaluates-china-select-committee-future/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/jeffrieshakeem_090326gn19_w.jpg?w=900","k":"의회 · 대중관계","se":"Speaker-designate Hakeem Jeffries's office said Thursday he is evaluating whether to continue the House's China select committee in the new Congress. Spokesperson Christie Stephenson said House Democrats are committed to ensuring the U.S. prevails in strategic competition with the Chinese Communist Party. She did not say whether the panel itself would survive under the new majority.","ke":"Congress · U.S.-China"},{"t":"칼슨, 헤그세스 이란공격론 비판","s":"보수 논객 터커 칼슨이 수요일 국방장관 피트 헤그세스를 향해 날을 세웠다. 트럼프 대통령이 이란에 대한 새로운 군사 공격을 검토 중이라는 보도가 나온 직후였다. 칼슨은 소셜미디어 X에 올린 장문의 글에서 \"미국이 또다시 이란에 대한 공격의 문턱에 서 있다\"고 적었다. 그는 헤그세스가 공격 재개를 밀어붙이고 있다는 의혹을 제기했다.","e":"Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes","u":"https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/05/TuckerCarlson_GettyImages_2026.png?w=900","k":"외교·안보 · 트럼프","se":"Conservative commentator Tucker Carlson criticized Defense Secretary Pete Hegseth on Wednesday over reports that President Trump is weighing renewed military strikes on Iran. \"The United States is once again on the brink of carrying out another wave of attacks on Iran,\" Carlson wrote in a lengthy post on the social platform X. He suggested Hegseth was pushing for the strikes to resume.","ke":"World & Security · Trump"},{"t":"이란, 美 재공격 시 반격 경고","s":"이란 외무장관 아바스 아락치가 목요일 미국에 재공격 경고를 보냈다. 뉴욕타임스가 트럼프 대통령이 새로운 공습을 검토하고 있다고 보도한 직후였다. 아락치는 샤자레 타이예베 학교 현장에서 기자들에게 \"우리의 강력한 군은 어떤 새로운 공격에도 맞설 준비가 돼 있다\"고 말했다. 이 소식이 전해지자 국제 유가는 곧바로 뛰어올랐다.","e":"Iran warns US against renewed strikes as oil prices jump","u":"https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26317462632811-e1798731039801.jpg?w=900","k":"외교·안보 · 트럼프","se":"Iranian Foreign Minister Abbas Araghchi warned the U.S. on Thursday against renewing strikes on Iran. The warning came after The New York Times reported that President Trump is considering fresh military action. \"Our powerful armed forces are loaded and locked to confront any new aggression,\" Araghchi told reporters at the site of the Shajareh Tayyebeh school. Oil prices jumped following the report and his comments.","ke":"World & Security · Trump"},{"t":"공화 일부, 트럼프 거부권 반발","s":"트럼프 대통령이 이번 주 허가제도 개혁을 손보는 법안과 콜로라도 송수로 건설을 돕는 법안에 거부권을 행사했다. 공화당 내 일부 의원들은 이에 초당적으로 반발하며 새 의회에서 재의결 가능성을 열어두고 있다. 트럼프 대통령은 거부 메시지에서 손질된 조항들이 자신이 서명한 포괄적 허가개혁법의 핵심 성과를 약화시킨다고 주장했다.","e":"Key Republicans condemn Trump's latest vetoes, eye overrides","u":"https://thehill.com/policy/energy-environment/6310951-republicans-trump-veto-permitting-reform/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/mccormickdavid_121726gn01_w.jpg?w=900","k":"의회 · 트럼프","se":"President Trump this week vetoed bills that would have tweaked recent permitting reform legislation and aided construction of a water pipeline project in Colorado. The vetoes are drawing bipartisan criticism from Republicans, who are now eyeing override votes in the new Congress. In his veto message, Trump argued that the proposed changes \"weaken a core achievement\" of the broader permitting reform bill he signed into law.","ke":"Congress · Trump"}];
+      var sh = document.getElementById('sheet'), card = sh.querySelector('.card'), hd = sh.querySelector('.hd');
+      function $(id) { return document.getElementById(id); }
+      function open(i) {
+        var d = D[i];
+        var E = window.LANG === 'en'; $('sh-k').textContent = E ? d.ke : d.k; $('sh-t').textContent = E ? d.e : d.t; $('sh-s').textContent = E && d.se ? d.se : d.s; $('sh-e').textContent = E ? '' : d.e;
+        $('sh-u').href = d.u; $('sh-m').hidden = !d.m; if (d.m) $('sh-m').src = d.m;
+        sh.hidden = false; card.scrollTop = 0; card.style.transform = '';
+        document.documentElement.style.overflow = 'hidden';
+        requestAnimationFrame(function () { requestAnimationFrame(function () { sh.classList.add('on'); }); });
+        history.pushState({ sheet: 1 }, '');
+      }
+      function shut() {
+        if (sh.hidden) return;
+        sh.classList.remove('on'); card.style.transform = '';
+        document.documentElement.style.overflow = '';
+        setTimeout(function () { if (!sh.classList.contains('on')) sh.hidden = true; }, 340);
+      }
+      function close() { if (history.state && history.state.sheet) history.back(); else shut(); }
+      window.addEventListener('popstate', shut);
+      document.querySelectorAll('[data-i]').forEach(function (a) {
+        a.addEventListener('click', function (e) { e.preventDefault(); open(+a.dataset.i); });
+      });
+      sh.querySelector('.back').addEventListener('click', close);
+      sh.querySelector('.x').addEventListener('click', close);
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !sh.hidden) close(); });
+      var y0 = null, t0 = 0, dy = 0;
+      hd.addEventListener('pointerdown', function (e) { if (e.target.closest('.x')) return; y0 = e.clientY; t0 = Date.now(); dy = 0; card.style.transition = 'none'; hd.setPointerCapture(e.pointerId); });
+      hd.addEventListener('pointermove', function (e) { if (y0 === null) return; dy = Math.max(0, e.clientY - y0); card.style.transform = 'translateY(' + dy + 'px)'; });
+      function up() {
+        if (y0 === null) return;
+        y0 = null; card.style.transition = '';
+        if (dy > 90 || dy / (Date.now() - t0) > 0.6) close(); else card.style.transform = '';
+      }
+      hd.addEventListener('pointerup', up); hd.addEventListener('pointercancel', up);
+
+      var L = document.querySelector('.lang');
+      function setLang(l) {
+        window.LANG = l; document.documentElement.lang = l;
+        document.querySelectorAll('[data-en]').forEach(function (el) {
+          if (el.dataset.ko === undefined) el.dataset.ko = el.textContent;
+          el.textContent = l === 'en' ? el.dataset.en : el.dataset.ko;
+        });
+        L.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.l === l); });
+        try { localStorage.hillLang = l; } catch (e) {}
+      }
+      if (L) {
+        L.addEventListener('click', function (e) { var b = e.target.closest('button[data-l]'); if (b) setLang(b.dataset.l); });
+        try { if (localStorage.hillLang === 'en') setLang('en'); } catch (e) {}
+      }
+    })();
+  </script>
+</body>
+</html>
