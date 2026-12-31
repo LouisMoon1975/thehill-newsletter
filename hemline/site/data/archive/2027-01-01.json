@@ -1,0 +1,538 @@
+{
+  "date": "2027-01-01",
+  "dateline": "Friday, Jan. 1, 2027",
+  "short": "Jan. 1",
+  "no": "",
+  "cand": [
+    {
+      "name": "Google",
+      "id": "google"
+    },
+    {
+      "name": "Anthropic",
+      "id": "anthropic"
+    },
+    {
+      "name": "Oracle",
+      "id": "oracle"
+    },
+    {
+      "name": "OpenAI",
+      "id": "openai"
+    }
+  ],
+  "more": [
+    {
+      "id": "x1",
+      "t": "China's December factory PMI at 49.5, third month of contraction",
+      "d": "The official manufacturing PMI matched forecasts and rose from 49.4, with output at a three-month high but new orders still contracting.",
+      "kt": "중국 12월 제조업 PMI 49.5, 3개월 연속 위축",
+      "kd": "공식 제조업 PMI는 전망치와 같은 49.5로 11월 49.4에서 올랐습니다. 생산은 3개월래 최고였지만 신규 주문은 위축 상태를 이어갔습니다.",
+      "src": "The Daily Star",
+      "date": "Dec. 31",
+      "url": "https://www.thedailystar.net/business/global-economy/news/chinas-factory-slump-persists-december-demand-sags-4374881",
+      "g": [
+        "consumer-demand",
+        "china"
+      ]
+    },
+    {
+      "id": "x2",
+      "t": "Textile Exchange's Materials Matter Standard opens for certification",
+      "d": "The new standard, open since Dec. 31, will replace GRS, RCS, RWS, RMS and RAS; all new Tier 4 audits must use it from Dec. 31, 2027.",
+      "kt": "텍스타일 익스체인지 '머티리얼즈 매터 스탠더드' 인증 개시",
+      "kd": "12월 31일 인증이 시작된 새 표준은 GRS, RCS, RWS, RMS, RAS를 대체합니다. 2027년 12월 31일부터 모든 신규 4단계 심사는 이 표준으로 해야 합니다.",
+      "src": "Apparel Resources",
+      "date": "Dec. 31",
+      "url": "https://apparelresources.com/business-news/manufacturing/textile-exchanges-materials-matter-standard-replace-grs-rcs-rws-rms-ras-certifications/",
+      "g": [
+        "environment",
+        "forced-labor-dd"
+      ]
+    },
+    {
+      "id": "x3",
+      "t": "Kitex shuts Kerala fabric unit, offers 1,000 workers jobs in Telangana",
+      "d": "The closure is part of a phased shift to Telangana, where Warangal began commercial production in September 2025.",
+      "kt": "키텍스, 케랄라 원단 공장 폐쇄... 근로자 1,000명에 텔랑가나 일자리 제안",
+      "kd": "키텍스 가먼츠는 텔랑가나로 생산을 단계적으로 옮기는 과정에서 케랄라 원단 공장을 닫고 약 1,000명에게 텔랑가나 근무를 제안했습니다. 와랑갈 공장은 2025년 9월 상업 생산을 시작했습니다.",
+      "src": "Apparel Resources",
+      "date": "Dec. 30",
+      "url": "https://apparelresources.com/business-news/manufacturing/kitex-garments-shuts-kerala-unit-offers-1000-workers-jobs-telangana-amid-government-row/",
+      "g": [
+        "relocation",
+        "factory-labor",
+        "india"
+      ]
+    },
+    {
+      "id": "x4",
+      "t": "Indian industry body seeks zero duty on rayon-grade wood pulp",
+      "d": "PHDCCI says cutting the 2.75% duty would lower viscose costs, since pulp is nearly 60% of staple fibre cost and India imports 92% of it.",
+      "kt": "인도 업계, 레이온용 펄프 관세 폐지 요구",
+      "kd": "PHDCCI는 2.75% 관세를 없애면 비스코스 비용이 낮아진다고 주장합니다. 펄프는 스테이플 섬유 원가의 약 60%를 차지하고 인도는 필요량의 92%를 수입합니다.",
+      "src": "Apparel Resources",
+      "date": "Dec. 29",
+      "url": "https://apparelresources.com/business-news/manufacturing/industry-body-seeks-removal-2-75-import-duty-rayon-grade-wood-pulp/",
+      "g": [
+        "fiber-fabric",
+        "tariffs",
+        "india"
+      ]
+    },
+    {
+      "id": "x5",
+      "t": "Forwarders warned to verify importer data as U.S. customs enforcement bites",
+      "d": "Lawyers say relying on importer assurances is not enough, after BMW agreed a $24 million customs settlement.",
+      "kt": "미국 관세 단속 강화... 포워더에 수입자 정보 검증 경고",
+      "kd": "변호사들은 BMW가 2,400만 달러에 합의한 가운데 수입자 말만 믿는 것으로는 충분한 주의 의무를 다했다고 볼 수 없다고 경고했습니다.",
+      "src": "The Loadstar",
+      "date": "Dec. 31",
+      "url": "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/",
+      "g": [
+        "origin-rules",
+        "logistics",
+        "us"
+      ]
+    },
+    {
+      "id": "x6",
+      "t": "Indonesia says downstreaming lifted export value in 2026",
+      "d": "Iron and steel's share of exports rose to 10.06% in January-October from 0.66% in 2011, while mineral fuel fell to 15.75%.",
+      "kt": "인도네시아 통계청, 하류화로 2026년 수출 부가가치 상승",
+      "kd": "철강 비중은 2011년 0.66%에서 올해 1~10월 10.06%로 늘었고, 광물 연료 비중은 15.75%로 낮아졌습니다.",
+      "src": "Antara",
+      "date": "Dec. 31",
+      "url": "https://en.antaranews.com/news/452191/downstreaming-raises-added-value-of-indonesias-exports-in-2026-bps",
+      "g": [
+        "commodities",
+        "indonesia"
+      ]
+    }
+  ],
+  "today": [
+    {
+      "t": "Trump sets 15% duty on refined copper from Jan. 1",
+      "id": "t1"
+    },
+    {
+      "t": "Fed releases minutes of rate-hike meeting",
+      "id": "f1"
+    },
+    {
+      "t": "Google: Gemini code theft was material",
+      "id": "b1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "markets",
+      "name": "Markets",
+      "items": [
+        {
+          "id": "m1",
+          "t": "Dollar ends 2026 with its best year since 2015",
+          "d": "The dollar index is up about 8.8% for the year at 107.01, while the euro heads for a 9.7% loss and the dong gained 0.67% against the dollar at Vietcombank.",
+          "b": [
+            "The U.S. dollar index added 0.03% to 107.01 on Thursday and is on track for an 8.8% annual gain, its best return since 2015. The euro is headed for a 9.7% loss for the year, its worst since 2015, and the yen is set for a loss of more than 3.5%.",
+            "The wide gap with U.S. interest rates remains the main driver of yen weakness, and traders are speculating that Japanese authorities may step in again to prop up the currency, Reuters reported. China's yuan slipped on the day but is poised for a second straight yearly gain, its strongest since 2020.",
+            "In Vietnam, Vietcombank sold the dollar at VND26,200 on Thursday, closing the year 0.67% lower. The strong dollar reflects expectations of further U.S. monetary tightening, which makes dollar-priced inputs costlier for garment makers that buy fabric abroad."
+          ],
+          "kt": "달러, 2015년 이후 최고의 한 해로 2026년 마감",
+          "kb": [
+            "달러지수는 목요일 0.03% 올라 107.01을 기록했으며, 올해 8.8% 상승해 2015년 이후 가장 높은 연간 수익률을 낼 전망입니다. 유로는 연간 9.7% 하락해 2015년 이후 최악의 성적을 낼 것으로 보이고, 엔화는 3.5% 넘게 떨어질 전망입니다.",
+            "미국과의 금리 격차가 여전히 엔화 약세의 주된 요인이며, 일본 당국이 다시 시장에 개입할 수 있다는 관측이 나온다고 로이터가 전했습니다. 중국 위안화는 이날 소폭 약세였지만 2년 연속 연간 상승이 유력하며, 상승폭은 2020년 이후 가장 큽니다.",
+            "베트남에서는 비엣콤은행이 목요일 달러를 26,200동에 팔아 올해 0.67% 하락으로 마감했습니다. 강달러는 미국의 추가 긴축 기대를 반영하며, 원단을 해외에서 사 오는 봉제업체에는 달러 표시 투입 비용 부담으로 이어집니다."
+          ],
+          "src": "VnExpress International",
+          "date": "Dec. 31",
+          "url": "https://e.vnexpress.net/news/business/markets/dollar-edges-down-against-dong-in-2026-5162239.html",
+          "g": [
+            "currency",
+            "rates-fed",
+            "us"
+          ]
+        },
+        {
+          "id": "m2",
+          "t": "Vietnam gold ends 2026 down 12.9%, 30% below February record",
+          "d": "Gold bars fell to VND133.1 million per tael, and global spot gold is set for its biggest annual drop in 13 years as central banks raised rates.",
+          "b": [
+            "Vietnamese gold bar prices dipped to VND133.1 million (US$5,119.72) per tael on the last trading day of the year, down 12.9% from the start of 2026. Saigon Jewelry Company cut its selling price by 0.97% from Wednesday. Prices are 30% below the record VND191 million set in February.",
+            "Global spot gold rose 1.36% to $3,572.80 per ounce but was set to close its biggest annual decline in 13 years, Reuters reported, as central banks raised interest rates to fight inflation fueled by the Middle East war, dimming the appeal of bullion.",
+            "Ngo Minh Hai of the University of Economics and Finance in Ho Chi Minh City expects prices to move without clear direction in 2027 rather than surge as in early 2026. He named persistently high rates, foreign capital outflows pressuring the dong and geopolitical shocks as risks."
+          ],
+          "kt": "베트남 금값, 2026년 12.9% 하락 마감... 2월 최고가 대비 30% 낮아",
+          "kb": [
+            "베트남 금괴 가격은 올해 마지막 거래일 1돈(tael)당 1억 3,310만 동(5,119.72달러)으로 내려 연초보다 12.9% 하락했습니다. 사이공 주얼리(SJC)는 수요일보다 매도가를 0.97% 낮췄습니다. 2월에 기록한 최고가 1억 9,100만 동보다 30% 낮은 수준입니다.",
+            "국제 금 현물 가격은 1.36% 올라 온스당 3,572.80달러였지만, 중동 전쟁이 부른 인플레이션에 맞서 각국 중앙은행이 금리를 올리면서 연간 하락폭이 13년 만에 가장 클 전망이라고 로이터가 전했습니다.",
+            "호찌민시 경제금융대학의 응오 민 하이 부총장은 2027년 금값이 연초처럼 급등하기보다 뚜렷한 방향 없이 움직일 것으로 내다봤습니다. 높은 금리가 이어질 가능성, 외국 자본 유출에 따른 환율 압박, 지정학적 충돌을 위험 요인으로 꼽았습니다."
+          ],
+          "src": "VnExpress International",
+          "date": "Dec. 30",
+          "url": "https://e.vnexpress.net/news/business/markets/vietnam-gold-prices-end-year-with-12-9-drop-5162213.html",
+          "g": [
+            "commodities",
+            "rates-fed",
+            "vietnam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trade",
+      "name": "Trade",
+      "items": [
+        {
+          "id": "t1",
+          "t": "Trump sets 15% duty on refined copper from Jan. 1, 30% in 2028",
+          "d": "A Section 232 proclamation adds duties on refined copper, 15% starting Jan. 1, 2027 and 30% from Jan. 1, 2028, as Commerce says copper imports have risen.",
+          "b": [
+            "President Trump signed a proclamation under Section 232 adding import duties on refined copper, including copper alloys. The rate is 15% starting Jan. 1, 2027, and 30% starting Jan. 1, 2028. It builds on a copper tariff regime first set in July 2025 and modified in April and June 2026.",
+            "The proclamation says Commerce Secretary Howard Lutnick advised that the national security threat persists. U.S. refinery output must rise faster to meet demand and cut reliance on imports, which have risen over the past year. The Secretary recommended the 15% and 30% schedule that the President adopted.",
+            "India's The Hindu BusinessLine reported the order lets the U.S. offer tariff relief to partners that conclude trade agreements, keeping duties as a negotiating lever. India's refined copper exports to the U.S. were only $1.25 million in FY26, so the direct hit there is small."
+          ],
+          "kt": "트럼프, 정제 구리에 1월 1일부터 15%, 2028년 30% 관세 부과",
+          "kb": [
+            "트럼프 대통령은 무역확장법 232조에 따라 합금을 포함한 정제 구리에 수입 관세를 추가하는 포고문에 서명했습니다. 세율은 2027년 1월 1일부터 15%, 2028년 1월 1일부터 30%입니다. 2025년 7월 처음 도입돼 올해 4월과 6월 조정된 구리 관세 체계를 확대한 조치입니다.",
+            "포고문에 따르면 하워드 러트닉 상무장관은 국가안보 위협이 계속된다고 보고했습니다. 미국 정제 생산이 수요를 맞추고 수입 의존을 줄이도록 더 빨리 늘어야 하며, 수입은 지난 1년간 늘었다는 설명입니다. 상무장관이 권고한 15%, 30% 일정을 대통령이 채택했습니다.",
+            "인도 매체 더 힌두 비즈니스라인은 이번 조치가 무역협정을 맺은 국가에 관세 완화를 줄 수 있게 해, 관세를 협상 수단으로 유지한다고 전했습니다. 인도의 2026 회계연도 대미 정제 구리 수출은 125만 달러에 불과해 직접 타격은 작습니다."
+          ],
+          "src": "The White House",
+          "date": "Dec. 31",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "g": [
+            "tariffs",
+            "commodities",
+            "trump",
+            "lutnick"
+          ],
+          "v": {
+            "id": "sHh9t2X_7rU",
+            "title": "Trump Announces 15% Tariff on Refined Copper"
+          }
+        },
+        {
+          "id": "t2",
+          "t": "Asia-U.S. West Coast container rates up 11% in two weeks",
+          "d": "Freightos shows West Coast rates near $7,400 per FEU and East Coast near $9,100, as shippers rush cargo ahead of Lunar New Year and likely February tariff hikes.",
+          "b": [
+            "Container rates rose on all four major Asia trade lanes in the latest Freightos Baltic Index reading. Trans-Pacific rates climbed for a second straight week, adding about $800 per FEU on both lanes. West Coast rates are up 11% to about $7,400, and East Coast rates are up 9% to about $9,100.",
+            "Pre-Lunar New Year demand is the likely driver, and front-loading ahead of probable February tariff increases may add pressure. The U.S. and China agreed to extend their trade truce to July 10, but Trump will let new chip export limits become law and Beijing has vowed countermeasures.",
+            "The U.S. is also likely to use its concluded Section 301 investigation to restore tariffs on China and other partners to IEEPA levels early next year. The report advises importers to expect volatile pricing and tight capacity as factory closures for the holiday approach."
+          ],
+          "kt": "아시아-미국 서안 컨테이너 운임, 2주 새 11% 상승",
+          "kb": [
+            "프레이토스 발틱 지수 최근 집계에서 아시아발 주요 4개 항로 운임이 모두 올랐습니다. 태평양 횡단 운임은 2주 연속 상승해 두 항로 모두 FEU당 약 800달러 올랐습니다. 서안 운임은 11% 오른 약 7,400달러, 동안 운임은 9% 오른 약 9,100달러입니다.",
+            "설 연휴를 앞둔 수요가 주된 요인으로 보이며, 2월 관세 인상 가능성에 따른 선적 앞당기기도 가세했을 수 있습니다. 미중은 휴전을 7월 10일까지 연장했지만, 트럼프 대통령은 새 반도체 수출 제한이 서명 없이 법이 되도록 둘 예정이고 중국은 대응을 예고했습니다.",
+            "미국은 마무리된 301조 조사를 활용해 내년 초 중국 등의 관세를 IEEPA 관세 수준으로 되돌릴 가능성도 큽니다. 보고서는 연휴 공장 휴무가 다가오는 만큼 수입업체가 변동성 큰 운임과 빠듯한 선복에 대비해야 한다고 조언했습니다."
+          ],
+          "src": "FreightWaves",
+          "date": "Dec. 29",
+          "url": "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears",
+          "g": [
+            "logistics",
+            "tariffs",
+            "china",
+            "us"
+          ]
+        },
+        {
+          "id": "t3",
+          "t": "U.S. foreign importer rule starts Jan. 5, raising broker liability",
+          "d": "The CBP interim rule requires foreign importers of record to be CTPAT-validated or use a licensed broker, with warnings instead of rejections until May 5.",
+          "b": [
+            "U.S. customs brokers face added verification duties under a rule for foreign importers of record. Published Nov. 6, the CBP interim final rule takes effect Jan. 5 and requires foreign importers to be CTPAT-validated or to use a qualifying licensed customs broker to carry out their entries.",
+            "CBP said on Dec. 11 that foreign importers may use certified or validated brokers. Until May 5, its system will issue warnings rather than reject entries. Brokers must keep records supporting their assessment of a client's importer status for five years, with full compliance required by May 6.",
+            "Lawyer Lucas Rock of ArentFox Schiff told The Loadstar the rule \"materially increases brokers' potential liabilities.\" The brokers' association NCBFAA has filed a court challenge. Exporters selling direct to U.S. buyers should expect more document checks from their brokers."
+          ],
+          "kt": "미국 외국인 수입자 규정 1월 5일 시행... 통관사 책임 확대",
+          "kb": [
+            "미국 관세중개사는 외국인 기록상 수입자(IOR)에 관한 새 규정에 따라 확인 의무가 늘었습니다. 11월 6일 공표된 CBP 잠정 최종 규정은 1월 5일 시행되며, 외국인 수입자가 CTPAT 인증을 받았거나 자격을 갖춘 면허 관세중개사를 통해 수입 신고를 하도록 요구합니다.",
+            "CBP는 12월 11일 외국인 수입자가 인증받은 관세중개사를 이용할 수 있다고 밝혔습니다. 5월 5일까지는 시스템이 신고를 거부하지 않고 경고만 냅니다. 중개사는 고객의 수입자 지위 판단 근거를 5년간 보관해야 하며, 전면 준수 시한은 5월 6일입니다.",
+            "ArentFox Schiff의 루커스 록 변호사는 이 규정이 중개사의 잠재적 책임을 크게 키운다고 로드스타에 말했습니다. 전미관세중개사협회(NCBFAA)는 법원에 이의를 제기했습니다. 미국 바이어에게 직접 파는 수출업체는 중개사의 서류 확인이 늘 것으로 봐야 합니다."
+          ],
+          "src": "The Loadstar",
+          "date": "Dec. 30",
+          "url": "https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/",
+          "g": [
+            "origin-rules",
+            "logistics",
+            "us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sourcing",
+      "name": "Sourcing",
+      "items": [
+        {
+          "id": "s1",
+          "t": "Pakistan cuts industrial power tariff to Rs25.20 per unit from Jan. 1",
+          "d": "Prime Minister Shehbaz Sharif's package lowers the rate from Rs36.82, about 50% below the Rs49.19 when the government took office.",
+          "b": [
+            "Pakistan will cut the electricity tariff for industry to Rs25.20 per unit from Jan. 1, 2027, down from Rs36.82, Prime Minister Shehbaz Sharif announced. He said the rate would hold for many years and apply to large, medium and small industries. It compares with Rs49.19 when his government took office.",
+            "Sharif called the cut a longstanding demand of exporters and manufacturers and urged them to adopt newer technology, find new markets and add jobs. He said factories on one shift should move to two, and those on two shifts to three, as production costs fall.",
+            "He said exports rose 14% to $18.08 billion over the past five months despite regional conflict and higher oil and shipping costs. Cheaper power strengthens Pakistan's textile and apparel exporters, who compete with Vietnam on price for basics."
+          ],
+          "kt": "파키스탄, 1월 1일부터 산업용 전기요금 단위당 25.20루피로 인하",
+          "kb": [
+            "셰바즈 샤리프 파키스탄 총리는 2027년 1월 1일부터 산업용 전기요금을 단위당 36.82루피에서 25.20루피로 낮춘다고 발표했습니다. 이 요금이 앞으로 여러 해 유지되며 대·중·소 기업에 모두 적용된다고 밝혔습니다. 현 정부 출범 당시에는 49.19루피였습니다.",
+            "샤리프 총리는 이번 인하가 수출업체와 제조업체의 오랜 요구였다며, 신기술 도입과 새 시장 개척, 일자리 창출을 당부했습니다. 비용이 내려가는 만큼 1교대 공장은 2교대로, 2교대 공장은 3교대로 늘려야 한다고 말했습니다.",
+            "총리는 최근 5개월간 지역 분쟁과 유가·운임 상승에도 수출이 14% 늘어 180억 8,000만 달러에 이르렀다고 밝혔습니다. 전기요금 인하는 기본 품목에서 베트남과 가격 경쟁을 하는 파키스탄 섬유·의류 수출업체의 경쟁력을 높입니다."
+          ],
+          "src": "Dawn",
+          "date": "Dec. 30",
+          "url": "https://www.dawn.com/news/2054726",
+          "g": [
+            "factory-labor",
+            "fiber-fabric",
+            "pakistan"
+          ],
+          "tag": "Asia"
+        },
+        {
+          "id": "s2",
+          "t": "India extends duty-free cotton imports to June 30, 2027",
+          "d": "The Finance Ministry extended the customs exemption by six months to ease cotton supply and cut input costs for textile and apparel makers.",
+          "b": [
+            "India's government has extended the customs duty exemption on cotton imports by six months, to June 30, 2027. The Finance Ministry said the aim is to augment cotton availability for the textile sector, and said the exemption now runs for the first half of 2027.",
+            "The ministry said the extension is expected to lower input costs across the textile and apparel industries, giving relief to manufacturers and consumers while safeguarding the interests of domestic farmers, the ministry said in announcing the decision.",
+            "It said the move should also support the domestic textile industry, particularly small and medium enterprises, by ensuring better availability of cotton in the market. Cheaper raw cotton helps Indian spinners and garment makers, who compete directly with Vietnam for U.S. and EU orders."
+          ],
+          "kt": "인도, 면화 무관세 수입 2027년 6월 30일까지 연장",
+          "kb": [
+            "인도 정부는 면화 수입 관세 면제를 6개월 연장해 2027년 6월 30일까지 적용하기로 했습니다. 재무부는 섬유 업계의 면화 공급을 늘리려는 조치라고 밝혔습니다.",
+            "재무부는 이번 연장이 섬유·의류 업계 전반의 투입 비용을 낮춰 제조업체와 소비자에게 도움이 되고, 국내 농민의 이익도 지킬 것으로 기대한다고 설명했습니다.",
+            "또 면화 공급이 원활해지면 특히 중소기업을 중심으로 국내 섬유 산업에도 힘이 될 것이라고 밝혔습니다. 원면이 싸지면 미국·EU 주문을 놓고 베트남과 직접 경쟁하는 인도 방적·봉제업체에 유리합니다."
+          ],
+          "src": "The Hindu BusinessLine",
+          "date": "Dec. 31",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/govt-extends-duty-free-cotton-imports-till-june-30/article71877584.ece",
+          "g": [
+            "fiber-fabric",
+            "tariffs",
+            "india"
+          ],
+          "tag": "Asia"
+        },
+        {
+          "id": "s3",
+          "t": "Indonesia eases exporter sign-up for EU trade pact from Jan. 1",
+          "d": "The trade ministry keeps existing numbers for exporters moving from the EU GSP scheme to IEU-CEPA, which takes effect Jan. 1, 2027.",
+          "b": [
+            "Indonesia's Trade Ministry is simplifying exporter registration for preferential tariffs under the Indonesia-EU Comprehensive Economic Partnership Agreement, or IEU-CEPA. Online registration opened Dec. 15 as the EU's GSP facility for Indonesia expires at the end of 2026.",
+            "Trade Minister Budi Santoso said exporters keep their registration numbers, but those previously under GSP must re-register for IEU-CEPA, which is scheduled to take effect Jan. 1, 2027. Registered exporters can use a declaration of origin to claim preferential tariffs on shipments to the EU.",
+            "The EU will eliminate duties on 8,820 tariff lines, or 90.42% of all lines, as soon as the agreement takes effect. Santoso met the Indonesian Footwear Association on Dec. 29 about using the pact. It strengthens Indonesia as a competing source of apparel and footwear."
+          ],
+          "kt": "인도네시아, 1월 1일 발효 EU 무역협정 수출업체 등록 간소화",
+          "kb": [
+            "인도네시아 통상부는 인도네시아-EU 포괄적 경제동반자협정(IEU-CEPA)의 특혜관세를 쓰기 위한 수출업체 등록을 간소화하고 있습니다. EU의 인도네시아 대상 GSP 혜택이 2026년 말 끝나는 가운데 온라인 등록은 12월 15일 시작됐습니다.",
+            "부디 산토소 통상장관은 기존 등록 번호는 그대로 쓰지만, 이전에 GSP로 등록한 수출업체는 2027년 1월 1일 발효 예정인 IEU-CEPA용으로 다시 등록해야 한다고 말했습니다. 등록 업체는 원산지 신고서로 EU 수출 때 특혜관세를 적용받을 수 있습니다.",
+            "EU는 협정이 발효되는 즉시 전체 세목의 90.42%인 8,820개 품목의 관세를 없앱니다. 산토소 장관은 12월 29일 인도네시아 신발협회와 협정 활용 방안을 논의했습니다. 이 협정은 인도네시아를 의류·신발의 경쟁 조달처로 한층 끌어올립니다."
+          ],
+          "src": "Antara",
+          "date": "Dec. 31",
+          "url": "https://en.antaranews.com/news/452239/trade-ministry-simplifies-exporters-registration-for-ieu-cepa",
+          "g": [
+            "trade-deals",
+            "tariffs",
+            "indonesia",
+            "eu"
+          ],
+          "tag": "Asia"
+        }
+      ]
+    },
+    {
+      "id": "vietnam",
+      "name": "Vietnam",
+      "items": [
+        {
+          "id": "v1",
+          "t": "Vietnam fruit and vegetable exports top $10 billion for first time",
+          "d": "Exports rose 17.5% in 2026, but China took 66% and the U.S., the No. 2 buyer, less than 7%, showing heavy reliance on one market.",
+          "b": [
+            "Vietnam's fruit and vegetable exports passed $10 billion for the first time, up 17.5% from 2025, according to a preliminary report by the Vietnam Fruit and Vegetable Association. All 10 of its largest markets bought substantially more during the year.",
+            "Exports to the Netherlands rose nearly 40%, Germany 34%, Malaysia 27% and the U.S. 24%. Shipments to South Korea, Australia and Japan were up 9% to 13%. Exports to China rose 21% to more than $6 billion.",
+            "China still accounts for 66% of the total, while the U.S., the second-largest buyer, takes less than 7%. The figures show how the industry still depends on a single trading partner, though the association's Dang Phuc Nguyen pointed to proximity as a reason for China's weight."
+          ],
+          "kt": "베트남 과일·채소 수출, 사상 처음 100억 달러 돌파",
+          "kb": [
+            "베트남 과일·채소 수출이 사상 처음 100억 달러를 넘었다고 베트남과일채소협회가 잠정 보고서에서 밝혔습니다. 2025년보다 17.5% 늘었고, 10대 시장 모두 구매를 크게 늘렸습니다.",
+            "네덜란드 수출은 40% 가까이, 독일은 34%, 말레이시아는 27%, 미국은 24% 증가했습니다. 한국·호주·일본은 9~13% 늘었습니다. 중국 수출은 21% 늘어 60억 달러를 넘었습니다.",
+            "중국이 전체의 66%를 차지하는 반면 2위 시장인 미국은 7%에 못 미칩니다. 한 시장에 크게 의존하는 구조가 여전하다는 뜻이며, 협회의 당 푹 응우옌 사무총장은 지리적 근접성을 중국 비중이 큰 이유로 들었습니다."
+          ],
+          "src": "VnExpress International",
+          "date": "Dec. 31",
+          "url": "https://e.vnexpress.net/news/business/economy/fruit-vegetable-exports-top-10b-for-first-time-5161695.html",
+          "g": [
+            "trade-deals",
+            "consumer-demand",
+            "vietnam",
+            "china"
+          ]
+        },
+        {
+          "id": "v2",
+          "t": "HD Securities lists 1.2 billion shares on HoSE at $1.8 billion value",
+          "d": "Shares trade as HDX at VND38,900, matching the IPO price; the mid-December IPO was 3.39 times oversubscribed.",
+          "b": [
+            "More than 1.21 billion HD Securities shares began trading on the Ho Chi Minh Stock Exchange on Thursday under the ticker HDX. The reference price was VND38,900, valuing the brokerage at nearly VND47.4 trillion, or about US$1.8 billion. They entered the final session of 2026 at the IPO price.",
+            "HoSE held a gong-ringing ceremony and presented the listing decision to HD Securities Joint Stock Company, marking the first trading session of its shares. The listing opens a new phase for the brokerage after 20 years of operations and follows its IPO in mid-December.",
+            "Demand exceeded the number of shares offered by 3.39 times, one of the highest subscription ratios in Vietnam's IPO market in five years, the company said. The IPO raised more than VND4.737 trillion, which lifted the company's charter capital."
+          ],
+          "kt": "HD증권, 호치민거래소에 12억 주 상장... 시가총액 18억 달러",
+          "kb": [
+            "HD증권 주식 12억 1,000만 주 이상이 목요일 호치민증권거래소(HoSE)에서 종목코드 HDX로 거래를 시작했습니다. 기준가는 3만 8,900동으로, 시가총액은 약 47조 4,000억 동(약 18억 달러)입니다. 2026년 마지막 거래일에 공모가와 같은 가격으로 시작했습니다.",
+            "HoSE는 징을 치는 기념식을 열어 회사에 상장 결정서를 전달했습니다. 이번 상장은 20년간 영업해 온 HD증권의 새 단계이며, 12월 중순 기업공개(IPO)에 이은 조치입니다.",
+            "회사에 따르면 공모 수요는 공급 물량의 3.39배로 최근 5년간 베트남 IPO 시장에서 가장 높은 수준의 청약 경쟁률 중 하나였습니다. IPO로 4조 7,370억 동 넘게 조달해 자본금이 늘었습니다."
+          ],
+          "src": "VnExpress International",
+          "date": "Dec. 31",
+          "url": "https://e.vnexpress.net/news/business/over-1-2-billion-hd-securities-shares-begin-trading-on-hose-5162330.html",
+          "g": [
+            "stocks",
+            "vietnam"
+          ]
+        },
+        {
+          "id": "v3",
+          "t": "Vietnam's U.S. wood exports slip 1.9% as share falls to 50.9%",
+          "d": "Wood exports reached $16.63 billion in 11 months, up 7%, but U.S. shipments fell; exporters are adapting to softer colors for 2027.",
+          "b": [
+            "Vietnam's wood and wood product exports reached $16.63 billion in the first 11 months of 2026, up 7% from a year earlier, according to Vietnam Customs. The U.S. took $8.46 billion, or 50.9% of the total, even though shipments there fell 1.9%.",
+            "That cut the U.S. share from 55.6% a year earlier, so keeping pace with American consumer tastes matters more. U.S. furniture retailers are favoring softer colors and natural wood finishes for 2027, and exporters must carry those changes into consistent large-scale production.",
+            "Green was prominent at the Fall 2026 High Point Market, used as an accent and a neutral, alongside pronounced wood grain. AkzoNobel chose Soulful Sage, a pale green with a silvery undertone, as its 2027 Color of the Year. Apparel makers face a similar need to track U.S. taste."
+          ],
+          "kt": "베트남 대미 목재 수출 1.9% 감소... 비중 50.9%로 하락",
+          "kb": [
+            "베트남 관세청에 따르면 올해 1~11월 목재·목제품 수출은 166억 3,000만 달러로 전년보다 7% 늘었습니다. 미국은 84억 6,000만 달러로 전체의 50.9%를 차지했지만 대미 수출은 1.9% 줄었습니다.",
+            "이에 따라 미국 비중은 1년 전 55.6%에서 낮아졌고, 미국 소비자 취향을 따라가는 일이 더 중요해졌습니다. 미국 가구 소매업체는 2027년에 부드러운 색과 자연 목재 마감을 선호하며, 수출업체는 이 변화를 대규모 생산에서도 일정한 품질로 구현해야 합니다.",
+            "2026년 가을 하이포인트 마켓에서는 녹색이 포인트 색과 중립색으로 두드러졌고, 뚜렷한 나뭇결도 인기였습니다. 악조노벨은 은빛이 도는 연녹색 '소울풀 세이지'를 2027년 올해의 색으로 골랐습니다. 의류 업체도 미국 취향 추적이 필요한 처지는 같습니다."
+          ],
+          "src": "VnExpress International",
+          "date": "Dec. 31",
+          "url": "https://e.vnexpress.net/news/business/vietnamese-furniture-exporters-adapt-to-us-color-trends-for-2027-5161830.html",
+          "g": [
+            "consumer-demand",
+            "relocation",
+            "vietnam",
+            "us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fed",
+      "name": "Fed",
+      "fixed": "Target range 4.00–4.25%. Next meeting Jan. 26–27.",
+      "items": [
+        {
+          "id": "f1",
+          "t": "Fed releases minutes of December meeting that raised rates to 4%–4.25%",
+          "d": "The Fed published minutes of its Dec. 8–9 meeting, where it raised rates a quarter point on a 12-0 vote and said inflation remains elevated.",
+          "b": [
+            "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting held Dec. 8–9, 2026. Minutes are generally published three weeks after the policy decision and rest on information available to the Committee at the time of the meeting.",
+            "At that meeting the Committee voted 12-0 to raise the target range for the federal funds rate by a quarter point, to 4% to 4.25%. Its statement said economic activity is expanding at a strong pace, spending has been resilient and inflation remains elevated.",
+            "The statement said the move will help support a timely return of inflation to the 2% goal and that the Committee will deliver price stability. The next meeting is Jan. 26–27. Higher U.S. rates keep the dollar strong, which raises costs for Vietnamese importers of fabric."
+          ],
+          "kt": "연준, 금리를 4~4.25%로 올린 12월 회의 의사록 공개",
+          "kb": [
+            "연준은 수요일 2026년 12월 8~9일 연방공개시장위원회(FOMC) 회의 의사록을 공개했습니다. 의사록은 보통 정책 결정 3주 뒤 공표되며, 회의 당시 위원회가 가진 정보만을 토대로 합니다.",
+            "당시 위원회는 만장일치 12대 0으로 기준금리 목표 범위를 0.25%포인트 올려 4~4.25%로 정했습니다. 성명은 경제 활동이 강한 속도로 확장 중이고 소비가 견조하며 물가가 여전히 높다고 밝혔습니다.",
+            "성명은 이번 조치가 물가를 2% 목표로 제때 되돌리는 데 도움이 될 것이며 위원회가 물가 안정을 달성하겠다고 밝혔습니다. 다음 회의는 1월 26~27일입니다. 미국 금리가 높으면 달러 강세가 이어져 베트남의 원단 수입 비용이 커집니다."
+          ],
+          "src": "Federal Reserve",
+          "date": "Dec. 30",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "g": [
+            "rates-fed",
+            "currency",
+            "us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigtech",
+      "name": "Big Tech",
+      "items": [
+        {
+          "id": "b1",
+          "t": "Google says Gemini code theft was material but gives no detail",
+          "d": "Alphabet disclosed in an SEC 8-K that an attacker stole code of two Gemini models on Dec. 24–25 using an employee credential.",
+          "b": [
+            "Alphabet said an attacker stole code from versions of two Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon, by breaking into a cloud testing environment on Dec. 24 and 25. The attacker exploited a vulnerability involving an employee credential, the company said in an SEC filing.",
+            "Google said it blocked the access and sees no signs of model tampering, insider involvement or unauthorized access to customer, user or training data. Products are working normally. It is working with law enforcement on the investigation.",
+            "Alphabet filed under Form 8-K Item 1.05, which is for incidents deemed material, yet did not say how the hack could hurt its business. \"We are left unknowing what the materiality is,\" said Erez Liebermann of Debevoise & Plimpton. Experts expect more such filings in 2027."
+          ],
+          "kt": "구글, 제미나이 코드 탈취는 중대하다면서 구체 내용은 밝히지 않아",
+          "kb": [
+            "알파벳은 공격자가 12월 24~25일 클라우드 테스트 환경에 침입해 제미나이 모델 두 종, 제미나이 4 하이드로젠과 제미나이 4 카본의 코드 일부를 훔쳤다고 밝혔습니다. 공격자는 직원 자격 증명과 관련된 취약점을 악용했다고 SEC 제출 서류에서 설명했습니다.",
+            "구글은 접근을 차단했으며 모델 변조, 내부자 관여, 고객·이용자·학습 데이터에 대한 무단 접근 징후는 없다고 밝혔습니다. 제품은 정상 작동 중이며, 수사 당국과 함께 조사하고 있습니다.",
+            "알파벳은 중대한 사고에 쓰는 8-K 양식 1.05항목으로 공시했지만 사업에 어떤 타격이 될지는 설명하지 않았습니다. 데보이스 앤드 플림턴의 에레즈 리버만 변호사는 중대성이 무엇인지 알 수 없다고 말했습니다. 전문가들은 2027년에 이런 공시가 늘 것으로 봅니다."
+          ],
+          "src": "CNBC",
+          "date": "Dec. 30",
+          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+          "g": [
+            "automation",
+            "ai-chips"
+          ],
+          "sym": [
+            "GOOGL"
+          ]
+        },
+        {
+          "id": "b2",
+          "t": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips",
+          "d": "Oracle could borrow through March 2029 at 5.5% to buy OpenAI's Jalapeño chips and lease them to OpenAI, The Information reported.",
+          "b": [
+            "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, The Information reported. Oracle could buy the chips and lease them to OpenAI. Both companies disclosed matching terms in separate filings without naming each other.",
+            "Oracle can draw funds through March 29, 2029, at a fixed 5.5% annual rate and repay each draw in quarterly installments over five years. It reported no borrowings as of Nov. 30. The total chip purchase could exceed the loan, according to The Information.",
+            "OpenAI and Broadcom unveiled Jalapeño, OpenAI's first custom AI chip, in June, designed for inference. An analyst said it could pressure Nvidia's near-monopoly in advanced AI chips. OpenAI agreed to buy about $300 billion of computing capacity from Oracle over roughly five years, the WSJ reported."
+          ],
+          "kt": "오라클, OpenAI 칩 구매용으로 브로드컴서 최대 157억 달러 조달",
+          "kb": [
+            "오라클이 OpenAI의 맞춤형 칩 '할라페뇨'를 사기 위해 브로드컴에서 최대 157억 달러를 빌리기로 했다고 디 인포메이션이 보도했습니다. 오라클이 칩을 사서 OpenAI에 임대할 수 있습니다. 두 회사는 서로를 명시하지 않은 채 각각의 공시에서 같은 조건을 밝혔습니다.",
+            "오라클은 2029년 3월 29일까지 연 5.5% 고정금리로 자금을 인출할 수 있고, 인출분은 5년간 분기별로 갚습니다. 11월 30일 기준 차입금은 없었습니다. 디 인포메이션에 따르면 전체 칩 구매액은 대출 규모를 넘을 수 있습니다.",
+            "OpenAI와 브로드컴은 6월 추론용으로 설계된 OpenAI 첫 맞춤형 AI 칩 할라페뇨를 공개했습니다. 한 애널리스트는 이 칩이 첨단 AI 칩 시장에서 엔비디아의 사실상 독점에 압박이 될 수 있다고 봤습니다. WSJ에 따르면 OpenAI는 오라클에서 약 5년간 3,000억 달러어치 컴퓨팅 용량을 사기로 했습니다."
+          ],
+          "src": "CNBC",
+          "date": "Dec. 30",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "g": [
+            "ai-chips",
+            "stocks",
+            "nvidia"
+          ]
+        },
+        {
+          "id": "b3",
+          "t": "Anthropic ends Claude Desktop data test after privacy backlash",
+          "d": "The undisclosed fraud test ran on under 10% of accounts from Dec. 15 to 27; Anthropic says it read no chats and will delete the data collected.",
+          "b": [
+            "Anthropic said it ended an undisclosed fraud-prevention test in Claude Desktop that drew privacy criticism. The test ran Dec. 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts. It gathered details such as whether a device's disk was encrypted or whether it used a VPN.",
+            "The company said it did not read chats, documents or anything users typed, though it acknowledged the code could have accessed more data than it collected. It is trying to find people who create fake accounts in bulk and resell access. Anthropic will delete the data collected.",
+            "Some users said they canceled subscriptions, Axios reported. CrowdStrike CEO George Kurtz wrote \"Trust. Earned in drips. Lost in buckets.\" The backlash pressures a company that has made safety part of its pitch to businesses and governments, and Anthropic promised more transparency in future tests."
+          ],
+          "kt": "앤트로픽, 개인정보 논란에 클로드 데스크톱 데이터 수집 테스트 종료",
+          "kb": [
+            "앤트로픽은 개인정보 논란을 부른, 사전 공지 없던 클로드 데스크톱 사기 방지 테스트를 종료했다고 밝혔습니다. 테스트는 12월 15~27일 무료, 프로, 맥스, 울트라 계정의 10% 미만에서 진행됐습니다. 기기 디스크가 암호화됐는지, VPN을 쓰는지 같은 정보를 모았습니다.",
+            "회사는 대화, 문서, 입력 내용은 읽지 않았다고 밝혔지만, 코드가 실제 수집한 것보다 많은 데이터에 접근할 수 있었음은 인정했습니다. 가짜 계정을 대량으로 만들어 접근권을 되파는 이들을 찾아내려는 목적이었고, 수집한 데이터는 삭제하기로 했습니다.",
+            "악시오스에 따르면 일부 이용자는 구독을 해지했습니다. 크라우드스트라이크의 조지 커츠 CEO는 신뢰는 한 방울씩 쌓이고 양동이째 사라진다고 적었습니다. 이번 논란은 안전을 기업·정부 대상 강점으로 내세운 회사에 부담이며, 앤트로픽은 앞으로 비슷한 테스트를 더 투명하게 하겠다고 했습니다."
+          ],
+          "src": "CNBC",
+          "date": "Dec. 30",
+          "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+          "g": [
+            "automation",
+            "ai-chips"
+          ]
+        }
+      ]
+    }
+  ]
+}

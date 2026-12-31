@@ -1,98 +1,104 @@
 [
-  {
-    "date": "2026-12-31",
-    "short": "Dec. 31",
-    "day": "Thu",
-    "lead": "India seals U.S., EU and Canada trade deals in days"
-  },
-  {
-    "date": "2026-12-30",
-    "short": "Dec. 30",
-    "day": "Wed",
-    "lead": "U.S. chip curbs become law Jan. 1, testing China truce"
-  },
-  {
-    "date": "2026-12-29",
-    "short": "Dec. 29",
-    "day": "Tue",
-    "lead": "U.S. and China extend trade truce to July 10"
-  },
-  {
-    "date": "2026-12-28",
-    "short": "Dec. 28",
-    "day": "Mon",
-    "lead": "USTR eyes Section 301 duties on Cambodia, India, China"
-  },
-  {
-    "date": "2026-12-27",
-    "short": "Dec. 27",
-    "day": "Sun",
-    "lead": "U.S. proclaims adjustment of anthracite coal imports"
-  },
-  {
-    "date": "2026-12-26",
-    "short": "Dec. 26",
-    "day": "Sat",
-    "lead": "Court opens door to $30B in tariff refunds"
-  },
-  {
-    "date": "2026-12-25",
-    "short": "Dec. 25",
-    "day": "Fri",
-    "lead": "Trump undecided on AI chip export bill"
-  },
-  {
-    "date": "2026-12-24",
-    "short": "Dec. 24",
-    "day": "Thu",
-    "lead": "U.S., China extend trade truce six months"
-  },
-  {
-    "date": "2026-12-23",
-    "short": "Dec. 23",
-    "day": "Wed",
-    "lead": "Chip stocks slide after Congress tightens export curbs"
-  },
-  {
-    "date": "2026-12-22",
-    "short": "Dec. 22",
-    "day": "Tue",
-    "lead": "House passes AI chip export bills 331-0"
-  },
-  {
-    "date": "2026-12-21",
-    "short": "Dec. 21",
-    "day": "Mon",
-    "lead": "Senate passes AI chip export control bills"
-  },
-  {
-    "date": "2026-12-20",
-    "short": "Dec. 20",
-    "day": "Sun",
-    "lead": "Anthropic tops $2 trillion after 12% jump"
-  },
-  {
-    "date": "2026-12-19",
-    "short": "Dec. 19",
-    "day": "Sat",
-    "lead": "Lutnick grilled on Nvidia; chip stocks jump"
-  },
-  {
-    "date": "2026-12-18",
-    "short": "Dec. 18",
-    "day": "Fri",
-    "lead": "Trump welcomes Vietnam-U.S. trade deal"
-  },
-  {
-    "date": "2026-12-17",
-    "short": "Dec. 17",
-    "day": "Thu",
-    "lead": "Vietnam's PM: sign U.S. trade deal soon"
-  },
-  {
-    "date": "2026-12-15",
-    "short": "Dec. 15",
-    "day": "Tue",
-    "lead": "Vietnam, U.S. conclude reciprocal trade talks"
-  }
+ {
+  "date": "2027-01-01",
+  "short": "Jan. 1",
+  "day": "Fri",
+  "lead": "Trump sets 15% duty on refined copper from Jan. 1"
+ },
+ {
+  "date": "2026-12-31",
+  "short": "Dec. 31",
+  "day": "Thu",
+  "lead": "India seals U.S., EU and Canada trade deals in days"
+ },
+ {
+  "date": "2026-12-30",
+  "short": "Dec. 30",
+  "day": "Wed",
+  "lead": "U.S. chip curbs become law Jan. 1, testing China truce"
+ },
+ {
+  "date": "2026-12-29",
+  "short": "Dec. 29",
+  "day": "Tue",
+  "lead": "U.S. and China extend trade truce to July 10"
+ },
+ {
+  "date": "2026-12-28",
+  "short": "Dec. 28",
+  "day": "Mon",
+  "lead": "USTR eyes Section 301 duties on Cambodia, India, China"
+ },
+ {
+  "date": "2026-12-27",
+  "short": "Dec. 27",
+  "day": "Sun",
+  "lead": "U.S. proclaims adjustment of anthracite coal imports"
+ },
+ {
+  "date": "2026-12-26",
+  "short": "Dec. 26",
+  "day": "Sat",
+  "lead": "Court opens door to $30B in tariff refunds"
+ },
+ {
+  "date": "2026-12-25",
+  "short": "Dec. 25",
+  "day": "Fri",
+  "lead": "Trump undecided on AI chip export bill"
+ },
+ {
+  "date": "2026-12-24",
+  "short": "Dec. 24",
+  "day": "Thu",
+  "lead": "U.S., China extend trade truce six months"
+ },
+ {
+  "date": "2026-12-23",
+  "short": "Dec. 23",
+  "day": "Wed",
+  "lead": "Chip stocks slide after Congress tightens export curbs"
+ },
+ {
+  "date": "2026-12-22",
+  "short": "Dec. 22",
+  "day": "Tue",
+  "lead": "House passes AI chip export bills 331-0"
+ },
+ {
+  "date": "2026-12-21",
+  "short": "Dec. 21",
+  "day": "Mon",
+  "lead": "Senate passes AI chip export control bills"
+ },
+ {
+  "date": "2026-12-20",
+  "short": "Dec. 20",
+  "day": "Sun",
+  "lead": "Anthropic tops $2 trillion after 12% jump"
+ },
+ {
+  "date": "2026-12-19",
+  "short": "Dec. 19",
+  "day": "Sat",
+  "lead": "Lutnick grilled on Nvidia; chip stocks jump"
+ },
+ {
+  "date": "2026-12-18",
+  "short": "Dec. 18",
+  "day": "Fri",
+  "lead": "Trump welcomes Vietnam-U.S. trade deal"
+ },
+ {
+  "date": "2026-12-17",
+  "short": "Dec. 17",
+  "day": "Thu",
+  "lead": "Vietnam's PM: sign U.S. trade deal soon"
+ },
+ {
+  "date": "2026-12-15",
+  "short": "Dec. 15",
+  "day": "Tue",
+  "lead": "Vietnam, U.S. conclude reciprocal trade talks"
+ }
 ]
