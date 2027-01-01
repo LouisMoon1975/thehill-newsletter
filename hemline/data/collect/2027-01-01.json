@@ -191,6 +191,27 @@
    "img": "https://theloadstar.com/wp-content/uploads/32ac9fcee41d138b6ac5ba49a7c4f35a-680x0-c-default.png"
   },
   {
+   "title": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
+   "url": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/",
+   "date": "Thu, 31 Dec 2026 22:29:12 +0000",
+   "feed": "https://thehill.com/news/feed/",
+   "why": "fail HTTPError"
+  },
+  {
+   "title": "US to install 15% tariff on refined copper starting Jan. 1",
+   "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+   "date": "Thu, 31 Dec 2026 19:43:00 -0500",
+   "feed": "https://www.supplychaindive.com/feeds/news/",
+   "why": "fail HTTPError"
+  },
+  {
+   "title": "Trump hikes tariffs on cars, auto parts from Canada",
+   "url": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+   "date": "Thu, 31 Dec 2026 18:24:49 -0500",
+   "feed": "https://www.supplychaindive.com/feeds/news/",
+   "why": "fail HTTPError"
+  },
+  {
    "title": "US, China extend trade truce by six months as talks continue",
    "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
    "date": "Wed, 23 Dec 2026 16:19:00 -0500",
@@ -210,33 +231,6 @@
    "date": "Wed, 23 Dec 2026 10:29:00 -0500",
    "feed": "https://www.supplychaindive.com/feeds/news/",
    "why": "fail HTTPError"
-  },
-  {
-   "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
-   "url": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
-   "date": "Tue, 22 Dec 2026 10:20:00 -0500",
-   "feed": "https://www.supplychaindive.com/feeds/news/",
-   "why": "fail HTTPError"
-  },
-  {
-   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Cambodia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-   "date": "2026-12-03",
-   "feed": "federalregister.gov",
-   "agency": "Trade Representative, Office of United States",
-   "ok": 1,
-   "dek": "The United States Trade Representative (Trade Representative) has determined that Cambodia's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action includes additional duties on all products of Cambodia, except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
-   "site": "Federal Register"
-  },
-  {
-   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-   "date": "2026-12-03",
-   "feed": "federalregister.gov",
-   "agency": "Trade Representative, Office of United States",
-   "ok": 1,
-   "dek": "The United States Trade Representative (Trade Representative) has determined that India's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Representative proposes that appropriate action include additional duties up to all products of India, except as provided in this notice (Notice). USTR seeks public comment on the proposed action in the investigation and will hold a public hearing in connection with the proposal.",
-   "site": "Federal Register"
   }
  ],
  "sourcing": [
@@ -402,17 +396,6 @@
    "img": "https://i.dawn.com/large/2026/12/30030610bc4c0db.webp"
   },
   {
-   "title": "Copper surges on Trump tariffs as more metal due to move to US",
-   "url": "https://www.brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us",
-   "date": "Thu, 31 Dec 2026 17:50:56 +0500",
-   "feed": "https://www.brecorder.com/feeds/latest-news",
-   "ok": 1,
-   "region": null,
-   "dek": "- Benchmark three-month copper on the London Metal Exchange pared gains sharply to a 1% rise at $12,124 a metric ton",
-   "site": "Business Recorder",
-   "img": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg"
-  },
-  {
    "title": "Trade ministry simplifies exporters registration for IEU-CEPA",
    "url": "https://en.antaranews.com/news/452239/trade-ministry-simplifies-exporters-registration-for-ieu-cepa",
    "date": "Thu, 31 Dec 2026 18:53:42 +0700",
@@ -502,6 +485,50 @@
   }
  ],
  "vietnam": [
+  {
+   "title": "US raises tariff on Canadian autos to 35% from 25%",
+   "url": "https://e.vnexpress.net/news/business/economy/us-raises-tariff-on-canadian-autos-to-35-from-25-5162538.html",
+   "date": "Fri, 01 Jan 2027 08:37:56 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "U.S. President Donald Trump on Thursday raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2027/01/01/afp-widak-trumps25250402-npbij-9253-4290-1798766352.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=RvjkTHNQrfJvhWhS9SZVlg"
+  },
+  {
+   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "url": "https://e.vnexpress.net/news/business/economy/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5162545.html",
+   "date": "Fri, 01 Jan 2027 08:00:00 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "President Donald Trump signed legislation on Wednesday to ban Chinese cars through at least 2042, a White House official told Reuters.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2027/01/01/afp-e3pm8wl-v1-highres-filesch-5409-3112-1798766826.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=g62LQm-MgrlOJyQSLPpR7Q"
+  },
+  {
+   "title": "Singapore billionaire Kwek Leng Beng's CDL launches luxury Shanghai apartments with prices averaging $33,500 per sqm",
+   "url": "https://e.vnexpress.net/news/business/companies/singapore-billionaire-kwek-leng-beng-s-cdl-launches-luxury-shanghai-apartments-with-prices-averaging-33-500-per-sqm-5162368.html",
+   "date": "Fri, 01 Jan 2027 07:19:30 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "City Developments, controlled by Singapore's second-richest man Kwek Leng Beng, has launched luxury apartments at its residential tower in Shanghai, China, at an average price of 225,000 yuan (US$33,500) per square meter.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/1-d24e48690e-jpeg-1798707549-9866-1798707816.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=L8bGKKaVmqnVntSCpVePBg"
+  },
+  {
+   "title": "Billionaire Pham Nhat Vuong’s eldest son named CEO of property developer",
+   "url": "https://e.vnexpress.net/news/business/companies/billionaire-pham-nhat-vuong-s-eldest-son-named-ceo-of-property-developer-5162377.html",
+   "date": "Fri, 01 Jan 2027 07:12:36 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Pham Nhat Quan Anh, the eldest son of billionaire Pham Nhat Vuong, has been appointed CEO of property developer Tinh Ha Investment and Development Jsc.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/707854254-n-1798707535-4273-1798708154.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=XBBJmBaANDORsfZWzniLug"
+  },
   {
    "title": "HD Securities proposes 20% cash dividend and 30% bonus share issue",
    "url": "https://e.vnexpress.net/news/business/hd-securities-proposes-20-cash-dividend-and-30-bonus-share-issue-5162427.html",
@@ -721,50 +748,6 @@
    "dek": "Er Gu Tang Shui, a Chinese dessert stall in Singapore's Chinatown, is closing next month after 71 years in business.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
    "img": "https://vcdn1-english.vnecdn.net/2026/12/30/unnamed-1798598484-4519-1798598625.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=3_z-ppDUJyFMdRieF-Fd9g"
-  },
-  {
-   "title": "Long Thanh economic zone could boost demand for factories and warehouses",
-   "url": "https://e.vnexpress.net/news/business/long-thanh-economic-zone-could-boost-demand-for-factories-and-warehouses-5160919.html",
-   "date": "Wed, 30 Dec 2026 09:00:00 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "The proposed Long Thanh Special Economic Zone is expected to attract foreign investment and drive demand for ready-built factories and warehouses in Dong Nai, particularly as Long Thanh International Airport begins operations.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/30/PR06Anh2-1798602909-4480-1798602936.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=OKj0CdA_sy96uHzqjQ9Qsg"
-  },
-  {
-   "title": "Chinese beverage giant Wahaha’s heiress Kelly Zong shifts focus to Hongsheng as $1.8B inheritance feud continues",
-   "url": "https://e.vnexpress.net/news/business/companies/chinese-beverage-giant-wahaha-s-heiress-kelly-zong-shifts-focus-to-hongsheng-as-1-8b-inheritance-feud-continues-5160985.html",
-   "date": "Wed, 30 Dec 2026 06:41:16 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Wahaha’s heiress Kelly Zong Fuli is seeking to expand Hongsheng Group and reduce its dependence on Chinese beverage giant Wahaha as her family’s inheritance dispute continues.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/20220629153569206920-179843274-1665-8582-1798432854.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=hofH6VaSeV0sdsIzVzmGHA"
-  },
-  {
-   "title": "Vinamilk CEO Mai Kieu Lien steps down after 34 years at helm of Vietnam’s largest dairy company",
-   "url": "https://e.vnexpress.net/news/business/companies/vinamilk-ceo-mai-kieu-lien-steps-down-after-34-years-at-helm-of-vietnam-s-largest-dairy-company-5161608.html",
-   "date": "Wed, 30 Dec 2026 06:37:30 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Mai Kieu Lien, who rose from a factory engineer to lead Vietnam’s largest dairy producer Vinamilk for more than 34 years, is set to step down as CEO in January.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/30/vinamilkceothumb1020x612-17985-7543-1611-1798563923.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=Dwe8Kj_EZQPiK7MjR-Ynww"
-  },
-  {
-   "title": "Mekong Delta projects link lotus and shrimp farming to ecosystem restoration",
-   "url": "https://e.vnexpress.net/news/business/mekong-delta-projects-link-lotus-and-shrimp-farming-to-ecosystem-restoration-5161522.html",
-   "date": "Tue, 29 Dec 2026 16:30:00 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Two Mekong Delta projects are helping farmers diversify incomes through lotus cultivation and sustainable aquaculture while improving floodwater retention and restoring coastal mangroves.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/29/image-extractword-1798535980-2418-1798536059.png?w=680&h=0&q=100&dpr=1&fit=crop&s=fByv848heaGHHgp4m0b4Xg"
   }
  ],
  "fed": [
@@ -1257,16 +1240,46 @@
  ],
  "video": [
   {
+   "id": "MKVY1CfH1VQ",
+   "title": "Cramer Revisits Conversations With Companies Investing In America",
+   "ch": "CNBC Television",
+   "date": "2027-01-01T00:49:41+00:00"
+  },
+  {
+   "id": "G9jBdzTcqYo",
+   "title": "Fmr. FDIC Chair Bair: Nothing is foolproof but FDIC-insured banks still safe for keeping money",
+   "ch": "CNBC Television",
+   "date": "2026-12-31T23:46:35+00:00"
+  },
+  {
+   "id": "fT-QHrH-S48",
+   "title": "I see the economy growing close to 3 percent in 2027, says SMBC America's Joseph Lavorgna",
+   "ch": "CNBC Television",
+   "date": "2026-12-31T23:33:35+00:00"
+  },
+  {
+   "id": "a4_z5ZLtkmY",
+   "title": "Market Close: Stocks Lower, Major Averages Notch Modest 2026 Gains",
+   "ch": "CNBC Television",
+   "date": "2026-12-31T22:51:42+00:00"
+  },
+  {
+   "id": "oKM9Zb_zw7Y",
+   "title": "Trump raising Canadian auto tariffs to 35% from 25%",
+   "ch": "CNBC Television",
+   "date": "2026-12-31T22:56:22+00:00"
+  },
+  {
    "id": "YwToHUEfw9w",
    "title": "We still have an inflation problem and therefore a Fed problem in '27, says Ed Yardeni",
    "ch": "CNBC Television",
-   "date": "2026-12-31T21:16:39+00:00"
+   "date": "2026-12-31T22:15:58+00:00"
   },
   {
    "id": "iZa4y34OrTI",
    "title": "2026 has been a challenging year for discretionary retail, says Oppenheimer's Brian Nagel",
    "ch": "CNBC Television",
-   "date": "2026-12-31T21:35:42+00:00"
+   "date": "2026-12-31T21:45:08+00:00"
   },
   {
    "id": "OQfpU4FkkY4",
@@ -1284,7 +1297,7 @@
    "id": "X9a5l9I1RcU",
    "title": "Squawk Pod: Happy New Year! Ski season & the 120th Congress - 12/31/26 | Audio Only",
    "ch": "CNBC Television",
-   "date": "2026-12-31T19:12:38+00:00"
+   "date": "2026-12-31T23:28:47+00:00"
   },
   {
    "id": "YM23sYx4X9Y",
@@ -1293,34 +1306,16 @@
    "date": "2026-12-31T18:46:09+00:00"
   },
   {
-   "id": "tA76P2u3kHg",
-   "title": "Portfolio positioning into 2027: The Investment Committee weighs in",
-   "ch": "CNBC Television",
-   "date": "2026-12-31T20:36:33+00:00"
-  },
-  {
-   "id": "dO25yERFnNQ",
-   "title": "Rapidan Energy Group's Scott Modell discusses oil outlook for 2027",
-   "ch": "CNBC Television",
-   "date": "2026-12-31T19:07:41+00:00"
-  },
-  {
-   "id": "Nb8j_WRJgBc",
-   "title": "NEC Director Kevin Hassett: Copper tariffs are designed to protect domestic production",
-   "ch": "CNBC Television",
-   "date": "2026-12-31T18:42:34+00:00"
-  },
-  {
-   "id": "5lceErmxosE",
-   "title": "Apollo Global Management's Torsten Slok reveals key AI theme of 2026",
-   "ch": "CNBC Television",
-   "date": "2026-12-31T17:59:14+00:00"
+   "id": "2xefzS1b6yE",
+   "title": "Joe Gatto and Syntilay Launch 3D-Printed Shoe",
+   "ch": "Bloomberg Television",
+   "date": "2026-12-31T22:21:46+00:00"
   },
   {
    "id": "K8WxtYc5fwg",
    "title": "Trump Weighs Additional Iran Strikes",
    "ch": "Bloomberg Television",
-   "date": "2026-12-31T21:23:57+00:00"
+   "date": "2026-12-31T21:42:11+00:00"
   },
   {
    "id": "sHh9t2X_7rU",
@@ -1332,13 +1327,13 @@
    "id": "zjTYpvqWoeg",
    "title": "AI Chip Supply Constraints May Persist Through 2027, Sandra Rivera Says",
    "ch": "Bloomberg Television",
-   "date": "2026-12-31T21:23:32+00:00"
+   "date": "2026-12-31T22:37:50+00:00"
   },
   {
    "id": "ly0Wa9wtWzU",
    "title": "Iran Warns It's Prepared for Renewed War",
    "ch": "Bloomberg Television",
-   "date": "2026-12-31T21:35:37+00:00"
+   "date": "2027-01-01T00:07:35+00:00"
   },
   {
    "id": "dBTvCv2YrqE",
@@ -1356,7 +1351,7 @@
    "id": "ABKWuhmA9M8",
    "title": "Dan Ives Sees Markets Mispricing Tech Opportunities in 2027",
    "ch": "Bloomberg Television",
-   "date": "2026-12-31T18:25:49+00:00"
+   "date": "2026-12-31T22:04:18+00:00"
   },
   {
    "id": "WewMPR1UXMA",
@@ -1395,10 +1390,16 @@
    "date": "2026-12-31T07:59:29+00:00"
   },
   {
-   "id": "Yv5MwR3VVuk",
-   "title": "Deirdre Bosa Live (4:00–5:00 p.m. ET)",
+   "id": "K1vKDc5Cytg",
+   "title": "Is Anthropic's Privacy Problem a Real Threat? An Investor Weighs In",
    "ch": "Yahoo Finance",
-   "date": "2026-12-31T07:22:33+00:00"
+   "date": "2027-01-01T00:24:41+00:00"
+  },
+  {
+   "id": "Yv5MwR3VVuk",
+   "title": "Anthropic Just Hit Its First Real Speed Bump",
+   "ch": "Yahoo Finance",
+   "date": "2027-01-01T01:13:31+00:00"
   },
   {
    "id": "oHfr5vLH7-o",
@@ -1410,13 +1411,13 @@
    "id": "7IdxpL7iXSc",
    "title": "The S&P 500 Is Ending 2026 With a Rare Three-Month Losing Streak | Market Hang",
    "ch": "Yahoo Finance",
-   "date": "2026-12-31T21:05:20+00:00"
+   "date": "2026-12-31T22:39:23+00:00"
   },
   {
    "id": "J0MByHi_NXA",
    "title": "Sozzi Unleashed (9:30–10:00 a.m. ET)",
    "ch": "Yahoo Finance",
-   "date": "2026-12-31T21:06:52+00:00"
+   "date": "2026-12-31T23:13:16+00:00"
   },
   {
    "id": "DTH_foHIMUI",
@@ -1434,13 +1435,13 @@
    "id": "mV0DrwSUPbo",
    "title": "Who gets squeezed if the Fed hikes again?",
    "ch": "Yahoo Finance",
-   "date": "2026-12-31T17:15:53+00:00"
+   "date": "2026-12-31T23:03:20+00:00"
   },
   {
    "id": "wqzkwDHsBzw",
    "title": "Is the Oil Market More Fragile Than We Think? | The 8:30",
    "ch": "Yahoo Finance",
-   "date": "2026-12-31T19:52:27+00:00"
+   "date": "2026-12-31T22:09:24+00:00"
   },
   {
    "id": "ZlIFWeapaGE",
@@ -1455,10 +1456,16 @@
    "date": "2026-12-31T08:16:03+00:00"
   },
   {
-   "id": "WrESQ3I7PxA",
-   "title": "Stock Supply Just Did Something It Hasn't Done Since 2000",
-   "ch": "Yahoo Finance",
-   "date": "2026-12-31T07:41:03+00:00"
+   "id": "0jwYDaOIu3g",
+   "title": "From Hong Kong to Dubai, colorful displays welcome the New Year",
+   "ch": "Reuters",
+   "date": "2027-01-01T00:30:48+00:00"
+  },
+  {
+   "id": "-HchrmXjqDI",
+   "title": "Key takeaways from Xi's New Year address",
+   "ch": "Reuters",
+   "date": "2027-01-01T01:54:01+00:00"
   },
   {
    "id": "HE_PqF9egwk",
@@ -1476,25 +1483,25 @@
    "id": "T0aAYpl6F7w",
    "title": "New Year ceasefire begins as Russia, Ukraine swap POWs",
    "ch": "Reuters",
-   "date": "2026-12-31T19:29:42+00:00"
+   "date": "2026-12-31T22:24:21+00:00"
   },
   {
    "id": "7flBdWW0m9o",
    "title": "LIVE: Mayor of LA provides updates on upcoming storm",
    "ch": "Reuters",
-   "date": "2026-12-31T20:04:32+00:00"
+   "date": "2026-12-31T23:44:39+00:00"
   },
   {
    "id": "oZIyHNnpFSs",
    "title": "LIVE: Beijing rings in New Year with bell-ringing and drum ceremony",
    "ch": "Reuters",
-   "date": "2026-12-31T19:38:18+00:00"
+   "date": "2027-01-01T01:31:14+00:00"
   },
   {
    "id": "kK0lwRis5Uk",
    "title": "LIVE: Taiwan rings in the new year",
    "ch": "Reuters",
-   "date": "2026-12-31T20:56:52+00:00"
+   "date": "2026-12-31T22:45:58+00:00"
   },
   {
    "id": "CLGtF0Am4eI",
@@ -1521,12 +1528,6 @@
    "date": "2026-12-31T18:35:18+00:00"
   },
   {
-   "id": "yVzwdn6S34Y",
-   "title": "Shoppers in Asia call out Kering CEO's 'crazies' comments",
-   "ch": "Reuters",
-   "date": "2026-12-31T17:39:30+00:00"
-  },
-  {
    "id": "5TDil2P2H70",
    "title": "The $19B Overhaul of New York’s JFK Airport (Exclusive) | WSJ",
    "ch": "Wall Street Journal",
@@ -1539,16 +1540,28 @@
    "date": "2026-12-31T21:10:41+00:00"
   },
   {
+   "id": "jBk2_xVF69I",
+   "title": "WORLD ON EDGE: Cuba strikes and fears of renewed war with Iran — here's what's happening",
+   "ch": "Fox Business",
+   "date": "2027-01-01T00:08:25+00:00"
+  },
+  {
+   "id": "CEqGdtFkYL8",
+   "title": "Resurfaced report details Cuba's WAR on the US",
+   "ch": "Fox Business",
+   "date": "2026-12-31T22:50:03+00:00"
+  },
+  {
    "id": "-2w6FhfIEUo",
    "title": "'SHORT ANSWER IS YES': Retired general drops huge 2027 Iran prediction",
    "ch": "Fox Business",
-   "date": "2026-12-31T21:11:30+00:00"
+   "date": "2026-12-31T22:52:17+00:00"
   },
   {
    "id": "If-zCUwZDTk",
    "title": "'Bill Clinton in Kentucky Blue': Todd Piro drops blunt warning over 2028 contender",
    "ch": "Fox Business",
-   "date": "2026-12-31T19:37:42+00:00"
+   "date": "2026-12-31T23:36:50+00:00"
   },
   {
    "id": "uO2tR1prLsc",
@@ -1585,24 +1598,6 @@
    "title": "NEW WHITE HOUSE GAME PLAN: Incoming communications director outlines 2027 strategy",
    "ch": "Fox Business",
    "date": "2026-12-31T11:23:49+00:00"
-  },
-  {
-   "id": "pu8IYGwuVKQ",
-   "title": "Trump TARGETS cartels at US southern border: ‘We want drugs OUT of our country’",
-   "ch": "Fox Business",
-   "date": "2026-12-31T10:19:25+00:00"
-  },
-  {
-   "id": "TAXme6Ch6l8",
-   "title": "WSJ columnist: Cuba's regime is embroiled in a 'family feud'",
-   "ch": "Fox Business",
-   "date": "2026-12-31T09:33:07+00:00"
-  },
-  {
-   "id": "hO0K980VT7Y",
-   "title": "Inflation story is reaching a ‘TURNING POINT,’ expert says",
-   "ch": "Fox Business",
-   "date": "2026-12-31T07:55:49+00:00"
   }
  ]
 }
