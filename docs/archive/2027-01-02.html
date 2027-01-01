@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A2240">
+<title>1월 2일 The Hill Briefing</title>
+<meta property="og:type" content="article">
+<meta property="og:title" content="1월 2일 The Hill Briefing">
+<meta property="og:description" content="브리치즈 리스테리아 오염, 2명 입원 · 성인 홍역 백신 접종 권고 확산 · 쿠바 드론 개발, 정보당국 의회 보고">
+<meta property="og:url" content="https://louismoon1975.github.io/thehill-newsletter/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="1월 2일 The Hill Briefing">
+<meta name="twitter:description" content="브리치즈 리스테리아 오염, 2명 입원 · 성인 홍역 백신 접종 권고 확산 · 쿠바 드론 개발, 정보당국 의회 보고">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css" rel="stylesheet">
+<style>
+  :root { --navy: #0A2240; --red: #CC0000; --ink: #14202E; --mute: #57657A; --line: #E3E6EB; --soft: #F4F6F9; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); font-family: "SUIT Variable", SUIT, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+
+  .band { position: relative; display: flex; align-items: center; gap: 10px; background: var(--navy); padding: 10px 8px 13px 18px; box-shadow: inset 0 -3px var(--red); }
+  .band .bg { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% - 3px); object-fit: cover; object-position: center 45%; opacity: 0.15; pointer-events: none; }
+  .band .in { position: relative; flex: 1; min-width: 0; }
+  .band h1 { font-size: 22px; line-height: 1.2; margin: 0 0 2px; color: #fff; }
+  .brand { font-family: 'Roboto Slab', Georgia, serif; font-weight: 900; letter-spacing: -0.01em; }
+  .briefing { font-family: 'Roboto Slab', Georgia, serif; font-weight: 500; font-size: 0.8em; opacity: 0.92; }
+  .band .dt { font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,0.75); margin-left: 9px; white-space: nowrap; }
+  .band p { margin: 0; font-size: 12.5px; letter-spacing: 0.01em; color: rgba(255,255,255,0.8); }
+  html[lang=en] body { font-family: "IBM Plex Sans", "SUIT Variable", SUIT, -apple-system, sans-serif; }
+  html[lang=en] .sheet .bd > p { line-height: 1.55; }
+  .cal { position: relative; flex-shrink: 0; width: 40px; height: 40px; display: grid; place-items: center; border: none; border-radius: 8px; background: rgba(255,255,255,0.16); color: #fff; cursor: pointer; }
+  .cal svg { width: 25px; height: 25px; }
+  .cal:hover, .cal[aria-expanded=true] { background: rgba(255,255,255,0.3); }
+  .share-wrap { position: relative; flex-shrink: 0; }
+  .share-btn { width: 40px; height: 40px; padding: 3px; border: none; border-radius: 8px; overflow: hidden; cursor: pointer; background: rgba(255,255,255,0.85); }
+  .share-btn img { width: 100%; height: 100%; object-fit: cover; border-radius: 5px; display: block; }
+  .ar { border-bottom: 1px solid var(--line); }
+  .calbox { max-width: 340px; margin: 0 auto; padding: 10px 18px 16px; }
+  .calhd { display: flex; align-items: center; justify-content: space-between; font-size: 14px; font-weight: 800; color: var(--navy); }
+  .calhd button { width: 40px; height: 40px; border: none; background: none; font-size: 20px; color: var(--navy); cursor: pointer; }
+  .calhd button:disabled { visibility: hidden; }
+  .calg { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-size: 13.5px; }
+  .calg b { font-size: 11.5px; font-weight: 600; color: var(--mute); padding: 4px 0; }
+  .calg span, .calg a { padding: 7px 0; color: #B9BFC8; }
+  .calg a { color: var(--navy); font-weight: 700; border-radius: 4px; }
+  .calg a:hover { background: var(--soft); }
+  .calg a.cur { background: var(--navy); color: #fff; }
+  .share-menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; background: #fff; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); padding: 6px; min-width: 160px; }
+  .share-menu button { display: flex; align-items: center; gap: 10px; width: 100%; border: none; background: none; padding: 9px 10px; border-radius: 6px; cursor: pointer; font: inherit; font-size: 13px; color: var(--ink); text-align: left; }
+  .share-menu button:hover { background: var(--soft); }
+  .share-menu .dot { width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: #fff; }
+  .share-menu .dot.telegram { background: #29a9eb; }
+  .share-menu .dot.zalo { background: #0068ff; }
+  .share-menu .dot.copy { background: #6b7280; }
+  .share-menu .dot.native { background: var(--navy); }
+
+  .content { max-width: 1120px; margin: 0 auto; padding: 18px 18px 36px; }
+  .credit { max-width: 1120px; margin: 0 auto; padding: 20px 18px 40px; border-top: 1px solid var(--line); text-align: center; font-size: 12.5px; color: var(--mute); }
+  .kw { display: inline-block; font-size: 12px; font-weight: 700; color: var(--red); letter-spacing: 0.02em; margin-bottom: 5px; }
+
+  .tl { display: flex; align-items: center; justify-content: space-between; margin: -2px 0 10px; }
+  .tl h2 { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--red); }
+  /* Drawstring(통역 앱) 상담 목업의 남색 세그먼트 버튼 */
+  .lang { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--navy); border-radius: 6px; overflow: hidden; }
+  .lang button { border: none; background: #fff; padding: 6px 12px; min-width: 44px; font: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; color: var(--navy); cursor: pointer; }
+  .lang button[aria-pressed=true] { background: var(--navy); color: #fff; }
+  .kw:empty { display: none; }
+  .brief { list-style: none; margin: 0 0 22px; padding: 0 0 16px; border-bottom: 1px solid var(--line); }
+  .brief li { position: relative; padding: 0 0 8px 16px; font-size: 15.5px; line-height: 1.5; font-weight: 600; }
+  .brief li:last-child { padding-bottom: 0; }
+  .brief li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; background: var(--red); }
+  .gh { font-size: 13px; font-weight: 800; letter-spacing: 0.08em; color: var(--navy); }
+
+  .top { display: block; margin-bottom: 28px; }
+  .top img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 12px; background: var(--soft); }
+  .top h2 { font-size: 23px; line-height: 1.32; font-weight: 800; color: var(--navy); margin: 0 0 8px; letter-spacing: -0.01em; }
+  .top p { font-size: 15.5px; line-height: 1.55; color: var(--mute); margin: 0 0 8px; }
+
+  .tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; background: #fff; margin: 0 -18px; padding: 0 18px; border-bottom: 1px solid var(--line); }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs a { flex-shrink: 0; font-size: 14.5px; font-weight: 700; color: var(--mute); padding: 12px 0 9px; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .tabs a:hover { color: var(--navy); }
+  .tabs a.on { color: var(--navy); border-bottom-color: var(--red); }
+
+  .group { scroll-margin-top: 58px; padding-top: 18px; }
+  .gh { border-top: 2px solid var(--navy); padding-top: 10px; margin: 0; }
+  .row { display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .row .txt { flex: 1; min-width: 0; }
+  .row h3 { font-size: 17px; line-height: 1.38; font-weight: 700; color: var(--navy); margin: 0 0 4px; }
+  .row p { font-size: 14px; line-height: 1.5; color: var(--mute); margin: 0; }
+  .row img { width: 76px; height: 76px; object-fit: cover; border-radius: 4px; flex-shrink: 0; background: var(--soft); }
+  .row:hover h3, .top:hover h2 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+  .sheet { position: fixed; inset: 0; z-index: 50; }
+  .sheet .back { position: absolute; inset: 0; background: rgba(10,34,64,0.45); opacity: 0; transition: opacity .3s; }
+  .sheet .card { position: absolute; left: 0; right: 0; bottom: 0; max-height: 88dvh; overflow-y: auto; overscroll-behavior: contain; background: #fff; border-radius: 16px 16px 0 0; transform: translateY(100%); transition: transform .34s cubic-bezier(.2,.8,.2,1); }
+  .sheet.on .back { opacity: 1; }
+  .sheet.on .card { transform: none; }
+  .sheet .hd { position: sticky; top: 0; z-index: 1; background: var(--soft); border-bottom: 1px solid var(--line); padding: 22px 52px 14px 20px; touch-action: none; }
+  .sheet .grab { position: absolute; top: 8px; left: 50%; width: 40px; height: 4px; margin-left: -20px; border-radius: 2px; background: #C5CBD3; }
+  .sheet .hd h2 { font-size: 20px; line-height: 1.35; font-weight: 800; color: var(--navy); margin: 0; }
+  .sheet .x { position: absolute; top: 14px; right: 10px; width: 40px; height: 40px; border: none; background: none; font-size: 18px; color: var(--mute); cursor: pointer; }
+  .sheet .bd { padding: 18px 20px 28px; }
+  .sheet .bd > p { font-size: 16px; line-height: 1.75; margin: 0 0 20px; }
+  .src { display: flex; gap: 12px; align-items: center; border-top: 1px solid var(--line); padding-top: 16px; }
+  .src img { width: 64px; height: 64px; object-fit: cover; border-radius: 4px; flex-shrink: 0; }
+  .src p { font-size: 13px; font-weight: 600; color: var(--mute); margin: 0 0 4px; line-height: 1.4; }
+  .src span { font-size: 14px; font-weight: 700; color: var(--red); }
+
+  @media (min-width: 900px) {
+    .band { padding: 12px max(16px, calc((100% - 1088px) / 2)) 15px max(24px, calc((100% - 1072px) / 2)); }
+    .band h1 { font-size: 26px; }
+    .calbox { margin-right: max(8px, calc((100% - 1088px) / 2)); }
+    .content { padding: 28px 24px 48px; }
+    .brief li { font-size: 16.5px; }
+    .top { display: flex; gap: 32px; align-items: center; }
+    .top img { width: 56%; flex-shrink: 0; margin: 0; aspect-ratio: 16 / 10; }
+    .top h2 { font-size: 28px; }
+    .tabs { margin: 0; padding: 0; }
+    .list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+    .sheet .card { left: 50%; right: auto; width: 680px; margin-left: -340px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .sheet .back, .sheet .card { transition: none; } }
+</style>
+</head>
+<body>
+  <header class="band">
+    <img class="bg" src="https://commons.wikimedia.org/wiki/Special:FilePath/White_House.jpg" alt="">
+    <div class="in">
+      <h1><span class="brand">The Hill</span> <span class="briefing">Briefing</span><span class="dt" data-en="Sat, Jan 2">1.2 토</span></h1>
+      <p>U.S. politics, every morning</p>
+    </div>
+    <button class="cal" id="cal" type="button" aria-label="지난 브리핑" aria-expanded="false" aria-controls="ar"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="7" width="22" height="20" rx="2.5"/><path d="M5 12.5h22M11 4.5v5M21 4.5v5M10 17h2.5M15 17h2.5M20 17h2.5M10 21.5h2.5M15 21.5h2.5"/></svg></button>
+    <div class="share-wrap">
+      <button id="share-btn" class="share-btn" type="button" aria-label="이 페이지 공유하기" title="공유하기">
+        <img id="share-btn-img" src="https://louismoon1975.github.io/thehill-newsletter/assets/share.gif" alt="공유">
+      </button>
+      <div id="share-menu" class="share-menu" hidden>
+        <button type="button" data-action="telegram"><span class="dot telegram">T</span>Telegram</button>
+        <button type="button" data-action="zalo"><span class="dot zalo">Z</span>Zalo</button>
+        <button type="button" data-action="copy"><span class="dot copy">🔗</span><span data-en="Copy link">링크 복사</span></button>
+        <button type="button" data-action="native"><span class="dot native">…</span><span data-en="More options">다른 방법으로 공유</span></button>
+      </div>
+    </div>
+  </header>
+  <div class="ar" id="ar" hidden><div class="calbox" id="calbox"></div></div>
+  <main class="content">
+    <div class="tl"><h2>Today's Top Lines</h2><div class="lang" role="group" aria-label="언어"><button type="button" data-l="ko" aria-pressed="true">KO</button><button type="button" data-l="en" aria-pressed="false">EN</button></div></div>
+    <ul class="brief"><li data-en="Trump is leaning into a bipartisan message as he braces for a Democratic-controlled Congress in the new year.">트럼프 대통령이 새해 들어 민주당과의 협치 가능성을 거듭 띄우며 여소야대 정국에 대비하는 모양새다.</li><li data-en="U.S.-China tensions are heating up early in 2027 over Washington&#39;s ban on Chinese car imports.">미·중 갈등은 중국산 차량 수입 금지를 둘러싸고 새해 벽두부터 격화되고 있다.</li><li data-en="Intelligence officials briefed Congress on Cuba&#39;s drone program amid continued fallout from last week&#39;s U.S. strikes.">정보당국은 쿠바의 드론 개발 실태를 의회에 보고하며 군사적 긴장 관리에 나섰다.</li></ul>
+    <a class="top" href="https://thehill.com/policy/healthcare/6311467-california-brie-listeria-outbreak/" data-i="0">
+      <img src="https://thehill.com/wp-content/uploads/sites/2/2027/01/PointReyesBrieCheese.png?w=690" alt="">
+      <div>
+        <span class="kw" data-en="Economy">경제</span>
+        <h2 data-en="2 hospitalized in listeria outbreak linked to recalled cheeses: What to know">브리치즈 리스테리아 오염, 2명 입원</h2>
+        <p data-en="A California cheese company voluntarily recalled soft-ripened cheese after samples tested positive for listeria.">캘리포니아의 한 치즈업체가 리스테리아균 검출로 숙성 연성치즈를 자발 회수했다.</p>
+      </div>
+    </a>
+    <nav class="tabs" aria-label="섹션"><a href="#s-0" data-en="White House">백악관</a><a href="#s-1" data-en="World &amp; Security">외교·안보</a><a href="#s-2" data-en="Economy">경제</a><a href="#s-3" data-en="Elections">선거</a></nav>
+    <section class="group" id="s-0">
+      <h2 class="gh" data-en="White House">백악관</h2>
+      <div class="list">
+        <a class="row" href="https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination/" data-i="1">
+          <div class="txt"><h3 data-en="Should adults get measles vaccine? Experts say yes for some amid outbreaks">성인 홍역 백신 접종 권고 확산</h3><p data-en="The CDC is urging adults born in or after 1957 to confirm their measles vaccination status as cases rise nationwide.">CDC는 홍역 환자 증가에 따라 1957년 이후 출생자에게 접종 여부 확인을 권고했다.</p></div>
+          <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/Measles_Davis_AP_MattRourke.jpg?w=900" alt="" loading="lazy">
+        </a>
+        <a class="row" href="https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/" data-i="5">
+          <div class="txt"><span class="kw" data-en="U.S.-China">대중관계</span><h3 data-en="Trump signs legislation banning Chinese cars through 2042">트럼프, 中차량 수입 2042년까지 금지</h3><p data-en="Congress passed the measure with bipartisan support, citing protection of the U.S. auto industry and national security.">미 의회는 자국 자동차산업 보호와 국가안보를 이유로 이 법안을 초당적으로 통과시켰다.</p></div>
+          
+        </a>
+        <a class="row" href="https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/" data-i="7">
+          <div class="txt"><span class="kw" data-en="Trump">트럼프</span><h3 data-en="Live updates: Trump strikes bipartisan tone in New Year&#39;s messages">트럼프, 새해 메시지서 초당적 협력 강조</h3><p data-en="Trump said &quot;records will be broken&quot; in 2027 if Republicans and Democrats can unify.">트럼프 대통령은 &#39;기록이 깨질 것&#39;이라며 초당적 협력을 촉구했다.</p></div>
+          
+        </a>
+        <a class="row" href="https://thehill.com/homenews/administration/6311443-donald-trump-democrats-2027/" data-i="9">
+          <div class="txt"><span class="kw" data-en="Trump">트럼프</span><h3 data-en="Trump raises &#39;real possibility&#39; of &#39;working&#39; with Democrats in 2027">트럼프 &#39;민주당과 협력 가능성 있다&#39;</h3><p data-en="Trump suggested a real chance of working with Democrats even as they prepare sweeping oversight of his administration.">트럼프 대통령이 민주당의 대대적 감독 국면 속에서도 협치 가능성을 시사했다.</p></div>
+          
+        </a>
+      </div>
+    </section>
+    <section class="group" id="s-1">
+      <h2 class="gh" data-en="World &amp; Security">외교·안보</h2>
+      <div class="list">
+        <a class="row" href="https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/" data-i="2">
+          <div class="txt"><h3 data-en="Cuba started drone development as early as 2022, intel officials tell lawmakers">쿠바 드론 개발, 정보당국 의회 보고</h3><p data-en="Intelligence officials told lawmakers Cuba has been developing drones domestically since as early as 2022.">정보당국은 쿠바가 2022년부터 드론을 자체 개발해왔다고 의회에 보고했다.</p></div>
+          <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/Drones_122826_Timotija_AP_Alex-Brandon.jpg?w=900" alt="" loading="lazy">
+        </a>
+      </div>
+    </section>
+    <section class="group" id="s-2">
+      <h2 class="gh" data-en="Economy">경제</h2>
+      <div class="list">
+        <a class="row" href="https://thehill.com/policy/technology/6310070-ai-industry-faces-trust-battle/" data-i="3">
+          <div class="txt"><h3 data-en="AI industry stares down PR crisis in 2027">AI업계, 2027년 신뢰 위기 직면</h3><p data-en="A string of AI-related cybersecurity incidents and data center protests have shaken public trust in the industry.">AI 해킹 사고와 데이터센터 반대 시위가 업계 신뢰를 흔들고 있다.</p></div>
+          <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/AI-industry_Nazzaro_Illo_CJ-Adobe.png?w=900" alt="" loading="lazy">
+        </a>
+        <a class="row" href="https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/" data-i="4">
+          <div class="txt"><span class="kw" data-en="U.S.-China">대중관계</span><h3 data-en="China threatens countermeasures after Trump signs car import ban">중국, 미국 차량 수입금지에 보복 시사</h3><p data-en="China pushed back after President Trump signed a law banning Chinese car imports for 15 years.">트럼프 대통령이 중국산 차량 15년 수입 금지 법안에 서명하자 중국이 반발했다.</p></div>
+          
+        </a>
+        <a class="row" href="https://thehill.com/homenews/state-watch/6312037-california-opts-trump-federal-education-credits/" data-i="6">
+          <div class="txt"><span class="kw" data-en="Scott Bessent">스캇 베센트</span><h3 data-en="Newsom opts California schools into federal program dividing Democrats">뉴섬, 연방 교육세액공제 참여 결정</h3><p data-en="Gov. Newsom notified Treasury Secretary Scott Bessent in a letter that California will join the federal tax-credit program.">뉴섬 주지사는 베센트 재무장관에게 서한을 보내 연방 세액공제 프로그램 참여를 통보했다.</p></div>
+          
+        </a>
+      </div>
+    </section>
+    <section class="group" id="s-3">
+      <h2 class="gh" data-en="Elections">선거</h2>
+      <div class="list">
+        <a class="row" href="https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6296416-2027-predictions-ai-trump-iran-2028-presidential-election-discussion/" data-i="8">
+          <div class="txt"><span class="kw" data-en="Trump">트럼프</span><h3 data-en="Predictions for 2027: AI, presidential race, Trump and Iran">더힐 칼럼니스트, 2027년 정치 전망 제시</h3><p data-en="The Hill&#39;s Bill Sammon and Chris Stirewalt offered predictions on AI, the Iran war and the 2028 race.">더힐의 빌 새먼과 크리스 스타어월트가 AI와 이란전, 2028 대선 등을 전망했다.</p></div>
+          <img src="https://thehill.com/wp-content/uploads/sites/2/2026/12/HOG-FULL-1-1-e1797942511897.jpg?w=900" alt="" loading="lazy">
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="credit">Curated by Louis · © 2027</footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('share-btn'), img = document.getElementById('share-btn-img'), menu = document.getElementById('share-menu');
+      var gif = 'https://louismoon1975.github.io/thehill-newsletter/assets/share.gif', still = null, busy = false;
+      var l = new Image(); l.crossOrigin = 'anonymous';
+      l.onload = function () {
+        try { var c = document.createElement('canvas'); c.width = l.naturalWidth; c.height = l.naturalHeight; c.getContext('2d').drawImage(l, 0, 0); still = c.toDataURL(); if (!busy) img.src = still; } catch (e) {}
+      };
+      l.src = gif;
+      function dance(on) { busy = on; img.src = on || !still ? gif : still; }
+      btn.addEventListener('mouseenter', function () { if (!busy) img.src = gif; });
+      btn.addEventListener('mouseleave', function () { if (!busy && still) img.src = still; });
+      function share() {
+        dance(true);
+        var url = location.href;
+        var p = navigator.share ? navigator.share({ title: document.title, url: url })
+          : navigator.clipboard ? navigator.clipboard.writeText(url).then(function () { btn.title = '링크 복사됨!'; return new Promise(function (r) { setTimeout(r, 1500); }); })
+          : Promise.resolve();
+        p.catch(function () {}).then(function () { btn.title = '공유하기'; dance(false); });
+      }
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (matchMedia('(max-width: 640px)').matches) return share();
+        menu.hidden = !menu.hidden; dance(!menu.hidden);
+      });
+      document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) { menu.hidden = true; dance(false); } });
+      menu.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-action]'); if (!b) return;
+        e.stopPropagation(); menu.hidden = true;
+        var url = location.href, a = b.dataset.action;
+        if (a === 'telegram') window.open('https://t.me/share/url?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(document.title), '_blank');
+        else if (a === 'zalo') window.open('https://zalo.me/share?u=' + encodeURIComponent(url), '_blank');
+        else if (a === 'native') return share();
+        else if (navigator.clipboard) navigator.clipboard.writeText(url);
+        setTimeout(function () { dance(false); }, 1500);
+      });
+
+      var A = ["2027-01-02","2027-01-01","2026-12-31","2026-12-30","2026-12-29","2026-12-28","2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-20","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-15","2026-12-14","2026-12-13","2026-12-12","2026-12-11","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-02","2026-12-01","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-08","2026-11-07","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-11-01","2026-10-31","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-25","2026-10-24","2026-10-23","2026-10-22","2026-10-21","2026-10-20","2026-10-19","2026-10-18","2026-10-17","2026-10-16","2026-10-15","2026-10-14","2026-10-13","2026-10-12","2026-10-11","2026-10-10","2026-10-09","2026-10-08","2026-10-07","2026-10-06","2026-10-05","2026-10-04"], cur = '2027-01-02', base = 'https://louismoon1975.github.io/thehill-newsletter/archive/';
+      var cal = document.getElementById('cal'), ar = document.getElementById('ar'), box = document.getElementById('calbox');
+      var have = {}; A.forEach(function (d) { have[d] = 1; });
+      var months = A.map(function (d) { return d.slice(0, 7); }).filter(function (m, i, a) { return a.indexOf(m) === i; }).sort().reverse();
+      var mi = 0;
+      function draw() {
+        var ym = months[mi], y = +ym.slice(0, 4), m = +ym.slice(5, 7), first = new Date(y, m - 1, 1).getDay(), n = new Date(y, m, 0).getDate();
+        var h = '<div class="calhd"><button type="button" data-d="1" aria-label="이전 달"' + (mi < months.length - 1 ? '' : ' disabled') + '>‹</button>' + (window.LANG === 'en' ? new Date(y, m - 1, 1).toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : y + '년 ' + m + '월') + '<button type="button" data-d="-1" aria-label="다음 달"' + (mi > 0 ? '' : ' disabled') + '>›</button></div><div class="calg">';
+        (window.LANG === 'en' ? 'SMTWTFS' : '일월화수목금토').split('').forEach(function (w) { h += '<b>' + w + '</b>'; });
+        for (var i = 0; i < first; i++) h += '<span></span>';
+        for (var d = 1; d <= n; d++) {
+          var iso = ym + '-' + (d < 10 ? '0' : '') + d;
+          h += have[iso] ? '<a href="' + base + iso + '.html"' + (iso === cur ? ' class="cur" aria-current="date"' : '') + '>' + d + '</a>' : '<span>' + d + '</span>';
+        }
+        box.innerHTML = h + '</div>';
+      }
+      box.addEventListener('click', function (e) { var b = e.target.closest('button[data-d]'); if (b) { mi += +b.dataset.d; draw(); } });
+      cal.addEventListener('click', function () {
+        var on = ar.hidden;
+        if (on && months.length) { mi = Math.max(0, months.indexOf(cur.slice(0, 7))); draw(); }
+        ar.hidden = !on; cal.setAttribute('aria-expanded', on);
+      });
+
+      var tabs = [].slice.call(document.querySelectorAll('.tabs a'));
+      if (tabs.length && window.IntersectionObserver) {
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) tabs.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); }); });
+        }, { rootMargin: '-60px 0px -60% 0px' });
+        tabs.forEach(function (a) { var g = document.querySelector(a.getAttribute('href')); if (g) io.observe(g); });
+      }
+    })();
+  </script>
+  <div id="sheet" class="sheet" hidden>
+    <div class="back"></div>
+    <div class="card" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+      <div class="hd"><span class="grab"></span><span class="kw" id="sh-k"></span><h2 id="sh-t"></h2><button class="x" type="button" aria-label="닫기">✕</button></div>
+      <div class="bd">
+        <p id="sh-s"></p>
+        <a class="src" id="sh-u" target="_blank" rel="noopener"><img id="sh-m" alt=""><div><p id="sh-e"></p><span data-en="Read the original →">원문 기사 보기 →</span></div></a>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var D = [{"t":"브리치즈 리스테리아 오염, 2명 입원","s":"캘리포니아의 한 치즈업체가 소프트 치즈 제품을 자발적으로 회수했다. 검체 2건에서 리스테리아균이 검출된 데 따른 조치다. 이번 오염과 관련해 2명이 입원했다.","e":"2 hospitalized in listeria outbreak linked to recalled cheeses: What to know","u":"https://thehill.com/policy/healthcare/6311467-california-brie-listeria-outbreak/","m":"https://thehill.com/wp-content/uploads/sites/2/2027/01/PointReyesBrieCheese.png?w=690","k":"경제","se":"A California-based cheese company has voluntarily recalled its soft-ripened cheese products after two samples tested positive for Listeria monocytogenes. The recall comes amid a broader listeria outbreak linked to the cheese. Two people have been hospitalized in connection with the contamination.","ke":"Economy"},{"t":"성인 홍역 백신 접종 권고 확산","s":"미국에서 홍역 환자가 늘면서 성인 백신 접종이 새롭게 조명받고 있다. 질병통제예방센터(CDC)는 1957년 이후 출생자 가운데 접종 여부가 불확실한 사람에게 백신을 맞을 것을 권고했다. 다만 당국은 여전히 젊은 층의 접종 공백을 메우는 데 주력하고 있다고 설명했다.","e":"Should adults get measles vaccine? Experts say yes for some amid outbreaks","u":"https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/Measles_Davis_AP_MattRourke.jpg?w=900","k":"백악관","se":"Measles cases are climbing across the United States, renewing attention on adult vaccination. The Centers for Disease Control and Prevention is recommending that adults born in or after 1957 who are unsure of their vaccination history get immunized. Officials noted that closing vaccination gaps among younger populations remains their central focus.","ke":"White House"},{"t":"쿠바 드론 개발, 정보당국 의회 보고","s":"미 정보당국이 쿠바의 드론 개발 실태를 의회에 보고했다. 쿠바는 이르면 2022년부터 드론을 자체 생산해왔다. 무인 수상정과 무인 잠수정, 무인기까지 개발 범위가 넓고, 1년 넘게 시험도 진행됐다. 일부 기종은 일회성 공격용으로 개조할 수 있는 것으로 알려졌다.","e":"Cuba started drone development as early as 2022, intel officials tell lawmakers","u":"https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/Drones_122826_Timotija_AP_Alex-Brandon.jpg?w=900","k":"외교·안보","se":"U.S. intelligence officials briefed Congress on Cuba's drone program. They said Cuba has been producing drones domestically since as early as 2022, with testing underway for more than a year. The program spans unmanned surface vessels, underwater vehicles and aerial drones. Officials told lawmakers some of the unmanned aerial systems could be modified for one-way attack use.","ke":"World & Security"},{"t":"AI업계, 2027년 신뢰 위기 직면","s":"AI 업계가 2027년에도 신뢰 회복이라는 숙제를 안고 새해를 맞았다. 지난해 AI 연루 사이버 공격이 잇따르고 데이터센터 건설에 반대하는 시위까지 번지면서다. 실리콘밸리를 넘어 일반 대중과 정책 입안자들 사이에서도 우려가 커졌다.","e":"AI industry stares down PR crisis in 2027","u":"https://thehill.com/policy/technology/6310070-ai-industry-faces-trust-battle/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/AI-industry_Nazzaro_Illo_CJ-Adobe.png?w=900","k":"경제","se":"The AI industry enters 2027 still working to rebuild public trust after a turbulent year. A string of AI-linked cybersecurity incidents and protests against data center construction fueled concern through 2026. Those worries spread beyond Silicon Valley to the wider public and policymakers.","ke":"Economy"},{"t":"중국, 미국 차량 수입금지에 보복 시사","s":"트럼프 대통령이 중국산 차량의 수입과 제조, 판매를 15년간 금지하는 법안에 서명하자 중국이 즉각 반발했다. 중국 상무부 대변인은 이번 조치를 일방주의이자 보호무역주의라고 비판했다. 세계무역기구(WTO)의 기본 원칙을 어긴 처사라는 주장도 내놨다. 중국 정부는 대응 조치에 나설 계획이라고 밝혔다.","e":"China threatens countermeasures after Trump signs car import ban","u":"https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/09/6ab555623d6542.71130144-e1798833553791.jpeg?w=900","k":"경제 · 대중관계","se":"President Trump signed legislation banning the import, manufacture and sale of Chinese-made cars for 15 years, and China quickly pushed back. A spokesperson for China's Commerce Ministry called the measure an act of unilateralism and protectionism. The spokesperson argued it violates core World Trade Organization principles. Beijing said it plans to take countermeasures in response.","ke":"Economy · U.S.-China"},{"t":"트럼프, 中차량 수입 2042년까지 금지","s":"트럼프 대통령이 중국산 차량의 수입과 제조, 판매를 2042년까지 금지하는 법안에 서명했다. '커넥티드 비히클 보안법'으로 불리는 이 법안은 이달 초 의회를 초당적으로 통과했다. 미국 자동차산업 보호와 국가안보가 입법 취지로 제시됐다.","e":"Trump signs legislation banning Chinese cars through 2042","u":"https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/6b34187719c6a5.43981662-e1798736051514.jpeg?w=900","k":"백악관 · 대중관계","se":"President Trump signed legislation banning the import, manufacture and sale of Chinese-made vehicles through at least 2042. The Connected Vehicle Security Act of 2026 passed Congress with bipartisan support earlier this month. Lawmakers cited protecting the U.S. auto industry and national security as the rationale for the bill.","ke":"White House · U.S.-China"},{"t":"뉴섬, 연방 교육세액공제 참여 결정","s":"개빈 뉴섬 캘리포니아 주지사가 연방 교육 세액공제 프로그램에 캘리포니아를 참여시키기로 했다. 뉴섬은 목요일 스콧 베센트 재무장관에게 보낸 서한에서 이런 방침을 밝혔다. 해당 프로그램은 트럼프 대통령이 추진해온 교육 바우처 정책을 뒷받침한다. 민주당 내부에서는 이 결정을 둘러싸고 논쟁이 일고 있다.","e":"Newsom opts California schools into federal program dividing Democrats","u":"https://thehill.com/homenews/state-watch/6312037-california-opts-trump-federal-education-credits/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/10/NewsomVsTrump_Parnes_AP_JeffChiu.jpeg?w=900","k":"경제 · 스캇 베센트","se":"California Gov. Gavin Newsom has opted the state into a federal education tax-credit program. Newsom notified Treasury Secretary Scott Bessent of the decision in a letter sent Thursday. The program supports President Trump's school-choice agenda. The move has proven controversial within the Democratic Party.","ke":"Economy · Scott Bessent"},{"t":"트럼프, 새해 메시지서 초당적 협력 강조","s":"트럼프 대통령이 새해 메시지에서 초당적 협력을 거듭 강조했다. 그는 마러라고에서 연 신년 행사에서 '공화당과 민주당이 뭉치면 2027년 기록이 깨질 것'이라고 말했다. 이 발언은 민주당이 상·하원을 모두 장악하기 며칠 앞두고 나왔다. 트럼프는 집권 2기 남은 2년 동안 초당적 성과를 낼 가능성도 내비쳤다.","e":"Live updates: Trump strikes bipartisan tone in New Year's messages","u":"https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/","m":"https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27001085876056-e1798824926951.jpg?w=900","k":"백악관 · 트럼프","se":"President Trump struck a bipartisan tone in his New Year's message. At a New Year's Eve event at Mar-a-Lago, he said \"records will be broken\" in 2027 if Republicans and Democrats unify. The remark came just days before Democrats take control of both chambers of Congress. Trump also raised the possibility of bipartisan accomplishments over the final two years of his second term.","ke":"White House · Trump"},{"t":"더힐 칼럼니스트, 2027년 정치 전망 제시","s":"더힐이 새해 첫날 특별판 '홀 호그 폴리틱스'를 통해 2027년 정치 전망을 내놨다. 더힐의 빌 새먼 수석부사장과 크리스 스타어월트 정치 에디터가 진행을 맡았다. 두 사람은 인공지능이 몰고 올 혼란과 정부 셧다운 가능성, 트럼프 대통령의 지지율을 짚었다. 현재 진행 중인 이란전과 새롭게 떠오르는 2028년 대선 구도도 논의 대상에 올랐다.","e":"Predictions for 2027: AI, presidential race, Trump and Iran","u":"https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6296416-2027-predictions-ai-trump-iran-2028-presidential-election-discussion/","m":"https://thehill.com/wp-content/uploads/sites/2/2026/12/HOG-FULL-1-1-e1797942511897.jpg?w=900","k":"선거 · 트럼프","se":"The Hill published 2027 political predictions in a special New Year's Day edition of its \"Whole Hog Politics\" briefing. The Hill's senior vice president of editorial content, Bill Sammon, and political editor Chris Stirewalt led the discussion. They addressed potential disruptions from artificial intelligence, the possibility of a government shutdown, and President Trump's approval rating. They also discussed the ongoing Iran war and the emerging 2028 presidential race.","ke":"Elections · Trump"},{"t":"트럼프 '민주당과 협력 가능성 있다'","s":"트럼프 대통령이 2027년 민주당과 협력할 가능성을 내비쳤다. 그는 목요일 밤 '민주당 쪽에서 모든 것을 거부권으로 막기보다 다른 선택을 할 가능성이 꽤 크다고 본다'고 말했다. 민주당은 새 의회에서 다수당이 되는 즉시 행정부를 전방위로 감독할 것으로 보인다.","e":"Trump raises 'real possibility' of 'working' with Democrats in 2027","u":"https://thehill.com/homenews/administration/6311443-donald-trump-democrats-2027/","m":"https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27001079506171-e1798808322173.jpg?w=900","k":"백악관 · 트럼프","se":"President Trump suggested there is a real chance of working with Democrats in 2027. Speaking Thursday night, he said there's \"a very good chance\" Democrats will choose options other than vetoing everything once they take the majority. Democrats are expected to mount sweeping oversight of the administration as soon as they take control of the new Congress.","ke":"White House · Trump"}];
+      var sh = document.getElementById('sheet'), card = sh.querySelector('.card'), hd = sh.querySelector('.hd');
+      function $(id) { return document.getElementById(id); }
+      function open(i) {
+        var d = D[i];
+        var E = window.LANG === 'en'; $('sh-k').textContent = E ? d.ke : d.k; $('sh-t').textContent = E ? d.e : d.t; $('sh-s').textContent = E && d.se ? d.se : d.s; $('sh-e').textContent = E ? '' : d.e;
+        $('sh-u').href = d.u; $('sh-m').hidden = !d.m; if (d.m) $('sh-m').src = d.m;
+        sh.hidden = false; card.scrollTop = 0; card.style.transform = '';
+        document.documentElement.style.overflow = 'hidden';
+        requestAnimationFrame(function () { requestAnimationFrame(function () { sh.classList.add('on'); }); });
+        history.pushState({ sheet: 1 }, '');
+      }
+      function shut() {
+        if (sh.hidden) return;
+        sh.classList.remove('on'); card.style.transform = '';
+        document.documentElement.style.overflow = '';
+        setTimeout(function () { if (!sh.classList.contains('on')) sh.hidden = true; }, 340);
+      }
+      function close() { if (history.state && history.state.sheet) history.back(); else shut(); }
+      window.addEventListener('popstate', shut);
+      document.querySelectorAll('[data-i]').forEach(function (a) {
+        a.addEventListener('click', function (e) { e.preventDefault(); open(+a.dataset.i); });
+      });
+      sh.querySelector('.back').addEventListener('click', close);
+      sh.querySelector('.x').addEventListener('click', close);
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !sh.hidden) close(); });
+      var y0 = null, t0 = 0, dy = 0;
+      hd.addEventListener('pointerdown', function (e) { if (e.target.closest('.x')) return; y0 = e.clientY; t0 = Date.now(); dy = 0; card.style.transition = 'none'; hd.setPointerCapture(e.pointerId); });
+      hd.addEventListener('pointermove', function (e) { if (y0 === null) return; dy = Math.max(0, e.clientY - y0); card.style.transform = 'translateY(' + dy + 'px)'; });
+      function up() {
+        if (y0 === null) return;
+        y0 = null; card.style.transition = '';
+        if (dy > 90 || dy / (Date.now() - t0) > 0.6) close(); else card.style.transform = '';
+      }
+      hd.addEventListener('pointerup', up); hd.addEventListener('pointercancel', up);
+
+      var L = document.querySelector('.lang');
+      function setLang(l) {
+        window.LANG = l; document.documentElement.lang = l;
+        document.querySelectorAll('[data-en]').forEach(function (el) {
+          if (el.dataset.ko === undefined) el.dataset.ko = el.textContent;
+          el.textContent = l === 'en' ? el.dataset.en : el.dataset.ko;
+        });
+        L.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.l === l); });
+        try { localStorage.hillLang = l; } catch (e) {}
+      }
+      if (L) {
+        L.addEventListener('click', function (e) { var b = e.target.closest('button[data-l]'); if (b) setLang(b.dataset.l); });
+        try { if (localStorage.hillLang === 'en') setLang('en'); } catch (e) {}
+      }
+    })();
+  </script>
+</body>
+</html>
