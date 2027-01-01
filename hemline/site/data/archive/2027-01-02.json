@@ -1,0 +1,490 @@
+{
+  "date": "2027-01-02",
+  "dateline": "Saturday, Jan. 2, 2027",
+  "short": "Jan. 2",
+  "no": "",
+  "cand": [
+    {
+      "name": "Google",
+      "id": "google"
+    },
+    {
+      "name": "Anthropic",
+      "id": "anthropic"
+    },
+    {
+      "name": "OpenAI",
+      "id": "openai"
+    },
+    {
+      "name": "Meta",
+      "id": "meta"
+    }
+  ],
+  "more": [
+    {
+      "id": "x1",
+      "t": "Iran war tested crypto, but bitcoin and Dubai hubs recovered",
+      "d": "Bitcoin fell to about $63,000 after the Feb. 28 strikes and recovered to about $69,100 by the end of the following Monday; no conclusive shift from Dubai to Singapore or Hong Kong.",
+      "kt": "이란 전쟁이 시험한 암호화폐... 비트코인과 두바이 허브는 회복",
+      "kd": "2월 28일 공습 후 비트코인은 약 6만 3,000달러까지 떨어졌다가 그다음 월요일 마감까지 약 6만 9,100달러로 회복했습니다. 두바이에서 싱가포르나 홍콩으로 옮겨 갔다는 뚜렷한 증거는 없습니다.",
+      "src": "CNBC",
+      "date": "Dec. 29",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "g": [
+        "stocks",
+        "commodities"
+      ]
+    },
+    {
+      "id": "x2",
+      "t": "USTR says U.S. goods deficit with China hit 20-year low of $152.1 billion",
+      "d": "Greer's year-end review cites January-October figures and lists 2026 trade deals and Section 301 probes, including on forced labor and excess capacity.",
+      "kt": "USTR, 미국의 대중 상품 적자 20년래 최저 1,521억 달러 주장",
+      "kd": "그리어 대표의 연말 정리는 1~10월 수치를 인용했고, 2026년 무역협정과 강제노동·과잉설비 등에 대한 301조 조사를 열거했습니다.",
+      "src": "United States Trade Representative",
+      "date": "Dec. 31",
+      "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/year-two-trade-wins-president-trump-delivers-historic-trade-deals-and-results-american-farmers",
+      "g": [
+        "trade-deals",
+        "tariffs",
+        "greer",
+        "china"
+      ]
+    },
+    {
+      "id": "x3",
+      "t": "Meta's chief AI officer says AI could hollow out the economy, NYT reports",
+      "d": "Alexandr Wang later apologized for his language and said excerpts of his private remarks to startup founders were taken out of context.",
+      "kt": "메타 AI 총책임자 \"AI가 경제를 무너뜨릴 수 있다\"... NYT 보도",
+      "kd": "알렉산더 왕은 스타트업 창업자들에게 한 비공개 발언이 맥락에서 벗어나 발췌됐다고 주장하면서도 표현에 대해서는 사과했습니다.",
+      "src": "TechCrunch",
+      "date": "Dec. 30",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "g": [
+        "automation",
+        "ai-chips"
+      ]
+    }
+  ],
+  "today": [
+    {
+      "t": "U.S. raises Canadian auto tariff to 35%",
+      "id": "t1"
+    },
+    {
+      "t": "Trump signs ban on Chinese cars through 2042",
+      "id": "t2"
+    },
+    {
+      "t": "U.S. chip curbs on China become law Jan. 1",
+      "id": "b2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "markets",
+      "name": "Markets",
+      "items": [
+        {
+          "id": "m1",
+          "t": "Only 6 of 23 Indian textile IPOs of 2026 trade above listing price",
+          "d": "Indian textile and apparel firms raised nearly ₹2,000 crore in 2026 IPOs, but 17 of the 23 analysed were below listing prices on Dec. 17.",
+          "b": [
+            "Apparel Resources analysed 23 Indian textile and apparel IPOs of 2026, which raised nearly ₹2,000 crore in total. As of Dec. 17, 17 of them traded below their listing prices and only six were in positive territory.",
+            "Shreedhar Spinners was the clear exception, rising from ₹54.40 to ₹196, a gain of 260.29%. Sonaselection India and Vivekanand Cotspin gained more than 35%. Aastha Spintex fell from ₹130 to ₹21.80 and Vinod Texworld lost 76.60%.",
+            "Several losers posted higher FY26 revenue and profit yet still fell. The report says investors want growth turned into stronger profits and cash flow, healthy margins and controlled debt; revenue growth alone may not support a share price."
+          ],
+          "kt": "2026년 인도 섬유 IPO 23곳 중 공모가 웃도는 곳은 6곳뿐",
+          "kb": [
+            "어패럴 리소시스가 2026년 인도 섬유·의류 기업 IPO 23건을 분석했습니다. 이들 기업은 모두 약 2,000크로르 루피를 조달했습니다. 12월 17일 기준 17곳이 상장 가격 아래에서 거래되고 있었고, 웃도는 곳은 6곳뿐이었습니다.",
+            "슈리다르 스피너스는 54.40루피에서 196루피로 올라 260.29% 상승하며 유일하게 두드러졌습니다. 소나셀렉션 인디아와 비베카난드 콧스핀도 35% 넘게 올랐습니다. 아스타 스핀텍스는 130루피에서 21.80루피로, 비노드 텍스월드는 76.60% 떨어졌습니다.",
+            "일부 하락 종목은 FY26 매출과 이익이 늘었는데도 주가가 내렸습니다. 보고서는 투자자가 성장이 더 큰 이익과 현금흐름, 안정적인 마진, 부채 관리로 이어지기를 원한다며 매출 증가만으로는 주가를 떠받치기 어렵다고 분석했습니다."
+          ],
+          "src": "Apparel Resources",
+          "date": "Dec. 28",
+          "url": "https://apparelresources.com/business-news/manufacturing/23-textile-ipos-2026-17-trading-red/",
+          "g": [
+            "stocks",
+            "fiber-fabric",
+            "india"
+          ]
+        },
+        {
+          "id": "m2",
+          "t": "U.S. apparel spending flat in 2026 as resale market grows 22%",
+          "d": "Second-hand shopping led U.S. apparel growth for a second year; affluent households shifted toward value brands such as Quince and Uniqlo, a Consumer Edge report says.",
+          "b": [
+            "A Consumer Edge report says U.S. apparel spending was flat in 2026 while resale grew 22%, leading growth for a second straight year. Vinted went from a minimal U.S. presence in January to about a quarter of resale spending by year-end.",
+            "Resale excluding Vinted rose about 10%, helped by Depop, Poshmark and The RealReal, while established thrift stores such as Goodwill were unchanged. Households earning at least $150,000 moved toward value brands: Quince doubled its share of family apparel spending to about 7%, and Uniqlo gained nearly two points of fast-fashion share.",
+            "Consumer Edge's Michael Gunther said flat spending does not mean consumers are standing still, as they are redirecting dollars toward resale and value. For exporters, the data points to price-sensitive U.S. buyers heading into 2027."
+          ],
+          "kt": "2026년 미국 의류 지출 보합, 중고 시장은 22% 성장",
+          "kb": [
+            "컨슈머 엣지 보고서에 따르면 2026년 미국 의류 지출은 보합이었지만 중고 시장은 22% 성장해 2년 연속 성장을 이끌었습니다. 빈티드는 1월 미국에서 존재감이 미미했으나 연말에는 중고 지출의 약 4분의 1을 차지했습니다.",
+            "빈티드를 제외한 중고 지출은 약 10% 늘었고 뎁, 포시마크, 더리얼리얼이 기여했습니다. 굿윌 같은 기존 중고 매장은 변동이 없었습니다. 연소득 15만 달러 이상 가구는 가성비 브랜드로 옮겨 갔습니다. 퀸스는 가족 의류 지출 점유율이 두 배로 늘어 약 7%가 됐고 유니클로는 패스트패션 점유율이 2%포인트 가까이 올랐습니다.",
+            "컨슈머 엣지의 마이클 귄터는 지출이 보합이라고 해서 소비자가 가만히 있는 것은 아니며 중고와 가성비 쪽으로 돈을 옮기고 있다고 말했습니다. 수출업체에는 2027년 미국 바이어의 가격 민감도가 높을 것이라는 신호입니다."
+          ],
+          "src": "Just Style",
+          "date": "Dec. 22",
+          "url": "https://www.just-style.com/news/us-apparel-resale-spending/",
+          "g": [
+            "consumer-demand",
+            "brand-results",
+            "us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trade",
+      "name": "Trade",
+      "items": [
+        {
+          "id": "t1",
+          "t": "U.S. raises tariff on Canadian autos and parts to 35% from 25%",
+          "d": "Canada's Carney says the increase breaks the USMCA and Ottawa will consider a response; USMCA-qualifying goods are taxed only on their non-U.S. content.",
+          "b": [
+            "President Donald Trump on Thursday raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said. For goods that qualify for USMCA preferential treatment, the tariff applies only to the value of non-U.S. content.",
+            "A separate proclamation called Canada \"one of the worst abusers\" of U.S. trade policy and cited a U.S. trade deficit with Canada of $90 billion. Prime Minister Mark Carney said the move violates U.S. obligations under the USMCA and Canada would not hesitate to take appropriate action.",
+            "Industry officials had warned the increase could pressure the integrated North American auto industry and cost jobs. The White House said it takes effect within a week of the Commerce Department publishing details in the Federal Register."
+          ],
+          "kt": "미국, 캐나다산 자동차·부품 관세 25%에서 35%로 인상",
+          "kb": [
+            "트럼프 대통령은 목요일 캐나다산 승용차와 자동차 부품 관세를 25%에서 35%로 올렸다고 백악관이 밝혔습니다. USMCA 특혜 대상 제품에는 미국산이 아닌 부분의 가치에만 관세가 붙습니다.",
+            "별도 포고문은 캐나다를 미국 무역정책의 최악의 남용국 중 하나라고 부르며 대캐나다 무역적자가 900억 달러라고 밝혔습니다. 마크 카니 총리는 이번 조치가 USMCA상 미국의 의무를 위반한다며 적절한 대응을 주저하지 않겠다고 말했습니다.",
+            "업계는 이번 인상이 통합된 북미 자동차 산업에 부담을 주고 일자리를 줄일 수 있다고 경고해 왔습니다. 백악관은 상무부가 연방관보에 세부 내용을 게시한 뒤 일주일 안에 발효한다고 밝혔습니다."
+          ],
+          "src": "VnExpress International",
+          "date": "Dec. 31",
+          "url": "https://e.vnexpress.net/news/business/economy/us-raises-tariff-on-canadian-autos-to-35-from-25-5162538.html",
+          "g": [
+            "tariffs",
+            "trump",
+            "us"
+          ],
+          "v": {
+            "id": "oKM9Zb_zw7Y",
+            "title": "Trump raising Canadian auto tariffs to 35% from 25%"
+          }
+        },
+        {
+          "id": "t2",
+          "t": "Trump signs law banning Chinese cars from U.S. through at least 2042",
+          "d": "The Commerce Department can extend the ban indefinitely, and the prohibition on Chinese heavy-duty trucks and buses runs to 2032; Beijing calls it protectionist.",
+          "b": [
+            "President Donald Trump signed legislation on Wednesday banning Chinese cars through at least 2042, a White House official told Reuters. Commerce can extend the ban indefinitely, and the prohibitions on Chinese heavy-duty trucks and buses are extended to 2032.",
+            "China's foreign ministry called it a protectionist measure that weaponizes trade issues, and said China will safeguard its legitimate rights and interests. Beijing recently summoned General Motors and other automakers for talks on the ban, which the automakers support.",
+            "Supporters argue Chinese carmakers could win large U.S. market share and that the cars collect data from American drivers. Critics say the law keeps out low-cost, high-quality electric vehicles at a time when U.S. companies are dropping EV models."
+          ],
+          "kt": "트럼프, 중국산 자동차 2042년까지 이상 수입 금지법 서명",
+          "kb": [
+            "트럼프 대통령은 수요일 중국산 자동차를 최소 2042년까지 금지하는 법안에 서명했다고 백악관 관계자가 로이터에 밝혔습니다. 상무부는 금지를 무기한 연장할 수 있으며 중국산 대형 트럭과 버스 금지도 2032년까지 연장됩니다.",
+            "중국 외교부는 이번 조치가 무역 문제를 무기화하는 보호주의라며 정당한 권익을 지키겠다고 밝혔습니다. 베이징은 최근 제너럴모터스 등 자동차 업체를 불러 이번 금지를 논의했으며, 이들 업체는 금지를 지지하고 있습니다.",
+            "지지자들은 중국 자동차 업체가 미국 시장에서 큰 점유율을 차지할 수 있고 차량이 미국 운전자의 데이터를 수집한다고 주장합니다. 비판자들은 미국 기업이 전기차 모델을 줄이는 시점에 저가 전기차를 막는 법이라고 지적합니다."
+          ],
+          "src": "VnExpress International",
+          "date": "Dec. 31",
+          "url": "https://e.vnexpress.net/news/business/economy/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5162545.html",
+          "g": [
+            "tariffs",
+            "export-controls",
+            "trump",
+            "china"
+          ]
+        },
+        {
+          "id": "t3",
+          "t": "Ex-envoy Salazar: U.S. tariffs may push Mexico, Canada toward China",
+          "d": "Ken Salazar says tariff and USMCA uncertainty threatens North American competitiveness; the administration declined to commit to a 16-year extension.",
+          "b": [
+            "Former U.S. Ambassador to Mexico Ken Salazar warned that uncertainty over tariffs and trade agreements could drive Mexico and Canada toward closer ties with China. He spoke at a Dec. 22 webinar hosted by the United States Hispanic Business Council.",
+            "He noted the Trump administration declined to commit to a 16-year extension of the USMCA during its 2026 joint review. Annual reviews, he said, make it harder for companies to justify long-term capital investment, because businesses look for certainty over the longer term.",
+            "Salazar said the next six months will define the relationship for the next century. Mexico remains the largest U.S. trading partner, with bilateral commerce near $1 trillion a year. For apparel buyers weighing nearshoring, USMCA certainty remains unsettled."
+          ],
+          "kt": "살라사르 전 대사, 미국 관세가 멕시코·캐나다를 중국 쪽으로 밀 수 있다고 경고",
+          "kb": [
+            "켄 살라사르 전 주멕시코 미국 대사는 관세와 무역협정을 둘러싼 불확실성이 멕시코와 캐나다를 중국과 더 가깝게 만들 수 있다고 경고했습니다. 12월 22일 미국 히스패닉 비즈니스 협의회 웨비나에서 한 발언입니다.",
+            "그는 트럼프 행정부가 2026년 공동 검토에서 USMCA의 16년 연장을 확약하지 않았다고 짚었습니다. 매년 검토가 이뤄지면 기업이 장기 설비투자를 정당화하기 어렵다며, 기업은 장기적인 확실성을 원한다고 말했습니다.",
+            "살라사르는 앞으로 6개월이 향후 한 세기의 관계를 좌우할 것이라고 말했습니다. 멕시코는 여전히 미국 최대 교역국으로 양국 교역액이 연간 약 1조 달러에 이릅니다. 니어쇼어링을 검토하는 의류 바이어에게 USMCA의 확실성은 아직 불투명합니다."
+          ],
+          "src": "FreightWaves",
+          "date": "Dec. 27",
+          "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
+          "g": [
+            "trade-deals",
+            "tariffs",
+            "mexico",
+            "us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sourcing",
+      "name": "Sourcing",
+      "items": [
+        {
+          "id": "s1",
+          "t": "India works on revamped RoDTEP after export tax refund scheme expired",
+          "d": "RoDTEP and RoSCTL ended Dec. 31, 2026; exporters want a five-year extension, and the FY27 allocation has been cut to ₹10,000 crore.",
+          "b": [
+            "India's Commerce Department and Textiles Ministry are working on a revamped export tax refund system, sources told PTI, after RoDTEP and RoSCTL ended on Dec. 31, 2026. The focus is on fair, evidence-based rates, simpler procedures and better prices for MSMEs.",
+            "Exporters have urged a five-year extension, saying a stable scheme with adequate funding and a multi-year roadmap lets them price products and honour long-term commitments. The FY27 allocation has been cut to ₹10,000 crore, the report says.",
+            "Sources said MSMEs were about 97% of 1.12 lakh exporters in 2025-26 and received around 65% of RoDTEP remission. RoDTEP refunds embedded domestic taxes, so the government sees it as separate from tariff cuts under free trade agreements."
+          ],
+          "kt": "인도, 종료된 수출 세금 환급제 RoDTEP 개편 추진",
+          "kb": [
+            "인도 상무부와 섬유부는 RoDTEP와 RoSCTL이 2026년 12월 31일 종료된 뒤 새 수출 세금 환급 체계를 준비하고 있다고 소식통이 PTI에 전했습니다. 증거에 기반한 공정한 요율, 간소한 절차, 중소기업의 더 나은 가격 확보가 초점입니다.",
+            "수출업계는 5년 연장을 요구하며 충분한 재원과 다년 로드맵이 있어야 가격을 책정하고 장기 계약을 이행할 수 있다고 말합니다. 보도에 따르면 FY27 배정액은 1조 루피(1만 크로르)로 줄었습니다.",
+            "소식통은 2025-26년 수출업체 약 112만 곳 중 중소기업이 97%였고 RoDTEP 환급의 약 65%를 받았다고 밝혔습니다. RoDTEP는 수출품에 포함된 국내 세금을 돌려주는 제도여서, 정부는 FTA에 따른 관세 인하와는 별개로 봅니다."
+          ],
+          "src": "The Hindu BusinessLine",
+          "date": "Jan. 1",
+          "url": "https://www.thehindubusinessline.com/economy/commerce-and-textiles-ministries-working-on-revamped-rodtep-after-scheme-expiry/article71881111.ece",
+          "g": [
+            "tariffs",
+            "trade-deals",
+            "india"
+          ],
+          "tag": "Asia"
+        },
+        {
+          "id": "s2",
+          "t": "Review flags gaps in Primark-backed Bangladesh garment helpline",
+          "d": "The Remedy Project found high satisfaction among Amader Kotha users but said complex cases need better outcomes and stronger protection against retaliation.",
+          "b": [
+            "A review of the Amader Kotha Helpline, which lets Bangladeshi garment workers report safety and labour concerns, found high satisfaction and timely resolution among surveyed users. It was conducted by The Remedy Project, the advisory arm of Diginex, and backed by Primark.",
+            "The evaluation said outcomes could improve where cases need more involved remediation. Its recommendations include giving workers a bigger role in deciding solutions and strengthening safeguards against retaliation. It assessed the helpline against UN Guiding Principles on Business and Human Rights.",
+            "Primark's Vishal Gadhavi said the findings show the helpline is trusted and accessible, and will be used to strengthen it. Diginex's Archana Kotecha said grievance channels are only valuable if businesses act on what they learn."
+          ],
+          "kt": "프리마크 후원 방글라데시 의류 노동자 헬프라인 평가, 구제 절차 미흡 지적",
+          "kb": [
+            "방글라데시 의류 노동자가 안전과 노동 문제를 신고하는 아마데르 코타 헬프라인을 평가한 결과, 설문 이용자들의 만족도가 높고 신속하게 해결됐다는 응답이 많았습니다. 평가는 디지넥스의 자문 부문 리메디 프로젝트가 맡았고 프리마크가 후원했습니다.",
+            "보고서는 더 복잡한 구제가 필요한 사례에서는 결과를 개선할 수 있다고 밝혔습니다. 제안에는 해결책 결정에서 노동자의 역할을 키우고 보복으로부터의 보호 장치를 강화하는 방안이 포함됩니다. 평가는 유엔 기업과 인권 이행원칙을 기준으로 했습니다.",
+            "프리마크의 비샬 가드하비는 이번 결과가 헬프라인이 신뢰받고 접근하기 쉬운 수단임을 보여주며 이를 강화하는 데 쓰겠다고 말했습니다. 디지넥스의 아르차나 코테차는 고충 처리 채널은 기업이 얻은 정보를 실행에 옮길 때 가치가 있다고 말했습니다."
+          ],
+          "src": "Just Style",
+          "date": "Dec. 23",
+          "url": "https://www.just-style.com/news/bangladesh-garment-workers-helpline/",
+          "g": [
+            "forced-labor-dd",
+            "factory-labor",
+            "bangladesh"
+          ],
+          "tag": "Asia"
+        },
+        {
+          "id": "s3",
+          "t": "Indonesia's MIND ID advances four mineral projects to cut imports",
+          "d": "The state holding company's projects cover aluminium, EV batteries, nickel and coal as Indonesia shifts from raw exports to domestic processing.",
+          "b": [
+            "Indonesia's state mining holding MIND ID said it is advancing four strategic mineral and coal projects to reduce dependence on imported raw materials. The projects cover aluminium, electric vehicle batteries, nickel processing and coal mining.",
+            "In aluminium, Phase I of the Mempawah alumina refinery in West Kalimantan, built by ANTAM and INALUM, has run commercially since early 2026 with 1 million tons of annual capacity. Phase II and a new smelter are under construction.",
+            "President Director Maroef Sjamsoeddin said Indonesia is no longer exporting raw minerals and is moving toward self-reliance. The push is industrial policy for heavy industry, though it signals Indonesia's broader manufacturing ambitions as a rival sourcing base."
+          ],
+          "kt": "인도네시아 MIND ID, 원자재 수입 줄이는 광물 사업 4건 추진",
+          "kb": [
+            "인도네시아 국영 광업 지주사 MIND ID는 수입 원자재 의존을 줄이기 위해 전략 광물·석탄 사업 4건을 추진하고 있다고 밝혔습니다. 사업은 알루미늄, 전기차 배터리, 니켈 가공, 석탄 채굴을 아우릅니다.",
+            "알루미늄 부문에서는 ANTAM과 INALUM이 서칼리만탄 템파와에 지은 알루미나 정제소 1단계가 2026년 초부터 연 100만 톤 규모로 상업 가동 중입니다. 2단계와 신규 제련소는 건설이 이어지고 있습니다.",
+            "마로에프 사주암수딘 사장은 인도네시아가 더 이상 원광을 수출하지 않고 자립국가로 나아가고 있다고 말했습니다. 중공업 중심의 산업정책이지만, 경쟁 생산기지 인도네시아의 제조업 확대 의지를 보여줍니다."
+          ],
+          "src": "Antara News",
+          "date": "Jan. 1",
+          "url": "https://en.antaranews.com/news/452351/indonesia-advances-four-mining-projects-to-cut-raw-material-imports",
+          "g": [
+            "commodities",
+            "relocation",
+            "indonesia"
+          ],
+          "tag": "Asia"
+        }
+      ]
+    },
+    {
+      "id": "vietnam",
+      "name": "Vietnam",
+      "items": [
+        {
+          "id": "v1",
+          "t": "Vietnam car sales set 2026 record near 650,000 as demand cools",
+          "d": "Sales rose 14.8% to 600,286 in the first 11 months, with VinFast selling more than 220,000, more than its six nearest rivals combined.",
+          "b": [
+            "Vietnam sold 600,286 vehicles in the first 11 months of 2026, up 14.8% from a year earlier, and is certain to beat 2025's total of 604,134. Full-year sales could reach about 650,000, VnExpress reports.",
+            "Demand weakened in the second half of the year after purchases bunched early on, VnExpress said. Difficulties in stock and property markets affected consumer incomes, and high auto loan interest rates in the final months of the year also weighed on buyers.",
+            "VinFast sold more than 220,000 vehicles through November, more than Toyota, Hyundai, Kia, Mitsubishi, Ford and Mazda combined, with growth near 50%. TMT Group launched a second domestic brand with the VND148 million Nano S05 electric car."
+          ],
+          "kt": "베트남 2026년 자동차 판매 사상 최대 전망, 연 65만 대 안팎",
+          "kb": [
+            "베트남은 2026년 1~11월 차량 60만 286대를 팔아 전년보다 14.8% 늘었고, 2025년 전체 판매량 60만 4,134대를 넘는 것이 확실합니다. 연간 판매는 65만 대 안팎에 이를 수 있다고 VnExpress가 전했습니다.",
+            "연초에 구매가 몰리면서 하반기에는 수요가 약해졌습니다. 증시와 부동산 시장의 어려움이 소득에 영향을 줬고, 연말 높은 자동차 대출 금리도 구매자에게 부담이 됐습니다.",
+            "빈패스트는 11월까지 22만 대 넘게 팔아 도요타, 현대, 기아, 미쓰비시, 포드, 마쓰다 여섯 곳의 합계보다 많았고 성장률은 50%에 가까웠습니다. TMT그룹은 1억 4,800만 동짜리 전기차 나노 S05로 두 번째 자국 브랜드를 출범시켰습니다."
+          ],
+          "src": "VnExpress International",
+          "date": "Jan. 1",
+          "url": "https://e.vnexpress.net/news/business/economy/vietnam-s-auto-industry-in-2026-record-car-sales-as-evs-gain-ground-5161467.html",
+          "g": [
+            "consumer-demand",
+            "rates-fed",
+            "vietnam"
+          ]
+        },
+        {
+          "id": "v2",
+          "t": "HD Securities proposes 20% cash dividend and 30% bonus shares",
+          "d": "The brokerage set Feb. 11 as the record date after listing 1.21 billion shares on HoSE at a value of about $1.8 billion; nine-month pretax profit rose 3.7 times.",
+          "b": [
+            "HD Securities set Feb. 11, 2027 as the record date for shareholders to vote on a 20% cash dividend and a 30% bonus share issue. Holders would get VND2,000 per share in cash and 30 bonus shares for every 100 held.",
+            "The proposal came shortly before the brokerage listed more than 1.21 billion shares on the Ho Chi Minh Stock Exchange on Dec. 31 at VND38,900, valuing it near VND47.4 trillion ($1.8 billion). Its IPO drew orders 3.39 times the shares offered.",
+            "In the first nine months of 2026, operating revenue was VND3.018 trillion, 2.6 times a year earlier, and pretax profit rose 3.7 times to VND2.241 trillion. Full-year targets are VND4.747 trillion revenue and VND3.375 trillion pretax profit."
+          ],
+          "kt": "HD증권, 현금배당 20%·무상증자 30% 제안",
+          "kb": [
+            "HD증권은 2027년 2월 11일을 기준일로 정해 현금배당 20%와 무상증자 30% 안건을 주주 표결에 부치기로 했습니다. 주주는 주당 2,000동을 현금으로 받고 100주당 30주를 무상으로 받게 됩니다.",
+            "이번 제안은 이 증권사가 12월 31일 호찌민증권거래소에 12억 1,000만 주 이상을 주당 3만 8,900동에 상장하기 직전에 나왔으며, 기업가치는 약 47조 4,000억 동(18억 달러)입니다. IPO 청약은 공모 물량의 3.39배였습니다.",
+            "2026년 1~9월 영업수익은 3조 180억 동으로 전년의 2.6배였고 세전이익은 3.7배인 2조 2,410억 동이었습니다. 연간 목표는 매출 4조 7,470억 동, 세전이익 3조 3,750억 동입니다."
+          ],
+          "src": "VnExpress International",
+          "date": "Dec. 31",
+          "url": "https://e.vnexpress.net/news/business/hd-securities-proposes-20-cash-dividend-and-30-bonus-share-issue-5162427.html",
+          "g": [
+            "stocks",
+            "vietnam"
+          ]
+        },
+        {
+          "id": "v3",
+          "t": "Pham Nhat Vuong's eldest son named CEO of Tinh Ha property developer",
+          "d": "Pham Nhat Quan Anh, 33, already chairs and runs VinFast and leads VinMetal; Tinh Ha has charter capital of VND44 billion.",
+          "b": [
+            "Pham Nhat Quan Anh, the eldest son of billionaire Pham Nhat Vuong, was appointed CEO of property developer Tinh Ha Investment and Development, according to the National Business Registration Portal. Tinh Ha has charter capital of VND44 billion ($1.68 million).",
+            "Anh, 33, joined Vingroup in 2015 and was deputy CEO of Vinpearl from 2017 to 2019 before joining VinFast, where he is chairman and CEO. He is also CEO of steelmaker VinMetal and holds 150,000 VIC shares.",
+            "Tinh Ha, which operates across real estate, hotels, restaurants, tourism and car distribution, is headquartered in the Vinhomes Riverside development in Hanoi and has not disclosed its ownership. Vuong is Southeast Asia's richest man with a net worth of $38.3 billion, according to Forbes."
+          ],
+          "kt": "팜녓브엉 장남, 부동산 개발사 띤하 CEO에 선임",
+          "kb": [
+            "억만장자 팜녓브엉의 장남 팜녓꾸언아인이 부동산 개발사 띤하투자개발의 CEO로 선임됐다고 국가사업등록포털이 밝혔습니다. 띤하의 자본금은 440억 동(168만 달러)입니다.",
+            "33세인 꾸언아인은 2015년 빈그룹에 입사해 2017~2019년 빈펄 부사장을 지낸 뒤 빈패스트로 옮겨 현재 회장 겸 CEO를 맡고 있습니다. 철강업체 빈메탈의 CEO이기도 하며 VIC 주식 15만 주를 보유하고 있습니다.",
+            "띤하는 하노이 빈홈즈 리버사이드 단지에 본사를 두고 있으며 지분 구조는 공개하지 않았습니다. 브엉은 포브스 실시간 집계 기준 순자산 383억 달러로 동남아 최고 부자입니다."
+          ],
+          "src": "VnExpress International",
+          "date": "Dec. 31",
+          "url": "https://e.vnexpress.net/news/business/companies/billionaire-pham-nhat-vuong-s-eldest-son-named-ceo-of-property-developer-5162377.html",
+          "g": [
+            "stocks",
+            "vietnam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fed",
+      "name": "Fed",
+      "fixed": "Target range 4.00–4.25%. Next meeting Jan. 26–27.",
+      "items": [
+        {
+          "id": "f1",
+          "t": "Fed keeps big-bank extra capital charge at 2026 level through 2027",
+          "d": "The revised rule was finalized this month but takes effect Jan. 1, 2028, so the current requirement stays to avoid volatility.",
+          "b": [
+            "The Federal Reserve Board said on Dec. 21 that the additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through Dec. 31, 2027. This holds until its final rule revising the requirement takes effect.",
+            "Changes to the additional requirement were finalized earlier in December but become effective on Jan. 1, 2028. The Board said keeping the current level will prevent unnecessary volatility in capital requirements during the gap. It is a bank-regulation step and not a change in policy rates; the next FOMC meeting is Jan. 26-27."
+          ],
+          "kt": "연준, 대형 은행 추가 자본 요건 2027년까지 2026년 수준 유지",
+          "kb": [
+            "연준 이사회는 12월 21일 가장 크고 복잡한 은행에 대한 추가 자본 요건을 2027년 12월 31일까지 2026년 수준으로 유지한다고 밝혔습니다. 이는 요건을 바꾸는 최종 규정이 발효될 때까지 적용됩니다.",
+            "추가 자본 요건 변경은 12월 초 확정됐지만 2028년 1월 1일부터 효력이 생깁니다. 이사회는 현 수준을 유지해 그 사이 자본 요건이 불필요하게 출렁이는 것을 막겠다고 밝혔습니다. 이는 은행 규제 조치이며 정책금리 변경이 아닙니다. 다음 FOMC는 1월 26~27일입니다."
+          ],
+          "src": "Federal Reserve",
+          "date": "Dec. 21",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "g": [
+            "rates-fed",
+            "us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bigtech",
+      "name": "Big Tech",
+      "items": [
+        {
+          "id": "b1",
+          "t": "New York's RAISE Act starts, requiring 72-hour AI incident reports",
+          "d": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence registered as frontier developers; Illinois' similar law also starts Jan. 1.",
+          "b": [
+            "New York's Responsible AI Safety and Education (RAISE) Act took effect Friday, requiring major AI developers to report critical safety incidents within 72 hours of discovery. California's existing deadline is 15 days.",
+            "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence, formerly xAI, have registered as large frontier developers. An Illinois law also starting Friday adds mandatory third-party audits and published risk-mitigation plans by 2028.",
+            "OpenAI supports the law and Anthropic backed it after the governor signed it in December 2025. Both also want federal standards. Whether the shorter deadline changes how labs monitor incidents remains to be seen."
+          ],
+          "kt": "뉴욕 RAISE법 시행... AI 안전 사고 72시간 내 보고 의무",
+          "kb": [
+            "뉴욕주 책임 있는 AI 안전·교육법(RAISE)이 금요일 시행됐으며, 주요 AI 개발사는 중대한 안전 사고를 발견 후 72시간 안에 보고해야 합니다. 캘리포니아의 현행 기한은 15일입니다.",
+            "앤트로픽, 구글, 메타, 마이크로소프트, 오픈AI, 옛 xAI인 스페이스X 슈퍼인텔리전스가 대형 프런티어 개발사로 등록했습니다. 금요일 함께 시행된 일리노이주 법은 2028년까지 제3자 감사와 위험 완화 계획 공개를 의무화합니다.",
+            "오픈AI는 이 법을 지지하고 있고 앤트로픽도 2025년 12월 주지사 서명 이후 지지를 밝혔습니다. 두 회사 모두 연방 차원의 표준도 원합니다. 더 짧아진 기한이 연구소들의 사고 감시 방식을 바꿀지는 지켜봐야 합니다."
+          ],
+          "src": "CNBC",
+          "date": "Jan. 1",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "g": [
+            "ai-chips",
+            "automation"
+          ]
+        },
+        {
+          "id": "b2",
+          "t": "U.S. chip export curbs on China become law Jan. 1, testing trade truce",
+          "d": "The Export Controls Modernization Act bans Nvidia's Blackwell chips to China and requires location verification; Trump refused to sign, but it still takes effect.",
+          "b": [
+            "A bill expanding U.S. chip export curbs on China becomes law on Jan. 1, though President Trump refused to sign it. The Export Controls Modernization Act bans sales of Nvidia's advanced Blackwell chips to China and requires Congress to be notified of some approvals.",
+            "Shipments must carry location verification or similar safeguards against diversion. Within 90 days, Commerce and State must identify chipmaking tools and China-linked facilities to be controlled. China has vowed to retaliate and could restrict rare earths or U.S. farm access.",
+            "Analysts say the impact depends on enforcement. Wendy Cutler of the Asia Society noted that a six-month extension of the trade truce means both sides still want to avoid a full trade war."
+          ],
+          "kt": "미국 대중 반도체 수출 규제 강화법 1월 1일 발효... 무역 휴전 시험대",
+          "kb": [
+            "중국에 대한 미국의 반도체 수출 규제를 확대하는 법안이 트럼프 대통령의 서명 거부에도 1월 1일 법으로 발효됩니다. 수출통제현대화법은 엔비디아의 고성능 블랙웰 칩의 중국 판매를 금지하고 일부 승인 때 의회에 통보하도록 합니다.",
+            "출하품에는 전용을 막는 위치 검증 기술 등이 들어가야 합니다. 90일 안에 상무부와 국무부가 통제할 반도체 장비와 중국 연계 시설을 정해야 합니다. 중국은 보복을 공언했으며 희토류나 미국 농산물 접근을 제한할 수 있습니다.",
+            "전문가들은 영향이 집행에 달렸다고 말합니다. 아시아소사이어티의 웬디 커틀러는 무역 휴전이 6개월 연장된 만큼 양측 모두 전면적인 무역전쟁은 피하려 한다고 짚었습니다."
+          ],
+          "src": "CNBC",
+          "date": "Dec. 29",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+          "g": [
+            "export-controls",
+            "ai-chips",
+            "china",
+            "nvidia"
+          ],
+          "sym": [
+            "NVDA"
+          ]
+        },
+        {
+          "id": "b3",
+          "t": "Singapore charges ex-Nvidia customer Megaspeed over $162M in servers",
+          "d": "Prosecutors allege Megaspeed conspired to move 576 servers that were proceeds of crime; the charges are typically used in money laundering cases.",
+          "b": [
+            "Singapore on Monday charged Megaspeed, a former Nvidia customer, with conspiring to transfer 576 servers worth $161.84 million that authorities allege were proceeds of fraud. It faces two charges under the Corruption, Drug Trafficking and Other Serious Crimes Act.",
+            "The first charge covers 512 Dell H800 servers valued at $142.8 million and the second 64 Asus H800 servers worth $19.04 million. Prosecutors allege Megaspeed conspired with Aperia International in 2024, which then sold the servers to Superphi.",
+            "Each charge carries a maximum fine of S$1 million or twice the proceeds, whichever is higher. Authorities have investigated Megaspeed since February 2025 over suspected false declarations on server purchases."
+          ],
+          "kt": "싱가포르, 전 엔비디아 고객사 메가스피드 1억 6,200만 달러 서버 혐의 기소",
+          "kb": [
+            "싱가포르는 월요일 엔비디아의 전 고객사 메가스피드를 사기 수익금으로 보는 서버 576대, 1억 6,184만 달러어치를 이전하기로 공모한 혐의로 기소했습니다. 부패·마약 거래 등 중대 범죄 수익 환수법에 따라 두 건의 혐의를 받습니다.",
+            "첫 혐의는 1억 4,280만 달러 상당의 델 H800 서버 512대, 둘째는 1,904만 달러 상당의 에이수스 H800 서버 64대입니다. 검찰은 메가스피드가 2024년 아페리아 인터내셔널과 공모했고, 아페리아가 서버를 슈퍼파이에 팔았다고 주장합니다.",
+            "각 혐의의 최대 벌금은 100만 싱가포르달러 또는 범죄 수익의 두 배 중 큰 금액입니다. 당국은 서버 구매 관련 허위 신고 의혹으로 2025년 2월부터 메가스피드를 수사해 왔습니다."
+          ],
+          "src": "CNBC",
+          "date": "Dec. 28",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+          "g": [
+            "export-controls",
+            "ai-chips",
+            "nvidia"
+          ]
+        }
+      ]
+    }
+  ]
+}
