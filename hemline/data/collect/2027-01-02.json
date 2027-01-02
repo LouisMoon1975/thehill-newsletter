@@ -198,13 +198,6 @@
    "why": "fail HTTPError"
   },
   {
-   "title": "AI industry stares down PR crisis in 2027",
-   "url": "https://thehill.com/policy/technology/6310070-ai-industry-faces-trust-battle/",
-   "date": "Fri, 01 Jan 2027 17:00:00 +0000",
-   "feed": "https://thehill.com/news/feed/",
-   "why": "fail HTTPError"
-  },
-  {
    "title": "US to install 15% tariff on refined copper starting Jan. 1",
    "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
    "date": "Thu, 31 Dec 2026 19:43:00 -0500",
@@ -229,6 +222,13 @@
    "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
    "url": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
    "date": "Wed, 23 Dec 2026 13:56:00 -0500",
+   "feed": "https://www.supplychaindive.com/feeds/news/",
+   "why": "fail HTTPError"
+  },
+  {
+   "title": "Court paves path for $30B of additional tariff refunds",
+   "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+   "date": "Wed, 23 Dec 2026 10:29:00 -0500",
    "feed": "https://www.supplychaindive.com/feeds/news/",
    "why": "fail HTTPError"
   }
@@ -356,21 +356,66 @@
    "url": "https://economynext.com/sri-lanka-removes-50-pct-surcharge-on-vehicle-import-raises-customs-duty-by-10-pct-294300/",
    "date": "Thu, 31 Dec 2026 12:53:50 +0000",
    "feed": "https://economynext.com/feed/",
-   "why": "status 202"
+   "ok": 1,
+   "region": null,
+   "dek": "Sri Lanka has removed a 50 percent surcharge on the customs duty for vehicle imports but raised the customs duty by 10 percent, a government official said.",
+   "site": "EconomyNext",
+   "img": "https://economynext.com/wp-content/uploads/2026/07/Vehicles-lying-at-HIP-awaiting-clearance.jpg"
   },
   {
-   "title": "India cuts windfall tax on diesel exports to zero",
-   "url": "https://www.brecorder.com/news/40456351/india-cuts-windfall-tax-on-diesel-exports-to-zero",
-   "date": "Fri, 01 Jan 2027 17:05:25 +0500",
-   "feed": "https://www.brecorder.com/feeds/latest-news",
-   "why": "fail HTTPError"
+   "title": "Industrialists laud tariff cut as power package announced",
+   "url": "https://www.dawn.com/news/2054726",
+   "date": "Wed, 30 Dec 2026 09:59:53 +0500",
+   "feed": "https://www.dawn.com/feeds/business",
+   "ok": 1,
+   "region": null,
+   "dek": "Says tariff cut by half since 2024 to take effect from Jan 1, 2027; acknowledges support, efforts of DPM, CDF, ministers.",
+   "site": "Dawn",
+   "img": "https://i.dawn.com/large/2026/12/30030610bc4c0db.webp"
   },
   {
-   "title": "Pakistan seafood exports jump 49% to $378mn by Dec 30",
-   "url": "https://www.brecorder.com/news/40456338/pakistan-seafood-exports-jump-49-to-378mn-by-dec-30",
-   "date": "Fri, 01 Jan 2027 15:23:00 +0500",
+   "title": "Customs’ values of several imported chocolates revised",
+   "url": "https://www.brecorder.com/news/40456388/customs-values-of-several-imported-chocolates-revised",
+   "date": "Sat, 02 Jan 2027 05:37:10 +0500",
    "feed": "https://www.brecorder.com/feeds/latest-news",
-   "why": "fail HTTPError"
+   "ok": 1,
+   "region": null,
+   "dek": "ISLAMABAD: The Directorate General of Customs Valuation, Karachi, has revised Customs values of 104 varieties of...",
+   "site": "Business Recorder",
+   "img": "https://i.brecorder.com/large/2023/12/19134529e8eab72.jpg"
+  },
+  {
+   "title": "CJP emphasises importance of bench-bar collaboration",
+   "url": "https://www.brecorder.com/news/40456390/cjp-emphasises-importance-of-bench-bar-collaboration",
+   "date": "Sat, 02 Jan 2027 05:37:10 +0500",
+   "feed": "https://www.brecorder.com/feeds/latest-news",
+   "ok": 1,
+   "region": null,
+   "dek": "ISLAMABAD: Chief Justice of Pakistan (CJP) Justice Yahya Afridi emphasised the importance of sustained collaboration...",
+   "site": "Business Recorder",
+   "img": "https://i.brecorder.com/large/2025/07/68800a8622603.jpg"
+  },
+  {
+   "title": "EU ban on Russian LNG imports comes into effect",
+   "url": "https://www.brecorder.com/news/40456408/eu-ban-on-russian-lng-imports-comes-into-effect",
+   "date": "Sat, 02 Jan 2027 05:37:10 +0500",
+   "feed": "https://www.brecorder.com/feeds/latest-news",
+   "ok": 1,
+   "region": null,
+   "dek": "BRUSSELS: The European Union ended imports of Russian liquefied natural gas (LNG) on Friday, as it moves to fully...",
+   "site": "Business Recorder",
+   "img": "https://i.brecorder.com/large/2022/04/251304289b0c0bd.jpg"
+  },
+  {
+   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35pc",
+   "url": "https://www.brecorder.com/news/40456411/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35pc",
+   "date": "Sat, 02 Jan 2027 05:37:10 +0500",
+   "feed": "https://www.brecorder.com/feeds/latest-news",
+   "ok": 1,
+   "region": null,
+   "dek": "WASHINGTON: US President Donald Trump on Thursday ordered that tariffs on vehicles and auto parts imported from...",
+   "site": "Business Recorder",
+   "img": "https://i.brecorder.com/large/2026/04/132014049b0c304.webp"
   },
   {
    "title": "Indonesia advances four mining projects to cut raw material imports",
@@ -439,6 +484,28 @@
    "img": "https://nearshoreamericas.com/content/images/2026/12/Untitled-Design--1--1.png"
   },
   {
+   "title": "Salario mínimo 2027 en Guatemala: cuánto aumentó y cuánto ganarán los trabajadores desde enero",
+   "url": "https://www.prensalibre.com/economia/salario-minimo-2027-en-guatemala-cuanto-aumento-y-cuanto-ganaran-los-trabajadores-desde-enero/",
+   "date": "Sat, 02 Jan 2027 00:00:00 +0000",
+   "feed": "https://www.prensalibre.com/feed/",
+   "ok": 1,
+   "region": "Americas",
+   "dek": "Este viernes 1 de enero del 2027 entró en vigor el nuevo salario mínimo, que establece incrementos de entre 6% y 8% para las tres actividades productivas, según lo decretado por el Gobierno. El aju…",
+   "site": "Prensa Libre",
+   "img": "https://www.prensalibre.com/wp-content/uploads/2025/07/NAC-JDG-160725-GNSD010.jpg"
+  },
+  {
+   "title": "Estas son las fechas importantes del ciclo escolar 2027",
+   "url": "https://www.prensalibre.com/guatemala/comunitario/estas-son-las-fechas-importantes-del-ciclo-escolar-2027-breaking/",
+   "date": "Fri, 01 Jan 2027 21:35:03 +0000",
+   "feed": "https://www.prensalibre.com/feed/",
+   "ok": 1,
+   "region": "Americas",
+   "dek": "El calendario escolar 2027 establece las fechas del inicio de clases y otras que los padres de familia deben tomar en cuenta, y que varían según el sector.",
+   "site": "Prensa Libre",
+   "img": "https://www.prensalibre.com/wp-content/uploads/2027/01/ciclo-escolar.png"
+  },
+  {
    "title": "Unión Europea aplica ley contra la deforestación: los nuevos desafíos para cinco sectores exportadores de Guatemala",
    "url": "https://www.prensalibre.com/economia/union-europea-aplica-ley-contra-la-deforestacion-los-nuevos-desafios-para-cinco-sectores-exportadores-de-guatemala/",
    "date": "Thu, 31 Dec 2026 10:00:00 +0000",
@@ -462,6 +529,50 @@
   }
  ],
  "vietnam": [
+  {
+   "title": "Singapore soup chain Lao Huo Tang's founder wins $77,000 claim against former friends over failed business",
+   "url": "https://e.vnexpress.net/news/business/companies/singapore-soup-chain-lao-huo-tang-s-founder-wins-77-000-claim-against-former-friends-over-failed-business-5161323.html",
+   "date": "Sat, 02 Jan 2027 08:53:40 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Sham Hong Hei, founder of Cantonese soup chain Lao Huo Tang in Singapore, has won a S$100,000 (US$76,870) claim against former friends who took over another brand he founded that ultimately failed.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/29/470016293-n-1798520853-7152-1798521432.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=sqSFLtrzHUJqTHy6uwitBw"
+  },
+  {
+   "title": "Singapore developer Bukit Sembawang eyes $776M site linked to OCBC founding family",
+   "url": "https://e.vnexpress.net/news/business/property/singapore-developer-bukit-sembawang-eyes-776m-site-linked-to-ocbc-founding-family-5162108.html",
+   "date": "Sat, 02 Jan 2027 08:38:46 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "Singapore property developer Bukit Sembawang plans to acquire part of Kallang Distripark from an entity linked to the billionaire Lee family, one of OCBC's founding families, at an estimated total land cost of S$1 billion (US$776 million).",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/9jonntu-rnlt66kosug9ujkofog-l0-9699-2794-1798682584.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=jeJBQflnWLQFobgE-7mavA"
+  },
+  {
+   "title": "Richest families from six Southeast Asian countries hold $154B in wealth",
+   "url": "https://e.vnexpress.net/news/business/billionaires/richest-families-from-six-southeast-asian-countries-hold-154b-in-wealth-5162194.html",
+   "date": "Sat, 02 Jan 2027 06:00:00 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "The wealthiest business families from six Southeast Asian countries hold a combined fortune of US$154.2 billion, with Thailand’s Yoovidhyas and Vietnam’s Pham Nhat Vuong family accounting for nearly 60% of the total.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/31/chalerm-yoovidhya-1798689727-7321-1798689870.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=d3y_FErZk-xKO1qzdQ1gcg"
+  },
+  {
+   "title": "Singapore condo resident ordered to pay over $25,000 after suing management over discarded package",
+   "url": "https://e.vnexpress.net/news/business/companies/singapore-condo-resident-ordered-to-pay-over-25-000-after-suing-management-over-discarded-package-5161384.html",
+   "date": "Sat, 02 Jan 2027 06:00:00 +0700",
+   "feed": "https://e.vnexpress.net/rss/business.rss",
+   "ok": 1,
+   "region": null,
+   "dek": "A resident of a condominium in Singapore has been ordered to pay the management corporation S$33,000 (US$25,400) in legal cost after suing it for discarding a package he had left in the parking garage for years.",
+   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
+   "img": "https://vcdn1-english.vnecdn.net/2026/12/29/dsc9074-editx854-1798517799-2829-1798517814.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=Wq29pUffaKa4mq6VLsdGPw"
+  },
   {
    "title": "Vietnam’s auto industry in 2026: record car sales as EVs gain ground",
    "url": "https://e.vnexpress.net/news/business/economy/vietnam-s-auto-industry-in-2026-record-car-sales-as-evs-gain-ground-5161467.html",
@@ -681,274 +792,9 @@
    "dek": "Zhang Xin and Pan Shiyi, the power couple behind SOHO China, could owe around 2.6 billion yuan (US$387.7 million) in taxes, roughly four times the value of their stake in the firm.",
    "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
    "img": "https://vcdn1-english.vnecdn.net/2026/12/30/51899551-n-1798615362-9112-1798615778.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=NTCiktGZjGctlFeCR0yifQ"
-  },
-  {
-   "title": "Thai construction firm ITD removes tycoon as director after court declares him incapacitated",
-   "url": "https://e.vnexpress.net/news/business/companies/thai-construction-firm-itd-removes-tycoon-as-director-after-court-declares-him-incapacitated-5161043.html",
-   "date": "Wed, 30 Dec 2026 11:26:51 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Tycoon Premchai Karnasuta has been removed from his position as director of Italian-Thai Development (ITD), one of Thailand's largest construction contractors, following a court ruling declaring him legally incapacitated.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/28/000et0is-1798445131-7005-1798446051.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=G5YJRyzvxr4s4SyNf6UZ0Q"
-  },
-  {
-   "title": "Dollar rises against dong",
-   "url": "https://e.vnexpress.net/news/business/markets/dollar-rises-against-dong-5161776.html",
-   "date": "Wed, 30 Dec 2026 11:26:38 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "The U.S. dollar strengthened against the Vietnamese dong on Wednesday.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/30/wm1wm1dsc179179180113701791791-2427-7719-1798604616.webp?w=680&h=0&q=100&dpr=1&fit=crop&s=8g_T81R25wpndnFLb9zwXw"
-  },
-  {
-   "title": "Singapore’s Kiddy Palace to close 5th outlet this year",
-   "url": "https://e.vnexpress.net/news/business/companies/singapore-s-kiddy-palace-to-close-5th-outlet-this-year-5161314.html",
-   "date": "Wed, 30 Dec 2026 11:21:56 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Singaporean children’s and maternity products retailer Kiddy Palace is set to close its outlet at Nex shopping mall, its fifth closure announced in 2026.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/29/a-alf8eb5yvxo5bjrderthagnlywbi-9536-8575-1798511811.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=kxPXdO5BK6APaN-G7FKwew"
-  },
-  {
-   "title": "Gold prices fall to 15-month low",
-   "url": "https://e.vnexpress.net/news/business/markets/gold-prices-fall-to-15-month-low-5161764.html",
-   "date": "Wed, 30 Dec 2026 11:19:05 +0700",
-   "feed": "https://e.vnexpress.net/rss/business.rss",
-   "ok": 1,
-   "region": null,
-   "dek": "Vietnam's gold prices dropped to their lowest in more than 15 months on Wednesday as bullion hovered at a one-month trough on global markets.",
-   "site": "VnExpress International – Latest news, business, travel and analysis from Vietnam",
-   "img": "https://vcdn1-english.vnecdn.net/2026/12/30/mua-vang-1798603988-3120-1798604021.jpg?w=680&h=0&q=100&dpr=1&fit=crop&s=jx5qJsv3JHM4zeYHYDzfRw"
   }
  ],
- "fed": [
-  {
-   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-   "date": "Wed, 30 Dec 2026 19:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on December 8–9, 2026.  The minutes for",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-   "date": "Tue, 29 Dec 2026 19:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board and the Federal Deposit Insurance Corporation today announced the 2027 updated Community Reinvestment Act (CRA) \"small bank\" and \"int",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-   "date": "Mon, 21 Dec 2026 21:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board on Monday announced that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-   "date": "Thu, 17 Dec 2026 20:30:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board on Thursday invited comment on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect ch",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-   "date": "Thu, 17 Dec 2026 16:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board on Thursday announced that it had prohibited Kevin Kavanaugh from future participation in the banking industry and fined him $125,000",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-   "date": "Thu, 17 Dec 2026 16:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board on Thursday announced the termination of the enforcement action listed below:  Peoples-Marion Bancorp, Inc., Marion, Kentucky and The",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-   "date": "Fri, 11 Dec 2026 16:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board on Friday announced the execution of the following enforcement actions listed below:  Consent prohibition order against Kurtis S. Wil",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-   "date": "Thu, 10 Dec 2026 16:45:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The federal bank regulatory agencies today finalized a rule to modernize the regulatory capital framework for banks of all sizes. The rule streamlines capital",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve issues FOMC statement",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "date": "Wed, 9 Dec 2026 19:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Open Market Committee approved the following statement for release by a 12-0 vote:  The Committee decided to raise the target range for the federal",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "date": "Wed, 9 Dec 2026 19:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The attached tables and charts released on Wednesday summarize the economic projections made by Federal Open Market Committee participants in conjunction with",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve Board announces approval of application by First Bancorp",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "date": "Fri, 4 Dec 2026 21:30:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board on Friday announced its approval of the application by First Bancorp, of Southern Pines, North Carolina, to merge with First Carolina",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "date": "Tue, 1 Dec 2026 21:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board on Tuesday finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow &",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "date": "Wed, 25 Nov 2026 20:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Consumer Financial Protection Bureau, the Federal Reserve Board, and the Office of the Comptroller of the Currency today announced that the 2027 threshold",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "date": "Wed, 25 Nov 2026 20:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board and the Consumer Financial Protection Bureau today announced the dollar thresholds used to determine whether certain consumer credit",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "date": "Tue, 24 Nov 2026 19:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board on Tuesday released the minutes from its recent meetings to review and determine the discount rates provided to depository institutio",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve announces College Fed Challenge winners",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-   "date": "Fri, 20 Nov 2026 21:15:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The University of California, Los Angeles (UCLA) won the 23rd annual national  College Fed Challenge  on Friday, a team competition that encourages undergradua",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
-   "date": "Fri, 20 Nov 2026 15:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board on Friday released results from a survey of senior financial officers at banks about their strategies and practices for managing rese",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-   "date": "Thu, 19 Nov 2026 16:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve Board on Thursday announced the execution of the enforcement action listed below:  Consent Cease-and-Desist Order against Rush F. Harding I",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-   "date": "Wed, 18 Nov 2026 19:00:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on October 27–28, 2026.  The minutes for",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  },
-  {
-   "title": "Agencies extend comment period for proposed third-party risk management guidance",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-   "date": "Fri, 13 Nov 2026 21:15:00 GMT",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
-   "ok": 1,
-   "region": null,
-   "dek": "The Federal Deposit Insurance Corporation, the Federal Reserve Board, the National Credit Union Administration, and the Office of the Comptroller of the Curren",
-   "site": "Board of Governors of the Federal Reserve System",
-   "img": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg"
-  }
- ],
+ "fed": [],
  "bigtech": [
   {
    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -1403,6 +1249,18 @@
    "date": "2027-01-01T08:19:10+00:00"
   },
   {
+   "id": "i7XzSzTv9Uc",
+   "title": "LIVE: View of Jerusalem after Trump says US struck Iran",
+   "ch": "Reuters",
+   "date": "2027-01-01T23:58:06+00:00"
+  },
+  {
+   "id": "ZuQzVM-jiQ4",
+   "title": "Cuba says drones at bombed military site were for defense",
+   "ch": "Reuters",
+   "date": "2027-01-01T22:38:48+00:00"
+  },
+  {
    "id": "eVYHVgqdLag",
    "title": "LIVE: London hosts New Year’s Day parade",
    "ch": "Reuters",
@@ -1418,7 +1276,7 @@
    "id": "VG0fPhZuO0w",
    "title": "Canada tariffs, British tobacco ban and AI hacks  | Reuters World News",
    "ch": "Reuters",
-   "date": "2027-01-01T18:06:34+00:00"
+   "date": "2027-01-01T21:46:23+00:00"
   },
   {
    "id": "albSqeHS8dM",
@@ -1436,7 +1294,7 @@
    "id": "RBGVy7F2AhA",
    "title": "LIVE: Pope Leo leads Mass on World Day of Peace",
    "ch": "Reuters",
-   "date": "2027-01-01T17:42:29+00:00"
+   "date": "2027-01-01T23:01:03+00:00"
   },
   {
    "id": "BQQMzZz9p-w",
@@ -1463,12 +1321,6 @@
    "date": "2027-01-01T08:15:24+00:00"
   },
   {
-   "id": "xf2yNTfqI3s",
-   "title": "LIVE: Seoul welcomes 2027 with countdown at Lotte World Tower",
-   "ch": "Reuters",
-   "date": "2027-01-01T08:54:31+00:00"
-  },
-  {
    "id": "5TDil2P2H70",
    "title": "The $19B Overhaul of New York’s JFK Airport (Exclusive) | WSJ",
    "ch": "Wall Street Journal",
@@ -1485,6 +1337,18 @@
    "title": "Why Trump’s Strike on Cuba May Be a Bigger Challenge Than Venezuela | WSJ",
    "ch": "Wall Street Journal",
    "date": "2026-12-31T21:08:11+00:00"
+  },
+  {
+   "id": "oBKjDXIX3B4",
+   "title": "BREAKING: US, Israel launch massive attack in resumption of war with Iran",
+   "ch": "Fox Business",
+   "date": "2027-01-02T01:39:19+00:00"
+  },
+  {
+   "id": "TPqvJPmMLsk",
+   "title": "New Year, new health: Americans prioritize health in the new year",
+   "ch": "Fox Business",
+   "date": "2027-01-01T23:09:38+00:00"
   },
   {
    "id": "aDne3YSIluw",
@@ -1539,18 +1403,6 @@
    "title": "WORLD ON EDGE: Cuba strikes and fears of renewed war with Iran — here's what's happening",
    "ch": "Fox Business",
    "date": "2027-01-01T09:02:20+00:00"
-  },
-  {
-   "id": "CEqGdtFkYL8",
-   "title": "Resurfaced report details Cuba's WAR on the US",
-   "ch": "Fox Business",
-   "date": "2027-01-01T08:03:37+00:00"
-  },
-  {
-   "id": "-2w6FhfIEUo",
-   "title": "'SHORT ANSWER IS YES': Retired general drops huge 2027 Iran prediction",
-   "ch": "Fox Business",
-   "date": "2027-01-01T08:13:47+00:00"
   }
  ]
 }
